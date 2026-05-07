@@ -17,7 +17,7 @@ class Payment extends \Faker\Provider\Payment
     {
         $district = self::numberBetween(1, 12);
         $type = self::randomElement(array(0, 0, 0, 0, 20, 20, 60));
-        $clearingCenter = self::randomDigitNotNull();
+        $clearingCenter = self::randomDigitNo.tNull();
         $state = self::randomDigit();
         $institution = self::randomNumber(4, true);
 
@@ -35,3 +35,4 @@ class Payment extends \Faker\Provider\Payment
         ) % 10;
     }
 }
+

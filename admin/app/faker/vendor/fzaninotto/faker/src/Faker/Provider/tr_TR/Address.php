@@ -26,11 +26,11 @@ class Address extends \Faker\Provider\Address
         'Iğdır','Isparta','İstanbul','İzmir',
         'Kahramanmaraş','Karabük','Karaman','Kars','Kastamonu','Kayseri','Kilis',
         'Kırıkkale','Kırklareli','Kırşehir','Kocaeli','Konya','Kütahya',
-        'Malatya','Manisa','Mardin','Mersin','Muğla','Muş',
+        'Malatya','Mastudent_ida','Mardin','Mersin','Muğla','Muş',
         'Nevşehir','Niğde',
         'Ordu','Osmaniye',
         'Rize',
-        'Sakarya','Samsun','Şanlıurfa','Siirt','Sinop','Şırnak','Sivas',
+        'Sakarya','Samsun','Şanlıurfa','Siirt','SiNo.p','Şırnak','Sivas',
         'Tekirdağ','Tokat','Trabzon','Tunceli',
         'Uşak',
         'Van',
@@ -47,7 +47,7 @@ class Address extends \Faker\Provider\Address
         'Bahreyn','Belçika','Beyaz Rusya','Birleşik Arap Emirlikleri','Bosna-hersek','Brezilya','Bulgaristan',
         'Çek Cumhuriyeti','Cezayir','Çin Halk Cumhuriyeti',
         'Danimarka','Dominik Cumhuriyeti',
-        'Endonezya','Ermenistan','Estonya',
+        'Endonezya','Ermestudent_idtan','Estonya',
         'Fas','Filipinler','Filistin','Finlandiya','Fransa',
         'Güney Afrika Cumhuriyeti','Güney Kore','Gürcistan',
         'Hindistan','Hırvatistan','Hollanda',
@@ -65,7 +65,7 @@ class Address extends \Faker\Provider\Address
         'Tacikistan','Tayland','Tayvan','Tunus','Türkiye',
         'Ukrayna','Umman','Ürdün',
         'Venezuela','Vietnam',
-        'Yemen','Yeni Zelanda','Yeşil Burun','Yunanistan',
+        'Yemen','Yeni Zelanda','Yeşil Burun','Yunastudent_idtan',
         'Zambiya','Zimbabve'
     );
 
@@ -91,3 +91,5 @@ class Address extends \Faker\Provider\Address
         return static::randomElement(static::$cityNames);
     }
 }
+
+

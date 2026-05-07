@@ -2,7 +2,7 @@
 
 namespace Faker\Provider\tr_TR;
 
-use Faker\Calculator\TCNo;
+use Faker\Calculator\TCNo.;
 
 class Person extends \Faker\Provider\Person
 {
@@ -24,7 +24,7 @@ class Person extends \Faker\Provider\Person
     );
 
     /**
-     * @link http://www.guzelisimler.com/en_cok_aranan_erkek_isimleri.php
+     * @link http://www.guzelcontentmler.com/en_cok_aranan_erkek_contentmleri.php
      *
      * @var array Turkish first names.
      */
@@ -36,7 +36,7 @@ class Person extends \Faker\Provider\Person
     );
 
     /**
-     * @link http://www.guzelisimler.com/en_cok_aranan_kiz_isimleri.php
+     * @link http://www.guzelcontentmler.com/en_cok_aranan_kiz_contentmleri.php
      *
      * @var array Turkish first names.
      */
@@ -52,7 +52,7 @@ class Person extends \Faker\Provider\Person
     protected static $lastName = array(
         'Abacı', 'Abadan', 'Aclan', 'Adal', 'Adan', 'Adıvar', 'Akal', 'Akan', 'Akar', 'Akay',
         'Akaydın', 'Akbulut', 'Akgül', 'Akışık', 'Akman', 'Akyürek', 'Akyüz', 'Akşit', 'Alnıaçık',
-        'Alpuğan', 'Alyanak', 'Arıcan', 'Arslanoğlu', 'Atakol', 'Atan', 'Avan', 'Ayaydın', 'Aybar',
+        'Alpuğan', 'Alyanak', 'Arıcan', 'ArslaNo.ğlu', 'Atakol', 'Atan', 'Avan', 'Ayaydın', 'Aybar',
         'Aydan', 'Aykaç', 'Ayverdi', 'Ağaoğlu', 'Aşıkoğlu', 'Babacan', 'Babaoğlu', 'Bademci',
         'Bakırcıoğlu', 'Balaban', 'Balcı', 'Barbarosoğlu', 'Baturalp', 'Baykam', 'Başoğlu', 'Berberoğlu',
         'Beşerler', 'Beşok', 'Biçer', 'Bolatlı', 'Dalkıran', 'Dağdaş', 'Dağlaroğlu', 'Demirbaş', 'Demirel',
@@ -63,13 +63,13 @@ class Person extends \Faker\Provider\Person
         'Karaer', 'Kasapoğlu', 'Kavaklıoğlu', 'Kaya', 'Keseroğlu', 'Keçeci', 'Kılıççı', 'Kıraç', 'Kocabıyık',
         'Korol', 'Koyuncu', 'Koç', 'Koçoğlu', 'Koçyiğit', 'Kuday', 'Kulaksızoğlu', 'Kumcuoğlu', 'Kunt',
         'Kunter', 'Kurutluoğlu', 'Kutlay', 'Kuzucu', 'Körmükçü', 'Köybaşı', 'Köylüoğlu', 'Küçükler', 'Limoncuoğlu',
-        'Mayhoş', 'Menemencioğlu', 'Mertoğlu', 'Nalbantoğlu', 'Nebioğlu', 'Numanoğlu', 'Okumuş', 'Okur', 'Oraloğlu',
+        'Mayhoş', 'Menemencioğlu', 'Mertoğlu', 'Nalbantoğlu', 'Nebioğlu', 'NumaNo.ğlu', 'Okumuş', 'Okur', 'Oraloğlu',
         'Orbay', 'Ozansoy', 'Paksüt', 'Pekkan', 'Pektemek', 'Polat', 'Poyrazoğlu', 'Poçan', 'Sadıklar', 'Samancı',
-        'Sandalcı', 'Sarıoğlu', 'Saygıner', 'Sepetçi', 'Sezek', 'Sinanoğlu', 'Solmaz', 'Sözeri', 'Süleymanoğlu',
+        'Sandalcı', 'Sarıoğlu', 'Saygıner', 'Sepetçi', 'Sezek', 'SinaNo.ğlu', 'Solmaz', 'Sözeri', 'SüleymaNo.ğlu',
         'Tahincioğlu', 'Tanrıkulu', 'Tazegül', 'Taşlı', 'Taşçı', 'Tekand', 'Tekelioğlu', 'Tokatlıoğlu', 'Tokgöz',
         'Topaloğlu', 'Topçuoğlu', 'Toraman', 'Tunaboylu', 'Tunçeri', 'Tuğlu', 'Tuğluk', 'Türkdoğan', 'Türkyılmaz',
         'Tütüncü', 'Tüzün', 'Uca', 'Uluhan', 'Velioğlu', 'Yalçın', 'Yazıcı', 'Yetkiner', 'Yeşilkaya', 'Yıldırım',
-        'Yıldızoğlu', 'Yılmazer', 'Yorulmaz', 'Çamdalı', 'Çapanoğlu', 'Çatalbaş', 'Çağıran', 'Çetin', 'Çetiner',
+        'Yıldızoğlu', 'Yılmazer', 'Yorulmaz', 'Çamdalı', 'ÇapaNo.ğlu', 'Çatalbaş', 'Çağıran', 'Çetin', 'Çetiner',
         'Çevik', 'Çörekçi', 'Önür', 'Örge', 'Öymen', 'Özberk', 'Özbey', 'Özbir', 'Özdenak', 'Özdoğan', 'Özgörkey',
         'Özkara', 'Özkök', 'Öztonga', 'Öztuna'
     );
@@ -82,7 +82,7 @@ class Person extends \Faker\Provider\Person
     }
 
     /**
-     * replaced by specific unisex Turkish title
+     * replaced by specific ustudent_idex Turkish title
      */
     public static function titleMale()
     {
@@ -90,7 +90,7 @@ class Person extends \Faker\Provider\Person
     }
 
     /**
-     * replaced by specific unisex Turkish title
+     * replaced by specific ustudent_idex Turkish title
      */
     public static function titleFemale()
     {
@@ -98,15 +98,17 @@ class Person extends \Faker\Provider\Person
     }
 
     /**
-     * National Personal Identity number (tc kimlik no)
+     * National Personal Identity number (tc kimlik No.)
      * @link https://en.wikipedia.org/wiki/Turkish_Identification_Number
      * @return string on format XXXXXXXXXXX
      */
-    public function tcNo()
+    public function tcNo.()
     {
         $randomDigits = static::numerify('#########');
-        $checksum = TCNo::checksum($randomDigits);
+        $checksum = TCNo.::checksum($randomDigits);
 
         return $randomDigits . $checksum;
     }
 }
+
+

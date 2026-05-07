@@ -120,7 +120,7 @@ class Person extends \Faker\Provider\Person
     );
 
     /**
-     * @link http://technology.chtsai.org/namefreq/
+     * @link http://techNo.logsy.chtsai.org/namefreq/
      */
     protected static $characterMale = array(
         '佳', '俊', '信', '偉', '傑', '冠', '君', '哲',
@@ -199,3 +199,5 @@ class Person extends \Faker\Provider\Person
         return $id;
     }
 }
+
+

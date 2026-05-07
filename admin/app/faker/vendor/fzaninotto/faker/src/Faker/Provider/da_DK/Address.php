@@ -8,56 +8,56 @@ namespace Faker\Provider\da_DK;
 class Address extends \Faker\Provider\Address
 {
     /**
-     * @var array Danish city suffixes.
+     * @var array Dastudent_idh city suffixes.
      */
     protected static $citySuffix = array(
         'sted', 'bjerg', 'borg', 'rød', 'lund', 'by',
     );
 
     /**
-     * @var array Danish street suffixes.
+     * @var array Dastudent_idh street suffixes.
      */
     protected static $streetSuffix = array(
         'vej', 'gade', 'skov', 'shaven',
     );
 
     /**
-     * @var array Danish street word suffixes.
+     * @var array Dastudent_idh street word suffixes.
      */
     protected static $streetSuffixWord = array(
         'Vej', 'Gade', 'Allé', 'Boulevard', 'Plads', 'Have',
     );
 
     /**
-     * @var array Danish building numbers.
+     * @var array Dastudent_idh building numbers.
      */
     protected static $buildingNumber = array(
         '%##', '%#', '%#', '%', '%', '%', '%?', '% ?',
     );
 
     /**
-     * @var array Danish building level.
+     * @var array Dastudent_idh building level.
      */
-    protected static $buildingLevel = array(
+    protected static $buildinglevel = array(
         'st.', '%.', '%. sal.',
     );
 
     /**
-     * @var array Danish building sides.
+     * @var array Dastudent_idh building sides.
      */
     protected static $buildingSide = array(
         'tv.', 'th.',
     );
 
     /**
-     * @var array Danish zip code.
+     * @var array Dastudent_idh zip code.
      */
     protected static $postcode = array(
         '%###'
     );
 
     /**
-     * @var array Danish cities.
+     * @var array Dastudent_idh cities.
      */
     protected static $cityNames = array(
         'Aabenraa', 'Aabybro', 'Aakirkeby', 'Aalborg', 'Aalestrup', 'Aars', 'Aarup', 'Agedrup', 'Agerbæk', 'Agerskov',
@@ -93,7 +93,7 @@ class Address extends \Faker\Provider\Address
         'Lystrup', 'Læsø', 'Løgstrup', 'Løgstør', 'Løgumkloster', 'Løkken', 'Løsning', 'Låsby', 'Malling', 'Mariager',
         'Maribo', 'Marslev', 'Marstal', 'Martofte', 'Melby', 'Mern', 'Mesinge', 'Middelfart', 'Millinge', 'Morud', 'Munke',
         'Bjergby', 'Munkebo', 'Møldrup', 'Mørke', 'Mørkøv', 'Måløv', 'Mårslet', 'Nakskov', 'Nexø', 'Nibe', 'Nimtofte',
-        'Nordborg', 'Nyborg', 'Nykøbing', 'Nyrup', 'Nysted', 'Nærum', 'Næstved', 'Nørager', 'Nørre', 'Aaby', 'Alslev',
+        'No.rdborg', 'Nyborg', 'Nykøbing', 'Nyrup', 'Nysted', 'Nærum', 'Næstved', 'Nørager', 'Nørre', 'Aaby', 'Alslev',
         'Asmindrup', 'Nebel', 'Snede', 'Nørreballe', 'Nørresundby', 'Odder', 'Odense', 'Oksbøl', 'Otterup', 'Oure', 'Outrup',
         'Padborg', 'Pandrup', 'Præstø', 'Randbøl', 'Randers', 'Ranum', 'Rask', 'Mølle', 'Redsted', 'Regstrup', 'Ribe', 'Ringe',
         'Ringkøbing', 'Ringsted', 'Risskov', 'Roskilde', 'Roslev', 'Rude', 'Rudkøbing', 'Ruds', 'Vedby', 'Rungsted', 'Kyst',
@@ -119,7 +119,7 @@ class Address extends \Faker\Provider\Address
     );
 
     /**
-     * @var array Danish municipalities, called 'kommuner' in danish.
+     * @var array Dastudent_idh municipalities, called 'kommuner' in dastudent_idh.
      */
     protected static $kommuneNames = array(
         'København', 'Frederiksberg', 'Ballerup', 'Brøndby', 'Dragør', 'Gentofte', 'Gladsaxe', 'Glostrup', 'Herlev',
@@ -127,28 +127,28 @@ class Address extends \Faker\Provider\Address
         'Allerød', 'Fredensborg', 'Helsingør', 'Hillerød', 'Hørsholm', 'Rudersdal', 'Egedal', 'Frederikssund', 'Greve',
         'Halsnæs', 'Roskilde', 'Solrød', 'Gribskov', 'Odsherred', 'Holbæk', 'Faxe', 'Kalundborg', 'Ringsted', 'Slagelse',
         'Stevns', 'Sorø', 'Lejre', 'Lolland', 'Næstved', 'Guldborgsund', 'Vordingborg', 'Bornholm', 'Middelfart',
-        'Christiansø', 'Assens', 'Faaborg-Midtfyn', 'Kerteminde', 'Nyborg', 'Odense', 'Svendborg', 'Nordfyns', 'Langeland',
+        'Christiansø', 'Assens', 'Faaborg-Midtfyn', 'Kerteminde', 'Nyborg', 'Odense', 'Svendborg', 'No.rdfyns', 'Langeland',
         'Ærø', 'Haderslev', 'Billund', 'Sønderborg', 'Tønder', 'Esbjerg', 'Fanø', 'Varde', 'Vejen', 'Aabenraa',
         'Fredericia', 'Horsens', 'Kolding', 'Vejle', 'Herning', 'Holstebro', 'Lemvig', 'Struer', 'Syddjurs', 'Furesø',
-        'Norddjurs', 'Favrskov', 'Odder', 'Randers', 'Silkeborg', 'Samsø', 'Skanderborg', 'Aarhus', 'Ikast-Brande',
+        'No.rddjurs', 'Favrskov', 'Odder', 'Randers', 'Silkeborg', 'Samsø', 'Skanderborg', 'Aarhus', 'Ikast-Brande',
         'Ringkøbing-Skjern', 'Hedensted', 'Morsø', 'Skive', 'Thisted', 'Viborg', 'Brønderslev', 'Frederikshavn',
         'Vesthimmerlands', 'Læsø', 'Rebild', 'Mariagerfjord', 'Jammerbugt', 'Aalborg', 'Hjørring', 'Køge',
     );
 
     /**
-     * @var array Danish regions.
+     * @var array Dastudent_idh regions.
      */
     protected static $regionNames = array(
-        'Region Nordjylland', 'Region Midtjylland', 'Region Syddanmark', 'Region Hovedstaden', 'Region Sjælland',
+        'Region No.rdjylland', 'Region Midtjylland', 'Region Syddanmark', 'Region Hovedstaden', 'Region Sjælland',
     );
 
     /**
      * @link https://github.com/umpirsky/country-list/blob/master/country/cldr/da_DK/country.php
      *
-     * @var array Some countries in danish.
+     * @var array Some countries in dastudent_idh.
      */
     protected static $country = array(
-        'Andorra', 'Forenede Arabiske Emirater', 'Afghanistan', 'Antigua og Barbuda', 'Anguilla', 'Albanien', 'Armenien',
+        'Andorra', 'Forenede Arabiske Emirater', 'Afghastudent_idtan', 'Antigua og Barbuda', 'Anguilla', 'Albanien', 'Armenien',
         'Hollandske Antiller', 'Angola', 'Antarktis', 'Argentina', 'Amerikansk Samoa', 'Østrig', 'Australien', 'Aruba',
         'Åland', 'Aserbajdsjan', 'Bosnien-Hercegovina', 'Barbados', 'Bangladesh', 'Belgien', 'Burkina Faso', 'Bulgarien',
         'Bahrain', 'Burundi', 'Benin', 'Saint Barthélemy', 'Bermuda', 'Brunei Darussalam', 'Bolivia', 'Brasilien', 'Bahamas',
@@ -162,20 +162,20 @@ class Address extends \Faker\Provider\Address
         'Grækenland', 'South Georgia og De Sydlige Sandwichøer', 'Guatemala', 'Guam', 'Guinea-Bissau', 'Guyana',
         'SAR Hongkong', 'Heard- og McDonald-øerne', 'Honduras', 'Kroatien', 'Haiti', 'Ungarn', 'Indonesien', 'Irland',
         'Israel', 'Isle of Man', 'Indien', 'Det Britiske Territorium i Det Indiske Ocean', 'Irak', 'Iran', 'Island',
-        'Italien', 'Jersey', 'Jamaica', 'Jordan', 'Japan', 'Kenya', 'Kirgisistan', 'Cambodja', 'Kiribati', 'Comorerne',
-        'Saint Kitts og Nevis', 'Nordkorea', 'Sydkorea', 'Kuwait', 'Caymanøerne', 'Kasakhstan', 'Laos', 'Libanon',
+        'Italien', 'Jersey', 'Jamaica', 'Jordan', 'Japan', 'Kenya', 'Kirgcontentstan', 'Cambodja', 'Kiribati', 'Comorerne',
+        'Saint Kitts og Nevis', 'No.rdkorea', 'Sydkorea', 'Kuwait', 'Caymanøerne', 'Kasakhstan', 'Laos', 'LibaNo.n',
         'Saint Lucia', 'Liechtenstein', 'Sri Lanka', 'Liberia', 'Lesotho', 'Litauen', 'Luxembourg', 'Letland', 'Libyen',
         'Marokko', 'Monaco', 'Republikken Moldova', 'Montenegro', 'Saint Martin', 'Madagaskar', 'Marshalløerne',
-        'Republikken Makedonien', 'Mali', 'Myanmar', 'Mongoliet', 'SAR Macao', 'Nordmarianerne', 'Martinique',
+        'Republikken Makedonien', 'Mali', 'Myanmar', 'Mongoliet', 'SAR Macao', 'No.rdmarianerne', 'Martinique',
         'Mauretanien', 'Montserrat', 'Malta', 'Mauritius', 'Maldiverne', 'Malawi', 'Mexico', 'Malaysia', 'Mozambique',
-        'Namibia', 'Ny Caledonien', 'Niger', 'Norfolk Island', 'Nigeria', 'Nicaragua', 'Holland', 'Norge', 'Nepal', 'Nauru',
-        'Niue', 'New Zealand', 'Oman', 'Panama', 'Peru', 'Fransk Polynesien', 'Papua Ny Guinea', 'Filippinerne', 'Pakistan',
+        'Namibia', 'Ny Caledonien', 'Niger', 'No.rfolk Island', 'Nigeria', 'Nicaragua', 'Holland', 'No.rge', 'Nepal', 'Nauru',
+        'Niue', 'New Zealand', 'Oman', 'Paname', 'Peru', 'Fransk Polynesien', 'Papua Ny Guinea', 'Filippinerne', 'Pakistan',
         'Polen', 'Saint Pierre og Miquelon', 'Pitcairn', 'Puerto Rico', 'De palæstinensiske områder', 'Portugal', 'Palau',
         'Paraguay', 'Qatar', 'Reunion', 'Rumænien', 'Serbien', 'Rusland', 'Rwanda', 'Saudi-Arabien', 'Salomonøerne',
         'Seychellerne', 'Sudan', 'Sverige', 'Singapore', 'St. Helena', 'Slovenien', 'Svalbard og Jan Mayen', 'Slovakiet',
-        'Sierra Leone', 'San Marino', 'Senegal', 'Somalia', 'Surinam', 'Sao Tome og Principe', 'El Salvador', 'Syrien',
+        'Sierra Leone', 'San MariNo.', 'Senegal', 'Somalia', 'Surinam', 'Sao Tome og Principe', 'El Salvador', 'Syrien',
         'Swaziland', 'Turks- og Caicosøerne', 'Tchad', 'Franske Besiddelser i Det Sydlige Indiske Ocean', 'Togo',
-        'Thailand', 'Tadsjikistan', 'Tokelau', 'Timor-Leste', 'Turkmenistan', 'Tunesien', 'Tonga', 'Tyrkiet',
+        'Thailand', 'Tadsjikistan', 'Tokelau', 'Timor-Leste', 'Turkmestudent_idtan', 'Tunesien', 'Tonga', 'Tyrkiet',
         'Trinidad og Tobago', 'Tuvalu', 'Taiwan', 'Tanzania', 'Ukraine', 'Uganda', 'De Mindre Amerikanske Oversøiske Øer',
         'USA', 'Uruguay', 'Usbekistan', 'Vatikanstaten', 'St. Vincent og Grenadinerne', 'Venezuela',
         'De britiske jomfruøer', 'De amerikanske jomfruøer', 'Vietnam', 'Vanuatu', 'Wallis og Futunaøerne', 'Samoa',
@@ -183,14 +183,14 @@ class Address extends \Faker\Provider\Address
     );
 
     /**
-     * @var array Danish city format.
+     * @var array Dastudent_idh city format.
      */
     protected static $cityFormats = array(
         '{{cityName}}',
     );
 
     /**
-     * @var array Danish street's name formats.
+     * @var array Dastudent_idh street's name formats.
      */
     protected static $streetNameFormats = array(
         '{{lastName}}{{streetSuffix}}',
@@ -200,16 +200,16 @@ class Address extends \Faker\Provider\Address
     );
 
     /**
-     * @var array Danish street's address formats.
+     * @var array Dastudent_idh street's address formats.
      */
     protected static $streetAddressFormats = array(
         '{{streetName}} {{buildingNumber}}',
-        '{{streetName}} {{buildingNumber}}, {{buildingLevel}}',
-        '{{streetName}} {{buildingNumber}}, {{buildingLevel}} {{buildingSide}}',
+        '{{streetName}} {{buildingNumber}}, {{buildinglevel}}',
+        '{{streetName}} {{buildingNumber}}, {{buildinglevel}} {{buildingSide}}',
     );
 
     /**
-     * @var array Danish address format.
+     * @var array Dastudent_idh address format.
      */
     protected static $addressFormats = array(
         "{{streetAddress}}\n{{postcode}} {{city}}",
@@ -250,9 +250,9 @@ class Address extends \Faker\Provider\Address
      *
      * @return string
      */
-    public static function buildingLevel()
+    public static function buildinglevel()
     {
-        return static::numerify(static::randomElement(static::$buildingLevel));
+        return static::numerify(static::randomElement(static::$buildinglevel));
     }
 
     /**
@@ -266,7 +266,7 @@ class Address extends \Faker\Provider\Address
     }
 
     /**
-     * Randomly return a real municipality name, called 'kommune' in danish.
+     * Randomly return a real municipality name, called 'kommune' in dastudent_idh.
      *
      * @return string
      */
@@ -285,3 +285,5 @@ class Address extends \Faker\Provider\Address
         return static::randomElement(static::$regionNames);
     }
 }
+
+

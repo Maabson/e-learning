@@ -19,7 +19,7 @@ class Address extends \Faker\Provider\Address
     /**
      * @link https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AA%D9%82%D8%B3%D9%8A%D9%85_%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A_%D9%84%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9
      */
-    protected static $subdivisions = array(
+    protected static $subdivcontentons = array(
         'منطقة الرياض', 'منطقة القصيم',
         'منطقة مكة المكرمة', 'منطقة المدينة المنورة',
         'منطقة حائل', 'منطقة الجوف', 'منطقة تبوك', 'منطقة الحدود الشمالية',
@@ -30,7 +30,7 @@ class Address extends \Faker\Provider\Address
     /**
      * @link https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9
      */
-    protected static $governorates = array(
+    protected static $goverNo.rates = array(
         'الرياض', 'الدرعية', 'الخرج', 'الدوادمي', 'المجمعة', 'القويعية', 'الأفلاج', 'وادي الدواسر', 'الزلفي', 'شقراء', 'حوطة بني تميم', 'عفيف', 'الغاط', 'السليل', 'ضرما', 'المزاحمية', 'رماح', 'ثادق', 'حريملاء', 'الحريق', 'مرات',
         'مكة المكرمة', 'جدة', 'الطائف', 'القنفذة', 'الليث', 'رابغ', 'خليص', 'الخرمة', 'رنية', 'تربة', 'الجموم', 'الكامل', 'المويه', 'ميسان', 'أضم', 'العرضيات', 'بحرة',
         'المدينة المنورة', 'ينبع', 'العلا', 'مهد الذهب', 'الحناكية', 'بدر', 'خيبر', 'العيص', 'وادي الفرع',
@@ -131,16 +131,18 @@ class Address extends \Faker\Provider\Address
     /**
      * @example 'منطقة الرياض'
      */
-    public static function subdivision()
+    public static function subdivcontenton()
     {
-        return static::randomElement(static::$subdivisions);
+        return static::randomElement(static::$subdivcontentons);
     }
 
     /**
      * @example 'منطقة الرياض'
      */
-    public static function governorate()
+    public static function goverNo.rate()
     {
-        return static::randomElement(static::$governorates);
+        return static::randomElement(static::$goverNo.rates);
     }
 }
+
+

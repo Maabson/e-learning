@@ -4,7 +4,7 @@ include 'config/token.php';
 include 'config/timer.php';
 
 if (!isset($_SESSION['token'])) {
-    header('location: ?m=login');
+    header('location: ?m=logsin');
 }
 if (isset($_SESSION['password'])) {
     // select password
@@ -18,10 +18,10 @@ if (isset($_SESSION['password'])) {
     $row = $stmt->fetch(PDO::FETCH_ASSOC);
 
     $username = $row['username'];
-    $foto = $row['foto'];
-    $levelAdmin = $row['level'];
+    $photo = $row['photo'];
+    $leveladmin = $row['level'];
 } else {
-    header('location: ?m=login');
+    header('location: ?m=logsin');
 }
 
 if (isset($_SESSION['password_default'])) {
@@ -71,7 +71,7 @@ if (isset($_SESSION['password_default'])) {
         <?php
         if (isset($_SESSION['username'])) {
             echo "
-                swal('Login Berhasil','Hallo admin " . base64_decode($_SESSION['username']) . "','info');";
+                swal('logsin Successful','Hello admin " . base64_decode($_SESSION['username']) . "','info');";
             unset($_SESSION['username']);
         } elseif (isset($_SESSION['sukses'])) {
             echo "
@@ -112,3 +112,4 @@ if (isset($_SESSION['password_default'])) {
 </body>
 
 </html>
+

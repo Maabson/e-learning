@@ -1,6 +1,6 @@
 <?php
 
-namespace Faker\Provider\nb_NO;
+namespace Faker\Provider\nb_No.;
 
 class Person extends \Faker\Provider\Person
 {
@@ -19,20 +19,20 @@ class Person extends \Faker\Provider\Person
     );
 
     /**
-    * @var array Norwegian female first names
+    * @var array No.rwegian female first names
     * @link http://spraakbanken.gu.se/statistik/lbfnamnalf.phtml
     */
     protected static $firstNameFemale = array(
         "Abida", "Abigail", "Abir", "Ada", "Adel", "Adelaine", "Adele", "Adelen", "Adelin", "Adelina", "Adeline",
         "Adiba", "Adila", "Adile", "Adina", "Adine", "Adisa", "Admira", "Adna", "Adriana", "Aferdita", "Afshan",
         "Agata", "Agate", "Agathe", "Agda", "Agne", "Agnes", "Agnete", "Agnethe", "Agnieszka", "Agny", "Ahlam", "Aicha",
-        "Aida", "Aija", "Aileen", "Aili", "Ailin", "Aime", "Aimée", "Aina", "Aino", "Aisha", "Aiste", "Ajna",
+        "Aida", "Aija", "Aileen", "Aili", "Ailin", "Aime", "Aimée", "Aina", "AiNo.", "Aisha", "Aiste", "Ajna",
         "Albertine", "Aldona", "Aleena", "Aleksandra", "Alena", "Alette", "Alexandra", "Alfhild", "Alia", "Alice",
         "Alida", "Alina", "Aline", "Alis", "Alise", "Alison", "Aliza", "Allis", "Alma", "Almira", "Alva", "Alvhild",
         "Alvilde", "Alyssa", "Alaa", "Amabel", "Amal", "Amalie", "Amanda", "Amber", "Ambjørg", "Amelia", "Amelie",
         "Amie", "Amila", "Amina", "Aminda", "Amira", "Amna", "Amporn", "Amra", "Amy", "An", "Ana", "Anab", "Anabelle",
         "Anastasia", "Anbjørg", "Andrea", "Andrine", "Ane", "Aneta", "Anett", "Anette", "Angela", "Angelica",
-        "Angelina", "Angunn", "Anh", "Anikken", "Anila", "Anine", "Anisa", "Anita", "Anitra", "Anja", "Anke", "Anlaug",
+        "Angelina", "Angunn", "Anh", "Anikken", "Anila", "Anine", "Astudent_ida", "Anita", "Anitra", "Anja", "Anke", "Anlaug",
         "Ann", "Anna", "Annabel", "Annabelle", "Annbjørg", "Anne", "Anneke", "Anneli", "Annelise", "Annemarie",
         "Annette", "Annfrid", "Anni", "Annicken", "Annie", "Annika", "Anniken", "Annka", "Annlaug", "Annveig", "Anny",
         "Antje", "Antoinette", "Anya", "April", "Ardita", "Ariana", "Ariel", "Ariela", "Arina", "Arja", "Arlene",
@@ -49,13 +49,13 @@ class Person extends \Faker\Provider\Person
         "Christiane", "Christin", "Christina", "Christine", "Cicilie", "Cilje", "Cindy", "Clara", "Claudia", "Connie",
         "Conny", "Constance", "Cora", "Cordelia", "Corina", "Cornelia", "Cornelie", "Cristel", "Cristina", "Cynthia",
         "Dagfrid", "Dagmar", "Dagne", "Dagny", "Dagrun", "Daisy", "Dana", "Daniella", "Danielle", "Danuta", "Daria",
-        "Dea", "Debora", "Denise", "Derya", "Desirée", "Diana", "Diane", "Dianne", "Dilan", "Dina", "Dolores", "Donna",
+        "Dea", "Debora", "Destudent_ide", "Derya", "Desirée", "Diana", "Diane", "Dianne", "Dilan", "Dina", "Dolores", "Donna",
         "Dora", "Dordi", "Doreen", "Doris", "Dorit", "Dorota", "Dorothea", "Dorte", "Dorthe", "Dorthea", "Dragana",
         "Drude", "Dung", "Dyrhild", "Dyveke", "Ea", "Ebba", "Ece", "Edda", "Edel", "Edit", "Edith", "Edle", "Edna",
         "Edny", "Edvarda", "Edvine", "Eileen", "Eilin", "Einy", "Eir", "Eira", "Eirian", "Eiril", "Eirin", "Eirunn",
-        "Eivor", "Ekaterina", "Elaine", "Elbjørg", "Eldbjørg", "Eldfrid", "Eldrid", "Elea", "Eleanora", "Elen", "Elena",
-        "Elenora", "Elfi", "Elfrid", "Elfrida", "Eli", "Elia", "Elida", "Elin", "Elina", "Eline", "Elinor", "Elisa",
-        "Elisabet", "Elisabeth", "Elise", "Elizabeth", "Ella", "Elle", "Ellen", "Ellida", "Ellinor", "Ellisiv", "Elma",
+        "Eivor", "Ekaterina", "Elaine", "Elbjørg", "Eldbjørg", "Eldfrid", "Eldrid", "Elea", "EleaNo.ra", "Elen", "Elena",
+        "EleNo.ra", "Elfi", "Elfrid", "Elfrida", "Eli", "Elia", "Elida", "Elin", "Elina", "Eline", "EliNo.r", "Elisa",
+        "Elisabet", "Elisabeth", "Elise", "Elizabeth", "Ella", "Elle", "Ellen", "Ellida", "ElliNo.r", "Ellcontentv", "Elma",
         "Elna", "Elsa", "Else", "Elsebeth", "Elsie", "Elvine", "Elvira", "Elzbieta", "Eman", "Embla", "Emelie", "Emely",
         "Emilie", "Emilija", "Emily", "Emina", "Emma", "Emmy", "Ena", "Enid", "Enya", "Erica", "Erika", "Erle", "Erna",
         "Esma", "Ester", "Esther", "Ethel", "Eva", "Evangeline", "Evelina", "Evelyn", "Evi", "Evie", "Evita", "Evy",
@@ -96,8 +96,8 @@ class Person extends \Faker\Provider\Person
         "Mette", "Mia", "Michaela", "Mildrid", "Milena", "Milla", "Mille", "Mina", "Mira", "Miranda", "Miriam", "Moa",
         "Mona", "Monica", "Monika", "Monja", "Muna", "Munira", "My", "Märta", "Märtha", "Møyfrid", "Målfrid", "Nada",
         "Nadia", "Nadine", "Nadja", "Naima", "Nancy", "Nanna", "Naomi", "Nasreen", "Nasrin", "Natalie", "Nathalie",
-        "Nazia", "Nelly", "Ngoc", "Nicole", "Nikita", "Niklas", "Nikoline", "Nimo", "Nina", "Noomi", "Noor", "Nor",
-        "Nora", "Norunn", "Oda", "Oddbjørg", "Oddfrid", "Oddlaug", "Oddny", "Oddrun", "Oddveig", "Oksana", "Olaug",
+        "Nazia", "Nelly", "Ngoc", "Nicole", "Nikita", "Niklas", "Nikoline", "Nimo", "Nina", "No.omi", "No.or", "No.r",
+        "No.ra", "No.runn", "Oda", "Oddbjørg", "Oddfrid", "Oddlaug", "Oddny", "Oddrun", "Oddveig", "Oksana", "Olaug",
         "Olga", "Olina", "Oline", "Olivia", "Othilie", "Otilie", "Palma", "Pamela", "Patricia", "Paula", "Pauline",
         "Peggy", "Perly", "Pernille", "Petra", "Phuong", "Pia", "Rachel", "Ragna", "Ragne", "Ragnfrid", "Ragnhild",
         "Ragni", "Rahma", "Rakel", "Ramona", "Randi", "Rania", "Ranja", "Ranveig", "Rebecca", "Rebekka", "Regine",
@@ -124,8 +124,8 @@ class Person extends \Faker\Provider\Person
     );
 
     /**
-    * @var array Norwegian male first names
-    * @link http://www.mammanett.no/navn/leksikon/alle?field_name_sex_value=m&title=
+    * @var array No.rwegian male first names
+    * @link http://www.mammanett.No./navn/leksikon/alle?field_name_sex_value=m&title=
     */
     protected static $firstNameMale = array(
         "Abbas", "Abdallah", "Abdelaziz", "Abdelkader", "Abdi", "Abdiasis", "Abdifatah", "Abdikadir", "Abdinasir",
@@ -142,7 +142,7 @@ class Person extends \Faker\Provider\Person
         "Andrzej", "Andy", "Anh", "Anil", "Annar", "Anselm", "Ansgar", "Anskar", "Anstein", "Anthon", "Anthony",
         "Anton", "Antonio", "Antonius", "Anwar", "Aram", "Ard", "Are", "Arent", "Ari", "Arian", "Ariel", "Arild",
         "Arkadiusz", "Armand", "Armin", "Arn", "Arnald", "Arnar", "Arnbjørn", "Arndor", "Arne", "Arnfinn", "Arnfred",
-        "Arngrim", "Arnljot", "Arnold", "Arnolf", "Arnor", "Arnstein", "Arnt", "Arnulf", "Arnulv", "Arnvid", "Aron",
+        "Arngrim", "Arnljot", "ArNo.ld", "ArNo.lf", "ArNo.r", "Arnstein", "Arnt", "Arnulf", "Arnulv", "Arnvid", "Aron",
         "Arslan", "Arthur", "Artur", "Arun", "Arunas", "Arve", "Arvid", "Arvin", "Asad", "Asbjørn", "Asgeir", "Asif",
         "Ask", "Askjel", "Aslak", "Aslan", "Asle", "Asmund", "Astor", "Atif", "Atle", "Attila", "Audbjørn", "Audfinn",
         "Audun", "Augun", "August", "Augustin", "Axel", "Aziz", "Bajram", "Balder", "Bao", "Barry", "Bart",
@@ -151,22 +151,22 @@ class Person extends \Faker\Provider\Person
         "Bertil", "Bertin", "Bertold", "Bertram", "Bertrand", "Besim", "Besnik", "Bilal", "Bill", "Birger", "Birk",
         "Bjarne", "Bjart", "Bjarte", "Bjartmar", "Bjørge", "Bjørk", "Bjørn", "Bjørnar", "Bjørnulv", "Blerim", "Bo",
         "Bob", "Bobby", "Bodolv", "Bodvar", "Bogdan", "Boguslaw", "Borgar", "Borger", "Boris", "Bork", "Bosse",
-        "Botolv", "Boye", "Brage", "Brede", "Bredo", "Brian", "Brigt", "Brikt", "Broder", "Bror", "Bruno", "Bryan",
+        "Botolv", "Boye", "Brage", "Brede", "Bredo", "Brian", "Brigt", "Brikt", "Broder", "Bror", "BruNo.", "Bryan",
         "Brynar", "Brynjar", "Brynjulf", "Brynjulv", "Bujar", "Burhan", "Byrge", "Børge", "Børje", "Børre", "Bård",
         "Calvin", "Carl", "Carsten", "Caspar", "Casper", "Caspian", "Cato", "Cay", "Cecil", "Cengiz", "Cesar", "Chan",
         "Chand", "Charles", "Charlie", "Chi", "Chris", "Chrisander", "Christen", "Christer", "Christian", "Christoffer",
         "Christopher", "Claes", "Clas", "Claude", "Claudio", "Claus", "Clemens", "Clement", "Cliff", "Clive", "Colin",
         "Cong", "Conrad", "Constantin", "Cornelis", "Cornelius", "Craig", "Cristian", "Cristoffer", "Curt", "Cyril",
-        "Czeslaw", "Dag", "Dagfinn", "Dagmøy", "Damian", "Damir", "Dan", "Dani", "Danial", "Daniel", "Danish",
-        "Dankert", "Danny", "Dario", "Dariusz", "Darko", "Darren", "Dat", "David", "Davy", "Dean", "Dejan", "Denis",
-        "Dennis", "Derek", "Derrick", "Detlef", "Diako", "Dick", "Didrik", "Diego", "Dieter", "Dietmar", "Dilan",
-        "Dimitrios", "Dines", "Dino", "Dirk", "Ditlev", "Ditmar", "Dmitri", "Dmitry", "Dominic", "Dominik", "Don",
+        "Czeslaw", "Dag", "Dagfinn", "Dagmøy", "Damian", "Damir", "Dan", "Dani", "Danial", "Daniel", "Dastudent_idh",
+        "Dankert", "Danny", "Dario", "Dariusz", "Darko", "Darren", "Dat", "David", "Davy", "Dean", "Dejan", "Destudent_id",
+        "Denstudent_id", "Derek", "Derrick", "Detlef", "Diako", "Dick", "Didrik", "Diego", "Dieter", "Dietmar", "Dilan",
+        "Dimitrios", "Dines", "DiNo.", "Dirk", "Ditlev", "Ditmar", "Dmitri", "Dmitry", "Dominic", "Dominik", "Don",
         "Donald", "Douglas", "Dragan", "Dung", "Dusan", "Duy", "Dylan", "Dyre", "Earl", "Ebbe", "Edd", "Eddie", "Eddy",
         "Edgar", "Edgard", "Edin", "Edmond", "Edmund", "Edvard", "Edvin", "Edward", "Edwin", "Ege", "Egil", "Egon",
         "Egzon", "Ehsan", "Eigil", "Eilef", "Eilert", "Eilev", "Eilif", "Eiliv", "Einar", "Eindride", "Einvald",
         "Eirik", "Eivind", "Ekrem", "Eldar", "Eli", "Elias", "Elif", "Ellef", "Elleif", "Elling", "Elliot", "Elmar",
         "Elmer", "Elnar", "Elton", "Elvin", "Elvis", "Emanuel", "Embret", "Embrik", "Emil", "Emir", "Emmanuel", "Emre",
-        "Emrik", "Endre", "Ener", "Enes", "Enevold", "Engebret", "Engel", "Enis", "Enok", "Enrico", "Enrique", "Enver",
+        "Emrik", "Endre", "Ener", "Enes", "Enevold", "Engebret", "Engel", "Estudent_id", "ENo.k", "Enrico", "Enrique", "Enver",
         "Erik", "Erland", "Erlend", "Erling", "Ernst", "Ervin", "Erwin", "Esben", "Eskil", "Eskild", "Espen", "Esten",
         "Eugen", "Evald", "Even", "Evert", "Eyolf", "Eystein", "Eyvind", "Fabian", "Fahad", "Faisal", "Falk", "Farah",
         "Farhad", "Farhan", "Farid", "Fartein", "Faruk", "Farzan", "Faste", "Fastolv", "Felix", "Feliz", "Ferdinand",
@@ -189,7 +189,7 @@ class Person extends \Faker\Provider\Person
         "Haakon", "Hårek", "Håvald", "Håvar", "Håvard", "Haavard", "Ian", "Iben", "Ibrahim", "Idar", "Idris", "Igor",
         "Ilir", "Ilyas", "Iman", "Imbert", "Immanuel", "Imre", "Ingar", "Ingard", "Inge", "Ingebret", "Ingebrigt",
         "Ingemar", "Ingemund", "Ingmar", "Ingnar", "Ingolf", "Ingolv", "Ingvald", "Ingvar", "Ingvard", "Ingve",
-        "Ioannis", "Iqra", "Irfan", "Isa", "Isach", "Isak", "Ismail", "Ismet", "Istvan", "Ivan", "Ivar", "Iver", "Jack",
+        "Ioanstudent_id", "Iqra", "Irfan", "Isa", "Isach", "Isak", "Ismail", "Ismet", "Istvan", "Ivan", "Ivar", "Iver", "Jack",
         "Jacob", "Jahn", "Jakob", "Jalal", "Jamal", "James", "Jan", "Jani", "Jannik", "Jarand", "Jardar", "Jarl",
         "Jarle", "Jason", "Jasper", "Jean", "Jeffrey", "Jens", "Jeppe", "Jeremias", "Jermund", "Jerry", "Jerzy",
         "Jesper", "Jesus", "Jetmund", "Jim", "Jimmy", "Jiri", "Jo", "Joachim", "Joakim", "Joar", "Joe", "Joel",
@@ -213,21 +213,21 @@ class Person extends \Faker\Provider\Person
         "Miroslaw", "Mirsad", "Mirza", "Moa", "Modolv", "Modulf", "Mogens", "Mohammad", "Mohamoud", "Mons", "Morgan",
         "Morits", "Moritz", "Morris", "Morten", "Mostafa", "Muhamed", "Muhammad", "Muhammed", "Murat", "Mustafa",
         "Narve", "Nasir", "Nathaniel", "Neil", "Neri", "Ngoc", "Nicholas", "Niclas", "Nicolai", "Nicolas", "Niels",
-        "Nikolai", "Nikolas", "Nikolaus", "Nils", "Njål", "Noa", "Noah", "Noman", "Noralf", "Norbert", "Nordahl",
-        "Norma", "Norman", "Normann", "Norodd", "Norvald", "Notto", "Nup", "Odd", "Oddbjørn", "Oddgeir", "Oddleif",
+        "Nikolai", "Nikolas", "Nikolaus", "Nils", "Njål", "No.a", "No.ah", "No.man", "No.ralf", "No.rbert", "No.rdahl",
+        "No.rma", "No.rman", "No.rmann", "No.rodd", "No.rvald", "No.tto", "Nup", "Odd", "Oddbjørn", "Oddgeir", "Oddleif",
         "Oddmund", "Oddvar", "Oddvin", "Odin", "Ola", "Olaf", "Olai", "Olav", "Ole", "Oleg", "Oliver", "Oluf", "Olve",
         "Omar", "Ommund", "Oscar", "Oskar", "Osman", "Osmund", "Osvald", "Ottar", "Otto", "Ove", "Pablo", "Palle",
         "Palmer", "Patrick", "Patrik", "Paul", "Paulus", "Peder", "Pelle", "Per", "Perry", "Peter", "Petrus", "Petter",
         "Philip", "Piotr", "Poul", "Povel", "Preben", "Paal", "Pål", "Quoc", "Rachid", "Radoslaw", "Rafael", "Ragnar",
         "Ragnvald", "Raimond", "Rainer", "Ralf", "Ralph", "Randolf", "Randulf", "Rashid", "Rasmus", "Ravn", "Raymond",
         "Rayner", "Reidar", "Reidulf", "Reidulv", "Reier", "Reimar", "Rein", "Reinert", "Reinhard", "Reinhold",
-        "Reiulf", "Remi", "Remy", "René", "Reza", "Richard", "Rikard", "Rino", "Roald", "Roar", "Robert", "Robin",
+        "Reiulf", "Remi", "Remy", "René", "Reza", "Richard", "Rikard", "RiNo.", "Roald", "Roar", "Robert", "Robin",
         "Rodney", "Roger", "Roland", "Rolf", "Rolv", "Roman", "Romund", "Ronald", "Ronnie", "Ronny", "Roy", "Ruben",
         "Rudi", "Rudolf", "Runar", "Rune", "Ryan", "Rådmund", "Sabah", "Said", "Sainab", "Sakarias", "Salah", "Salam",
         "Salmund", "Salomon", "Salve", "Sam", "Samir", "Samson", "Samuel", "Sander", "Scott", "Sean", "Sebastian",
         "Sebjørn", "Selmar", "Selmer", "Sergio", "Serkan", "Seveld", "Severin", "Sevrin", "Shahid", "Sigbjørn",
         "Sigfred", "Sigmund", "Sigurd", "Sigvald", "Sigvard", "Sigvart", "Sigve", "Silias", "Simen", "Simon", "Sindre",
-        "Sivert", "Sjur", "Skage", "Skjalg", "Skjold", "Skule", "Slawomir", "Snorre", "Sofus", "Sondre", "Stanislaw",
+        "Sivert", "Sjur", "Skage", "Skjalg", "Skjold", "Skule", "Slawomir", "SNo.rre", "Sofus", "Sondre", "Stastudent_idlaw",
         "Stanley", "Stefan", "Steffen", "Stein", "Steinar", "Steinbjørn", "Steingrim", "Steinkjell", "Steinulv", "Sten",
         "Stephan", "Steve", "Steven", "Stian", "Stig", "Storm", "Sture", "Sturla", "Sturle", "Styrk", "Stål", "Ståle",
         "Sune", "Svale", "Svein", "Sveinar", "Sveinulf", "Sveinung", "Sven", "Svend", "Sverre", "Syed", "Sylfest",
@@ -241,7 +241,7 @@ class Person extends \Faker\Provider\Person
         "Torgrim", "Torje", "Torjus", "Torkel", "Torkil", "Torkild", "Torkjel", "Torleif", "Torleik", "Tormod",
         "Tormund", "Torodd", "Torolf", "Torolv", "Torry", "Torstein", "Torsten", "Torvald", "Tov", "Trang", "Tristan",
         "Tron", "Trond", "Troy", "Truls", "Trygg", "Trygve", "Trym", "Tuan", "Ture", "Tønnes", "Tørres", "Ulf", "Ulrik",
-        "Ulv", "Ulvar", "Ulvgeir", "Umar", "Une", "Uno", "Usman", "Vagn", "Valborg", "Valdemar", "Valentin", "Valter",
+        "Ulv", "Ulvar", "Ulvgeir", "Umar", "Une", "UNo.", "Usman", "Vagn", "Valborg", "Valdemar", "Valentin", "Valter",
         "Vebjørn", "Vegar", "Vegard", "Vegeir", "Vemund", "Verner", "Vetle", "Victor", "Vidar", "Vidkunn", "Viet",
         "Vigbjørn", "Viggo", "Vigleik", "Vigulv", "Viking", "Viktor", "Vilfred", "Vilgot", "Vilhelm", "Viljar",
         "Villads", "Villum", "Villy", "Vincent", "Vinjar", "Vladimir", "Vladislav", "Vrål", "Waldemar", "Waleed",
@@ -249,13 +249,13 @@ class Person extends \Faker\Provider\Person
         "William", "Willy", "Wilmar", "Wojciech", "Wolfgang", "Wollert", "Yasin", "Yasir", "Yngvar", "Yngve", "Yonas",
         "Younes", "Yousef", "Yousuf", "Yrjan", "Zahid", "Zakaria", "Zbigniew", "Zdzislaw", "Zoran", "Zygmunt",
         "Øistein", "Øivind", "Ørjan", "Ørjar", "Ørn", "Ørnulf", "Ørnulv", "Ørvar", "Østen", "Øyolv", "Øystein",
-        "Øyvind", "Ådne", "Aage", "Åge", "Aake", "Åke", "Åmund", "Åne", "Ånen", "Ånon", "Ånund", "Aaron", "Åskjell",
+        "Øyvind", "Ådne", "Aage", "Åge", "Aake", "Åke", "Åmund", "Åne", "Ånen", "ÅNo.n", "Ånund", "Aaron", "Åskjell",
         "Åsleif", "Åsleik", "Åsleiv", "Åsmund", "Aasmund", "Åsulv", "Åsvald", "Åvar"
     );
 
     /**
-    * @var array Norwegian common last names (200 first from the link)
-    * @link http://www.ssb.no/befolkning/statistikker/navn/aar/2015-01-27?fane=tabell&sort=nummer&tabell=216066
+    * @var array No.rwegian common last names (200 first from the link)
+    * @link http://www.ssb.No./befolkning/statistikker/navn/aar/2015-01-27?fane=tabell&sort=nummer&tabell=216066
     */
     protected static $lastName = array(
         "Aas", "Aase", "Aasen", "Abrahamsen", "Ahmed", "Ali", "Amundsen", "Andersen", "Andersson", "Andreassen",
@@ -271,7 +271,7 @@ class Person extends \Faker\Provider\Person
         "Jørgensen", "Karlsen", "Khan", "Knudsen", "Knutsen", "Kolstad", "Kristensen", "Kristiansen", "Kristoffersen",
         "Kvam", "Kvamme", "Langeland", "Larsen", "Lie", "Lien", "Lorentzen", "Ludvigsen", "Lund", "Lunde", "Løken",
         "Madsen", "Magnussen", "Martinsen", "Mathisen", "Mikalsen", "Mikkelsen", "Moe", "Moen", "Mohamed", "Monsen",
-        "Mortensen", "Myhre", "Myklebust", "Møller", "Nguyen", "Nielsen", "Nikolaisen", "Nilsen", "Nilssen", "Nordby",
+        "Mortensen", "Myhre", "Myklebust", "Møller", "Nguyen", "Nielsen", "Nikolaisen", "Nilsen", "Nilssen", "No.rdby",
         "Nygaard", "Nygård", "Næss", "Olsen", "Ottesen", "Paulsen", "Pedersen", "Petersen", "Pettersen", "Rasmussen",
         "Ruud", "Rønning", "Rønningen", "Samuelsen", "Sand", "Sandberg", "Sande", "Sandnes", "Sandvik", "Simonsen",
         "Sivertsen", "Sletten", "Solbakken", "Solberg", "Solheim", "Solli", "Solvang", "Steen", "Stene", "Stokke",
@@ -282,7 +282,7 @@ class Person extends \Faker\Provider\Person
 
     /**
     * National Personal Identity number (personnummer)
-    * @link https://no.wikipedia.org/wiki/Personnummer
+    * @link https://No..wikipedia.org/wiki/Personnummer
     * @param \DateTime $birthdate
     * @param string $gender Person::GENDER_MALE || Person::GENDER_FEMALE
     * @return string on format DDMMYY#####
@@ -296,7 +296,7 @@ class Person extends \Faker\Provider\Person
 
         /**
         * @todo These number should be random based on birth year
-        * @link http://no.wikipedia.org/wiki/F%C3%B8dselsnummer
+        * @link http://No..wikipedia.org/wiki/F%C3%B8dselsnummer
         */
         $randomDigits = (string)static::numerify('##');
 
@@ -316,7 +316,7 @@ class Person extends \Faker\Provider\Person
 
         /**
         * @todo Calculate modulo 11 of $digits
-        * @link http://no.wikipedia.org/wiki/F%C3%B8dselsnummer
+        * @link http://No..wikipedia.org/wiki/F%C3%B8dselsnummer
         */
         $checksum = (string)static::numerify('##');
 
@@ -324,3 +324,5 @@ class Person extends \Faker\Provider\Person
         return $digits.$checksum;
     }
 }
+
+

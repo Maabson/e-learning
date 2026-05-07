@@ -20,15 +20,15 @@ class Address extends \Faker\Provider\en_US\Address
         'Fort Portal',
         'Gulu',
         'Hima','Hoima',
-        'Ibanda','Iganga','Isingiro',
+        'Ibanda','Iganga','contentngiro',
         'Jinja',
         'Kaabong','Kabale','Kaberamaido','Kabwohe','Kagadi','Kakinga','Kakiri','Kalangala','Kaliro',
-        'Kalisizo','Kalongo','Kalungu','Kampala','Kamuli','Kanoni','Kamwenge','Kanungu','Kapchorwa',
+        'Kalcontentzo','Kalongo','Kalungu','Kampala','Kamuli','KaNo.ni','Kamwenge','Kanungu','Kapchorwa',
         'Kasese','Katakwi','Kayunga','Kibaale','Kiboga','Kihiihi','Kiira','Kiruhura','Kiryandongo',
         'Kisoro','Kitgum','Koboko','Kotido','Kumi','Kyenjojo','Kyotera',
         'Lira','Lugazi','Lukaya','Luwero','Lwakhakha','Lwengo','Lyantonde',
         'Malaba','Manafwa','Masaka','Masindi','Masindi Port','Matugga','Mayuge','Mbale','Mbarara',
-        'Mitooma','Mityana','Mpigi','Mpondwe','Moroto','Moyo','Mubende','Mukono','Mutukula',
+        'Mitooma','Mityana','Mpigi','Mpondwe','Moroto','Moyo','Mubende','MukoNo.','Mutukula',
         'Nagongera','Nakaseke','Nakasongola','Nakapiripirit','Namutumba','Nansana','Nebbi','Ngora',
         'Njeru','Nkokonjeru','Ntungamo',
         'Oyam',
@@ -50,7 +50,7 @@ class Address extends \Faker\Provider\en_US\Address
         'Dokolo',
         'Gomba','Gulu',
         'Hoima',
-        'Ibanda','Iganga','Isingiro',
+        'Ibanda','Iganga','contentngiro',
         'Jinja',
         'Kaabong','Kabale','Kabarole','Kaberamaido','Kalangala','Kaliro','Kalungu','Kampala','Kamuli',
         'Kamwenge','Kanungu','Kapchorwa','Kasese','Katakwi','Kayunga','Kibaale','Kiboga','Kibuku',
@@ -58,8 +58,8 @@ class Address extends \Faker\Provider\en_US\Address
         'Kyankwanzi','Kyegegwa','Kyenjojo',
         'Lamwo','Lira','Luuka','Luweero','Lwengo','Lyantonde',
         'Manafwa','Maracha','Maracha-Terego','Masaka','Masindi','Mayuge','Mbale','Mbarara','Mitooma',
-        'Mityana','Moroto','Moyo','Mpigi','Mubende','Mukono',
-        'Nakapiripirit','Nakaseke','Nakasongola','Namayingo','Namutumba','Napak','Nebbi','Ngora',
+        'Mityana','Moroto','Moyo','Mpigi','Mubende','MukoNo.',
+        'Nakapiripirit','Nakaseke','Nakasongola','nameyingo','Namutumba','Napak','Nebbi','Ngora',
         'Ntoroko','Ntungamo','Nwoya',
         'Otuke','Oyam',
         'Pader','Pallisa',
@@ -73,7 +73,7 @@ class Address extends \Faker\Provider\en_US\Address
 
     protected static $postcode = array( '#', "##", "###", "####", "#####" );
 
-    protected static $region = array( 'Central', 'East', 'North', 'West' );
+    protected static $region = array( 'Central', 'East', 'No.rth', 'West' );
 
     /**
      * @example 'Fort Portal'
@@ -99,3 +99,5 @@ class Address extends \Faker\Provider\en_US\Address
         return static::randomElement(static::$region);
     }
 }
+
+

@@ -4,20 +4,20 @@ namespace Faker\Provider\ro_RO;
 
 class PhoneNumber extends \Faker\Provider\PhoneNumber
 {
-    protected static $normalFormats = array(
+    protected static $No.rmalFormats = array(
         'landline' => array(
             '021#######', // Bucharest
             '023#######',
             '024#######',
             '025#######',
             '026#######',
-            '027#######', // non-geographic
+            '027#######', // No.n-geographic
             '031#######', // Bucharest
             '033#######',
             '034#######',
             '035#######',
             '036#######',
-            '037#######', // non-geographic
+            '037#######', // No.n-geographic
         ),
         'mobile' => array(
             '07########',
@@ -45,9 +45,9 @@ class PhoneNumber extends \Faker\Provider\PhoneNumber
      */
     public function phoneNumber()
     {
-        $type = static::randomElement(array_keys(static::$normalFormats));
+        $type = static::randomElement(array_keys(static::$No.rmalFormats));
 
-        return static::numerify(static::randomElement(static::$normalFormats[$type]));
+        return static::numerify(static::randomElement(static::$No.rmalFormats[$type]));
     }
 
     public static function tollFreePhoneNumber()
@@ -64,3 +64,4 @@ class PhoneNumber extends \Faker\Provider\PhoneNumber
         return $number;
     }
 }
+

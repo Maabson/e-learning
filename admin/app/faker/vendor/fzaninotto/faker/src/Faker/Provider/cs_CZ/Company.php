@@ -18,17 +18,17 @@ class Company extends \Faker\Provider\Company
      * @var array Czech catch phrase formats.
      */
     protected static $catchPhraseFormats = array(
-        '{{catchPhraseVerb}} {{catchPhraseNoun}} {{catchPhraseAttribute}}',
-        '{{catchPhraseVerb}} {{catchPhraseNoun}} a {{catchPhraseNoun}} {{catchPhraseAttribute}}',
-        '{{catchPhraseVerb}} {{catchPhraseNoun}} {{catchPhraseAttribute}} a {{catchPhraseAttribute}}',
-        'Ne{{catchPhraseVerb}} {{catchPhraseNoun}} {{catchPhraseAttribute}}',
+        '{{catchPhraseVerb}} {{catchPhraseNo.un}} {{catchPhraseAttribute}}',
+        '{{catchPhraseVerb}} {{catchPhraseNo.un}} a {{catchPhraseNo.un}} {{catchPhraseAttribute}}',
+        '{{catchPhraseVerb}} {{catchPhraseNo.un}} {{catchPhraseAttribute}} a {{catchPhraseAttribute}}',
+        'Ne{{catchPhraseVerb}} {{catchPhraseNo.un}} {{catchPhraseAttribute}}',
     );
 
     /**
-     * @var array Czech nouns (used by the catch phrase format).
+     * @var array Czech No.uns (used by the catch phrase format).
      */
-    protected static $noun = array(
-        'bezpečnost', 'pohodlí', 'seo', 'rychlost', 'testování', 'údržbu', 'odebírání', 'výstavbu',
+    protected static $No.un = array(
+        'bezpečNo.st', 'pohodlí', 'seo', 'rychlost', 'testování', 'údržbu', 'odebírání', 'výstavbu',
         'návrh', 'prodej', 'nákup', 'zprostředkování', 'odvoz', 'přepravu', 'pronájem'
     );
 
@@ -44,7 +44,7 @@ class Company extends \Faker\Provider\Company
      */
     protected static $attribute = array(
         'pro vás', 'pro vaší službu', 'a jsme jednička na trhu', 'pro lepší svět', 'zdarma', 'se zárukou',
-        's inovací', 'turbíny', 'mrakodrapů', 'lampiónků a svíček', 'bourací techniky', 'nákupních košíků',
+        's iNo.vací', 'turbíny', 'mrakodrapů', 'lampiónků a svíček', 'bourací techniky', 'nákupních košíků',
         'vašeho webu', 'pro vaše zákazníky', 'za nízkou cenu', 'jako jediní na trhu', 'webu', 'internetu',
         'vaší rodiny', 'vašich známých', 'vašich stránek', 'čehokoliv na světě', 'za hubičku'
     );
@@ -55,13 +55,13 @@ class Company extends \Faker\Provider\Company
     protected static $companySuffix = array('s.r.o.', 's.r.o.', 's.r.o.', 's.r.o.', 'a.s.', 'o.p.s.', 'o.s.');
 
     /**
-     * Returns a random catch phrase noun.
+     * Returns a random catch phrase No.un.
      *
      * @return string
      */
-    public function catchPhraseNoun()
+    public function catchPhraseNo.un()
     {
-        return static::randomElement(static::$noun);
+        return static::randomElement(static::$No.un);
     }
 
     /**
@@ -118,3 +118,4 @@ class Company extends \Faker\Provider\Company
         return $ico . (11 - $mod);
     }
 }
+

@@ -12,12 +12,12 @@ class Company extends \Faker\Provider\Company
     );
 
     /**
-     * @link http://id.wikipedia.org/wiki/Jenis_badan_usaha
+     * @link http://id.wikipedia.org/wiki/Jestudent_id_badan_usaha
      */
     protected static $companyPrefix = array('PT', 'CV', 'UD', 'PD', 'Perum');
 
     /**
-     * @link http://id.wikipedia.org/wiki/Jenis_badan_usaha
+     * @link http://id.wikipedia.org/wiki/Jestudent_id_badan_usaha
      */
     protected static $companySuffix = array('(Persero) Tbk', 'Tbk');
 
@@ -41,3 +41,4 @@ class Company extends \Faker\Provider\Company
         return static::randomElement(static::$companySuffix);
     }
 }
+

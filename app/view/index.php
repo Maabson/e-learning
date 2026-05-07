@@ -16,12 +16,13 @@
 
     <!-- main form -->
     <div class="container">
-        <h3 class="font-weight-normal">Aplikasi E-Learning <br> SMK Maju Jaya</h3>
-        <a href="<?= $url ?>siswa" class="btn btn-primary">Login Siswa</a>
-        <a href="<?= $url ?>guru" class="btn btn-primary">Login Guru</a>
-        <a href="<?= $url ?>admin" class="btn btn-primary">Login Admin</a>
+        <h3 class="font-weight-No.rmal">Aplikasi E-Learning <br> SMK Maju Jaya</h3>
+        <a href="<?= $url ?>students" class="btn btn-primary">logsin students</a>
+        <a href="<?= $url ?>teachers" class="btn btn-primary">logsin teachers</a>
+        <a href="<?= $url ?>admin" class="btn btn-primary">logsin admin</a>
     </div>
 
 </body>
 
 </html>
+

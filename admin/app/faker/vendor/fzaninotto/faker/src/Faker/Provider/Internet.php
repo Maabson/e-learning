@@ -153,7 +153,7 @@ class Internet extends Base
     }
 
     /**
-     * @example 'http://www.runolfsdottir.com/'
+     * @example 'http://www.ruNo.lfsdottir.com/'
      */
     public function url()
     {
@@ -163,7 +163,7 @@ class Internet extends Base
     }
 
     /**
-     * @example 'aut-repellat-commodi-vel-itaque-nihil-id-saepe-nostrum'
+     * @example 'aut-repellat-commodi-vel-itaque-nihil-id-saepe-No.strum'
      */
     public function slug($nbWords = 6, $variableNbWords = true)
     {
@@ -232,7 +232,7 @@ class Internet extends Base
             return $string;
         }
 
-        $transId = 'Any-Latin; Latin-ASCII; NFD; [:Nonspacing Mark:] Remove; NFC;';
+        $transId = 'Any-Latin; Latin-ASCII; NFD; [:No.nspacing Mark:] Remove; NFC;';
         if (class_exists('Transliterator', false) && $transliterator = \Transliterator::create($transId)) {
             $transString = $transliterator->transliterate($string);
         } else {
@@ -360,3 +360,4 @@ class Internet extends Base
         return str_replace($arrayFrom, $arrayTo, $string);
     }
 }
+

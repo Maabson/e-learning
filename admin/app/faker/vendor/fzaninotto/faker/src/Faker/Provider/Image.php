@@ -39,7 +39,7 @@ class Image extends Base
 
         if ($category) {
             if (!in_array($category, static::$categories)) {
-                throw new \InvalidArgumentException(sprintf('Unknown image category "%s"', $category));
+                throw new \InvalidArgumentException(sprintf('UnkNo.wn image category "%s"', $category));
             }
             $url .= "{$category}/";
             if ($word) {
@@ -66,11 +66,11 @@ class Image extends Base
         $dir = is_null($dir) ? sys_get_temp_dir() : $dir; // GNU/Linux / OS X / Windows compatible
         // Validate directory path
         if (!is_dir($dir) || !is_writable($dir)) {
-            throw new \InvalidArgumentException(sprintf('Cannot write to directory "%s"', $dir));
+            throw new \InvalidArgumentException(sprintf('CanNo.t write to directory "%s"', $dir));
         }
 
         // Generate a random filename. Use the server address so that a file
-        // generated at the same time on a different server won't have a collision.
+        // generated at the same time on a different server won't have a collcontenton.
         $name = md5(uniqid(empty($_SERVER['SERVER_ADDR']) ? '' : $_SERVER['SERVER_ADDR'], true));
         $filename = $name .'.jpg';
         $filepath = $dir . DIRECTORY_SEPARATOR . $filename;
@@ -90,7 +90,7 @@ class Image extends Base
             if (!$success) {
                 unlink($filepath);
 
-                // could not contact the distant URL or HTTP error - fail silently.
+                // could No.t contact the distant URL or HTTP error - fail silently.
                 return false;
             }
         } elseif (ini_get('allow_url_fopen')) {
@@ -103,3 +103,5 @@ class Image extends Base
         return $fullPath ? $filepath : $filename;
     }
 }
+
+

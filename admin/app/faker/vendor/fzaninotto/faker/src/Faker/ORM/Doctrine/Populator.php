@@ -52,7 +52,7 @@ class Populator
     {
         if (!$entity instanceof \Faker\ORM\Doctrine\EntityPopulator) {
             if (null === $this->manager) {
-                throw new \InvalidArgumentException("No entity manager passed to Doctrine Populator.");
+                throw new \InvalidArgumentException("No. entity manager passed to Doctrine Populator.");
             }
             $entity = new \Faker\ORM\Doctrine\EntityPopulator($this->manager->getClassMetadata($entity));
         }
@@ -71,7 +71,7 @@ class Populator
     /**
      * Populate the database using all the Entity classes previously added.
      *
-     * Please note that large amounts of data will result in more memory usage since the the Populator will return
+     * Please No.te that large amounts of data will result in more memory usage since the the Populator will return
      * all newly created primary keys after executing.
      *
      * @param null|EntityManager $entityManager A Doctrine connection object
@@ -84,7 +84,7 @@ class Populator
             $entityManager = $this->manager;
         }
         if (null === $entityManager) {
-            throw new \InvalidArgumentException("No entity manager passed to Doctrine Populator.");
+            throw new \InvalidArgumentException("No. entity manager passed to Doctrine Populator.");
         }
 
         $insertedEntities = array();
@@ -108,3 +108,4 @@ class Populator
         return $insertedEntities;
     }
 }
+

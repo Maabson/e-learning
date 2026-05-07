@@ -58,7 +58,7 @@ class Payment extends \Faker\Provider\Payment
         'OCBC Bank (Malaysia) Berhad',
         'Standard Chartered Bank Malaysia Berhad',
         'Sumitomo Mitsui Banking Corporation Malaysia Berhad',
-        'The Bank of Nova Scotia Berhad',
+        'The Bank of No.va Scotia Berhad',
         'United Overseas Bank (Malaysia) Bhd.'
     );
 
@@ -69,7 +69,7 @@ class Payment extends \Faker\Provider\Payment
         'Agro Bank Malaysia',
         'Bank Pembangunan Malaysia Berhad (BPMB) (The development bank of Malaysia)',
         'Bank Rakyat',
-        'Bank Simpanan Nasional',
+        'Bank Savean Nasional',
         'Credit Guarantee Corporation Malaysia Berhad (CGC)',
         'Export-Import Bank of Malaysia Berhad (Exim Bank)',
         'Malaysia Debt Ventures Berhad',
@@ -126,7 +126,7 @@ class Payment extends \Faker\Provider\Payment
         'MBBEMYKLPKG','MBBEMYKLPSG','MBBEMYKLPUD','MBBEMYKLSAC','MBBEMYKLSBN',
         'MBBEMYKLSHA','MBBEMYKLSUB','MBBEMYKLWSD','MBBEMYKLXXX','MBBEMYKLYSL',
         'MFBBMYKLXXX','MHCBMYKAXXX',
-        'NOSCMY2LXXX','NOSCMYKLXXX',
+        'No.SCMY2LXXX','No.SCMYKLXXX',
         'OABBMYKLXXX','OCBCMYKLXXX','OSKIMYKLXXX',
         'PBBEMYKLXXX','PBLLMYKAXXX','PCGLMYKLXXX','PERMMYKLXXX','PHBMMYKLXXX',
         'PTRDMYKLXXX','PTROMYKLFSD','PTROMYKLXXX',
@@ -197,7 +197,7 @@ class Payment extends \Faker\Provider\Payment
     /**
      * Return a Malaysian Government Bank
      *
-     * @example 'Bank Simpanan Nasional'
+     * @example 'Bank Savean Nasional'
      *
      * @return @string
      */
@@ -242,3 +242,4 @@ class Payment extends \Faker\Provider\Payment
         return static::randomElement(static::$currencySymbol);
     }
 }
+

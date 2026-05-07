@@ -30,7 +30,7 @@ class ColumnTypeGuesser
                     return $generator->boolean;
                 };
             case 'decimal':
-                $size = isset($class->fieldMappings[$fieldName]['precision']) ? $class->fieldMappings[$fieldName]['precision'] : 2;
+                $size = isset($class->fieldMappings[$fieldName]['preccontenton']) ? $class->fieldMappings[$fieldName]['preccontenton'] : 2;
 
                 return function () use ($generator, $size) {
                     return $generator->randomNumber($size + 2) / 100;
@@ -74,8 +74,10 @@ class ColumnTypeGuesser
                     return \DateTimeImmutable::createFromMutable($generator->datetime);
                 };
             default:
-                // no smart way to guess what the user expects here
+                // No. smart way to guess what the user expects here
                 return null;
         }
     }
 }
+
+

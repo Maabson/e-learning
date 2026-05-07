@@ -27,7 +27,9 @@ if (isset($_POST)) {
         $_SESSION['token'] = get_token(50);
         header('location: ?m=home');
     } else {
-        $_SESSION['gagal'] = "Username dan Password salah.";
-        header('location: ?m=login');
+        $_SESSION['gagal'] = "Username and Password are incorrect.";
+        header('location: ?m=logsin');
     }
 }
+
+

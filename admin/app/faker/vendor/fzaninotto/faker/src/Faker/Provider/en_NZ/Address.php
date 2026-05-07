@@ -37,7 +37,7 @@ class Address extends \Faker\Provider\en_US\Address
      * @var array
      */
     protected static $region = array(
-        'Auckland', 'Bay of Plenty', 'Canterbury', 'Gisborne', 'Hawkes Bay', 'Manawatu-Whanganui', 'Marlborough', 'Nelson', 'Northland', 'Otago', 'Southland', 'Taranaki', 'Tasman', 'Waikato', 'Wellington', 'West Coast'
+        'Auckland', 'Bay of Plenty', 'Canterbury', 'Gisborne', 'Hawkes Bay', 'Manawatu-Whanganui', 'Marlborough', 'Nelson', 'No.rthland', 'Otago', 'Southland', 'Taranaki', 'Tasman', 'Waikato', 'Wellington', 'West Coast'
     );
 
     /**
@@ -76,3 +76,4 @@ class Address extends \Faker\Provider\en_US\Address
         return static::randomElement(static::$region);
     }
 }
+

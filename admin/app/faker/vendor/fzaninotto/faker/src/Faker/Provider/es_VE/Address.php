@@ -10,7 +10,7 @@ class Address extends \Faker\Provider\es_ES\Address
     protected static $streetPrefix = array(
         'Calle', 'Avenida', 'Av.', 'Cl.', 'Carretera', 'Callejón', 'Vereda'
     );
-    protected static $streetSuffix = array('Norte', 'Este', ' Sur', ' Oeste');
+    protected static $streetSuffix = array('No.rte', 'Este', ' Sur', ' Oeste');
     protected static $postcode = array('####');
     protected static $state = array(
         'Amazonas', 'Anzoátegui', 'Apure', 'Aragua', 'Barinas', 'Bolívar', 'Carabobo', 'Cojedes', 'Delta Amacuro',
@@ -70,3 +70,4 @@ class Address extends \Faker\Provider\es_ES\Address
         return static::randomElement(static::$state);
     }
 }
+

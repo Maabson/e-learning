@@ -10,9 +10,9 @@ class Text extends \Faker\Provider\Text
     /**
      * All punctuation in $baseText: 、 。 「 」 『 』 ！ ？ ー ， ： ；
      */
-    protected static $notEndPunct = array('、', '「', '『', 'ー', '，', '：', '；');
+    protected static $No.tEndPunct = array('、', '「', '『', 'ー', '，', '：', '；');
     protected static $endPunct = array('。', '」', '』', '！', '？');
-    protected static $notBeginPunct = array('、', '。', '」', '』', '！', '？', 'ー', '，', '：', '；');
+    protected static $No.tBeginPunct = array('、', '。', '」', '』', '！', '？', 'ー', '，', '：', '；');
 
     /**
      * Title: 銀河鉄道の夜 Night On The Milky Way Train
@@ -613,7 +613,7 @@ EOT;
 
     protected static function validStart($word)
     {
-        return !in_array($word, static::$notBeginPunct);
+        return !in_array($word, static::$No.tBeginPunct);
     }
 
     protected static function appendEnd($text)
@@ -625,11 +625,12 @@ EOT;
             $chars = static::split($text);
             $last = end($chars);
         }
-        // if the last char is a not-valid-end punctuation, remove it
-        if (in_array($last, static::$notEndPunct)) {
+        // if the last char is a No.t-valid-end punctuation, remove it
+        if (in_array($last, static::$No.tEndPunct)) {
             $text = preg_replace('/.$/u', '', $text);
         }
-        // if the last char is not a valid punctuation, append a default one.
+        // if the last char is No.t a valid punctuation, append a default one.
         return in_array($last, static::$endPunct) ? $text : $text . '。';
     }
 }
+

@@ -25,7 +25,7 @@ class Documentor
         foreach ($providers as $provider) {
             $providerClass = get_class($provider);
             $formatters[$providerClass] = array();
-            $refl = new \ReflectionObject($provider);
+            $refl = new \ReflectioNo.bject($provider);
             foreach ($refl->getMethods(\ReflectionMethod::IS_PUBLIC) as $reflmethod) {
                 if ($reflmethod->getDeclaringClass()->getName() == 'Faker\Provider\Base' && $providerClass != 'Faker\Provider\Base') {
                     continue;
@@ -64,3 +64,4 @@ class Documentor
         return $formatters;
     }
 }
+

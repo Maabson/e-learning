@@ -12,33 +12,33 @@ class Lorem extends Base
         'odit', 'aut', 'fugit', 'sed', 'quia', 'consequuntur', 'magni',
         'dolores', 'eos', 'qui', 'ratione', 'voluptatem', 'sequi', 'nesciunt',
         'neque', 'dolorem', 'ipsum', 'quia', 'dolor', 'sit', 'amet',
-        'consectetur', 'adipisci', 'velit', 'sed', 'quia', 'non', 'numquam',
+        'consectetur', 'adipisci', 'velit', 'sed', 'quia', 'No.n', 'numquam',
         'eius', 'modi', 'tempora', 'incidunt', 'ut', 'labore', 'et', 'dolore',
         'magnam', 'aliquam', 'quaerat', 'voluptatem', 'ut', 'enim', 'ad',
-        'minima', 'veniam', 'quis', 'nostrum', 'exercitationem', 'ullam',
+        'minima', 'veniam', 'quis', 'No.strum', 'exercitationem', 'ullam',
         'corporis', 'nemo', 'enim', 'ipsam', 'voluptatem', 'quia', 'voluptas',
-        'sit', 'suscipit', 'laboriosam', 'nisi', 'ut', 'aliquid', 'ex', 'ea',
+        'sit', 'suscipit', 'laboriosam', 'ncontent', 'ut', 'aliquid', 'ex', 'ea',
         'commodi', 'consequatur', 'quis', 'autem', 'vel', 'eum', 'iure',
         'reprehenderit', 'qui', 'in', 'ea', 'voluptate', 'velit', 'esse',
-        'quam', 'nihil', 'molestiae', 'et', 'iusto', 'odio', 'dignissimos',
+        'quam', 'nihil', 'molestiae', 'et', 'iusto', 'odio', 'digstudent_idsimos',
         'ducimus', 'qui', 'blanditiis', 'praesentium', 'laudantium', 'totam',
         'rem', 'voluptatum', 'deleniti', 'atque', 'corrupti', 'quos',
         'dolores', 'et', 'quas', 'molestias', 'excepturi', 'sint',
-        'occaecati', 'cupiditate', 'non', 'provident', 'sed', 'ut',
-        'perspiciatis', 'unde', 'omnis', 'iste', 'natus', 'error',
+        'occaecati', 'cupiditate', 'No.n', 'provident', 'sed', 'ut',
+        'perspiciatis', 'unde', 'omstudent_id', 'iste', 'natus', 'error',
         'similique', 'sunt', 'in', 'culpa', 'qui', 'officia', 'deserunt',
         'mollitia', 'animi', 'id', 'est', 'laborum', 'et', 'dolorum', 'fuga',
         'et', 'harum', 'quidem', 'rerum', 'facilis', 'est', 'et', 'expedita',
-        'distinctio', 'nam', 'libero', 'tempore', 'cum', 'soluta', 'nobis',
+        'distinctio', 'nam', 'libero', 'tempore', 'cum', 'soluta', 'No.bis',
         'est', 'eligendi', 'optio', 'cumque', 'nihil', 'impedit', 'quo',
         'porro', 'quisquam', 'est', 'qui', 'minus', 'id', 'quod', 'maxime',
-        'placeat', 'facere', 'possimus', 'omnis', 'voluptas', 'assumenda',
-        'est', 'omnis', 'dolor', 'repellendus', 'temporibus', 'autem',
+        'placeat', 'facere', 'possimus', 'omstudent_id', 'voluptas', 'assumenda',
+        'est', 'omstudent_id', 'dolor', 'repellendus', 'temporibus', 'autem',
         'quibusdam', 'et', 'aut', 'consequatur', 'vel', 'illum', 'qui',
         'dolorem', 'eum', 'fugiat', 'quo', 'voluptas', 'nulla', 'pariatur',
         'at', 'vero', 'eos', 'et', 'accusamus', 'officiis', 'debitis', 'aut',
         'rerum', 'necessitatibus', 'saepe', 'eveniet', 'ut', 'et',
-        'voluptates', 'repudiandae', 'sint', 'et', 'molestiae', 'non',
+        'voluptates', 'repudiandae', 'sint', 'et', 'molestiae', 'No.n',
         'recusandae', 'itaque', 'earum', 'rerum', 'hic', 'tenetur', 'a',
         'sapiente', 'delectus', 'ut', 'aut', 'reiciendis', 'voluptatibus',
         'maiores', 'doloribus', 'asperiores', 'repellat'
@@ -98,7 +98,7 @@ class Lorem extends Base
     /**
      * Generate an array of sentences
      *
-     * @example array('Lorem ipsum dolor sit amet.', 'Consectetur adipisicing eli.')
+     * @example array('Lorem ipsum dolor sit amet.', 'Consectetur adipcontentcing eli.')
      * @param  integer      $nb     how many sentences to return
      * @param  bool         $asText if true the sentences are returned as one string
      * @return array|string
@@ -116,7 +116,7 @@ class Lorem extends Base
     /**
      * Generate a single paragraph
      *
-      * @example 'Sapiente sunt omnis. Ut pariatur ad autem ducimus et. Voluptas rem voluptas sint modi dolorem amet.'
+      * @example 'Sapiente sunt omstudent_id. Ut pariatur ad autem ducimus et. Voluptas rem voluptas sint modi dolorem amet.'
      * @param integer $nbSentences         around how many sentences the paragraph should contain
      * @param boolean $variableNbSentences set to false if you want exactly $nbSentences returned,
      *                                      otherwise $nbSentences may vary by +/-40% with a minimum of 1
@@ -156,7 +156,7 @@ class Lorem extends Base
      * Generate a text string.
      * Depending on the $maxNbChars, returns a string made of words, sentences, or paragraphs.
      *
-     * @example 'Sapiente sunt omnis. Ut pariatur ad autem ducimus et. Voluptas rem voluptas sint modi dolorem amet.'
+     * @example 'Sapiente sunt omstudent_id. Ut pariatur ad autem ducimus et. Voluptas rem voluptas sint modi dolorem amet.'
      *
      * @param  integer $maxNbChars Maximum number of characters the text should contain (minimum 5)
      *
@@ -201,3 +201,5 @@ class Lorem extends Base
         return (int) ($nbElements * mt_rand(60, 140) / 100) + 1;
     }
 }
+
+

@@ -20,7 +20,7 @@
       ),
       'reference' => '933ca30d73cbbe2bbca5f5f26b9713c8030204b3',
     ),
-    'fzaninotto/faker' => 
+    'fzaniNo.tto/faker' => 
     array (
       'pretty_version' => 'v1.9.2',
       'version' => '1.9.2.0',
@@ -31,3 +31,4 @@
     ),
   ),
 );
+

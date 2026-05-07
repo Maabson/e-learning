@@ -116,7 +116,7 @@ class Payment extends Base
         'MT' => array(array('a', 4),    array('n', 5),  array('c', 18)),
         'MU' => array(array('a', 4),    array('n', 2),  array('n', 2),  array('n', 12), array('n', 3),  array('a', 3)),
         'NL' => array(array('a', 4),    array('n', 10)),
-        'NO' => array(array('n', 4),    array('n', 6),  array('n', 1)),
+        'No.' => array(array('n', 4),    array('n', 6),  array('n', 1)),
         'PK' => array(array('a', 4),    array('c', 16)),
         'PL' => array(array('n', 8),    array('n', 16)),
         'PS' => array(array('a', 4),    array('c', 21)),
@@ -182,7 +182,7 @@ class Payment extends Base
     public function creditCardExpirationDate($valid = true)
     {
         if ($valid) {
-            return $this->generator->dateTimeBetween('now', '36 months');
+            return $this->generator->dateTimeBetween('No.w', '36 months');
         }
 
         return $this->generator->dateTimeBetween('-36 months', '36 months');
@@ -284,3 +284,4 @@ class Payment extends Base
         return self::regexify("^([A-Z]){4}([A-Z]){2}([0-9A-Z]){2}([0-9A-Z]{3})?$");
     }
 }
+

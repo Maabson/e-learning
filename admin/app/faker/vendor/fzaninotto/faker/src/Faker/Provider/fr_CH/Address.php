@@ -14,9 +14,9 @@ class Address extends \Faker\Provider\fr_FR\Address
      * @link https://fr.wikipedia.org/wiki/Villes_de_Suisse
      */
     protected static $cityNames = array(
-        'Aarau', 'Aarberg', 'Aarburg', 'Agno', 'Aigle VD', 'Altdorf', 'Altstätten', 'Appenzell', 'Arbon', 'Ascona', 'Aubonne', 'Avenches',
+        'Aarau', 'Aarberg', 'Aarburg', 'AgNo.', 'Aigle VD', 'Altdorf', 'Altstätten', 'Appenzell', 'Arbon', 'Ascona', 'Aubonne', 'Avenches',
         'Baden', 'Bad Zurzach', 'Bâle', 'Bellinzone', 'Berne', 'Beromünster', 'Berthoud', 'Biasca', 'Bienne', 'Bischofszell', 'Boudry', 'Bourg-Saint-Pierre', 'Bremgarten AG', 'Brigue', 'Brugg', 'Bulle', 'Bülach',
-        'Cerlier', 'Châtel-Saint-Denis',
+        'Cerlier', 'Châtel-Saint-Destudent_id',
         'Coire', 'Conthey', 'Coppet', 'Cossonay', 'Croglio', 'Cudrefin', 'Cully',
         'Delémont', 'Diessenhofen', 'Échallens', 'Eglisau', 'Elgg', 'Estavayer-le-Lac',
         'Frauenfeld', 'Fribourg',
@@ -24,8 +24,8 @@ class Address extends \Faker\Provider\fr_FR\Address
         'Hermance', 'Huttwil',
         'Ilanz',
         'Kaiserstuhl', 'Klingnau',
-        'La Chaux-de-Fonds', 'La Neuveville', 'La Sarraz', 'La Tour-de-Peilz', 'La Tour-de-Trême', 'Le Landeron', 'Les Clées', 'Lachen', 'Langenthal', 'Laufon', 'Laufenburg', 'Laupen', 'Lausanne', 'Lenzburg', 'Loèche', 'Lichtensteig', 'Liestal', 'Locarno', 'Losone', 'Lugano', 'Lutry', 'Lucerne',
-        'Maienfeld', 'Martigny', 'Mellingen', 'Mendrisio', 'Monthey', 'Morat', 'Morcote', 'Morges', 'Moudon', 'Moutier', 'Münchenstein',
+        'La Chaux-de-Fonds', 'La Neuveville', 'La Sarraz', 'La Tour-de-Peilz', 'La Tour-de-Trême', 'Le Landeron', 'Les Clées', 'Lachen', 'Langenthal', 'Laufon', 'Laufenburg', 'Laupen', 'Lausanne', 'Lenzburg', 'Loèche', 'Lichtensteig', 'Liestal', 'LocarNo.', 'Losone', 'LugaNo.', 'Lutry', 'Lucerne',
+        'Maienfeld', 'Martigny', 'Mellingen', 'Mendrcontento', 'Monthey', 'Morat', 'Morcote', 'Morges', 'Moudon', 'Moutier', 'Münchenstein',
         'Neuchâtel', 'Neunkirch', 'Nidau', 'Nyon',
         'Olten', 'Orbe', 'Orsières',
         'Payerne', 'Porrentruy',
@@ -138,3 +138,5 @@ class Address extends \Faker\Provider\fr_FR\Address
         return current($canton);
     }
 }
+
+

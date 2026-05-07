@@ -39,7 +39,7 @@ class Factory
         if ($providerClass = self::findProviderClassname($provider, static::DEFAULT_LOCALE)) {
             return $providerClass;
         }
-        // fallback to no locale
+        // fallback to No. locale
         if ($providerClass = self::findProviderClassname($provider)) {
             return $providerClass;
         }
@@ -59,3 +59,4 @@ class Factory
         }
     }
 }
+

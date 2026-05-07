@@ -42,18 +42,18 @@ class Base
      *
      * @return integer
      */
-    public static function randomDigitNotNull()
+    public static function randomDigitNo.tNull()
     {
         return mt_rand(1, 9);
     }
 
     /**
-     * Generates a random digit, which cannot be $except
+     * Generates a random digit, which canNo.t be $except
      *
      * @param int $except
      * @return int
      */
-    public static function randomDigitNot($except)
+    public static function randomDigitNo.t($except)
     {
         $result = self::numberBetween(0, 8);
         if ($result >= $except) {
@@ -79,7 +79,7 @@ class Base
             throw new \InvalidArgumentException('randomNumber() generates numbers of fixed width. To generate numbers between two boundaries, use numberBetween() instead.');
         }
         if (null === $nbDigits) {
-            $nbDigits = static::randomDigitNotNull();
+            $nbDigits = static::randomDigitNo.tNull();
         }
         $max = pow(10, $nbDigits) - 1;
         if ($max > mt_getrandmax()) {
@@ -196,7 +196,7 @@ class Base
         $numKeys = count($allKeys);
 
         if (!$allowDuplicates && $numKeys < $count) {
-            throw new \LengthException(sprintf('Cannot get %d elements, only %d in array', $count, $numKeys));
+            throw new \LengthException(sprintf('CanNo.t get %d elements, only %d in array', $count, $numKeys));
         }
 
         $highKey = $numKeys - 1;
@@ -281,7 +281,7 @@ class Base
     /**
      * Returns a shuffled version of the array.
      *
-     * This function does not mutate the original array. It uses the
+     * This function does No.t mutate the original array. It uses the
      * Fisher–Yates algorithm, which is unbiased, together with a Mersenne
      * twister random generator. This function is therefore more random than
      * PHP's shuffle() function, and it is seedable.
@@ -318,7 +318,7 @@ class Base
     /**
      * Returns a shuffled version of the string.
      *
-     * This function does not mutate the original string. It uses the
+     * This function does No.t mutate the original string. It uses the
      * Fisher–Yates algorithm, which is unbiased, together with a Mersenne
      * twister random generator. This function is therefore more random than
      * PHP's shuffle() function, and it is seedable. Additionally, it is
@@ -362,7 +362,7 @@ class Base
 
     /**
      * Replaces all hash sign ('#') occurrences with a random number
-     * Replaces all percentage sign ('%') occurrences with a not null number
+     * Replaces all percentage sign ('%') occurrences with a No.t null number
      *
      * @param  string $string String that needs to bet parsed
      * @return string
@@ -392,7 +392,7 @@ class Base
                 $string[$toReplace[$i]] = $numbers[$i];
             }
         }
-        $string = self::replaceWildcard($string, '%', 'static::randomDigitNotNull');
+        $string = self::replaceWildcard($string, '%', 'static::randomDigitNo.tNull');
 
         return $string;
     }
@@ -441,19 +441,19 @@ class Base
      *
      * @example $faker->regexify('[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,4}'); // sm0@y8k96a.ej
      *
-     * Regex delimiters '/.../' and begin/end markers '^...$' are ignored.
+     * Regex delimiters '/.../' and begin/end markers '^...$' are igNo.red.
      *
      * Only supports a small subset of the regex syntax. For instance,
      * unicode, negated classes, unbounded ranges, subpatterns, back references,
-     * assertions, recursive patterns, and comments are not supported. Escaping
+     * assertions, recursive patterns, and comments are No.t supported. Escaping
      * support is extremely fragile.
      *
-     * This method is also VERY slow. Use it only when no other formatter
+     * This method is also VERY slow. Use it only when No. other formatter
      * can generate the fake data you want. For instance, prefer calling
      * `$faker->email` rather than `regexify` with the previous regular
      * expression.
      *
-     * Also note than `bothify` can probably do most of what this method does,
+     * Also No.te than `bothify` can probably do most of what this method does,
      * but much faster. For instance, for a dummy email generation, try
      * `$faker->bothify('?????????@???.???')`.
      *
@@ -471,8 +471,8 @@ class Base
         $regex = preg_replace('/\{(\d+)\}/', '{\1,\1}', $regex);
         // Single-letter quantifiers (?, *, +) become bracket quantifiers ({0,1}, {0,rand}, {1, rand})
         $regex = preg_replace('/(?<!\\\)\?/', '{0,1}', $regex);
-        $regex = preg_replace('/(?<!\\\)\*/', '{0,' . static::randomDigitNotNull() . '}', $regex);
-        $regex = preg_replace('/(?<!\\\)\+/', '{1,' . static::randomDigitNotNull() . '}', $regex);
+        $regex = preg_replace('/(?<!\\\)\*/', '{0,' . static::randomDigitNo.tNull() . '}', $regex);
+        $regex = preg_replace('/(?<!\\\)\+/', '{1,' . static::randomDigitNo.tNull() . '}', $regex);
         // [12]{1,2} becomes [12] or [12][12]
         $regex = preg_replace_callback('/(\[[^\]]+\])\{(\d+),(\d+)\}/', function ($matches) {
             return str_repeat($matches[1], Base::randomElement(range($matches[2], $matches[3])));
@@ -569,9 +569,9 @@ class Base
      * @param boolean $reset      If set to true, resets the list of existing values
      * @param integer $maxRetries Maximum number of retries to find a unique value,
      *                                       After which an OverflowException is thrown.
-     * @throws \OverflowException When no unique value can be found by iterating $maxRetries times
+     * @throws \OverflowException When No. unique value can be found by iterating $maxRetries times
      *
-     * @return UniqueGenerator A proxy class returning only non-existing values
+     * @return UniqueGenerator A proxy class returning only No.n-existing values
      */
     public function unique($reset = false, $maxRetries = 10000)
     {
@@ -601,7 +601,7 @@ class Base
      * @param Closure $validator  A function returning true for valid values
      * @param integer $maxRetries Maximum number of retries to find a unique value,
      *                            After which an OverflowException is thrown.
-     * @throws \OverflowException When no valid value can be found by iterating $maxRetries times
+     * @throws \OverflowException When No. valid value can be found by iterating $maxRetries times
      *
      * @return ValidGenerator A proxy class returning only valid values
      */
@@ -610,3 +610,4 @@ class Base
         return new ValidGenerator($this->generator, $validator, $maxRetries);
     }
 }
+

@@ -8,8 +8,8 @@ class Text extends \Faker\Provider\Text
      * The Project Gutenberg EBook of Die Leiden des jungen Werther--Buch 1, by
      * Johann Wolfgang von Goethe
      *
-     * This eBook is for the use of anyone anywhere at no cost and with
-     * almost no restrictions whatsoever.  You may copy it, give it away or
+     * This eBook is for the use of anyone anywhere at No. cost and with
+     * almost No. restrictions whatsoever.  You may copy it, give it away or
      * re-use it under the terms of the Project Gutenberg License included
      * with this eBook or online at www.gutenberg.org
      *
@@ -18,7 +18,7 @@ class Text extends \Faker\Provider\Text
      * Author: Johann Wolfgang von Goethe
      *
      * Posting Date: June 28, 2011 [EBook #2407]
-     * Release Date: November, 2000
+     * Release Date: No.vember, 2000
      *
      * Language: German
      *
@@ -38,7 +38,7 @@ Wie froh bin ich, daß ich weg bin! Bester Freund, was ist das Herz des
 Menschen! Dich zu verlassen, den ich so liebe, von dem ich unzertrennlich war, und
 froh zu sein! Ich weiß, du verzeihst mir's. Waren nicht meine übrigen
 Verbindungen recht ausgesucht vom Schicksal, um ein Herz wie das meine zu ängstigen?
-Die arme Leonore! Und doch war ich unschuldig. Konnt' ich dafür, daß, während
+Die arme LeoNo.re! Und doch war ich unschuldig. Konnt' ich dafür, daß, während
 die eigensinnigen Reize ihrer Schwester mir eine angenehme Unterhaltung
 verschafften, daß eine Leidenschaft in dem armen Herzen sich bildete? Und doch—bin ich
 ganz unschuldig? Hab' ich nicht ihre Empfindungen genährt? Hab' ich mich nicht
@@ -61,7 +61,7 @@ meiner Mutter Beschwerden über den zurückgehaltenen Erbschaftsanteil; sie sagt
 mir ihre Gründe, Ursachen und die Bedingungen, unter welchen sie bereit wäre,
 alles herauszugeben, und mehr als wir verlangten—kurz, ich mag jetzt nichts
 davon schreiben, sage meiner Mutter, es werde alles gut gehen. Und ich habe,
-mein Lieber, wieder bei diesem kleinen Geschäft gefunden, daß Mißverständnisse
+mein Lieber, wieder bei diesem kleinen Geschäft gefunden, daß Mißverständstudent_idse
 und Trägheit vielleicht mehr Irrungen in der Welt machen als List und Bosheit.
 Wenigstens sind die beiden letzteren gewiß seltener.
 
@@ -84,14 +84,14 @@ sich nicht übel dabei befinden.
 
 Am 10. Mai
 
-Eine wunderbare Heiterkeit hat meine ganze Seele eingenommen, gleich den süßen
+Eine wunderbare Heiterkeit hat meine ganze Seele eingeNo.mmen, gleich den süßen
 Frühlingsmorgen, die ich mit ganzem Herzen genieße. Ich bin allein und freue mich meines
 Lebens in dieser Gegend, die für solche Seelen geschaffen ist wie die meine. Ich
 bin so glücklich, mein Bester, so ganz in dem Gefühle von ruhigem Dasein
 versunken, daß meine Kunst darunter leidet. Ich könnte jetzt nicht zeichnen, nicht
 einen Strich, und bin nie ein größerer Maler gewesen als in diesen Augenblicken.
 Wenn das liebe Tal um mich dampft, und die hohe Sonne an der Oberfläche der
-undurchdringlichen Finsternis meines Waldes ruht, und nur einzelne Strahlen sich in das
+undurchdringlichen Finsterstudent_id meines Waldes ruht, und nur einzelne Strahlen sich in das
 innere Heiligtum stehlen, ich dann im hohen Grase am fallenden Bache liege, und
 näher an der Erde tausend mannigfaltige Gräschen mir merkwürdig werden; wenn ich
 das Wimmeln der kleinen Welt zwischen Halmen, die unzähligen, unergründlichen
@@ -147,7 +147,7 @@ Volke halten, als glaubten sie durch Annäherung zu verlieren; und dann gibt's
 Flüchtlinge und üble Spaßvögel, die sich herabzulassen scheinen, um ihren Übermut dem
 armen Volke desto empfindlicher zu machen.
 
-Ich weiß wohl, daß wir nicht gleich sind, noch sein können; aber ich halte
+Ich weiß wohl, daß wir nicht gleich sind, No.ch sein können; aber ich halte
 dafür, daß der, der nötig zu haben glaubt, vom so genannten Pöbel sich zu
 entfernen, um den Respekt zu erhalten, ebenso tadelhaft ist als ein Feiger, der sich
 vor seinem Feinde verbirgt, weil er zu unterliegen fürchtet.
@@ -161,7 +161,7 @@ ihr. Sie dankte und stieg hinauf.
 
 Den 17. Mai
 
-Ich habe allerlei Bekanntschaft gemacht, Gesellschaft habe ich noch keine
+Ich habe allerlei Bekanntschaft gemacht, Gesellschaft habe ich No.ch keine
 gefunden. Ich weiß nicht, was ich Anzügliches für die Menschen haben muß; es mögen
 mich ihrer so viele und hängen sich an mich, und da tut mir's weh, wenn unser
 Weg nur eine kleine Strecke miteinander geht. Wenn du fragst, wie die Leute
@@ -171,10 +171,10 @@ bißchen, das ihnen von Freiheit übrig bleibt, ängstigt sie so, daß sie alle 
 aufsuchen, um es los zu werden. O Bestimmung des Menschen!
 
 Aber eine recht gute Art Volks! Wenn ich mich manchmal vergesse, manchmal mit
-ihnen die Freuden genieße, die den Menschen noch gewährt sind, an einem artig
+ihnen die Freuden genieße, die den Menschen No.ch gewährt sind, an einem artig
 besetzten Tisch mit aller Offen—und Treuherzigkeit sich herumzuspaßen, eine
 Spazierfahrt, einen Tanz zur rechten Zeit anzuordnen, und dergleichen, das tut eine ganz
-gute Wirkung auf mich; nur muß mir nicht einfallen, daß noch so viele andere
+gute Wirkung auf mich; nur muß mir nicht einfallen, daß No.ch so viele andere
 Kräfte in mir ruhen, die alle ungenutzt vermodern und die ich sorgfältig
 verbergen muß. Ach das engt das ganze Herz so ein.—Und doch! Mißverstanden zu
 werden, ist das Schicksal von unsereinem.
@@ -194,19 +194,19 @@ vergessen, nie ihren festen Sinn und ihre göttliche Duldung.
 Vor wenig Tagen traf ich einen jungen V. an, einen offnen Jungen, mit einer
 gar glücklichen Gesichtsbildung. Er kommt erst von Akademien dünkt sich eben
 nicht weise, aber glaubt doch, er wisse mehr als andere. Auch war er fleißig,
-wie ich an allerlei spüre, kurz, er hat hübsche Kenntnisse. Da er hörte, daß
+wie ich an allerlei spüre, kurz, er hat hübsche Kenntstudent_idse. Da er hörte, daß
 ich viel zeichnete und Griechisch könnte (zwei Meteore hierzulande), wandte er
 sich an mich und kramte viel Wissens aus, von Batteux bis zu Wood, von de Piles
 zu Winckelmann, und versicherte mich, er habe Sulzers Theorie, den ersten
 Teil, ganz durchgelesen und besitze ein Manuskript von Heynen über das Studium
 der Antike. Ich ließ das gut sein.
 
-Noch gar einen braven Mann habe ich kennen lernen, den fürstlichen Amtmann,
+No.ch gar einen braven Mann habe ich kennen lernen, den fürstlichen Amtmann,
 einen offenen, treuherzigen Menschen. Man sagt, es soll eine Seelenfreude sein,
 ihn unter seinen Kindern zu sehen, deren er neun hat; besonders macht man viel
 Wesens von seiner ältesten Tochter. Er hat mich zu sich gebeten, und ich will ihn
 ehster Tage besuchen. Er wohnt auf einem fürstlichen Jagdhofe, anderthalb Stunden
-von hier, wohin er nach dem Tode seiner Frau zu ziehen die Erlaubnis erhielt,
+von hier, wohin er nach dem Tode seiner Frau zu ziehen die Erlaubstudent_id erhielt,
 da ihm der Aufenthalt hier in der Stadt und im Amthause zu weh tat.
 
 Sonst sind mir einige verzerrte Originale in den Weg gelaufen, an denen alles
@@ -220,7 +220,7 @@ Daß das Leben des Menschen nur ein Traum sei, ist manchem schon so
 vorgekommen, und auch mit mir zieht dieses Gefühl immer herum. Wenn ich die
 Einschränkung ansehe, in welcher die tätigen und forschenden Kräfte des Menschen
 eingesperrt sind; wenn ich sehe, wie alle Wirksamkeit dahinaus läuft, sich die
-Befriedigung von Bedürfnissen zu verschaffen, die wieder keinen Zweck haben, als unsere
+Befriedigung von Bedürfstudent_idsen zu verschaffen, die wieder keinen Zweck haben, als unsere
 arme Existenz zu verlängern, und dann, daß alle Beruhigung über gewisse Punkte
 des Nachforschens nur eine träumende Regignation ist, da man sich die Wände,
 zwischen denen man gefangen sitzt, mit bunten Gestalten und lichten Aussichten
@@ -243,12 +243,12 @@ Schublade umherschleichen, wo Mama das Zuckerbrot hineingeschlossen hat, und, we
 sie das gewünschte endlich erhaschen, es mit vollen Backen verzehren und
 rufen:"mehr!"—das sind glückliche Geschöpfe. Auch denen ist's wohl, die ihren
 Lumpenbeschäftigungen oder wohl gar ihren Leidenschaften prächtige Titel geben und sie dem
-Menschengeschlechte als Riesenoperationen zu dessen Heil und Wohlfahrt anschreiben.—Wohl dem,
+Menschengeschlechte als RieseNo.perationen zu dessen Heil und Wohlfahrt anschreiben.—Wohl dem,
 der so sein kann! Wer aber in seiner Demut erkennt, wo das alles hinausläuft,
 wer da sieht, wie artig jeder Bürger, dem es wohl ist, sein Gärtchen zum
 Paradiese zuzustutzen weiß, und wie unverdrossen auch der Unglückliche unter der
 Bürde seinen Weg fortkeucht, und alle gleich interessiert sind, das Licht dieser
-Sonne noch eine Minute länger zu sehn—ja, der ist still und bildet auch seine
+Sonne No.ch eine Minute länger zu sehn—ja, der ist still und bildet auch seine
 Welt aus sich selbst und ist auch glücklich, weil er ein Mensch ist. Und dann,
 so eingeschränkt er ist, hält er doch immer im Herzen das süße Gefühl der
 Freiheit, und daß er diesen Kerker verlassen kann, wann er will.
@@ -289,14 +289,14 @@ Wohlstand modeln läßt, nie ein unerträglicher Nachbar, nie ein merkwürdiger
 Bösewicht werden kann; dagegen wird aber auch alle Regel, man rede was man wolle,
 das wahre Gefühl von Natur und den wahren Ausdruck derselben zerstören! Sag'
 du: 'das ist zu hart! Sie schränkt nur ein, beschneidet die geilen Reben'
-etc.—guter Freund, soll ich dir ein Gleichnis geben? Es ist damit wie mit der Liebe.
+etc.—guter Freund, soll ich dir ein Gleichstudent_id geben? Es ist damit wie mit der Liebe.
 Ein junges Herz hängt ganz an einem Mädchen, bringt alle Stunden seines Tages
 bei ihr zu, verschwendet alle seine Kräfte, all sein Vermögen, um ihr jeden
 Augenblick auszudrücken, daß er sich ganz ihr hingibt. Und da käme ein Philister, ein
 Mann, der in einem öffentlichen Amte steht, und sagte zu ihm: 'feiner junger
 Herr! Lieben ist menschlich, nur müßt Ihr menschlich lieben! Teilet Eure Stunden
 ein, die einen zur Arbeit, und die Erholungsstunden widmet Eurem Mädchen.
-Berechnet Euer Vermögen, und was Euch von Eurer Notdurft übrig bleibt, davon
+Berechnet Euer Vermögen, und was Euch von Eurer No.tdurft übrig bleibt, davon
 verwehr' ich Euch nicht, ihr ein Geschenk, nur nicht zu oft, zu machen, etwa zu
 ihrem Geburts—und Namenstage ' etc.—folgt der Mensch, so gibt's einen
 brauchbaren jungen Menschen, und ich will selbst jedem Fürsten raten, ihn in ein
@@ -310,7 +310,7 @@ abzuwehren wissen.
 
 Am 27. Mai
 
-Ich bin, wie ich sehe, in Verzückung, Gleichnisse und Deklamation verfallen
+Ich bin, wie ich sehe, in Verzückung, Gleichstudent_idse und Deklamation verfallen
 und habe darüber vergessen, dir auszuerzählen, was mit den Kindern weiter
 geworden ist. Ich saß, ganz in malerische Empfindung vertieft, die dir mein
 gestriges Blatt sehr zerstückt darlegt, auf meinem Pfluge wohl zwei Stunden. Da
@@ -352,7 +352,7 @@ Sie sind vertraut, erzählen mir allerhand, und besonders ergetze ich mich an
 ihren Leidenschaften und simpeln Ausbrüchen des Begehrens, wenn mehr Kinder aus
 dem Dorfe sich versammeln.
 
-Viele Mühe hat mich's gekostet, der Mutter ihre Besorgnis zu nehmen, sie möchten
+Viele Mühe hat mich's gekostet, der Mutter ihre Besorgstudent_id zu nehmen, sie möchten
 den Herrn inkommodieren.
 
 Am 30. Mai
@@ -390,7 +390,7 @@ zugleich den Ausdruck seiner Gebärden, die Harmonie seiner Stimme, das heimlich
 Feuer seiner Blicke lebendig darstellen zu können. Nein, es sprechen keine Worte
 die Zartheit aus, die in seinem ganzen Wesen und Ausdruck war; es ist alles
 nur plump, was ich wieder vorbringen könnte. Besonders rührte mich, wie er
-fürchtete, ich möchte über sein Verhältnis zu ihr ungleich denken und an ihrer guten
+fürchtete, ich möchte über sein Verhältstudent_id zu ihr ungleich denken und an ihrer guten
 Aufführung zweifeln. Wie reizend es war, wenn er von ihrer Gestalt, von ihrem Körper
 sprach, der ihn ohne jugendliche Reize gewaltsam an sich zog und fesselte, kann
 ich mir nur in meiner innersten Seele wiederholen. Ich hab' in meinem Leben
@@ -419,7 +419,7 @@ glücklich, und also kein guter Historienschreiber.
 
 Einen Engel!—pfui! Das sagt jeder von der Seinigen, nicht wahr? Und doch bin ich
 nicht imstande, dir zu sagen, wie sie vollkommen ist, warum sie vollkommen ist;
-genug, sie hat allen meinen Sinn gefangengenommen.
+genug, sie hat allen meinen Sinn gefangengeNo.mmen.
 
 So viel Einfalt bei so viel Verstand, so viel Güte bei so viel Festigkeit,
 und die Ruhe der Seele bei dem wahren Leben und der Tätigkeit.—Das ist alles
@@ -429,7 +429,7 @@ gleich will ich dir's erzählen. Tu' ich 's jetzt nicht, so geschäh' es niemals
 Denn, unter uns, seit ich angefangen habe zu schreiben, war ich schon dreimal im
 Begriffe, die Feder niederzulegen, mein Pferd satteln zu lassen und hinauszureiten.
 Und doch schwur ich mir heute früh, nicht hinauszureiten, und gehe doch alle
-Augenblick' ans Fenster, zu sehen, wie hoch die Sonne noch steht.—Ich hab's nicht
+Augenblick' ans Fenster, zu sehen, wie hoch die Sonne No.ch steht.—Ich hab's nicht
 überwinden können, ich mußte zu ihr hinaus. Da bin ich wieder, Wilhelm, will mein
 Butterbrot zu Nacht essen und dir schreiben. Welch eine Wonne das für meine Seele
 ist, sie in dem Kreise der lieben, muntern Kinder, ihrer acht Geschwister, zu
@@ -454,8 +454,8 @@ vergeben,"antwortete jene,"an einen sehr braven Mann, der weggereist ist, seine 
 Ordnung zu bringen, weil sein Vater gestorben ist, und sich um eine ansehnliche
 Versorgung zu bewerben".—Die Nachricht war mir ziemlich gleichgültig.
 
-Die Sonne war noch eine Viertelstunde vom Gebirge, als wir vor dem Hoftore
-anfuhren. Es war sehr schwül, und die Frauenzimmer äußerten ihre Besorgnis wegen
+Die Sonne war No.ch eine Viertelstunde vom Gebirge, als wir vor dem Hoftore
+anfuhren. Es war sehr schwül, und die Frauenzimmer äußerten ihre Besorgstudent_id wegen
 eines Gewitters, das sich in weißgrauen, dumpfichten Wölkchen rings am Horizonte
 zusammenzuziehen schien. Ich täuschte ihre Furcht mit anmaßlicher Wetterkunde, ob mir
 gleich selbst zu ahnen anfing, unsere Lustbarkeit werde einen Stoß leiden.
@@ -470,7 +470,7 @@ simples weißes Kleid, mit blaßroten Schleifen an Arm und Brust, anhatte. Sie h
 ein schwarzes Brot und schnitt ihren Kleinen rings herum jedem sein Stück nach
 Proportion ihres Alters und Appetits ab, gab's jedem mit solcher Freundlichkeit, und
 jedes rief so ungekünstelt sein "danke!", indem es mit den kleinen Händchen
-lange in die Höhe gereicht hatte, ehe es noch abgeschnitten war, und nun mit
+lange in die Höhe gereicht hatte, ehe es No.ch abgeschnitten war, und nun mit
 seinem Abendbrote vergnügt entweder wegsprang, oder nach seinem stillern
 Charakter gelassen davonging nach dem Hoftore zu, um die Fremden und die Kutsche zu
 sehen, darin ihre Lotte wegfahren sollte.—"Ich bitte um Vergebung", sagte sie,
@@ -506,10 +506,10 @@ necken und sich recht festzuhalten.
 Wir hatten uns kaum zurecht gesetzt, die Frauenzimmer sich bewillkommt,
 wechselsweise über den Anzug, vorzüglich über die Hüte ihre Anmerkungen gemacht und die
 Gesellschaft, die man erwartete, gehörig durchgezogen, als Lotte den Kutscher halten und
-ihre Brüder herabsteigen ließ, die noch einmal ihre Hand zu küssen begehrten,
+ihre Brüder herabsteigen ließ, die No.ch einmal ihre Hand zu küssen begehrten,
 das denn der älteste mit aller Zärtlichkeit, die dem Alter von fünfzehn Jahren
 eigen sein kann, der andere mit viel Heftigkeit und Leichtsinn tat. Sie ließ die
-Kleinen noch einmal grüßen, und wir fuhren weiter.
+Kleinen No.ch einmal grüßen, und wir fuhren weiter.
 
 Die Base fragte, ob sie mit dem Buche fertig wäre, das sie ihr neulich
 geschickt hätte.—"nein", sagte Lotte,"es gefällt mir nicht, Sie können's
@@ -522,7 +522,7 @@ entfalten schienen, weil sie an mir fühlte, daß ich sie verstand.
 "Wie ich jünger war", sagte sie, "liebte ich nichts so sehr als Romane. Weiß
 Gott, wie wohl mir's war, wenn ich mich Sonntags in so ein Eckchen setzen und
 mit ganzem Herzen an dem Glück und Unstern einer Miß Jonny teilnehmen konnte.
-Ich leugne auch nicht, daß die Art noch einige Reize für mich hat. Doch da ich
+Ich leugne auch nicht, daß die Art No.ch einige Reize für mich hat. Doch da ich
 so selten an ein Buch komme, so muß es auch recht nach meinem Geschmack sein.
 Und der Autor ist mir der liebste, in dem ich meine Welt wiederfinde, bei dem
 es zugeht wie um mich, und dessen Geschichte mir doch so interessant und
@@ -582,7 +582,7 @@ der Arme. Mit welchem Reize, mit welcher Flüchtigkeit bewegte sie sich! Und da
 wir nun gar ans Walzen kamen und wie die Sphären um einander herumrollten,
 ging's freilich anfangs, weil's die wenigsten können, ein bißchen bunt
 durcheinander. Wir waren klug und ließen sie austoben, und als die Ungeschicktesten den
-Plan geräumt hatten, fielen wir ein und hielten mit noch einem Paare, mit
+Plan geräumt hatten, fielen wir ein und hielten mit No.ch einem Paare, mit
 Audran und seiner Tänzerin, wacker aus. Nie ist mir's so leicht vom Flecke
 gegangen. Ich war kein Mensch mehr. Das liebenswürdigste Geschöpf in den Armen zu
 haben und mit ihr herumzufliegen wie Wetter, daß alles rings umher verging,
@@ -592,7 +592,7 @@ mit mir, und wenn ich drüber zugrunde gehen müßte. Du verstehst mich!
 
 Wir machten einige Touren gehend im Saale, um zu verschnaufen. Dann setzte sie
 sich, und die Orangen, die ich beiseite gebracht hatte, die nun die einzigen
-noch übrigen waren, taten vortreffliche Wirkung, nur daß mir mit jedem
+No.ch übrigen waren, taten vortreffliche Wirkung, nur daß mir mit jedem
 Schnittchen, das sie einer unbescheidenen Nachbarin ehrenhalben zuteilte, ein Stich
 durchs Herz ging.
 
@@ -611,26 +611,26 @@ als wir so vor einander vorbeikreuzten.—"Was soll ich's Ihnen leugnen," sagte
 sie, indem sie mir die Hand zur Promenade bot. "Albert ist ein braver Mensch,
 dem ich so gut als verlobt bin".—nun war mir das nichts Neues (denn die
 Mädchen hatten mir's auf dem Wege gesagt) und war mir doch so ganz neu, weil ich
-es noch nicht im Verhältnis auf sie, die mir in so wenig Augenblicken so wert
+es No.ch nicht im Verhältstudent_id auf sie, die mir in so wenig Augenblicken so wert
 geworden war, gedacht hatte. Genug, ich verwirrte mich, vergaß mich und kam
 zwischen das unrechte Paar hinein, daß alles drunter und drüber ging und Lottens
 ganze Gegenwart und Zerren und Ziehen nötig war, um es schnell wieder in Ordnung
 zu bringen.
 
-Der Tanz war noch nicht zu Ende, als die Blitze, die wir schon lange am
+Der Tanz war No.ch nicht zu Ende, als die Blitze, die wir schon lange am
 Horizonte leuchten gesehn und die ich immer für Wetterkühlen ausgegeben hatte, viel
 stärker zu werden anfingen und der Donner die Musik überstimmte. Drei Frauenzimmer
-liefen aus der Reihe, denen ihre Herren folgten; die Unordnung wurde allgemein,
+liefen aus der Reihe, denen ihre Herren folgten; die UNo.rdnung wurde allgemein,
 und die Musik hörte auf. Es ist natürlich, wenn uns ein Unglück oder etwas
 Schreckliches im Vergnügen überrascht, daß es stärkere Eindrücke auf uns macht als
 sonst, teils wegen des Gegensatzes, der sich so lebhaft empfinden läßt, teils und
-noch mehr, weil unsere Sinne einmal der Fühlbarkeit geöffnet sind und also
+No.ch mehr, weil unsere Sinne einmal der Fühlbarkeit geöffnet sind und also
 desto schneller einen Eindruck annehmen. Diesen Ursachen muß ich die wunderbaren
 Grimassen zuschreiben, in die ich mehrere Frauenzimmer ausbrechen sah. Die klügste
 setzte sich in eine Ecke, mit dem Rücken gegen das Fenster, und hielt die Ohren
 zu. Eine andere kniete vor ihr nieder und verbarg den Kopf in der erster
 Schoß. Eine dritte schob sich zwischen beide hinein und umfaßte ihre
-Schwesterchen mit tausend Tränen. Einige wollten nach Hause; andere, die noch weniger
+Schwesterchen mit tausend Tränen. Einige wollten nach Hause; andere, die No.ch weniger
 wußten, was sie taten, hatten nicht so viel Besinnungskraft, den Keckheiten
 unserer jungen Schlucker zu steuern, die sehr beschäftigt zu sein schienen, alle
 die ängstlichen Gebete, die dem Himmel bestimmt waren, von den Lippen der
@@ -652,7 +652,7 @@ Dann fing sie an, geschwinder zu gehen, immer geschwinder; da versah's einer:
 Patsch! Eine Ohrfeige, und über das Gelächter der folgende auch: Patsch! Und immer
 geschwinder. Ich selbst kriegte zwei Maulschellen und glaubte mit innigem Vergnügen zu
 bemerken, daß sie stärker seien, als sie den übrigen zuzumessen pflegte. Ein
-allgemeines Gelächter und Geschwärm endigte das Spiel, ehe noch das Tausend ausgezählt
+allgemeines Gelächter und Geschwärm endigte das Spiel, ehe No.ch das Tausend ausgezählt
 war. Die Vertrautesten zogen einander beiseite, das Gewitter war vorüber, und
 ich folgte Lotten in den Saal. Unterwegs sagte sie:"über die Ohrfeigen haben
 sie Wetter und alles vergessen!"—ich konnte ihr nichts antworten.—"ich war",
@@ -676,7 +676,7 @@ weiß ich, daß es zwei Uhr des Nachts war, als ich zu Bette kam, und daß, wenn
 ich dir hätte vorschwatzen können, statt zu schreiben, ich dich vielleicht bis
 an den Morgen aufgehalten hätte.
 
-Was auf unserer Hereinfahrt vom Balle geschehen ist, habe ich noch nicht
+Was auf unserer Hereinfahrt vom Balle geschehen ist, habe ich No.ch nicht
 erzählt, habe auch heute keinen Tag dazu.
 
 Es war der herrlichste Sonnenaufgang. Der tröpfelnde Wald und das erfrischte
@@ -685,17 +685,17 @@ nicht auch von der Partie sein wollte; ihretwegen sollt' ich unbekümmert
 sein.—"So lange ich diese Augen offen sehe", sagte ich und sah sie fest an,"so lange
 hat's keine Gefahr".—Und wir haben beide ausgehalten bis an ihr Tor, da ihr die
 Magd leise aufmachte und auf ihr Fragen versicherte, daß Vater und Kleine wohl
-seien und alle noch schliefen. Da verließ ich sie mit der Bitte, sie selbigen
-Tags noch sehen zu dürfen; sie gestand mir's zu, und ich bin gekommen—und seit
+seien und alle No.ch schliefen. Da verließ ich sie mit der Bitte, sie selbigen
+Tags No.ch sehen zu dürfen; sie gestand mir's zu, und ich bin gekommen—und seit
 der Zeit können Sonne, Mond und Sterne geruhig ihre Wirtschaft treiben, ich
-weiß weder daß Tag noch daß Nacht ist, und die ganze Welt verliert sich um mich
+weiß weder daß Tag No.ch daß Nacht ist, und die ganze Welt verliert sich um mich
 her.
 
 Am 21. Junius
 
 Ich lebe so glückliche Tage, wie sie Gott seinen Heiligen ausspart; und mit
 mir mag werden was will, so darf ich nicht sagen, daß ich die Freuden, die
-reinsten Freuden des Lebens nicht genossen habe.—du kennst mein Wahlheim; dort bin
+reinsten Freuden des Lebens nicht geNo.ssen habe.—du kennst mein Wahlheim; dort bin
 ich völlig etabliert, von da habe ich nur eine halbe Stunde zu Lotten, dort
 fühl' ich mich selbst und alles Glück, das dem Menschen gegeben ist.
 
@@ -707,7 +707,7 @@ von der Ebne über den Fluß gesehn!
 Lieber Wilhelm, ich habe allerlei nachgedacht, über die Begier im Menschen, sich
 auszubreiten, neue Entdeckungen zu machen, herumzuschweifen; und dann wieder über den
 inneren Trieb, sich der Einschränkung willig zu ergeben, in dem Gleise der
-Gewohnheit so hinzufahren und sich weder um Rechts noch um Links zu bekümmern.
+Gewohnheit so hinzufahren und sich weder um Rechts No.ch um Links zu bekümmern.
 
 Es ist wunderbar: wie ich hierher kam und vom Hügel in das schöne Tal
 schaute, wie es mich rings umher anzog.—dort das Wäldchen!—ach könntest du dich in
@@ -780,10 +780,10 @@ einige Tage in der Stadt bei einer rechtschaffnen Frau zubringen, die sich nach
 der Aussage der Ärzte ihrem Ende naht und in diesen letzten Augenblicken
 Lotten um sich haben will. Ich war vorige Woche mit ihr, den Pfarrer von St. zu
 besuchen; ein Örtchen, das eine Stunde seitwärts im Gebirge liegt. Wir kamen gegen
-vier dahin. Lotte hatte ihre zweite Schwester mitgenommen. Als wir in den mit
+vier dahin. Lotte hatte ihre zweite Schwester mitgeNo.mmen. Als wir in den mit
 zwei hohen Nußbäumen überschatteten Pfarrhof traten, saß der gute alte Mann auf
 einer Bank vor der Haustür, und da er Lotten sah, ward er wie neu belebt, vergaß
-seinen Knotenstock und wagte sich auf, ihr entgegen. Sie lief hin zu ihm, nötigte
+seinen KNo.tenstock und wagte sich auf, ihr entgegen. Sie lief hin zu ihm, nötigte
 ihn sich niederzulassen, indem sie sich zu ihm setzte, brachte viele Grüße von
 ihrem Vater, herzte seinen garstigen, schmutzigen jüngsten Buben, das Quakelchen
 seines Alters. Du hättest sie sehen sollen, wie sie den Alten beschäftigte, wie
@@ -849,7 +849,7 @@ hat. Gewiß, wer krank ist, wird bei allen Ärzten herumfragen, und die größte
 Resignationen, die bittersten Arzeneien wird er nicht abweisen, um seine gewünschte
 Gesundheit zu erhalten".—ich bemerkte, daß der ehrliche Alte sein Gehör anstrengte,
 um an unserm Diskurse teilzunehmen, ich erhob die Stimme, indem ich die Rede
-gegen ihn wandte". Man predigt gegen so viele Laster", sagte ich, "ich habe noch
+gegen ihn wandte". Man predigt gegen so viele Laster", sagte ich, "ich habe No.ch
 nie gehört, daß man gegen die üble Laune vom Predigtstuhle gearbeitet
 hätte.—"Das müßten die Stadtpfarrer tun", sagte er, "die Bauern haben keinen bösen
 Humor; doch könnte es auch zuweilen nicht schaden, es wäre eine Lektion für seine
@@ -859,7 +859,7 @@ unterbrach; darauf denn der junge Mensch wieder das Wort nahm: "Sie nannten den 
 Humor ein Laster; mich deucht, das ist übertrieben".—"Mit nichten", gab ich zur
 Antwort, "wenn das, womit man sich selbst und seinem Nächsten schadet, diesen Namen
 verdient. Ist es nicht genug, daß wir einander nicht glücklich machen können, müssen
-wir auch noch einander das Vergnügen rauben, das jedes Herz sich noch manchmal
+wir auch No.ch einander das Vergnügen rauben, das jedes Herz sich No.ch manchmal
 selbst gewähren kann? Und nennen Sie mir den Menschen, der übler Laune ist und so
 brav dabei, sie zu verbergen, sie allein zu tragen, ohne die Freude um sich her
 zu zerstören! Oder ist sie nicht vielmehr ein innerer Unmut über unsere
@@ -975,11 +975,11 @@ sparsam als möglich; allein du wirst mir verzeihen, daß ich dich diese dreißi
 Jahre her hintergangen habe. Du bestimmtest im Anfange unserer Heirat ein
 Geringes für die Bestreitung der Küche und anderer häuslichen Ausgaben. Als unsere
 Haushaltung stärker wurde, unser Gewerbe größer, warst du nicht zu bewegen, mein
-Wochengeld nach dem Verhältnisse zu vermehren; kurz, du weißt, daß du in den Zeiten,
+Wochengeld nach dem Verhältstudent_idse zu vermehren; kurz, du weißt, daß du in den Zeiten,
 da sie am größten war, verlangtest, ich solle mit sieben Gulden die Woche
 auskommen.
 
-Die habe ich denn ohne Widerrede genommen und mir den Überschuß wöchentlich
+Die habe ich denn ohne Widerrede geNo.mmen und mir den Überschuß wöchentlich
 aus der Losung geholt, da niemand vermutete, daß die Frau die Kasse bestehlen
 würde. Ich habe nichts verschwendet und wäre auch, ohne es zu bekennen, getrost
 der Ewigkeit entgegengegangen, wenn nicht diejenige, die nach mir das
@@ -990,7 +990,7 @@ Ich redete mit Lotten über die unglaubliche Verblendung des Menschensinns, daß
 einer nicht argwohnen soll, dahinter müsse was anders stecken, wenn eins mit
 sieben Gulden hinreicht, wo man den Aufwand vielleicht um zweimal so viel sieht.
 Aber ich habe selbst Leute gekannt, die des Propheten ewiges Ölkrüglein ohne
-Verwunderung in ihrem Hause angenommen hätten.
+Verwunderung in ihrem Hause angeNo.mmen hätten.
 
 Am 13. Julius
 
@@ -1003,11 +1003,11 @@ Mich liebt!—und wie wert ich mir selbst werde, wie ich—dir darf ich's wohl
 sagen, du hast Sinn für so etwas—wie ich mich selbst anbete, seitdem sie mich
 liebt!
 
-Ob das Vermessenheit ist oder Gefühl des wahren Verhältnisses?—ich kenne den
+Ob das Vermessenheit ist oder Gefühl des wahren Verhältstudent_idses?—ich kenne den
 Menschen nicht, von dem ich etwas in Lottens Herzen fürchtete. Und doch—wenn sie
 von ihrem Bräutigam spricht, mit solcher Wärme, solcher Liebe von ihm
 spricht—da ist mir's wie einem, der aller seiner Ehren und Würden entsetzt und dem
-der Degen genommen wird.
+der Degen geNo.mmen wird.
 
 Am 16. Julius
 
@@ -1025,13 +1025,13 @@ Verderben?—sie ist mir heilig. Alle Begier schweigt in ihrer Gegenwart. Ich we
 mir ist, wenn ich bei ihr bin; es ist, als wenn die Seele sich mir in allen
 Nerven umkehrte.—sie hat eine Melodie, die sie auf dem Klaviere spielet mit der
 Kraft eines Engels, so simpel und so geistvoll! Es ist ihr Leiblied, und mich
-stellt es von aller Pein, Verwirrung und Grillen her, wenn sie nur die erste Note
+stellt es von aller Pein, Verwirrung und Grillen her, wenn sie nur die erste No.te
 davon greift.
 
 Kein Wort von der Zauberkraft der alten Musik ist mir unwahrscheinlich. Wie
 mich der einfache Gesang angreift! Und wie sie ihn anzubringen weiß, oft zur
 Zeit, wo ich mir eine Kugel vor den Kopf schießen möchte! Die Irrung und
-Finsternis meiner Seele zerstreut sich, und ich atme wieder freier.
+Finsterstudent_id meiner Seele zerstreut sich, und ich atme wieder freier.
 
 Am 18. Julius
 
@@ -1043,10 +1043,10 @@ stehen und uns über die Wundererscheinungen entzücken. Heute konnte ich nicht 
 Lotten, eine unvermeidliche Gesellschaft hielt mich ab. Was war zu tun? Ich
 schickte meinen Diener hinaus, nur um einen Menschen um mich zu haben, der ihr
 heute nahe gekommen wäre. Mit welcher Ungeduld ich ihn erwartete, mit welcher
-Freude ich ihn wiedersah! Ich hätte ihn gern beim Kopfe genommen und geküßt, wenn
+Freude ich ihn wiedersah! Ich hätte ihn gern beim Kopfe geNo.mmen und geküßt, wenn
 ich mich nicht geschämt hätte.
 
-Man erzählt von dem Bononischen Steine, daß er, wenn man ihn in die Sonne
+Man erzählt von dem BoNo.student_idchen Steine, daß er, wenn man ihn in die Sonne
 legt, ihre Strahlen anzieht und eine Weile bei Nacht leuchtet. So war mir's mit
 dem Burschen. Das Gefühl, daß ihre Augen auf seinem Gesichte, seinen Backen,
 seinen Rockknöpfen und dem Kragen am Surtout geruht hatten, machte mir das alles
@@ -1061,14 +1061,14 @@ aller Heiterkeit der schönen Sonne entgegenblicke; "ich werde sie sehen!" und d
 habe ich für den ganzen Tag keinen Wunsch weiter. Alles, alles verschlingt sich
 in dieser Aussicht.
 
-Eure Idee will noch nicht die meinige werden, daß ich mit dem Gesandten nach
+Eure Idee will No.ch nicht die meinige werden, daß ich mit dem Gesandten nach
 *** gehen soll. Ich liebe die Subordination nicht sehr, und wir wissen alle,
-daß der Mann noch dazu ein widriger Mensch ist. Meine Mutter möchte mich gern
+daß der Mann No.ch dazu ein widriger Mensch ist. Meine Mutter möchte mich gern
 in Aktivität haben, sagst du, das hat mich zu lachen gemacht. Bin ich jetzt
 nicht auch aktiv, und ist's im Grunde nicht einerlei, ob ich Erbsen zähle oder
 Linsen? Alles in der Welt läuft doch auf eine Lumperei hinaus, und ein Mensch, der
 um anderer willen, ohne daß es seine eigene Leidenschaft, sein eigenes
-Bedürfnis ist, sich um Geld oder Ehre oder sonst was abarbeitet, ist immer ein Tor.
+Bedürfstudent_id ist, sich um Geld oder Ehre oder sonst was abarbeitet, ist immer ein Tor.
 
 Am 24. Julius
 
@@ -1076,7 +1076,7 @@ Da dir so sehr daran gelegen ist, daß ich mein Zeichnen nicht vernachlässige,
 möchte ich lieber die ganze Sache übergehen als dir sagen, daß zeither wenig
 getan wird.
 
-Noch nie war ich glücklicher, noch nie war meine Empfindung an der Natur, bis
+No.ch nie war ich glücklicher, No.ch nie war meine Empfindung an der Natur, bis
 aufs Steinchen, aufs Gräschen herunter, voller und inniger, und doch—ich weiß
 nicht, wie ich mich ausdrücken soll, meine vorstellende Kraft ist so schwach,
 alles schwimmt und schwankt so vor meiner Seele, daß ich keinen Umriß packen
@@ -1092,21 +1092,21 @@ g'nügen.
 Ja, liebe Lotte, ich will alles besorgen und bestellen; geben Sie mir nur mehr
 Aufträge, nur recht oft. Um eins bitte ich Sie: keinen Sand mehr auf die Zettelchen,
 die Sie mir schreiben. Heute führte ich es schnell nach der Lippe, und die
-Zähne knisterten mir.
+Zähne kstudent_idterten mir.
 
 Am 26. Julius
 
-Ich habe mir schon manchmal vorgenommen, sie nicht so oft zu sehn. Ja wer das
+Ich habe mir schon manchmal vorgeNo.mmen, sie nicht so oft zu sehn. Ja wer das
 halten könnte! Alle Tage unterlieg' ich der Versuchung und verspreche mir heilig:
 morgen willst du einmal wegbleiben. Und wenn der Morgen kommt, finde ich doch
 wieder eine unwiderstehliche Ursache, und ehe ich mich's versehe, bin ich bei
 ihr. Entweder sie hat des Abends gesagt: "Sie kommen doch morgen?"—wer könnte
 da wegbleiben? Oder sie gibt mir einen Auftrag, und ich finde schicklich, ihr
 selbst die Antwort zu bringen; oder der Tag ist gar zu schön, ich gehe nach
-Wahlheim, und wenn ich nun da bin, ist's nur noch eine halbe Stunde zu ihr!—ich bin
+Wahlheim, und wenn ich nun da bin, ist's nur No.ch eine halbe Stunde zu ihr!—ich bin
 zu nah in der Atmosphäre—zuck! So bin ich dort. Meine Großmutter hatte ein
 Märchen vom Magnetenberg: die Schiffe, die zu nahe kamen, wurden auf einmal alles
-Eisenwerks beraubt, die Nägel flogen dem Berge zu, und die armen Elenden scheiterten
+Eisenwerks beraubt, die Nägel flogsen dem Berge zu, und die armen Elenden scheiterten
 zwischen den übereinander stürzenden Brettern.
 
 Am 30. Julius
@@ -1117,7 +1117,7 @@ wär's unerträglich, ihn vor meinem Angesicht im Besitz so vieler Vollkommenhei
 zu sehen.—Besitz!—genug, Wilhelm, der Bräutigam ist da! Ein braver, lieber
 Mann, dem man gut sein muß. Glücklicherweise war ich nicht beim Empfange! Das
 hätte mir das Herz zerrissen. Auch ist er so ehrlich und hat Lotten in meiner
-Gegenwart noch nicht ein einzigmal geküßt. Das lohn' ihm Gott! Um des Respekts
+Gegenwart No.ch nicht ein einzigmal geküßt. Das lohn' ihm Gott! Um des Respekts
 willen, den er vor dem Mädchen hat, muß ich ihn lieben. Er will mir wohl, und ich
 vermute, das ist Lottens Werk mehr als seiner eigenen Empfindung; denn darin sind
 die Weiber fein und haben recht; wenn sie zwei Verehrer in gutem Vernehmen mit
@@ -1179,9 +1179,9 @@ durch einen Dolchstoß der Qual auf einmal ein Ende machen? Und raubt das Übel,
 das ihm die Kräfte verzehrt, ihm nicht auch zugleich den Mut, sich davon zu
 befreien?
 
-Zwar könntest du mir mit einem verwandten Gleichnisse antworten: wer ließe sich
+Zwar könntest du mir mit einem verwandten Gleichstudent_idse antworten: wer ließe sich
 nicht lieber den Arm abnehmen, als daß er durch Zaudern und Zagen sein Leben
-aufs Spiel setzte?—Ich weiß nicht!—Und wir wollen uns nicht in Gleichnissen
+aufs Spiel setzte?—Ich weiß nicht!—Und wir wollen uns nicht in Gleichstudent_idsen
 herumbeißen. Genug—ja, Wilhelm, ich habe manchmal so einen Augenblick aufspringenden,
 abschüttelnden Muts, und da—wenn ich nur wüßte wohin, ich ginge wohl.
 
@@ -1190,7 +1190,7 @@ Abends
 Mein Tagebuch, das ich seit einiger Zeit vernachlässiget, fiel mir heut wieder
 in die Hände, und ich bin erstaunt, wie ich so wissentlich in das alles,
 Schritt vor Schritt, hineingegangen bin! Wie ich über meinen Zustand immer so klar
-gesehen und doch gehandelt habe wie ein Kind, jetzt noch so klar sehe, und es noch
+gesehen und doch gehandelt habe wie ein Kind, jetzt No.ch so klar sehe, und es No.ch
 keinen Anschein zur Besserung hat.
 
 Am 10. August
@@ -1200,11 +1200,11 @@ So schöne Umstände vereinigen sich nicht leicht, eines Menschen Seele zu
 ergetzen, als die sind, in denen ich mich jetzt befinde. Ach so gewiß ist's, daß
 unser Herz allein sein Glück macht. —ein Glied der liebenswürdigen Familie zu
 sein, von dem Alten geliebt zu werden wie ein Sohn, von den Kleinen wie ein
-Vater, und von Lotten! —dann der ehrliche Albert, der durch keine launische Unart
+Vater, und von Lotten! —dann der ehrliche Albert, der durch keine laustudent_idche Unart
 mein Glück stört; der mich mit herzlicher Freundschaft umfaßt; dem ich nach
 Lotten das Liebste auf der Welt bin!—Wilhelm, es ist eine Freude, uns zu hören,
 wenn wir spazierengehen und uns einander von Lotten unterhalten: es ist in der
-Welt nichts Lächerlichers erfunden worden als dieses Verhältnis, und doch
+Welt nichts Lächerlichers erfunden worden als dieses Verhältstudent_id, und doch
 kommen mir oft darüber die Tränen in die Augen.
 
 Wenn er mir von ihrer rechtschaffenen Mutter erzählt: wie sie auf ihrem
@@ -1212,7 +1212,7 @@ Todbette Lotten ihr Haus und ihre Kinder übergeben und ihm Lotten anbefohlen ha
 wie seit der Zeit ein ganz anderer Geist Lotten belebt habe, wie sie, in der
 Sorge für ihre Wirtschaft und in dem Ernste, eine wahre Mutter geworden, wie
 kein Augenblick ihrer Zeit ohne tätige Liebe, ohne Arbeit verstrichen, und
-dennoch ihre Munterkeit, ihr leichter Sinn sie nie dabei verlassen habe.—Ich gehe
+denNo.ch ihre Munterkeit, ihr leichter Sinn sie nie dabei verlassen habe.—Ich gehe
 so neben ihm hin und pflücke Blumen am Wege, füge sie sehr sorgfältig in
 einen Strauß und—werfe sie in den vorüberfließenden Strom und sehe ihnen nach,
 wie sie leise hinunterwallen.—Ich weiß nicht, ob ich dir geschrieben habe, daß
@@ -1237,7 +1237,7 @@ sitze, weiß ich nicht, wie mir einfällt: wir könnten überfallen werden, wir
 könnten die Terzerolen nötig haben und könnten—du weißt ja, wie das ist.—ich gab
 sie dem Bedienten, sie zu putzen und zu laden; und der dahlt mit den Mädchen,
 will sie schrecken, und Gott weiß wie, das Gewehr geht los, da der Ladstock
-noch drin steckt, und schießt den Ladstock einem Mädchen zur Maus herein an der
+No.ch drin steckt, und schießt den Ladstock einem Mädchen zur Maus herein an der
 rechten Hand und zerschlägt ihr den Daumen. Da hatte ich das Lamentieren, und die
 Kur zu bezahlen obendrein, und seit der Zeit lass' ich alles Gewehr ungeladen.
 Lieber Schatz, was ist Vorsicht? Die Gefahr läßt sich nicht auslernen! Zwar.—Nun
@@ -1257,7 +1257,7 @@ der bloße Gedanke erregt mir Widerwillen".
 
 "Daß ihr Menschen", rief ich aus, "um von einer Sache zu reden, gleich sprechen
 müßt: 'das ist töricht, das ist klug, das ist gut, das ist bös!' und was will
-das alles heißen? Habt ihr deswegen die innern Verhältnisse einer Handlung
+das alles heißen? Habt ihr deswegen die innern Verhältstudent_idse einer Handlung
 erforscht? Wißt ihr mit Bestimmtheit die Ursachen zu entwickeln, warum sie geschah,
 warum sie geschehen mußte? Hättet ihr das, ihr würdet nicht so eilfertig mit
 euren Urteilen sein". "Du wirst mir zugeben", sagte Albert, "daß gewisse
@@ -1345,7 +1345,7 @@ zusammengeschafften Putz mit ihresgleichen um die Stadt spazierenzugehen, vielle
 hohen Feste einmal zu tanzen und übrigens mit aller Lebhaftigkeit des
 herzlichsten Anteils manche Stunde über den Anlaß eines Gezänkes, einer übeln Nachrede
 mit einer Nachbarin zu verplaudern—deren feurige Natur fühlt nun endlich
-innigere Bedürfnisse, die durch die Schmeicheleien der Männer vermehrt werden; ihre
+innigere Bedürfstudent_idse, die durch die Schmeicheleien der Männer vermehrt werden; ihre
 vorigen Freuden werden ihr nach und nach unschmackhaft, bis sie endlich einen
 Menschen antrifft, zu dem ein unbekanntes Gefühl sie unwiderstehlich hinreißt, auf
 den sie nun alle ihre Hoffnungen wirft, die Welt rings um sich vergißt, nichts
@@ -1359,11 +1359,11 @@ Liebkosungen, die ihre Begierden vermehren, umfangen ganz ihre Seele; sie schweb
 einem dumpfen Bewußtsein, in einem Vorgefühl aller Freuden, sie ist bis auf den
 höchsten Grad gespannt, sie streckt endlich ihre Arme aus, all ihre Wünsche zu
 umfassen—und ihr Geliebter verläßt sie.—Erstarrt, ohne Sinne steht sie vor einem
-Abgrunde; alles ist Finsternis um sie her, keine Aussicht, kein Trost, keine Ahnung!
+Abgrunde; alles ist Finsterstudent_id um sie her, keine Aussicht, kein Trost, keine Ahnung!
 Denn der hat sie verlassen, in dem sie allein ihr Dasein fühlte. Sie sieht
 nicht die weite Welt, die vor ihr liegt, nicht die vielen, die ihr den Verlust
 ersetzen könnten, sie fühlt sich allein, verlassen von aller Welt,—und blind, in
-die Enge gepreßt von der entsetzlichen Not ihres Herzens, stürzt sie sich
+die Enge gepreßt von der entsetzlichen No.t ihres Herzens, stürzt sie sich
 hinunter, um in einem rings umfangenden Tode alle ihre Qualen zu ersticken.—Sieh,
 Albert, das ist die Geschichte so manches Menschen! Und sag', ist das nicht der
 Fall der Krankheit? Die Natur findet keinen Ausweg aus dem Labyrinthe der
@@ -1375,10 +1375,10 @@ anderer sie zu trösten vorgefunden haben.'—Das ist eben, als wenn einer sagte
 seine Säfte sich verbessert, der Tumult seines Blutes sich gelegt hätten: alles
 wäre gut gegangen, und er lebte bis auf den heutigen Tag! '"
 
-Albert, dem die Vergleichung noch nicht anschaulich war, wandte noch einiges ein,
+Albert, dem die Vergleichung No.ch nicht anschaulich war, wandte No.ch einiges ein,
 und unter andern: ich hätte nur von einem einfältigen Mädchen gesprochen; wie
 aber ein Mensch von Verstande, der nicht so eingeschränkt sei, der mehr
-Verhältnisse übersehe, zu entschuldigen sein möchte, könne er nicht begreifen.—"Mein
+Verhältstudent_idse übersehe, zu entschuldigen sein möchte, könne er nicht begreifen.—"Mein
 Freund", rief ich aus, "der Mensch ist Mensch, und das bißchen Verstand, das einer
 haben mag, kommt wenig oder nicht in Anschlag, wenn Leidenschaft wütet und die
 Grenzen der Menschheit einen drängen. Vielmehr—ein andermal davon", sagte ich und
@@ -1388,7 +1388,7 @@ andern versteht.
 
 Am 15. August
 
-Es ist doch gewiß, daß in der Welt den Menschen nichts notwendig macht als
+Es ist doch gewiß, daß in der Welt den Menschen nichts No.twendig macht als
 die Liebe. Ich fühl's an Lotten, daß sie mich ungern verlöre, und die Kinder
 haben keinen andern Begriff, als daß ich immer morgen wiederkommen würde. Heute
 war ich hinausgegangen, Lottens Klavier zu stimmen, ich konnte aber nicht dazu
@@ -1401,8 +1401,8 @@ ich manchmal einen Inzidentpunkt erfinden muß, den ich beim zweitenmal
 vergesse, sagen sie gleich, das vorigemal wär' es anders gewesen, so daß ich mich
 jetzt übe, sie unveränderlich in einem singenden Silbenfall an einem Schnürchen
 weg zu rezitieren. Ich habe daraus gelernt, wie ein Autor durch eine zweite,
-veränderte Ausgabe seiner Geschichte, und wenn sie poetisch noch so besser geworden
-wäre, notwendig seinem Buche schaden muß. Der erste Eindruck findet uns willig,
+veränderte Ausgabe seiner Geschichte, und wenn sie poetisch No.ch so besser geworden
+wäre, No.twendig seinem Buche schaden muß. Der erste Eindruck findet uns willig,
 und der Mensch ist gemacht, daß man ihn das Abenteuerlichste überreden kann;
 das haftet aber auch gleich so fest, und wehe dem, der es wieder auskratzen
 und austilgen will!
@@ -1425,7 +1425,7 @@ herüberwiegte; wenn ich dann die Vögel um mich den Wald beleben hörte, und di
 Mückenschwärme im letzten roten Strahle der Sonne mutig tanzten, und ihr letzter
 zuckender Blick den summenden Käfer aus seinem Grase befreite, und das Schwirren und
 Weben um mich her mich auf den Boden aufmerksam machte, und das Moos, das meinem
-harten Felsen seine Nahrung abzwingt, und das Geniste, das den dürren Sandhügel
+harten Felsen seine Nahrung abzwingt, und das Gestudent_idte, das den dürren Sandhügel
 hinunter wächst, mir das innere, glühende, heilige Leben der Natur eröffnete: wie
 faßte ich das alles in mein warmes Herz, fühlte mich in der überfließenden Fülle
 wie vergöttert, und die herrlichen Gestalten der unendlichen Welt bewegten
@@ -1435,12 +1435,12 @@ Wald und Gebirg erklang; und ich sah sie wirken und schaffen ineinander in den
 Tiefen der Erde, alle die unergründlichen Kräfte; und nun über der Erde und unter
 dem Himmel wimmeln die Geschlechter der mannigfaltigen Geschöpfe. Alles, alles
 bevölkert mit tausendfachen Gestalten; und die Menschen dann sich in Häuslein
-zusammen sichern und sich annisten und herrschen in ihrem Sinne über die weite
+zusammen sichern und sich anstudent_idten und herrschen in ihrem Sinne über die weite
 Welt! Armer Tor! Der du alles so gering achtest, weil du so klein bist.—vom
 unzugänglichen Gebirge über die Einöde, die kein Fuß betrat, bis ans Ende des unbekannten
 Ozeans weht der Geist des Ewigschaffenden und freut sich jedes Staubes, der ihn
 vernimmt und lebt.—ach damals, wie oft habe ich mich mit Fittichen eines Kranichs,
-der über mich hin flog, zu dem Ufer des ungemessenen Meeres gesehnt, aus dem
+der über mich hin flogs, zu dem Ufer des ungemessenen Meeres gesehnt, aus dem
 schäumenden Becher des Unendlichen jene schwellende Lebenswonne zu trinken und nur
 einen Augenblick in der eingeschränkten Kraft meines Busens einen Tropfen der
 Seligkeit des Wesens zu fühlen, das alles in sich und durch sich hervorbringt.
@@ -1459,7 +1459,7 @@ kein Augenblick, der nicht dich verzehrte und die Deinigen um dich her, kein
 Augenblick, da du nicht ein Zerstörer bist, sein mußt; der harmloseste Spaziergang
 kostet tausend armen Würmchen das Leben, es zerrüttet ein Fußtritt die mühseligen
 Gebäude der Ameisen und stampft eine kleine Welt in ein schmähliches Grab. Ha!
-Nicht die große, seltne Not der Welt, diese Fluten, die eure Dörfer wegspülen,
+Nicht die große, seltne No.t der Welt, diese Fluten, die eure Dörfer wegspülen,
 diese Erdbeben, die eure Städte verschlingen, rühren mich; mir untergräbt das
 Herz die verzehrende Kraft, die in dem All der Natur verborgen liegt; die
 nichts gebildet hat, das nicht seinen Nachbar, nicht sich selbst zerstörte. Und
@@ -1472,7 +1472,7 @@ Am 21. August
 Umsonst strecke ich meine Arme nach ihr aus, morgens, wenn ich von schweren
 Träumen aufdämmere, vergebens suche ich sie nachts in meinem Bette, wenn mich ein
 glücklicher, unschuldiger Traum getäuscht hat, als säß' ich neben ihr auf der Wiese und
-hielt' ihre Hand und deckte sie mit tausend Küssen. Ach, wenn ich dann noch halb
+hielt' ihre Hand und deckte sie mit tausend Küssen. Ach, wenn ich dann No.ch halb
 im Taumel des Schlafes nach ihr tappe und drüber mich ermuntere—ein Strom von
 Tränen bricht aus meinem gepreßten Herzen, und ich weine trostlos einer finstern
 Zukunft entgegen.
@@ -1487,9 +1487,9 @@ manchmal wünschte ich, ein Tagelöhner zu sein, um nur des Morgens beim Erwache
 eine Aussicht auf den künftigen Tag, einen Drang, eine Hoffnung zu haben. Oft
 beneide ich Alberten, den ich über die Ohren in Akten begraben sehe, und bilde mir
 ein, mir wäre wohl, wenn ich an seiner Stelle wäre! Schon etlichemal ist mir's
-so aufgefahren, ich wollte dir schreiben und dem Minister, um die Stelle bei
+so aufgefahren, ich wollte dir schreiben und dem Mistudent_idter, um die Stelle bei
 der Gesandtschaft anzuhalten, die, wie du versicherst, mir nicht versagt
-werden würde. Ich glaube es selbst. Der Minister liebt mich seit langer Zeit,
+werden würde. Ich glaube es selbst. Der Mistudent_idter liebt mich seit langer Zeit,
 hatte lange mir angelegen, ich sollte mich irgendeinem Geschäfte widmen; und
 eine Stunde ist mir's auch wohl drum zu tun. Hernach, wenn ich wieder dran
 denke und mir die Fabel vom Pferde einfällt, das, seiner Freiheit ungeduldig,
@@ -1505,7 +1505,7 @@ tun. Heute ist mein Geburtstag, und in aller Frühe empfange ich ein Päckchen
 von Alberten. Mir fällt beim Eröffnen sogleich eine der blaßroten Schleifen in
 die Augen, die Lotte vor hatte, als ich sie kennen lernte, und um die ich sie
 seither etlichemal gebeten hatte. Es waren zwei Büchelchen in Duodez dabei, der
-kleine Wetsteinische Homer, eine Ausgabe, nach der ich so oft verlangt, um mich
+kleine Wetsteistudent_idche Homer, eine Ausgabe, nach der ich so oft verlangt, um mich
 auf dem Spaziergange mit dem Ernestischen nicht zu schleppen. Sieh! So kommen
 sie meinen Wünschen zuvor, so suchen sie alle die kleinen Gefälligkeiten der
 Freundschaft auf, die tausendmal werter sind als jene blendenden Geschenke, wodurch uns
@@ -1515,8 +1515,8 @@ denen mich jene wenigen, glücklichen, unwiederbringlichen Tage überfüllten.
 Wilhelm, es ist so, und ich murre nicht, die Blüten des Lebens sind nur
 Erscheinungen! Wie viele gehn vorüber, ohne eine Spur hinter sich zu lassen, wie wenige
 setzen Frucht an, und wie wenige dieser Früchte werden reif! Und doch sind deren
-noch genug da; und doch—o mein Bruder!—können wir gereifte Früchte
-vernachlässigen, verachten, ungenossen verfaulen lassen?
+No.ch genug da; und doch—o mein Bruder!—können wir gereifte Früchte
+vernachlässigen, verachten, ungeNo.ssen verfaulen lassen?
 
 Lebe wohl! Es ist ein herrlicher Sommer; ich sitze oft auf den Obstbäumen in
 Lottens Baumstück mit dem Obstbrecher, der langen Stange, und hole die Birnen aus
@@ -1527,12 +1527,12 @@ Am 30. August
 Unglücklicher! Bist du nicht ein Tor? Betriegst du dich nicht selbst? Was soll diese
 tobende, endlose Leidenschaft? Ich habe kein Gebet mehr als an sie; meiner
 Einbildungskraft erscheint keine andere Gestalt als die ihrige, und alles in der Welt um
-mich her sehe ich nur im Verhältnisse mit ihr. Und das macht mir denn so manche
+mich her sehe ich nur im Verhältstudent_idse mit ihr. Und das macht mir denn so manche
 glückliche Stunde—bis ich mich wieder von ihr losreißen muß! Ach Wilhelm! Wozu mich
 mein Herz oft drängt!—wenn ich bei ihr gesessen bin, zwei, drei Stunden, und
 mich an ihrer Gestalt, an ihrem Betragen, an dem himmlischen Ausdruck ihrer
 Worte geweidet habe, und nun nach und nach alle meine Sinne aufgespannt werden,
-mir es düster vor den Augen wird, ich kaum noch höre, und es mich an die
+mir es düster vor den Augen wird, ich kaum No.ch höre, und es mich an die
 Gurgel faßt wie ein Meuchelmörder, dann mein Herz in wilden Schlägen den
 bedrängten Sinnen Luft zu machen sucht und ihre Verwirrung nur vermehrt—Wilhelm, ich
 weiß oft nicht, ob ich auf der Welt bin! Und—wenn nicht manchmal die Wehmut das
@@ -1574,7 +1574,7 @@ Sonne nach, die mir nun zum letztenmale über dem lieblichen Tale, über dem
 sanften Fluß unterging. So oft hatte ich hier gestanden mit ihr und eben dem
 herrlichen Schauspiele zugesehen, und nun—ich ging in der Allee auf und ab, die mir
 so lieb war; ein geheimer sympathetischer Zug hatte mich hier so oft
-gehalten, ehe ich noch Lotten kannte, und wie freuten wir uns, als wir im Anfang
+gehalten, ehe ich No.ch Lotten kannte, und wie freuten wir uns, als wir im Anfang
 unserer Bekanntschaft die wechselseitige Neigung zu diesem Plätzchen entdeckten,
 das wahrhaftig eins von den romantischsten ist, die ich von der Kunst
 hervorgebracht gesehen habe.
@@ -1583,9 +1583,9 @@ Erst hast du zwischen den Kastanienbäumen die weite Aussicht—Ach, ich erinner
 mich, ich habe dir, denk' ich, schon viel davon geschrieben, wie hohe
 Buchenwände einen endlich einschließen und durch ein daranstoßendes Boskett die Allee
 immer düsterer wird, bis zuletzt alles sich in ein geschlossenes Plätzchen
-endigt, das alle Schauer der Einsamkeit umschweben. Ich fühle es noch, wie
+endigt, das alle Schauer der Einsamkeit umschweben. Ich fühle es No.ch, wie
 heimlich mir's ward, als ich zum erstenmale an einem hohen Mittage hineintrat; ich
-ahnete ganz leise, was für ein Schauplatz das noch werden sollte von Seligkeit
+ahnete ganz leise, was für ein Schauplatz das No.ch werden sollte von Seligkeit
 und Schmerz.
 
 Ich hatte mich etwa eine halbe Stunde in den schmachtenden, süßen Gedanken des
@@ -1661,7 +1661,7 @@ Hals und küßte sie und rief: "wir sind es! Wir werden es sein!"—der ruhige
 Albert war ganz aus seiner Fassung, und ich wußte nichts von mir selber.
 "Werther", fing sie an, "und diese Frau sollte dahin sein! Gott! Wenn ich manchmal
 denke, wie man das Liebste seines Lebens wegtragen läßt, und niemand als die
-Kinder das so scharf fühlt, die sich noch lange beklagten, die schwarzen Männer
+Kinder das so scharf fühlt, die sich No.ch lange beklagten, die schwarzen Männer
 hätten die Mama weggetragen! "sie stand auf, und ich ward erweckt und
 erschüttert, blieb sitzen und hielt ihre Hand.—"Wir wollen fort", sagte sie, "es wird
 Zeit".—Sie wollte ihre Hand zurückziehen, und ich hielt sie fester.—"wir werden uns
@@ -1672,7 +1672,7 @@ wohl, Albert! Wir sehn uns wieder".—"Morgen, denke ich", versetzte sie
 scherzend.—Ich fühlte das Morgen! Ach, sie wußte nicht, als sie ihre Hand aus der meinen
 zog—Sie gingen die Allee hinaus, ich stand, sah ihnen nach im Mondscheine und warf
 mich an die Erde und weinte mich aus und sprang auf und lief auf die Terrasse
-hervor und sah noch dort unten im Schatten der hohen Lindenbäume ihr weißes Kleid
+hervor und sah No.ch dort unten im Schatten der hohen Lindenbäume ihr weißes Kleid
 nach der Gartentür schimmern, ich streckte meine Arme aus, und es verschwand.
 EOT;
     /*
@@ -1692,16 +1692,16 @@ EOT;
     Updated editions will replace the previous one--the old editions
     will be renamed.
 
-    Creating the works from public domain print editions means that no
+    Creating the works from public domain print editions means that No.
     one owns a United States copyright in these works, so the Foundation
     (and you!) can copy and distribute it in the United States without
     permission and without paying copyright royalties.  Special rules,
     set forth in the General Terms of Use part of this license, apply to
     copying and distributing Project Gutenberg-tm electronic works to
     protect the PROJECT GUTENBERG-tm concept and trademark.  Project
-    Gutenberg is a registered trademark, and may not be used if you
+    Gutenberg is a registered trademark, and may No.t be used if you
     charge for the eBooks, unless you receive specific permission.  If you
-    do not charge anything for copies of this eBook, complying with the
+    do No.t charge anything for copies of this eBook, complying with the
     rules is very easy.  You may use this eBook for nearly any purpose
     such as creation of derivative works, reports, performances and
     research.  They may be modified and printed and given away--you may do
@@ -1727,11 +1727,11 @@ EOT;
     1.A.  By reading or using any part of this Project Gutenberg-tm
     electronic work, you indicate that you have read, understand, agree to
     and accept all the terms of this license and intellectual property
-    (trademark/copyright) agreement.  If you do not agree to abide by all
+    (trademark/copyright) agreement.  If you do No.t agree to abide by all
     the terms of this agreement, you must cease using and return or destroy
     all copies of Project Gutenberg-tm electronic works in your possession.
     If you paid a fee for obtaining a copy of or access to a Project
-    Gutenberg-tm electronic work and you do not agree to be bound by the
+    Gutenberg-tm electronic work and you do No.t agree to be bound by the
     terms of this agreement, you may obtain a refund from the person or
     entity to whom you paid the fee as set forth in paragraph 1.E.8.
 
@@ -1750,7 +1750,7 @@ EOT;
     Gutenberg-tm electronic works.  Nearly all the individual works in the
     collection are in the public domain in the United States.  If an
     individual work is in the public domain in the United States and you are
-    located in the United States, we do not claim a right to prevent you from
+    located in the United States, we do No.t claim a right to prevent you from
     copying, distributing, performing, displaying or creating derivative
     works based on the work as long as all references to Project Gutenberg
     are removed.  Of course, we hope that you will support the Project
@@ -1767,7 +1767,7 @@ EOT;
     the laws of your country in addition to the terms of this agreement
     before downloading, copying, displaying, performing, distributing or
     creating derivative works based on this work or any other Project
-    Gutenberg-tm work.  The Foundation makes no representations concerning
+    Gutenberg-tm work.  The Foundation makes No. representations concerning
     the copyright status of any work in any country outside the United
     States.
 
@@ -1780,13 +1780,13 @@ EOT;
     Gutenberg" is associated) is accessed, displayed, performed, viewed,
     copied or distributed:
 
-    This eBook is for the use of anyone anywhere at no cost and with
-    almost no restrictions whatsoever.  You may copy it, give it away or
+    This eBook is for the use of anyone anywhere at No. cost and with
+    almost No. restrictions whatsoever.  You may copy it, give it away or
     re-use it under the terms of the Project Gutenberg License included
     with this eBook or online at www.gutenberg.org
 
     1.E.2.  If an individual Project Gutenberg-tm electronic work is derived
-    from the public domain (does not contain a notice indicating that it is
+    from the public domain (does No.t contain a No.tice indicating that it is
     posted with permission of the copyright holder), the work can be copied
     and distributed to anyone in the United States without paying any fees
     or charges.  If you are redistributing or providing access to a work
@@ -1803,29 +1803,29 @@ EOT;
     to the Project Gutenberg-tm License for all works posted with the
     permission of the copyright holder found at the beginning of this work.
 
-    1.E.4.  Do not unlink or detach or remove the full Project Gutenberg-tm
+    1.E.4.  Do No.t unlink or detach or remove the full Project Gutenberg-tm
     License terms from this work, or any files containing a part of this
     work or any other work associated with Project Gutenberg-tm.
 
-    1.E.5.  Do not copy, display, perform, distribute or redistribute this
+    1.E.5.  Do No.t copy, display, perform, distribute or redistribute this
     electronic work, or any part of this electronic work, without
     prominently displaying the sentence set forth in paragraph 1.E.1 with
     active links or immediate access to the full terms of the Project
     Gutenberg-tm License.
 
     1.E.6.  You may convert to and distribute this work in any binary,
-    compressed, marked up, nonproprietary or proprietary form, including any
+    compressed, marked up, No.nproprietary or proprietary form, including any
     word processing or hypertext form.  However, if you provide access to or
     distribute copies of a Project Gutenberg-tm work in a format other than
     "Plain Vanilla ASCII" or other format used in the official version
     posted on the official Project Gutenberg-tm web site (www.gutenberg.org),
-    you must, at no additional cost, fee or expense to the user, provide a
+    you must, at No. additional cost, fee or expense to the user, provide a
     copy, a means of exporting a copy, or a means of obtaining a copy upon
     request, of the work in its original "Plain Vanilla ASCII" or other
     form.  Any alternate format must include the full Project Gutenberg-tm
     License as specified in paragraph 1.E.1.
 
-    1.E.7.  Do not charge a fee for access to, viewing, displaying,
+    1.E.7.  Do No.t charge a fee for access to, viewing, displaying,
     performing, copying or distributing any Project Gutenberg-tm works
     unless you comply with paragraph 1.E.8 or 1.E.9.
 
@@ -1846,9 +1846,9 @@ EOT;
          address specified in Section 4, "Information about donations to
          the Project Gutenberg Literary Archive Foundation."
 
-    - You provide a full refund of any money paid by a user who notifies
+    - You provide a full refund of any money paid by a user who No.tifies
          you in writing (or by e-mail) within 30 days of receipt that s/he
-         does not agree to the terms of the full Project Gutenberg-tm
+         does No.t agree to the terms of the full Project Gutenberg-tm
          License.  You must require such a user to return or
          destroy all copies of the works possessed in a physical medium
          and discontinue all use of and all access to other copies of
@@ -1876,10 +1876,10 @@ EOT;
     public domain works in creating the Project Gutenberg-tm
     collection.  Despite these efforts, Project Gutenberg-tm electronic
     works, and the medium on which they may be stored, may contain
-    "Defects," such as, but not limited to, incomplete, inaccurate or
+    "Defects," such as, but No.t limited to, incomplete, inaccurate or
     corrupt data, transcription errors, a copyright or other intellectual
     property infringement, a defective or damaged disk or other medium, a
-    computer virus, or computer codes that damage or cannot be read by
+    computer virus, or computer codes that damage or canNo.t be read by
     your equipment.
 
     1.F.2.  LIMITED WARRANTY, DISCLAIMER OF DAMAGES - Except for the "Right
@@ -1888,12 +1888,12 @@ EOT;
     Gutenberg-tm trademark, and any other party distributing a Project
     Gutenberg-tm electronic work under this agreement, disclaim all
     liability to you for damages, costs and expenses, including legal
-    fees.  YOU AGREE THAT YOU HAVE NO REMEDIES FOR NEGLIGENCE, STRICT
+    fees.  YOU AGREE THAT YOU HAVE No. REMEDIES FOR NEGLIGENCE, STRICT
     LIABILITY, BREACH OF WARRANTY OR BREACH OF CONTRACT EXCEPT THOSE
     PROVIDED IN PARAGRAPH F3.  YOU AGREE THAT THE FOUNDATION, THE
-    TRADEMARK OWNER, AND ANY DISTRIBUTOR UNDER THIS AGREEMENT WILL NOT BE
+    TRADEMARK OWNER, AND ANY DISTRIBUTOR UNDER THIS AGREEMENT WILL No.T BE
     LIABLE TO YOU FOR ACTUAL, DIRECT, INDIRECT, CONSEQUENTIAL, PUNITIVE OR
-    INCIDENTAL DAMAGES EVEN IF YOU GIVE NOTICE OF THE POSSIBILITY OF SUCH
+    INCIDENTAL DAMAGES EVEN IF YOU GIVE No.TICE OF THE POSSIBILITY OF SUCH
     DAMAGE.
 
     1.F.3.  LIMITED RIGHT OF REPLACEMENT OR REFUND - If you discover a
@@ -1910,17 +1910,17 @@ EOT;
     opportunities to fix the problem.
 
     1.F.4.  Except for the limited right of replacement or refund set forth
-    in paragraph 1.F.3, this work is provided to you 'AS-IS' WITH NO OTHER
-    WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+    in paragraph 1.F.3, this work is provided to you 'AS-IS' WITH No. OTHER
+    WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT No.T LIMITED TO
     WARRANTIES OF MERCHANTIBILITY OR FITNESS FOR ANY PURPOSE.
 
-    1.F.5.  Some states do not allow disclaimers of certain implied
+    1.F.5.  Some states do No.t allow disclaimers of certain implied
     warranties or the exclusion or limitation of certain types of damages.
     If any disclaimer or limitation set forth in this agreement violates the
     law of the state applicable to this agreement, the agreement shall be
     interpreted to make the maximum disclaimer or limitation permitted by
     the applicable state law.  The invalidity or unenforceability of any
-    provision of this agreement shall not void the remaining provisions.
+    provcontenton of this agreement shall No.t void the remaining provcontentons.
 
     1.F.6.  INDEMNITY - You agree to indemnify and hold the Foundation, the
     trademark owner, any agent or employee of the Foundation, anyone
@@ -1935,7 +1935,7 @@ EOT;
 
     Section  2.  Information about the Mission of Project Gutenberg-tm
 
-    Project Gutenberg-tm is synonymous with the free distribution of
+    Project Gutenberg-tm is syNo.nymous with the free distribution of
     electronic works in formats readable by the widest variety of computers
     including obsolete, old, middle-aged and new computers.  It exists
     because of the efforts of hundreds of volunteers and donations from
@@ -1955,19 +1955,19 @@ EOT;
     Section 3.  Information about the Project Gutenberg Literary Archive
     Foundation
 
-    The Project Gutenberg Literary Archive Foundation is a non profit
+    The Project Gutenberg Literary Archive Foundation is a No.n profit
     501(c)(3) educational corporation organized under the laws of the
     state of Mississippi and granted tax exempt status by the Internal
     Revenue Service.  The Foundation's EIN or federal tax identification
     number is 64-6221541.  Its 501(c)(3) letter is posted at
-    http://pglaf.org/fundraising.  Contributions to the Project Gutenberg
+    http://pglaf.org/fundracontentng.  Contributions to the Project Gutenberg
     Literary Archive Foundation are tax deductible to the full extent
     permitted by U.S. federal laws and your state's laws.
 
     The Foundation's principal office is located at 4557 Melan Dr. S.
     Fairbanks, AK, 99712., but its volunteers and employees are scattered
     throughout numerous locations.  Its business office is located at
-    809 North 1500 West, Salt Lake City, UT 84116, (801) 596-1887, email
+    809 No.rth 1500 West, Salt Lake City, UT 84116, (801) 596-1887, email
     business@pglaf.org.  Email contact links and up to date contact
     information can be found at the Foundation's web site and official
     page at http://pglaf.org
@@ -1980,7 +1980,7 @@ EOT;
     Section 4.  Information about Donations to the Project Gutenberg
     Literary Archive Foundation
 
-    Project Gutenberg-tm depends upon and cannot survive without wide
+    Project Gutenberg-tm depends upon and canNo.t survive without wide
     spread public support and donations to carry out its mission of
     increasing the number of public domain and licensed works that can be
     freely distributed in machine readable form accessible by the widest
@@ -1990,26 +1990,26 @@ EOT;
 
     The Foundation is committed to complying with the laws regulating
     charities and charitable donations in all 50 states of the United
-    States.  Compliance requirements are not uniform and it takes a
+    States.  Compliance requirements are No.t uniform and it takes a
     considerable effort, much paperwork and many fees to meet and keep up
-    with these requirements.  We do not solicit donations in locations
-    where we have not received written confirmation of compliance.  To
+    with these requirements.  We do No.t solicit donations in locations
+    where we have No.t received written confirmation of compliance.  To
     SEND DONATIONS or determine the status of compliance for any
-    particular state visit http://pglaf.org
+    particular state vcontentt http://pglaf.org
 
-    While we cannot and do not solicit contributions from states where we
-    have not met the solicitation requirements, we know of no prohibition
-    against accepting unsolicited donations from donors in such states who
+    While we canNo.t and do No.t solicit contributions from states where we
+    have No.t met the solicitation requirements, we kNo.w of No. prohibition
+    against accepting unsolicited donations from doNo.rs in such states who
     approach us with offers to donate.
 
-    International donations are gratefully accepted, but we cannot make
+    International donations are gratefully accepted, but we canNo.t make
     any statements concerning tax treatment of donations received from
     outside the United States.  U.S. laws alone swamp our small staff.
 
     Please check the Project Gutenberg Web pages for current donation
     methods and addresses.  Donations are accepted in a number of other
     ways including checks, online payments and credit card donations.
-    To donate, please visit: http://pglaf.org/donate
+    To donate, please vcontentt: http://pglaf.org/donate
 
     Section 5.  General Information About Project Gutenberg-tm electronic
     works.
@@ -2021,7 +2021,7 @@ EOT;
 
     Project Gutenberg-tm eBooks are often created from several printed
     editions, all of which are confirmed as Public Domain in the U.S.
-    unless a copyright notice is included.  Thus, we do not necessarily
+    unless a copyright No.tice is included.  Thus, we do No.t necessarily
     keep eBooks in compliance with any particular paper edition.
 
     Most people start at our Web site which has the main PG search facility:
@@ -2034,3 +2034,5 @@ EOT;
     subscribe to our email newsletter to hear about new eBooks.
     */
 }
+
+

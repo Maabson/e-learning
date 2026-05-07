@@ -1,6 +1,6 @@
 <?php
 
-namespace Faker\Provider\nb_NO;
+namespace Faker\Provider\nb_No.;
 
 class Payment extends \Faker\Provider\Payment
 {
@@ -12,8 +12,9 @@ class Payment extends \Faker\Provider\Payment
      * @param  integer $length      total length without country code and 2 check digits
      * @return string
      */
-    public static function bankAccountNumber($prefix = '', $countryCode = 'NO', $length = null)
+    public static function bankAccountNumber($prefix = '', $countryCode = 'No.', $length = null)
     {
         return static::iban($countryCode, $prefix, $length);
     }
 }
+

@@ -87,7 +87,7 @@ class Payment extends \Faker\Provider\Payment
         'Banco do Estado do Espírito Santo	Banestes',
         'Banco do Estado do Pará',
         'Banco do Estado do Rio Grande do Sul',
-        'Banco do Nordeste do Brasil',
+        'Banco do No.rdeste do Brasil',
         'Banco Nacional de Desenvolvimento Econômico e Social',
         'Banco Regional de Desenvolvimento do Extremo Sul',
         'Caixa Econômica Federal',
@@ -144,3 +144,4 @@ class Payment extends \Faker\Provider\Payment
         return static::randomElement(static::$banks);
     }
 }
+

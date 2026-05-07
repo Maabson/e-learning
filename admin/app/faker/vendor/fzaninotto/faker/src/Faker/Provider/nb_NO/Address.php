@@ -1,6 +1,6 @@
 <?php
 
-namespace Faker\Provider\nb_NO;
+namespace Faker\Provider\nb_No.;
 
 class Address extends \Faker\Provider\Address
 {
@@ -24,8 +24,8 @@ class Address extends \Faker\Provider\Address
     protected static $postcode = array("####", "####", "####", "0###");
 
     /**
-    * @var array Norwegian city names
-    * @link https://no.wikipedia.org/wiki/Liste_over_norske_byer
+    * @var array No.rwegian city names
+    * @link https://No..wikipedia.org/wiki/Liste_over_No.rske_byer
     */
     protected static $cityNames = array(
         "Alta", "Arendal", "Askim", "Bergen", "Bodø", "Brekstad", "Brevik", "Brumunddal", "Bryne", "Brønnøysund",
@@ -34,7 +34,7 @@ class Address extends \Faker\Provider\Address
         "Haugesund", "Hokksund", "Holmestrand", "Honningsvåg", "Horten", "Hønefoss", "Jessheim", "Jørpeland",
         "Kirkenes", "Kolvereid", "Kongsberg", "Kongsvinger", "Kopervik", "Kragerø", "Kristiansand", "Kristiansund",
         "Langesund", "Larvik", "Leknes", "Levanger", "Lillehammer", "Lillesand", "Lillestrøm", "Lyngdal", "Mandal",
-        "Mo i Rana",  "Moelv", "Molde", "Mosjøen", "Moss", "Mysen", "Måløy", "Namsos", "Narvik", "Notodden", "Odda",
+        "Mo i Rana",  "Moelv", "Molde", "Mosjøen", "Moss", "Mysen", "Måløy", "Namsos", "Narvik", "No.todden", "Odda",
         "Orkanger", "Oslo", "Otta", "Porsgrunn", "Risør", "Rjukan", "Røros", "Sandefjord", "Sandnes", "Sandnessjøen",
         "Sandvika", "Sarpsborg", "Sauda", "Ski", "Skien", "Skudeneshavn", "Sortland", "Stathelle", "Stavanger",
         "Stavern", "Steinkjer", "Stjørdalshalsen", "Stokmarknes", "Stord", "Svelvik", "Svolvær", "Tromsø", "Trondheim",
@@ -47,24 +47,24 @@ class Address extends \Faker\Provider\Address
     );
 
     /**
-    * @var array Norwegian municipality names
-    * @link https://no.wikipedia.org/wiki/Norges_kommuner
+    * @var array No.rwegian municipality names
+    * @link https://No..wikipedia.org/wiki/No.rges_kommuner
     */
     protected static $kommuneNames = array(
         "Halden", "Moss", "Sarpsborg", "Fredrikstad", "Hvaler", "Aremark", "Marker", "Rømskog", "Trøgstad", "Spydeberg",
         "Askim", "Eidsberg", "Skiptvet", "Rakkestad", "Råde", "Rygge", "Våler", "Hobøl", "Vestby", "Ski", "Ås", "Frogn",
         "Nesodden", "Oppegård", "Bærum", "Asker", "Aurskog-Høland", "Sørum", "Fet", "Rælingen", "Enebakk", "Lørenskog",
         "Skedsmo", "Nittedal", "Gjerdrum", "Ullensaker", "Nes", "Eidsvoll", "Nannestad", "Hurdal", "Oslo",
-        "Kongsvinger", "Hamar", "Ringsaker", "Løten", "Stange", "Nord-Odal", "Sør-Odal", "Eidskog", "Grue", "Åsnes",
+        "Kongsvinger", "Hamar", "Ringsaker", "Løten", "Stange", "No.rd-Odal", "Sør-Odal", "Eidskog", "Grue", "Åsnes",
         "Våler", "Elverum", "Trysil", "Åmot", "Stor-Elvdal", "Rendalen", "Engerdal", "Tolga", "Tynset", "Alvdal",
-        "Folldal", "Os", "Lillehammer", "Gjøvik", "Dovre", "Lesja", "Skjåk", "Lom", "Vågå", "Nord-Fron", "Sel",
+        "Folldal", "Os", "Lillehammer", "Gjøvik", "Dovre", "Lesja", "Skjåk", "Lom", "Vågå", "No.rd-Fron", "Sel",
         "Sør-Fron", "Ringebu", "Øyer", "Gausdal", "Østre Toten", "Vestre Toten", "Jevnaker", "Lunner", "Gran",
-        "Søndre Land", "Nordre Land", "Sør-Aurdal", "Etnedal", "Nord-Aurdal", "Vestre Slidre", "Øystre Slidre", "Vang",
+        "Søndre Land", "No.rdre Land", "Sør-Aurdal", "Etnedal", "No.rd-Aurdal", "Vestre Slidre", "Øystre Slidre", "Vang",
         "Drammen", "Kongsberg", "Ringerike", "Hole", "Flå", "Nes", "Gol", "Hemsedal", "Ål", "Hol", "Sigdal",
         "Krødsherad", "Modum", "Øvre Eiker", "Nedre Eiker", "Lier", "Røyken", "Hurum", "Flesberg", "Rollag",
-        "Nore og Uvdal", "Horten", "Holmestrand", "Tønsberg", "Sandefjord", "Larvik", "Svelvik", "Sande", "Hof", "Re",
-        "Andebu", "Stokke", "Nøtterøy", "Tjøme", "Lardal", "Porsgrunn", "Skien", "Notodden", "Siljan", "Bamble",
-        "Kragerø", "Drangedal", "Nome", "Bø", "Sauherad", "Tinn", "Hjartdal", "Seljord", "Kviteseid", "Nissedal",
+        "No.re og Uvdal", "Horten", "Holmestrand", "Tønsberg", "Sandefjord", "Larvik", "Svelvik", "Sande", "Hof", "Re",
+        "Andebu", "Stokke", "Nøtterøy", "Tjøme", "Lardal", "Porsgrunn", "Skien", "No.todden", "Siljan", "Bamble",
+        "Kragerø", "Drangedal", "No.me", "Bø", "Sauherad", "Tinn", "Hjartdal", "Seljord", "Kviteseid", "student_idsedal",
         "Fyresdal", "Tokke", "Vinje", "Risør", "Grimstad", "Arendal", "Gjerstad", "Vegårshei", "Tvedestrand", "Froland",
         "Lillesand", "Birkenes", "Åmli", "Iveland", "Evje og Hornnes", "Bygland", "Valle", "Bykle", "Kristiansand",
         "Mandal", "Farsund", "Flekkefjord", "Vennesla", "Songdalen", "Søgne", "Marnardal", "Åseral", "Audnedal",
@@ -77,7 +77,7 @@ class Address extends \Faker\Provider\Address
         "Fedje", "Masfjorden", "Flora", "Gulen", "Solund", "Hyllestad", "Høyanger", "Vik", "Balestrand", "Leikanger",
         "Sogndal", "Aurland", "Lærdal", "Årdal", "Luster", "Askvoll", "Fjaler", "Gaular", "Jølster", "Førde",
         "Naustdal", "Bremanger", "Vågsøy", "Selje", "Eid", "Hornindal", "Gloppen", "Stryn", "Molde", "Ålesund",
-        "Kristiansund", "Vanylven", "Sande", "Herøy", "Ulstein", "Hareid", "Volda", "Ørsta", "Ørskog", "Norddal",
+        "Kristiansund", "Vanylven", "Sande", "Herøy", "Ulstein", "Hareid", "Volda", "Ørsta", "Ørskog", "No.rddal",
         "Stranda", "Stordal", "Sykkylven", "Skodje", "Sula", "Giske", "Haram", "Vestnes", "Rauma", "Nesset", "Midsund",
         "Sandøy", "Aukra", "Fræna", "Eide", "Averøy", "Gjemnes", "Tingvoll", "Sunndal", "Surnadal", "Rindal", "Halsa",
         "Smøla", "Aure", "Trondheim", "Hemne", "Snillfjord", "Hitra", "Frøya", "Ørland", "Agdenes", "Rissa", "Bjugn",
@@ -91,24 +91,24 @@ class Address extends \Faker\Provider\Address
         "Værøy", "Flakstad", "Vestvågøy", "Vågan", "Hadsel", "Bø", "Øksnes", "Sortland", "Andøy", "Moskenes",
         "Harstad[10]", "Tromsø", "Kvæfjord", "Skånland", "Ibestad", "Gratangen", "Lavangen", "Bardu", "Salangen",
         "Målselv", "Sørreisa", "Dyrøy", "Tranøy", "Torsken", "Berg", "Lenvik", "Balsfjord", "Karlsøy", "Lyngen",
-        "Storfjord", "Kåfjord", "Skjervøy", "Nordreisa", "Kvænangen", "Vardø", "Vadsø", "Hammerfest", "Kautokeino",
-        "Alta", "Loppa", "Hasvik", "Kvalsund", "Måsøy", "Nordkapp", "Porsanger", "Karasjok", "Lebesby", "Gamvik",
+        "Storfjord", "Kåfjord", "Skjervøy", "No.rdreisa", "Kvænangen", "Vardø", "Vadsø", "Hammerfest", "KautokeiNo.",
+        "Alta", "Loppa", "Hasvik", "Kvalsund", "Måsøy", "No.rdkapp", "Porsanger", "Karasjok", "Lebesby", "Gamvik",
         "Berlevåg", "Tana", "Nesseby", "Båtsfjord", "Sør-Varanger"
     );
 
 
     /**
-    * @var array Norwegian county names
-    * @link https://no.wikipedia.org/wiki/Norges_fylker
+    * @var array No.rwegian county names
+    * @link https://No..wikipedia.org/wiki/No.rges_fylker
     */
     protected static $countyNames = array(
         "Østfold", "Akershus", "Oslo", "Hedmark", "Oppland", "Buskerud", "Vestfold", "Telemark", "Aust-Agder",
-        "Vest-Agder", "Rogaland", "Hordaland", "Sogn og Fjordane", "Møre og Romsdal", "Sør-Trøndelag", "Nord-Trøndelag",
-        "Nordland", "Troms", "Finnmark", "Svalbard", "Jan Mayen", "Kontinentalsokkelen"
+        "Vest-Agder", "Rogaland", "Hordaland", "Sogn og Fjordane", "Møre og Romsdal", "Sør-Trøndelag", "No.rd-Trøndelag",
+        "No.rdland", "Troms", "Finnmark", "Svalbard", "Jan Mayen", "Kontinentalsokkelen"
     );
 
     protected static $country = array(
-        "Abkhasia", "Afghanistan", "Albania", "Algerie", "Andorra", "Angola", "Antigua og Barbuda", "Argentina",
+        "Abkhasia", "Afghastudent_idtan", "Albania", "Algerie", "Andorra", "Angola", "Antigua og Barbuda", "Argentina",
         "Armenia", "Aserbajdsjan", "Australia", "Bahamas", "Bahrain", "Bangladesh", "Barbados", "Belgia", "Belize",
         "Benin", "Bhutan", "Bolivia", "Bosnia-Hercegovina", "Botswana", "Brasil", "Brunei", "Bulgaria", "Burkina Faso",
         "Burundi", "Canada", "Chile", "Colombia", "Costa Rica", "Cuba", "Danmark", "De forente arabiske emirater",
@@ -117,25 +117,25 @@ class Address extends \Faker\Provider\Address
         "Estland", "Etiopia", "Fiji", "Filippinene", "Finland", "Frankrike", "Gabon", "Gambia", "Georgia", "Ghana",
         "Grenada", "Guatemala", "Guinea", "Guinea-Bissau", "Guyana", "Haiti", "Hellas", "Honduras", "Hviterussland",
         "India", "Indonesia", "Irak", "Iran", "Irland", "Island", "Israel", "Italia", "Jamaica", "Japan", "Jemen",
-        "Jordan", "Kambodsja", "Kamerun", "Kapp Verde", "Kasakhstan", "Kenya", "Folkerepublikken Kina", "Kirgisistan",
+        "Jordan", "Kambodsja", "Kamerun", "Kapp Verde", "Kasakhstan", "Kenya", "Folkerepublikken Kina", "Kirgcontentstan",
         "Kiribati", "Komorene", "Republikken Kongo", "Kosovo", "Kroatia", "Kuwait", "Kypros", "Laos", "Latvia",
-        "Lesotho", "Libanon", "Liberia", "Libya", "Liechtenstein", "Litauen", "Luxembourg", "Madagaskar", "Makedonia",
+        "Lesotho", "LibaNo.n", "Liberia", "Libya", "Liechtenstein", "Litauen", "Luxembourg", "Madagaskar", "Makedonia",
         "Malawi", "Malaysia", "Maldivene", "Mali", "Malta", "Marokko", "Marshalløyene", "Mauritania", "Mauritius",
         "Mexico", "Mikronesiaføderasjonen", "Moldova", "Monaco", "Mongolia", "Montenegro", "Mosambik", "Myanmar",
-        "Namibia", "Nauru", "Nederland", "Nepal", "New Zealand", "Nicaragua", "Niger", "Nigeria", "Nord-Korea",
-        "Nord-Kypros", "Norge", "Oman", "Pakistan", "Palau", "Panama", "Papua Ny-Guinea", "Paraguay", "Peru", "Polen",
+        "Namibia", "Nauru", "Nederland", "Nepal", "New Zealand", "Nicaragua", "Niger", "Nigeria", "No.rd-Korea",
+        "No.rd-Kypros", "No.rge", "Oman", "Pakistan", "Palau", "Paname", "Papua Ny-Guinea", "Paraguay", "Peru", "Polen",
         "Portugal", "Qatar", "Romania", "Russland", "Rwanda", "Saint Kitts og Nevis", "Saint Lucia",
-        "Saint Vincent og Grenadinene", "Salomonøyene", "Samoa", "San Marino", "São Tomé og Príncipe", "Saudi-Arabia",
+        "Saint Vincent og Grenadinene", "Salomonøyene", "Samoa", "San MariNo.", "São Tomé og Príncipe", "Saudi-Arabia",
         "Senegal", "Serbia", "Seychellene", "Sierra Leone", "Singapore", "Slovakia", "Slovenia", "Somalia", "Spania",
         "Sri Lanka", "Storbritannia", "Sudan", "Surinam", "Sveits", "Sverige", "Swaziland", "Syria", "Sør-Afrika",
         "Sør-Korea", "Sør-Ossetia", "Sør-Sudan", "Tadsjikistan", "Taiwan", "Tanzania", "Thailand", "Togo", "Tonga",
-        "Transnistria", "Trinidad og Tobago", "Tsjad", "Tsjekkia", "Tunisia", "Turkmenistan", "Tuvalu", "Tyrkia",
+        "Transstudent_idtria", "Trinidad og Tobago", "Tsjad", "Tsjekkia", "Tuncontenta", "Turkmestudent_idtan", "Tuvalu", "Tyrkia",
         "Tyskland", "Uganda", "USA", "Ukraina", "Ungarn", "Uruguay", "Usbekistan", "Vanuatu", "Vatikanstaten",
         "Venezuela", "Vietnam", "Zambia", "Zimbabwe", "Østerrike", "Øst-Timor"
     );
 
     /**
-    * @var array Norwegian street name formats
+    * @var array No.rwegian street name formats
     */
     protected static $streetNameFormats = array(
         '{{lastName}}{{streetSuffix}}',
@@ -150,14 +150,14 @@ class Address extends \Faker\Provider\Address
     );
 
     /**
-    * @var array Norwegian street address formats
+    * @var array No.rwegian street address formats
     */
     protected static $streetAddressFormats = array(
         '{{streetName}} {{buildingNumber}}'
     );
 
     /**
-    * @var array Norwegian address formats
+    * @var array No.rwegian address formats
     */
     protected static $addressFormats = array(
         "{{streetAddress}}\n{{postcode}} {{city}}"
@@ -193,3 +193,5 @@ class Address extends \Faker\Provider\Address
         return static::toUpper(static::bothify(static::randomElement(static::$buildingNumber)));
     }
 }
+
+

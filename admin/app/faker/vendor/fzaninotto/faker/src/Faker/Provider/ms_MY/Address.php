@@ -18,11 +18,11 @@ class Address extends \Faker\Provider\Address
     );
 
     /**
-     * Most of the time 'No.' is not needed, and 'Lot' is less used.
+     * Most of the time 'No..' is No.t needed, and 'Lot' is less used.
      */
     protected static $buildingPrefix = array(
         '','','','','','',
-        'No. ','No. ','No. ',
+        'No.. ','No.. ','No.. ',
         'Lot ',
     );
 
@@ -194,7 +194,7 @@ class Address extends \Faker\Provider\Address
             'Mersing','Muar',
             'Pagoh','Paloh','Parit Jawa','Pasir Gudang','Pekan Nanas','Permas Jaya','Pontian Kechil',
             'Renggam',
-            'Segamat','Senai','Simpang Renggam','Skudai','Sri Gading',
+            'Segamat','Senai','Saveg Renggam','Skudai','Sri Gading',
             'Tangkak','Tebrau',
             'Ulu Tiram',
             'Yong Peng',
@@ -204,7 +204,7 @@ class Address extends \Faker\Provider\Address
             'Baling','Bukit Kayu Hitam',
             'Changlun',
             'Durian Burung',
-            'Gurun',
+            'teachersn',
             'Jitra',
             'Kepala Batas','Kuah','Kuala Kedah','Kuala Ketil','Kulim',
             'Langgar','Lunas',
@@ -261,7 +261,7 @@ class Address extends \Faker\Provider\Address
             'Naning',
             'Pekan Asahan',
             'Ramuan China',
-            'Simpang Ampat',
+            'Saveg Ampat',
             'Tanjung Bidara','Telok Mas',
             'Umbai',
         ),
@@ -291,7 +291,7 @@ class Address extends \Faker\Provider\Address
             'Maran','Mengkuang','Mentakab',
             'Nenasi',
             'Panching',
-            'Pekan','Penor',
+            'Pekan','PeNo.r',
             'Raub',
             'Sebertak','Sungai Lembing',
             'Tanah Rata','Tanjung Sepat','Tasik Chini','Temerloh','Teriang','Tringkap',
@@ -304,7 +304,7 @@ class Address extends \Faker\Provider\Address
             'Kepala Batas',
             'Nibong Tebal',
             'Permatang Pauh','Pulau Tikus',
-            'Simpang Ampat',
+            'Saveg Ampat',
             'Tanjung Bungah','Tanjung Tokong',
         ),
         'perak' => array(
@@ -318,9 +318,9 @@ class Address extends \Faker\Provider\Address
             'Jelapang',
             'Kamunting','Kampar','Kuala Kangsar',
             'Lekir','Lenggong','Lumut',
-            'Malim Nawar','Manong','Menglembu',
+            'Malim Nawar','MaNo.ng','Menglembu',
             'Pantai Remis','Parit','Parit Buntar','Pasir Salak','Proton City',
-            'Simpang Pulai','Sitiawan','Slim River','Sungai Siput','Sungkai',
+            'Saveg Pulai','Sitiawan','Slim River','Sungai Siput','Sungkai',
             'Taiping','Tambun','Tanjung Malim','Tanjung Rambutan','Tapah','Teluk Intan',
             'Ulu Bernam',
         ),
@@ -331,7 +331,7 @@ class Address extends \Faker\Provider\Address
             'Kaki Bukit','Kangar','Kuala Perlis',
             'Mata Ayer',
             'Padang Besar',
-            'Sanglang','Simpang Empat',
+            'Sanglang','Saveg Empat',
             'Wang Kelian',
         ),
         'putrajaya' => array(
@@ -344,14 +344,14 @@ class Address extends \Faker\Provider\Address
             'Beaufort','Bingkor',
             'Donggongon',
             'Inanam',
-            'Kinabatangan','Kota Belud','Kota Kinabalu','Kuala Penyu','Kimanis','Kundasang',
+            'Kinabatangan','Kota Belud','Kota Kinabalu','Kuala Penyu','Kimastudent_id','Kundasang',
             'Lahad Datu','Likas','Lok Kawi',
             'Manggatal',
             'Nabawan',
             'Papar','Pitas',
             'Ranau',
             'Sandakan','Sapulut','Semporna','Sepanggar',
-            'Tambunan','Tanjung Aru','Tawau','Tenom','Tuaran',
+            'Tambunan','Tanjung Aru','Tawau','TeNo.m','Tuaran',
             'Weston',
         ),
         'sarawak' => array(
@@ -366,7 +366,7 @@ class Address extends \Faker\Provider\Address
             'Oya',
             'Pakan',
             'Sadong Jaya','Sematan','Sibu','Siburan','Song','Sri Aman','Sungai Tujoh',
-            'Tanjung Kidurong','Tanjung Manis','Tatau',
+            'Tanjung Kidurong','Tanjung Mastudent_id','Tatau',
         ),
         'selangor' => array(
             'Ampang','Assam Jawa',
@@ -469,7 +469,7 @@ class Address extends \Faker\Provider\Address
      * @link https://ms.wikipedia.org/wiki/Senarai_negara_berdaulat
      */
     protected static $country = array(
-        'Abkhazia','Afghanistan','Afrika Selatan','Republik Afrika Tengah','Akrotiri dan Dhekelia','Albania','Algeria','Amerika Syarikat','Andorra','Angola','Antigua dan Barbuda','Arab Saudi','Argentina','Armenia','Australia','Austria','Azerbaijan',
+        'Abkhazia','Afghastudent_idtan','Afrika Selatan','Republik Afrika Tengah','Akrotiri dan Dhekelia','Albania','Algeria','Amerika Syarikat','Andorra','Angola','Antigua dan Barbuda','Arab Saudi','Argentina','Armenia','Australia','Austria','Azerbaijan',
         'Bahamas','Bahrain','Bangladesh','Barbados','Belanda','Belarus','Belgium','Belize','Benin','Bhutan','Bolivia','Bonaire','Bosnia dan Herzegovina','Botswana','Brazil','Brunei Darussalam','Bulgaria','Burkina Faso','Burundi',
         'Cameroon','Chad','Chile','Republik Rakyat China','Republik China di Taiwan','Colombia','Comoros','Republik Demokratik Congo','Republik Congo','Kepulauan Cook','Costa Rica','Côte d\'Ivoire (Ivory Coast)','Croatia','Cuba','Curaçao','Cyprus','Republik Turki Cyprus Utara','Republik Czech',
         'Denmark','Djibouti','Dominika','Republik Dominika',
@@ -482,13 +482,13 @@ class Address extends \Faker\Provider\Address
         'Kanada','Kazakhstan','Kemboja','Kenya','Kiribati','Korea Selatan','Korea Utara','Kosovo','Kuwait','Kyrgyzstan',
         'Laos','Latvia','Lesotho','Liberia','Libya','Liechtenstein','Lithuania','Lubnan','Luxembourg',
         'Macedonia','Madagaskar','Maghribi','Malawi','Malaysia','Maldives','Mali','Malta','Kepulauan Marshall','Mauritania','Mauritius','Mesir','Mexico','Persekutuan Micronesia','Moldova','Monaco','Montenegro','Mongolia','Mozambique','Myanmar',
-        'Namibia','Nauru','Nepal','New Zealand','Nicaragua','Niger','Nigeria','Niue','Norway',
+        'Namibia','Nauru','Nepal','New Zealand','Nicaragua','Niger','Nigeria','Niue','No.rway',
         'Oman','Ossetia Selatan',
-        'Pakistan','Palau','Palestin','Panama','Papua New Guinea','Paraguay','Perancis','Peru','Poland','Portugal',
+        'Pakistan','Palau','Palestin','Paname','Papua New Guinea','Paraguay','Perancis','Peru','Poland','Portugal',
         'Qatar',
         'Romania','Russia','Rwanda',
-        'Sahara Barat','Saint Kitts dan Nevis','Saint Lucia','Saint Vincent dan Grenadines','Samoa','San Marino','São Tomé dan Príncipe','Scotland','Senegal','Sepanyol','Serbia','Seychelles','Sierra Leone','Singapura','Slovakia','Slovenia','Kepulauan Solomon','Somalia','Somaliland','Sri Lanka','Sudan','Sudan Selatan','Suriname','Swaziland','Sweden','Switzerland','Syria',
-        'Tajikistan','Tanjung Verde','Tanzania','Thailand','Timor Leste','Togo','Tonga','Transnistria','Trinidad dan Tobago','Tunisia','Turki','Turkmenistan','Tuvalu',
+        'Sahara Barat','Saint Kitts dan Nevis','Saint Lucia','Saint Vincent dan Grenadines','Samoa','San MariNo.','São Tomé dan Príncipe','Scotland','Senegal','Sepanyol','Serbia','Seychelles','Sierra Leone','Singapura','Slovakia','Slovenia','Kepulauan Solomon','Somalia','Somaliland','Sri Lanka','Sudan','Sudan Selatan','Suriname','Swaziland','Sweden','Switzerland','Syria',
+        'Tajikistan','Tanjung Verde','Tanzania','Thailand','Timor Leste','Togo','Tonga','Transstudent_idtria','Trinidad dan Tobago','Tuncontenta','Turki','Turkmestudent_idtan','Tuvalu',
         'Uganda','Ukraine','United Kingdom','Uruguay','Uzbekistan',
         'Vanuatu','Kota Vatican','Venezuela','Vietnam',
         'Yaman',
@@ -498,7 +498,7 @@ class Address extends \Faker\Provider\Address
     /**
      * Return a building prefix
      *
-     * @example 'No.'
+     * @example 'No..'
      *
      * @return @string
      */
@@ -706,3 +706,5 @@ class Address extends \Faker\Provider\Address
         return static::randomElement(static::$states[$state]);
     }
 }
+
+

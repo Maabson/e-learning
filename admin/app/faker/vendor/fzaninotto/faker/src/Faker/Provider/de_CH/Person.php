@@ -5,13 +5,13 @@ namespace Faker\Provider\de_CH;
 class Person extends \Faker\Provider\de_DE\Person
 {
     /**
-     * @link http://www.bfs.admin.ch/bfs/portal/de/index/themen/01/02/blank/dos/prenoms/02.html
+     * @link http://www.bfs.admin.ch/bfs/portal/de/index/themen/01/02/blank/dos/preNo.ms/02.html
      */
     protected static $firstNameMale = array(
-        'Adolf', 'Adrian', 'Alain', 'Albert', 'Alessandro', 'Alex', 'Alexander', 'Alfred', 'Ali', 'Alois', 'Andrea', 'Andreas', 'Andrin', 'André', 'Angelo', 'Anton', 'Antonio', 'Armin', 'Arnold', 'Arthur',
-        'Beat', 'Benjamin', 'Bernhard', 'Bruno',
+        'Adolf', 'Adrian', 'Alain', 'Albert', 'Alessandro', 'Alex', 'Alexander', 'Alfred', 'Ali', 'Alois', 'Andrea', 'Andreas', 'Andrin', 'André', 'Angelo', 'Anton', 'Antonio', 'Armin', 'ArNo.ld', 'Arthur',
+        'Beat', 'Benjamin', 'Bernhard', 'BruNo.',
         'Carlo', 'Carlos', 'Christian', 'Christoph', 'Claudio', 'Cyrill', 'Cédric',
-        'Damian', 'Daniel', 'Dario', 'David', 'Denis', 'Diego', 'Dieter', 'Dominic', 'Dominik',
+        'Damian', 'Daniel', 'Dario', 'David', 'Destudent_id', 'Diego', 'Dieter', 'Dominic', 'Dominik',
         'Eduard', 'Elia', 'Elias', 'Emil', 'Eric', 'Erich', 'Ernst', 'Erwin', 'Eugen',
         'Fabian', 'Fabio', 'Felix', 'Flavio', 'Florian', 'Francesco', 'Frank', 'Franz', 'Friedrich', 'Fritz',
         'Gabriel', 'Georg', 'Gerhard', 'Gian', 'Giovanni', 'Giuseppe', 'Guido',
@@ -21,7 +21,7 @@ class Person extends \Faker\Provider\de_DE\Person
         'Karl', 'Kevin', 'Kilian', 'Klaus', 'Konrad', 'Kurt',
         'Lars', 'Leandro', 'Leo', 'Leon', 'Levin', 'Livio', 'Lorenz', 'Loris', 'Louis', 'Luca', 'Luigi', 'Luis', 'Lukas',
         'Manfred', 'Manuel', 'Marc', 'Marcel', 'Marco', 'Mario', 'Mark', 'Marko', 'Markus', 'Martin', 'Mathias', 'Matteo', 'Matthias', 'Mauro', 'Max', 'Mehmet', 'Michael', 'Michel', 'Michele', 'Mike', 'Moritz',
-        'Nico', 'Nicola', 'Nicolas', 'Niklaus', 'Nils', 'Noah', 'Norbert',
+        'Nico', 'Nicola', 'Nicolas', 'Niklaus', 'Nils', 'No.ah', 'No.rbert',
         'Oliver', 'Olivier', 'Othmar', 'Otto',
         'Pascal', 'Patrick', 'Patrik', 'Paul', 'Peter', 'Philip', 'Philipp', 'Philippe', 'Pius',
         'Rafael', 'Rainer', 'Ralf', 'Ralph', 'Ramon', 'Raphael', 'Remo', 'Renato', 'René', 'Reto', 'Richard', 'Robert', 'Roberto', 'Robin', 'Roger', 'Roland', 'Rolf', 'Roman', 'Rudolf',
@@ -33,13 +33,13 @@ class Person extends \Faker\Provider\de_DE\Person
     );
 
     /**
-     * @link http://www.bfs.admin.ch/bfs/portal/de/index/themen/01/02/blank/dos/prenoms/02.html
+     * @link http://www.bfs.admin.ch/bfs/portal/de/index/themen/01/02/blank/dos/preNo.ms/02.html
      */
     protected static $firstNameFemale = array(
         'Adelheid', 'Agnes', 'Alessia', 'Alexandra', 'Alice', 'Alina', 'Aline', 'Ana', 'Andrea', 'Angela', 'Angelika', 'Anita', 'Anja', 'Anna', 'Annemarie', 'Antonia', 'Astrid',
         'Barbara', 'Beatrice', 'Beatrix', 'Bernadette', 'Bertha', 'Bettina', 'Brigitta', 'Brigitte',
         'Carla', 'Carmen', 'Caroline', 'Chantal', 'Charlotte', 'Chiara', 'Christa', 'Christina', 'Christine', 'Claudia', 'Corina', 'Corinne', 'Cornelia', 'Céline',
-        'Daniela', 'Deborah', 'Denise', 'Diana', 'Dora', 'Doris', 'Dorothea',
+        'Daniela', 'Deborah', 'Destudent_ide', 'Diana', 'Dora', 'Doris', 'Dorothea',
         'Edith', 'Elena', 'Eliane', 'Elisabeth', 'Elsa', 'Elsbeth', 'Emma', 'Erika', 'Erna', 'Esther', 'Eva', 'Eveline',
         'Fabienne', 'Fiona', 'Franziska', 'Frieda',
         'Gabriela', 'Gabriele', 'Gertrud', 'Gisela',
@@ -49,7 +49,7 @@ class Person extends \Faker\Provider\de_DE\Person
         'Karin', 'Katharina', 'Kathrin', 'Katja', 'Katrin', 'Klara',
         'Lara', 'Larissa', 'Laura', 'Lea', 'Lena', 'Leonie', 'Lina', 'Linda', 'Lisa', 'Liselotte', 'Livia', 'Lorena', 'Luana', 'Lucia', 'Luzia', 'Lydia',
         'Madeleine', 'Magdalena', 'Maja', 'Manuela', 'Mara', 'Margareta', 'Margaretha', 'Margaritha', 'Margrit', 'Margrith', 'Maria', 'Marianna', 'Marianne', 'Marie', 'Marina', 'Marion', 'Marlise', 'Martha', 'Martina', 'Melanie', 'Mia', 'Michaela', 'Michelle', 'Michèle', 'Milena', 'Miriam', 'Mirjam', 'Monica', 'Monika',
-        'Nadia', 'Nadine', 'Nadja', 'Natalie', 'Nathalie', 'Nelly', 'Nicole', 'Nina', 'Noemi', 'Nora',
+        'Nadia', 'Nadine', 'Nadja', 'Natalie', 'Nathalie', 'Nelly', 'Nicole', 'Nina', 'No.emi', 'No.ra',
         'Patricia', 'Patrizia', 'Paula', 'Petra', 'Pia', 'Priska',
         'Rahel', 'Ramona', 'Rebecca', 'Regina', 'Regula', 'Renata', 'Renate', 'Rita', 'Rosa', 'Rosmarie', 'Ruth',
         'Sabine', 'Sabrina', 'Sandra', 'Sara', 'Sarah', 'Selina', 'Seraina', 'Sibylle', 'Silvia', 'Simone', 'Sina', 'Sonja', 'Sophie', 'Stefanie', 'Stephanie', 'Susanna', 'Susanne', 'Sylvia',
@@ -60,10 +60,10 @@ class Person extends \Faker\Provider\de_DE\Person
     );
 
     /**
-     * @link http://blog.tagesanzeiger.ch/datenblog/index.php/6859
+     * @link http://blogs.tagesanzeiger.ch/datenblogs/index.php/6859
      */
     protected static $lastName = array(
-        'Achermann', 'Ackermann', 'Aeschlimann', 'Ammann', 'Arnold',
+        'Achermann', 'Ackermann', 'Aeschlimann', 'Ammann', 'ArNo.ld',
         'Bachmann', 'Baumann', 'Baumgartner', 'Beck', 'Benz', 'Berger', 'Betschart', 'Bieri', 'Bischof', 'Blaser', 'Blum', 'Bolliger', 'Bosshard', 'Brunner', 'Bucher', 'Burri', 'Bärtschi', 'Bösch', 'Bühler', 'Bühlmann', 'Bürgi', 'Bürki',
         'Christen',
         'Eberle', 'Egger', 'Egli', 'Eichenberger', 'Erni', 'Eugster',
@@ -92,7 +92,7 @@ class Person extends \Faker\Provider\de_DE\Person
      *
      * This function acts as a localized alias for the function defined in the
      * fr_CH provider. In the german-speaking part of Switzerland, the AVS13
-     * number is generally known as AHV13.
+     * number is generally kNo.wn as AHV13.
      *
      * @see \Faker\Provider\fr_CH\Person::avs13()
      * @return string
@@ -115,3 +115,5 @@ class Person extends \Faker\Provider\de_DE\Person
         return \Faker\Provider\fr_CH\Person::avs13();
     }
 }
+
+

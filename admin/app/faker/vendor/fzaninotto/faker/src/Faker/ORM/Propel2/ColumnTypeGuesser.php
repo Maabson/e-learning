@@ -100,8 +100,9 @@ class ColumnTypeGuesser
             case PropelTypes::OBJECT:
             case PropelTypes::PHP_ARRAY:
             default:
-            // no smart way to guess what the user expects here
+            // No. smart way to guess what the user expects here
                 return null;
         }
     }
 }
+

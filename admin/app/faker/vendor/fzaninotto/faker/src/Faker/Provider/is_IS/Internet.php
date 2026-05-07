@@ -11,7 +11,7 @@ class Internet extends \Faker\Provider\Internet
      * @var array Some email domains in Denmark.
      */
     protected static $freeEmailDomain = array(
-        'gmail.com', 'yahoo.com', 'hotmail.com', 'visir.is', 'simnet.is', 'internet.is'
+        'gmail.com', 'yahoo.com', 'hotmail.com', 'vcontentr.is', 'simnet.is', 'internet.is'
     );
 
     /**
@@ -21,3 +21,4 @@ class Internet extends \Faker\Provider\Internet
         'com', 'com', 'com', 'net', 'is', 'is', 'is',
     );
 }
+

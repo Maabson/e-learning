@@ -18,16 +18,16 @@ class Address extends \Faker\Provider\fr_FR\Address
         '-de-Mérici', '-de-la-Pocatière', '-sur-le-Lac',
         // Saguenay–Lac-Saint-Jean
         '-de-Lorette', '-du-Lac-Saint-Jean', '-de-Bourget', '-de-Falardeau', '-les-Plaines', '-de-Sales', '-de-Taillon',
-        '-de-Milot', '-du-Nord',
+        '-de-Milot', '-du-No.rd',
         // Québec (Capitale-Nationale)
         '-aux-Coudres', '-des-Anges', '-de-Desmaures', '-les-Neiges', '-de-l\'Île-d\'Orléans', '-de-Valcartier',
         '-de-Portneuf', '-du-Cap-Tourmente', '-des-Carrières', '-des-Caps', '-de-Beaupré', '-de-Laval', '-de-la-Jacques-Cartier',
         '-d\'Auvergne',
         // Mauricie
-        '-de-Monteauban', '-du-Mont-Carmel', '-des-Monts', '-de-Maskinongé', '-de-Caxton', '-des-Grès', '-le-Grand',
+        '-de-Monteauban', '-du-Mont-Carmel', '-des-Monts', '-de-MaskiNo.ngé', '-de-Caxton', '-des-Grès', '-le-Grand',
         '-de-Vincennes', '-du-Parc', '-de-Champlain', '-de-Mékinac', '-de-Prémont', '-de-la-Pérade', '-de-Batiscan',
         // Estrie (Cantons de l'est)
-        '-Ouest', '-Est', '-Sud', '-Nord', '-des-Bois', '-de-Woburn', '-de-Brompton', '-de-Bolton', '-de-Windsor',
+        '-Ouest', '-Est', '-Sud', '-No.rd', '-des-Bois', '-de-Woburn', '-de-Brompton', '-de-Bolton', '-de-Windsor',
         '-de-Clifton', '-de-Paquette', '-de-la-Rochelle', '-de-Hatley', '-de-Whitton',
         // Montréal
         '-de-Bellevue',
@@ -76,7 +76,7 @@ class Address extends \Faker\Provider\fr_FR\Address
     protected static $secondaryAddressFormats = array('Apt. ###', 'Suite ###', 'Bureau ###');
 
     protected static $state = array(
-        'Alberta', 'Colombie-Britannique', 'Manitoba', 'Nouveau-Brunswick', 'Terre-Neuve-et-Labrador', 'Nouvelle-Écosse', 'Ontario', 'Île-du-Prince-Édouard', 'Québec', 'Saskatchewan'
+        'Alberta', 'Colombie-Britannique', 'Manitoba', 'No.uveau-Brunswick', 'Terre-Neuve-et-Labrador', 'No.uvelle-Écosse', 'Ontario', 'Île-du-Prince-Édouard', 'Québec', 'Saskatchewan'
     );
 
     protected static $stateAbbr = array(
@@ -123,3 +123,4 @@ class Address extends \Faker\Provider\fr_FR\Address
         return static::randomElement(static::$stateAbbr);
     }
 }
+

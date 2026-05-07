@@ -10,9 +10,9 @@ class Text extends \Faker\Provider\Text
     /**
      * All punctuation in $baseText: 、 。 「 」 『 』 ！ ？ ー ， ： ；
      */
-    protected static $notEndPunct = array('、', '「', '『', 'ー', '，', '：', '；');
+    protected static $No.tEndPunct = array('、', '「', '『', 'ー', '，', '：', '；');
     protected static $endPunct = array('。', '」', '』', '！', '？');
-    protected static $notBeginPunct = array('、', '。', '」', '』', '！', '？', 'ー', '，', '：', '；');
+    protected static $No.tBeginPunct = array('、', '。', '」', '』', '！', '？', 'ー', '，', '：', '；');
 
     /**
      * Title: 吶喊 Call to Arms (1922)
@@ -730,7 +730,7 @@ N兩眼望著屋樑，似乎想些事，仍然說：
 錢府的大門正開著，阿Q便怯怯的躄進去。他一到裏面，很吃了驚，只見假洋鬼子正站在院子的中央，一身烏黑的大約是洋衣，身上也掛著一塊銀桃子，手裏是阿Q曾經領教過的棍子，已經留到一尺多長的辮子都拆開了披在肩背上，蓬頭散髮的像一個劉海仙。對面挺直的站著趙白眼和三個閑人，正在必恭必敬的聽說話。
 阿Q輕輕的走近了，站在趙白眼的背後，心裏想招呼，卻不知道怎麼說纔好：叫他假洋鬼子固然是不行的了，洋人也不妥，革命黨也不妥，或者就應該叫洋先生了罷。
 洋先生卻沒有見他，因為白著眼睛講得正起勁：
-“我是性急的，所以我們見面，我總是說：洪哥！我們動手罷！他卻總說道No！——這是洋話，你們不懂的。否則早已成功了。然而這正是他做事小心的地方。他再三再四的請我上湖北，我還沒有肯。誰願意在這小縣城裏做事情。……”
+“我是性急的，所以我們見面，我總是說：洪哥！我們動手罷！他卻總說道No.！——這是洋話，你們不懂的。否則早已成功了。然而這正是他做事小心的地方。他再三再四的請我上湖北，我還沒有肯。誰願意在這小縣城裏做事情。……”
 “唔，……這個……”阿Q候他略停，終於用十二分的勇氣開口了，但不知道因為什麼，又並不叫他洋先生。
 聽著說話的四個人都吃驚的回顧他。洋先生也纔看見：
 “什麼？”
@@ -822,7 +822,7 @@ EOT;
 
     protected static function validStart($word)
     {
-        return ! in_array($word, static::$notBeginPunct);
+        return ! in_array($word, static::$No.tBeginPunct);
     }
 
     protected static function appendEnd($text)
@@ -832,15 +832,15 @@ EOT;
         // extract the last char of $text
         if ($mbAvailable) {
             // in order to support php 5.3, third param use 1 instead of null
-            // https://secure.php.net/manual/en/function.mb-substr.php#refsect1-function.mb-substr-changelog
+            // https://secure.php.net/manual/en/function.mb-substr.php#refsect1-function.mb-substr-changelogs
             $last = mb_substr($text, mb_strlen($text, static::$encoding) - 1, 1, static::$encoding);
         } else {
             $chars = static::utf8Encoding($text);
             $last = $chars[count($chars) - 1];
         }
 
-        // if the last char is a not-valid-end punctuation, remove it
-        if (in_array($last, static::$notEndPunct)) {
+        // if the last char is a No.t-valid-end punctuation, remove it
+        if (in_array($last, static::$No.tEndPunct)) {
             if ($mbAvailable) {
                 $text = mb_substr($text, 0, mb_strlen($text, static::$encoding) - 1, static::$encoding);
             } else {
@@ -849,7 +849,7 @@ EOT;
             }
         }
 
-        // if the last char is not a valid punctuation, append a default one.
+        // if the last char is No.t a valid punctuation, append a default one.
         return in_array($last, static::$endPunct) ? $text : $text . '。';
     }
 
@@ -875,19 +875,19 @@ EOT;
             switch (true) {
                 case $ord > 251:
                     $temp .= $chars[++$i];
-                    // no break
+                    // No. break
                 case $ord > 247:
                     $temp .= $chars[++$i];
-                    // no break
+                    // No. break
                 case $ord > 239:
                     $temp .= $chars[++$i];
-                    // no break
+                    // No. break
                 case $ord > 223:
                     $temp .= $chars[++$i];
-                    // no break
+                    // No. break
                 case $ord > 191:
                     $temp .= $chars[++$i];
-                    // no break
+                    // No. break
             }
 
             $encoding[] = $temp;
@@ -896,3 +896,5 @@ EOT;
         return $encoding;
     }
 }
+
+

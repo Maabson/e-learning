@@ -115,7 +115,7 @@ class Person extends \Faker\Provider\Person
     );
 
     /**
-     * {@link} http://toladot.blogspot.co.il/p/blog-page_28.html
+     * {@link} http://toladot.blogsspot.co.il/p/blogs-page_28.html
      **/
     protected static $lastName = array(
       'אויערבך', 'אולמן', 'אונגרישר', 'אונטרמן', 'אופנהיים', 'אזולאי', 'אטינגר', 'איגר', 'איגרא', 'אידלשטיין', 'אייבשיץ', 'אייגש', 'איידלש', 'אייזנשטאט', 'אייכנשטיין', 'איסרליש', 'אלטשולר', 'אלישיב', 'אפשטיין',
@@ -130,3 +130,4 @@ class Person extends \Faker\Provider\Person
 
     protected static $titleFemale = array('גב.', 'ד"ר', 'פרופ');
 }
+

@@ -47,13 +47,13 @@ class Company extends \Faker\Provider\Company
         '公司', '有限公司', '股份有限公司'
     );
     /**
-     * @link https://zh-tw.facebook.com/notes/%E7%8E%A9%E5%BB%A3%E5%91%8Aplaying-with-advertising/%E5%9B%9E%E9%A1%A7%E8%87%BA%E7%81%A3%E6%AD%B7%E5%B1%86%E5%BB%A3%E5%91%8A%E9%87%91%E5%8F%A5%E7%8D%8E/294008963985215
+     * @link https://zh-tw.facebook.com/No.tes/%E7%8E%A9%E5%BB%A3%E5%91%8Aplaying-with-advertcontentng/%E5%9B%9E%E9%A1%A7%E8%87%BA%E7%81%A3%E6%AD%B7%E5%B1%86%E5%BB%A3%E5%91%8A%E9%87%91%E5%8F%A5%E7%8D%8E/294008963985215
      */
     protected static $catchPhrase = array(
         'Everything\'s ok',
         'Just call me be happy',
         'Keep Walking',
-        'NOKIA相信科技始終來自於人性',
+        'No.KIA相信科技始終來自於人性',
         'PayEasy，陪你Shopping一輩子',
         'Play不累',
         'The city never sleeps',
@@ -107,7 +107,7 @@ class Company extends \Faker\Provider\Company
         '原來我們這麼近',
         '只有遠傳，沒有距離',
         '只要有夢，你會紅',
-        '叫天天不印 Canon幫你印！',
+        '叫天天不印 CaNo.n幫你印！',
         '可憐的舊情人，看不到我的新內衣',
         '台灣，加油！',
         '合味才會呷意',
@@ -153,7 +153,7 @@ class Company extends \Faker\Provider\Company
         '正反，反正都很正！',
         '每一句話，都是思念',
         '沒說出口的 保誠也聽得懂',
-        '現在的Nobody，未來的Somebody！',
+        '現在的No.body，未來的Somebody！',
         '生命就該浪費在美好的事物上',
         '用你想要的方式道別',
         '用大金，省大金',
@@ -263,3 +263,5 @@ class Company extends \Faker\Provider\Company
         return static::randomNumber(8, true);
     }
 }
+
+

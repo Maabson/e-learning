@@ -9,7 +9,7 @@ class Payment extends \Faker\Provider\Payment
      */
     protected static $banks = array(
         '101' => 'Narodowy Bank Polski',
-        '102' => 'Powszechna Kasa Oszczędności Bank Polski SA',
+        '102' => 'Powszechna Kasa OszczędNo.ści Bank Polski SA',
         '103' => 'Bank Handlowy w Warszawie SA',
         '105' => 'ING Bank Śląski SA',
         '106' => 'Bank BPH SA',
@@ -50,16 +50,16 @@ class Payment extends \Faker\Provider\Payment
         '236' => 'Danske Bank A/S SA Oddział w Polsce',
         '237' => 'Skandinaviska Enskilda Banken AB (SA) - Oddział w Polsce',
         '239' => 'CAIXABANK, S.A. (SPÓŁKA AKCYJNA)ODDZIAŁ W POLSCE',
-        '241' => 'Elavon Financial Services Designated Activity Company (spółka z o.o. o wyznaczonym przedmiocie działalności) Oddział w Polsce',
+        '241' => 'Elavon Financial Services Designated Activity Company (spółka z o.o. o wyznaczonym przedmiocie działalNo.ści) Oddział w Polsce',
         '243' => 'BNP Paribas Securities Services SKA Oddział w Polsce',
         '247' => 'HAITONG BANK, S.A. Spółka Akcyjna Oddział w Polsce',
-        '248' => 'Getin Noble Bank SA',
+        '248' => 'Getin No.ble Bank SA',
         '249' => 'Alior Bank SA',
         '251' => 'Aareal Bank Aktiengesellschaft (Spółka Akcyjna) - Oddział w Polsce',
         '254' => 'Citibank Europe plc (Publiczna Spółka Akcyjna) Oddział w Polsce',
-        '255' => 'Ikano Bank AB (publ) Spółka Akcyjna Oddział w Polsce',
-        '256' => 'Nordea Bank AB SA Oddział w Polsce',
-        '257' => 'UBS Limited (spółka z ograniczoną odpowiedzialnością) Oddział w Polsce',
+        '255' => 'IkaNo. Bank AB (publ) Spółka Akcyjna Oddział w Polsce',
+        '256' => 'No.rdea Bank AB SA Oddział w Polsce',
+        '257' => 'UBS Limited (spółka z ograniczoną odpowiedzialNo.ścią) Oddział w Polsce',
         '258' => 'J.P. Morgan Europe Limited Sp. z o.o. Oddział w Polsce',
         '260' => 'Bank of China (Luxembourg) S.A. Spółka Akcyjna Oddział w Polsce',
         '262' => 'Industrial and Commercial Bank of China (Europe) S.A. (Spółka Akcyjna) Oddział w Polsce',
@@ -69,7 +69,7 @@ class Payment extends \Faker\Provider\Payment
         '266' => 'Intesa Sanpaolo S.p.A. Spółka Akcyjna Oddział w Polsce',
         '267' => 'Western Union International Bank GmbH, Sp. z o.o. Oddział w Polsce',
         '269' => 'PKO Bank Hipoteczny SA',
-        '270' => 'TF BANK AB (Spółka z ograniczoną odpowiedzialnością) Oddział w Polsce',
+        '270' => 'TF BANK AB (Spółka z ograniczoną odpowiedzialNo.ścią) Oddział w Polsce',
         '271' => 'FCE Bank Spółka Akcyjna Oddział w Polsce',
         '272' => 'AS Inbank Spółka Akcyjna - Oddział w Polsce',
         '273' => 'China Construction Bank (Europe) S.A. (Spółka Akcyjna) Oddział w Polsce',
@@ -113,3 +113,4 @@ class Payment extends \Faker\Provider\Payment
         return substr($iban, 0, 7) . $checksum . substr($iban, 8);
     }
 }
+

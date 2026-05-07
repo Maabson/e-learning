@@ -5,7 +5,7 @@ use Faker\Factory;
 
 $faker = Factory::create('id_ID');
 
-function jeniskelamin($panjang)
+function gender($panjang)
 {
     $karakter = 'LP';
     $string = '';
@@ -30,17 +30,19 @@ function angka($panjang)
 }
 
 for ($i = 1; $i <= 5; $i++) {
-    $nip = angka(6);
-    $nama = $faker->name;
-    $jk = jeniskelamin(1);
-    $tempat_lahir = $faker->city;
-    $tanggal_lahir = $faker->date($format = 'Y-m-d', $max = 'now');
-    $alamat = $faker->address;
-    $telepon = $faker->phoneNumber;
+    $teacher_id = angka(6);
+    $name = $faker->name;
+    $jk = gender(1);
+    $birth_place = $faker->city;
+    $Date_lahir = $faker->date($format = 'Y-m-d', $max = 'No.w');
+    $Address = $faker->address;
+    $Phone Number = $faker->phoneNumber;
     $password = angka(2);
-    $foto = "profil.png";
+    $photo = "profil.png";
 
     $con = mysqli_connect('localhost', 'root', '', 'e-learning');
-    mysqli_query($con, "INSERT INTO guru(nip,nama,jeniskelamin,tempat_lahir,tanggal_lahir,alamat,telepon,password,foto) VALUES('$nip','$nama','$jk','$tempat_lahir','$tanggal_lahir','$alamat','$telepon','$password','$foto') ");
+    mysqli_query($con, "INSERT INTO teachers(teacher_id,name,gender,birth_place,Date_lahir,Address,Phone Number,password,photo) VALUES('$teacher_id','$name','$jk','$birth_place','$Date_lahir','$Address','$Phone Number','$password','$photo') ");
 }
 header("location: ?m=home");
+
+

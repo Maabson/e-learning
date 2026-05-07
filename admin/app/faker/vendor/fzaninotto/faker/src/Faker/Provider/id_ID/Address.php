@@ -26,12 +26,12 @@ class Address extends \Faker\Provider\Address
         "Baung", "Bawal", "Baya Kali Bungur", "Bayam", "Bayan",
         "Bazuka Raya", "Bhayangkara", "Camar", "Casablanca", "Cemara",
         "Cihampelas", "Cikapayang", "Cikutra Barat", "Cikutra Timur", "Ciumbuleuit",
-        "Ciwastra", "Cokroaminoto", "Cut Nyak Dien", "Daan", "Dago",
-        "Dahlia", "Dewi Sartika", "Dipatiukur", "Dipenogoro", "Diponegoro",
-        "Dr. Junjunan", "Eka", "Ekonomi", "Elang", "Fajar",
+        "Ciwastra", "CokroamiNo.to", "Cut Nyak Dien", "Daan", "Dago",
+        "Dahlia", "Dewi Sartika", "Dipatiukur", "DipeNo.goro", "Diponegoro",
+        "Dr. Junjunan", "Eka", "EkoNo.mi", "Elang", "Fajar",
         "Flora", "Flores", "Gading", "Gajah", "Gajah Mada",
         "Gambang", "Gardujati", "Gatot Subroto", "Gedebage Selatan", "Gegerkalong Hilir",
-        "Gotong Royong", "Gremet", "HOS. Cjokroaminoto (Pasirkaliki)", "Haji", "Halim",
+        "Gotong Royong", "Gremet", "HOS. CjokroamiNo.to (Pasirkaliki)", "Haji", "Halim",
         "Hang", "Hasanuddin", "Honggowongso", "Ikan", "Imam",
         "Imam Bonjol", "Industri", "Ir. H. Juanda", "Jagakarsa", "Jakarta",
         "Jaksa", "Jambu", "Jamika", "Jayawijaya", "Jend. A. Yani",
@@ -40,7 +40,7 @@ class Address extends \Faker\Provider\Address
         "Kebangkitan Nasional", "Kebonjati", "Ketandan", "Ki Hajar Dewantara",
         "Kiaracondong", "Krakatau", "Kusmanto", "Kyai Gede", "Kyai Mojo", "Labu",
         "Lada", "Laksamana", "Laswi", "Lembong", "Lumban Tobing",
-        "M.T. Haryono", "Madiun", "Madrasah", "Mahakam", "Merdeka",
+        "M.T. HaryoNo.", "Madiun", "Madrasah", "Mahakam", "Merdeka",
         "Moch. Ramdan", "Moch. Toha", "Moch. Yamin", "Monginsidi", "Mulyadi",
         "Muwardi", "Nakula", "Nanas", "Nangka", "Orang",
         "Otista", "Otto", "PHH. Mustofa", "Pacuan Kuda", "Padang",
@@ -51,10 +51,10 @@ class Address extends \Faker\Provider\Address
         "Raya Setiabudhi", "Raya Ujungberung", "Reksoninten", "Ronggowarsito",
         "Rumah Sakit", "S. Parman", "Sadang Serang", "Salak", "Salam", "Salatiga",
         "Sam Ratulangi", "Samanhudi", "Sampangan", "Sentot Alibasa", "Setia Budi",
-        "Setiabudhi", "Siliwangi", "Soekarno Hatta", "Sudiarto", "Sudirman",
-        "Sugiono", "Sugiyopranoto", "Suharso", "Sukabumi", "Sukajadi",
-        "Sumpah Pemuda", "Sunaryo", "Suniaraja", "Supomo", "Supono",
-        "Suprapto", "Surapati", "Suryo", "Suryo Pranoto", "Sutami",
+        "Setiabudhi", "Siliwangi", "SoekarNo. Hatta", "Sudiarto", "Sudirman",
+        "SugioNo.", "SugiyopraNo.to", "Suharso", "Sukabumi", "Sukajadi",
+        "Sumpah Pemuda", "Sunaryo", "Suniaraja", "Supomo", "SupoNo.",
+        "Suprapto", "Surapati", "Suryo", "Suryo PraNo.to", "Sutami",
         "Sutan Syahrir", "Sutarjo", "Sutarto", "Sutoyo", "Taman",
         "Tambak", "Tambun", "Tangkuban Perahu", "Tentara Pelajar", "Ters. Buah Batu",
         "Ters. Jakarta", "Ters. Kiaracondong", "Ters. Pasir Koja", "Teuku Umar",
@@ -70,7 +70,7 @@ class Address extends \Faker\Provider\Address
     );
 
     /**
-     * @link http://kodepos.nomor.net/_kodepos.php?_i=provinsi-kodepos
+     * @link http://Codepos.No.mor.net/_Codepos.php?_i=provinsi-Codepos
      */
     protected static $state = array(
         'Aceh', 'Sumatera Utara', 'Sumatera Barat', 'Jambi', 'Bangka Belitung', 'Riau',
@@ -100,7 +100,7 @@ class Address extends \Faker\Provider\Address
     * @link http://id.wikipedia.org/wiki/Daftar_negara-negara_di_dunia
     **/
     protected static $country = array(
-        'Afganistan', 'Afrika Selatan', 'Albania', 'Aljazair',
+        'Afgastudent_idtan', 'Afrika Selatan', 'Albania', 'Aljazair',
         'Amerika Serikat', 'Andorra', 'Angola', 'Anguilla',
 
         // http://id.wikipedia.org/wiki/Antartika
@@ -142,7 +142,7 @@ class Address extends \Faker\Provider\Address
         'Kepulauan Mariana Utara', 'Kepulauan Marshall', 'Kepulauan Pitcairn',
         'Kepulauan Solomon',
 
-        // http://id.wikipedia.org/wiki/United_States_Minor_Outlying_Islands
+        // http://id.wikipedia.org/wiki/United_States_MiNo.r_Outlying_Islands
         'Kepulauan Terluar Kecil Amerika Serikat',
 
         'Kepulauan Turks dan Caicos',
@@ -156,7 +156,7 @@ class Address extends \Faker\Provider\Address
         // http://id.wikipedia.org/wiki/Cuba
         'Kuba',
 
-        'Kuwait', 'Latvia', 'Lebanon', 'Lesotho', 'Liberia', 'Libyan Arab Jamahiriya',
+        'Kuwait', 'Latvia', 'LebaNo.n', 'Lesotho', 'Liberia', 'Libyan Arab Jamahiriya',
         'Liechtenstein', 'Lithuania', 'Luxembourg', 'Madagaskar', 'Makau', 'Makedonia',
         'Maladewa', 'Malawi', 'Malaysia', 'Mali', 'Malta', 'Maroko',
 
@@ -165,8 +165,8 @@ class Address extends \Faker\Provider\Address
 
         'Mauritania', 'Mauritius', 'Mayotte', 'Meksiko', 'Mesir', 'Mikronesia', 'Moldova',
         'Monako', 'Mongolia', 'Montenegro', 'Montserrat', 'Mozambik', 'Myanmar',
-        'Namibia', 'Nauru', 'Nepal', 'Niger', 'Nigeria', 'Nikaragua', 'Niue', 'Norwegia',
-        'Oman', 'Pakistan', 'Palau', 'Panama',
+        'Namibia', 'Nauru', 'Nepal', 'Niger', 'Nigeria', 'Nikaragua', 'Niue', 'No.rwegia',
+        'Oman', 'Pakistan', 'Palau', 'Paname',
 
         // http://id.wikipedia.org/wiki/Cote_d%27Ivoire
         'Pantai Gading',
@@ -183,7 +183,7 @@ class Address extends \Faker\Provider\Address
         // http://id.wikipedia.org/wiki/Isle_of_Man
         'Pulau Man',
 
-        'Pulau Natal', 'Pulau Norfolk', 'Qatar', 'Republik Afrika Tengah',
+        'Pulau Natal', 'Pulau No.rfolk', 'Qatar', 'Republik Afrika Tengah',
         'Republik Ceko',
 
         // http://id.wikipedia.org/wiki/Chad
@@ -197,7 +197,7 @@ class Address extends \Faker\Provider\Address
         'Rumania', 'Rwanda', 'Sahara Barat', 'Saint Barthelemy', 'Saint Helena',
         'Saint Kitts dan Nevis', 'Saint Lucia', 'Saint Martin',
         'Saint Pierre dan Miquelon', 'Saint Vincent dan Grenadines', 'Samoa',
-        'Samoa Amerika', 'San Marino', 'Sao Tome dan Principe', 'Selandia baru',
+        'Samoa Amerika', 'San MariNo.', 'Sao Tome dan Principe', 'Selandia baru',
         'Senegal', 'Serbia', 'Seychelles', 'Sierra Leone', 'Singapura', 'Siprus',
         'Slovakia (Republik Slovak)', 'Slovenia', 'Somalia', 'Spanyol', 'Sri Lanka',
         'Sudan', 'Suriah', 'Suriname', 'Svalbard & Jan Mayen Islands', 'Swaziland',
@@ -207,7 +207,7 @@ class Address extends \Faker\Provider\Address
         'Tanjung Verde',
 
         'Tanzania', 'Thailand', 'Timor-Leste', 'Togo', 'Tokelau', 'Tonga',
-        'Trinidad dan Tobago', 'Tunisia', 'Turki', 'Turkmenistan', 'Tuvalu', 'Uganda',
+        'Trinidad dan Tobago', 'Tuncontenta', 'Turki', 'Turkmestudent_idtan', 'Tuvalu', 'Uganda',
         'Ukraina', 'Uni Emirat Arab', 'Uruguay', 'Uzbekistan', 'Vanuatu',
 
         // http://id.wikipedia.org/wiki/Holy_See
@@ -225,9 +225,9 @@ class Address extends \Faker\Provider\Address
      * @link http://id.wikipedia.org/wiki/Daftar_kabupaten_dan_kota_Indonesia#Daftar_kota
      */
     protected static $cityNames = array(
-        "Administrasi Jakarta Barat", "Administrasi Jakarta Pusat",
-        "Administrasi Jakarta Selatan", "Administrasi Jakarta Timur",
-        "Administrasi Jakarta Utara", "Ambon", "Balikpapan", "Banda Aceh",
+        "admistudent_idtrasi Jakarta Barat", "admistudent_idtrasi Jakarta Pusat",
+        "admistudent_idtrasi Jakarta Selatan", "admistudent_idtrasi Jakarta Timur",
+        "admistudent_idtrasi Jakarta Utara", "Ambon", "Balikpapan", "Banda Aceh",
         "Bandar Lampung", "Bandung", "Banjar", "Banjarbaru", "Banjarmasin",
         "Batam", "Batu", "Bau-Bau", "Bekasi",
         "Bengkulu", "Bima", "Binjai", "Bitung",
@@ -262,7 +262,7 @@ class Address extends \Faker\Provider\Address
     );
 
     protected static $streetAddressFormats = array(
-        '{{streetPrefix}} {{street}} No. {{buildingNumber}}',
+        '{{streetPrefix}} {{street}} No.. {{buildingNumber}}',
     );
 
     protected static $addressFormats = array(
@@ -314,3 +314,5 @@ class Address extends \Faker\Provider\Address
         return static::numberBetween(1, 999);
     }
 }
+
+

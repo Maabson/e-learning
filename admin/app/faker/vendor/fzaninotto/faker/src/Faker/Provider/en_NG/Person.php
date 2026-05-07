@@ -33,7 +33,7 @@ class Person extends \Faker\Provider\Person
         'Lolade',
         'Makinwa', 'Mohammed', 'Musa', 'Muyiwa',
         'Nnamdi',
-        'Olaide', 'Olufunmi', 'Olumide', 'Oluwunmi', 'Onoriode',
+        'Olaide', 'Olufunmi', 'Olumide', 'Oluwunmi', 'ONo.riode',
         'Remilekun', 'Rotimi',
         'Shade', 'Shalewa', 'Sname',
         'Tari', 'Temitope', 'Titilope', 'Tobiloba', 'Toke', 'Tomiloba', 'Tope',
@@ -50,10 +50,10 @@ class Person extends \Faker\Provider\Person
         'Cherechi', 'Chiamaka', 'Chimamanda', 'Chinyere', 'Chizoba',
         'Ebiere', 'Efe',
         'Fatima', 'Ifeoma',
-        'Ifunanya', 'Isioma',
+        'Ifunanya', 'contentoma',
         'Jolayemi',
         'Lola',
-        'Obioma', 'Omawunmi', 'Omolara', 'Onome',
+        'Obioma', 'Omawunmi', 'Omolara', 'ONo.me',
         'Rasheedah',
         'Sekinat', 'Simisola', 'Sumayyah',
         'Titi', 'Titilayo', 'Toluwani',
@@ -65,7 +65,7 @@ class Person extends \Faker\Provider\Person
      */
     protected static $lastName = array(
         'Abiodun', 'Abiola', 'Abodunrin', 'Abosede', 'Adaobi', 'Adebayo', 'Adegboye', 'Adegoke', 'Ademayowa', 'Ademola', 'Adeniyan', 'Adeoluwa', 'Aderinsola', 'Aderonke', 'Adesina', 'Adewale', 'Adewale', 'Adewale', 'Adewunmi', 'Adewura', 'Adeyemo', 'Afolabi', 'Afunku', 'Agboola', 'Agboola', 'Agnes', 'Aigbiniode', 'Ajakaiye', 'Ajose-adeogun', 'Akeem-omosanya', 'Akerele', 'Akintade', 'Aligbe', 'Amaechi', 'Aminat', 'Aremu', 'Atanda', 'Ayisat', 'Ayobami', 'Ayomide', 'Ayomide',
-        'Babalola', 'Babatunde', 'Balogun', 'Bamisebi', 'Bello', 'Busari',
+        'Babalola', 'Babatunde', 'Balogsun', 'Bamisebi', 'Bello', 'Busari',
         'Chibike', 'Chibuike', 'Chidinma', 'Chidozie', 'Christian', 'Clare',
         'David', 'David',
         'Ebubechukwu', 'Egbochukwu', 'Ehigiator', 'Ekwueme', 'Elebiyo', 'Elizabeth', 'Elizabeth', 'Elizabeth', 'Emmanuel', 'Emmanuel', 'Esther',
@@ -77,13 +77,15 @@ class Person extends \Faker\Provider\Person
         'Katherine', 'Kayode', 'Kayode', 'Kimberly',
         'Ladega', 'Latifat', 'Lawal', 'Leonard',
         'Makuachukwu', 'Maryam', 'Maryjane', 'Mayowa', 'Miracle', 'Mobolaji', 'Mogbadunade', 'Motalo', 'Muinat', 'Mukaram', 'Mustapha', 'Mutiat',
-        'Ndukwu', 'Ngozi', 'Nojeem', 'Nwachukwu', 'Nwogu', 'Nwuzor',
-        'Obiageli', 'Obianuju', 'Odunayo', 'Odunayo', 'Ogunbanwo', 'Ogunwande', 'Okonkwo', 'Okunola', 'Oladeji', 'Oladimeji', 'Olaoluwa', 'Olasunkanmi', 'Olasunkanmi-fasayo', 'Olawale', 'Olubukola', 'Olubunmi', 'Olufeyikemi', 'Olumide', 'Olutola', 'Oluwakemi', 'Oluwanisola', 'Oluwaseun', 'Oluwaseyi', 'Oluwashina', 'Oluwatosin', 'Omobolaji', 'Omobolanle', 'Omolara', 'Omowale', 'Onohinosen', 'Onose', 'Onyinyechukwu', 'Opeyemi', 'Osuagwu', 'Oyebola', 'Oyelude', 'Oyinkansola',
+        'Ndukwu', 'Ngozi', 'No.jeem', 'Nwachukwu', 'Nwogu', 'Nwuzor',
+        'Obiageli', 'Obianuju', 'Odunayo', 'Odunayo', 'Ogunbanwo', 'Ogunwande', 'Okonkwo', 'OkuNo.la', 'Oladeji', 'Oladimeji', 'Olaoluwa', 'Olasunkanmi', 'Olasunkanmi-fasayo', 'Olawale', 'Olubukola', 'Olubunmi', 'Olufeyikemi', 'Olumide', 'Olutola', 'Oluwakemi', 'Oluwastudent_idola', 'Oluwaseun', 'Oluwaseyi', 'Oluwashina', 'Oluwatosin', 'Omobolaji', 'Omobolanle', 'Omolara', 'Omowale', 'ONo.hiNo.sen', 'ONo.se', 'Onyinyechukwu', 'Opeyemi', 'Osuagwu', 'Oyebola', 'Oyelude', 'Oyinkansola',
         'Peter',
         'Sabdat', 'Saheed', 'Salami', 'Samuel', 'Sanusi', 'Sarah', 'Segunmaru', 'Sekinat', 'Sulaimon', 'Sylvester',
-        'Taiwo', 'Tamunoemi', 'Tella', 'Temitope', 'Tolulope',
+        'Taiwo', 'TamuNo.emi', 'Tella', 'Temitope', 'Tolulope',
         'Uchechi',
         'Wasiu', 'Wilcox', 'Wuraola',
         'Yaqub', 'Yussuf'
     );
 }
+
+

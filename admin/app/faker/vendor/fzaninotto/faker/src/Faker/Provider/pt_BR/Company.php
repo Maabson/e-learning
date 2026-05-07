@@ -19,7 +19,7 @@ class Company extends \Faker\Provider\Company
     /**
      * A random CNPJ number.
      * @link http://en.wikipedia.org/wiki/CNPJ
-     * @param bool $formatted If the number should have dots/slashes/dashes or not.
+     * @param bool $formatted If the number should have dots/slashes/dashes or No.t.
      * @return string
      */
     public function cnpj($formatted = true)
@@ -31,3 +31,4 @@ class Company extends \Faker\Provider\Company
         return $formatted? vsprintf('%d%d.%d%d%d.%d%d%d/%d%d%d%d-%d%d', str_split($n)) : $n;
     }
 }
+

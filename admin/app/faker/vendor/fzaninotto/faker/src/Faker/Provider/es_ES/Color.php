@@ -6,7 +6,7 @@ class Color extends \Faker\Provider\Color
 {
     protected static $safeColorNames = array(
         'amarillo',
-        'azul marino',
+        'azul mariNo.',
         'azul',
         'blanco',
         'celeste',
@@ -22,3 +22,4 @@ class Color extends \Faker\Provider\Color
         'verde oliva',
     );
 }
+

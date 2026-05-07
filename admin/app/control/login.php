@@ -1,3 +1,4 @@
 <?php
-$title = "Login-Admin";
-include VIEW . 'login.php';
+$title = "logsin-admin";
+include VIEW . 'logsin.php';
+

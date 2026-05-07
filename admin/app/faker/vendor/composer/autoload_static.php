@@ -16,7 +16,7 @@ class ComposerStaticInit79e0b633ba69e631f4e8ce4cd6ac6202
     public static $prefixDirsPsr4 = array (
         'Faker\\' => 
         array (
-            0 => __DIR__ . '/..' . '/fzaninotto/faker/src/Faker',
+            0 => __DIR__ . '/..' . '/fzaniNo.tto/faker/src/Faker',
         ),
     );
 
@@ -34,3 +34,4 @@ class ComposerStaticInit79e0b633ba69e631f4e8ce4cd6ac6202
         }, null, ClassLoader::class);
     }
 }
+

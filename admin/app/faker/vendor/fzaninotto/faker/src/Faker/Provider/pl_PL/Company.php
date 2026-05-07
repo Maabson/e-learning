@@ -28,7 +28,7 @@ class Company extends \Faker\Provider\Company
     }
 
     /*
-     * Register of the National Economy
+     * Register of the National EcoNo.my
      * @link http://pl.wikipedia.org/wiki/REGON
      * @return 9 digit number
      */
@@ -54,7 +54,7 @@ class Company extends \Faker\Provider\Company
     }
 
     /**
-     * Register of the National Economy, local entity number
+     * Register of the National EcoNo.my, local entity number
      * @link http://pl.wikipedia.org/wiki/REGON
      * @return 14 digit number
      */
@@ -78,3 +78,4 @@ class Company extends \Faker\Provider\Company
         return implode('', $result);
     }
 }
+

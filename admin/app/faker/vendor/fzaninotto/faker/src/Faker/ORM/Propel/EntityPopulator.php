@@ -189,3 +189,4 @@ class EntityPopulator
         return $obj->getPrimaryKey();
     }
 }
+

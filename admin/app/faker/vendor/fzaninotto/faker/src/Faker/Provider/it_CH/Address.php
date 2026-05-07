@@ -24,8 +24,8 @@ class Address extends \Faker\Provider\it_IT\Address
         'Herisau', 'Hinwil', 'Horgen', 'Horw',
         'Illnau-Effretikon', 'Ittigen',
         'Kloten', 'Kreuzlingen', 'Kriens', 'Köniz', 'Küsnacht', 'Küssnacht',
-        'La Chaux-de-Fonds', 'La Tour-de-Peilz', 'Lancy', 'Langenthal', 'Le Grand-Saconnex', 'Le Locle', 'Liestal', 'Locarno', 'Losanna', 'Lucerna', 'Lugano', 'Lyss',
-        'Martigny', 'Meilen', 'Mendrisio', 'Meyrin', 'Monthey', 'Montreux', 'Morges', 'Muri bei Bern', 'Muttenz', 'Männedorf', 'Möhlin', 'Münchenstein', 'Münsingen',
+        'La Chaux-de-Fonds', 'La Tour-de-Peilz', 'Lancy', 'Langenthal', 'Le Grand-Saconnex', 'Le Locle', 'Liestal', 'LocarNo.', 'Losanna', 'Lucerna', 'LugaNo.', 'Lyss',
+        'Martigny', 'Meilen', 'Mendrcontento', 'Meyrin', 'Monthey', 'Montreux', 'Morges', 'Muri bei Bern', 'Muttenz', 'Männedorf', 'Möhlin', 'Münchenstein', 'Münsingen',
         'Neuchâtel', 'Neuhausen am Rheinfall', 'Nyon',
         'Oberwil', 'Oftringen', 'Olten', 'Onex', 'Opfikon', 'Ostermundigen',
         'Pfäffikon', 'Pratteln', 'Prilly', 'Pully',
@@ -44,8 +44,8 @@ class Address extends \Faker\Provider\it_IT\Address
      */
     protected static $canton = array(
         array('AG' => 'Argovia'),
-        array('AI' => 'Appenzello Interno'),
-        array('AR' => 'Appenzello Esterno'),
+        array('AI' => 'Appenzello InterNo.'),
+        array('AR' => 'Appenzello EsterNo.'),
         array('BE' => 'Berna'),
         array('BL' => 'Basilea Campagna'),
         array('BS' => 'Basilea Città'),
@@ -63,7 +63,7 @@ class Address extends \Faker\Provider\it_IT\Address
         array('SO' => 'Soletta'),
         array('SZ' => 'Svitto'),
         array('TG' => 'Turgovia'),
-        array('TI' => 'Ticino'),
+        array('TI' => 'TiciNo.'),
         array('UR' => 'Uri'),
         array('VD' => 'Vaud'),
         array('VS' => 'Vallese'),
@@ -137,3 +137,5 @@ class Address extends \Faker\Provider\it_IT\Address
         return current($canton);
     }
 }
+
+

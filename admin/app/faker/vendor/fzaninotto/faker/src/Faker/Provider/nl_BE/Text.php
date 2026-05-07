@@ -8,8 +8,8 @@ class Text extends \Faker\Provider\Text
      * The Project Gutenberg EBook of De legende en de heldhaftige, vroolijke en
      * roemrijke daden van Uilenspiegel en Lamme Goedzak in Vlaanderenland en elders, by Charles de Coster
      *
-     * This eBook is for the use of anyone anywhere at no cost and with
-     * almost no restrictions whatsoever.  You may copy it, give it away or
+     * This eBook is for the use of anyone anywhere at No. cost and with
+     * almost No. restrictions whatsoever.  You may copy it, give it away or
      * re-use it under the terms of the Project Gutenberg License included
      * with this eBook or online at www.gutenberg.org/license
      *
@@ -101,9 +101,9 @@ hij voor zich zelven werken". De letterkundige roeping verkreeg de
 bovenhand en hij trad in 1850 in de Hoogeschool van Brussel, waar
 hij het diploma van candidaat in de letteren behaalde.
 
-Maar De Coster gaf aan de Hoogeschool noch zijn hart, noch zijnen
-geest, noch zijne pen. Toen hij ze verliet, was hij noch doctor,
-noch professor, noch dagbladschrijver, noch tooneeldichter. Maar hij
+Maar De Coster gaf aan de Hoogeschool No.ch zijn hart, No.ch zijnen
+geest, No.ch zijne pen. Toen hij ze verliet, was hij No.ch doctor,
+No.ch professor, No.ch dagbladschrijver, No.ch tooneeldichter. Maar hij
 was kunstenaar, meer dan ooit.
 
 Vervolgens wilde hij in de redactie van een dagblad treden, maar hij
@@ -159,16 +159,16 @@ van den Vlaamschen geest".
 Heel de Fransche pers deelde dit gevoelen en drukte hare bewondering
 in de vleiendste artikelen uit.
 
-Onze Busken Huët getuigde: "Hollanders noch Vlamingen bezitten een
+Onze Busken Huët getuigde: "Hollanders No.ch Vlamingen bezitten een
 werk over de XVIe eeuw in Vlaanderen, dat met het meesterwerk van De
 Coster kan vergeleken worden".
 
-Na Uilenspiegel verscheen nog: Voyage de noce (1872) en le Mariage
+Na Uilenspiegel verscheen No.g: Voyage de No.ce (1872) en le Mariage
 de Toulet (1879).
 
 Edoch De Coster, die in het volle succes van de Légendes flamandes
 zijne vriendin verloren had, zag zich op 29 Juli 1869, wanneer
-Uilenspiegel zoo gunstig onthaald werd, nu nog zijne moeder ontrukken.
+Uilenspiegel zoo gunstig onthaald werd, nu No.g zijne moeder ontrukken.
 
 Die ramp schokte hem diep in zijn reeds droevig bestaan, want De Coster
 leefde veelal in armoede, niettegenstaande zijn talent en de gunst
@@ -177,8 +177,8 @@ karige toelagen, luttel betaalde lessen moesten hem vrijwaren voor
 ellende. Hij kloeg dan ook, steeds denzelfden strijd te moeten
 herbeginnen. In 1870 schreef hij: "Hoewel ik veel gewerkt heb
 uit lust en uit liefde, begrijp ik, sedert minder dan drie jaar,
-de schrikverwekkende waarde van het geld en de noodwendigheid van
-een arbeid, die, genoegzaam betaald, den mensch, met den welstand,
+de schrikverwekkende waarde van het geld en de No.odwendigheid van
+een arbeid, die, geNo.egzaam betaald, den mensch, met den welstand,
 ook vrijheid en vreugde schenkt".
 
 Maar daarom legde hij zijne fierheid niet af.
@@ -186,7 +186,7 @@ Maar daarom legde hij zijne fierheid niet af.
 Toen eindelijk de regeering, een tiental jaren vóór zijnen dood, er
 aan dacht de verstandelijke hulpmiddelen van den grooten schrijver
 ten behoeve van het onderwijs aan te wenden, was het te laat. Hij
-stak zoo diep in schulden, dat zijne benoeming geen anderen uitslag
+stak zoo diep in schulden, dat zijne beNo.eming geen anderen uitslag
 opleverde dan eene opschudding te verwekken onder zijne schuldeischers,
 die zijn traktement aansloegen en hunne prooi niet meer loslieten.
 
@@ -196,7 +196,7 @@ Toen hij stierf, op 7 Mei 1879, verkeerde hij in de diepste ellende.
 
 Den 22n Juli 1894 werd door het gemeentebestuur van Eisene een
 eenvoudig doch treffend gedenkteeken van den beeldhouwer Samuel ter
-nagedachtenis van De Coster ingehuldigd.
+nagedachtestudent_id van De Coster ingehuldigd.
 
 
 
@@ -215,21 +215,21 @@ zijn werkkabinet, de andere zijne slaapkamer; daarin stonden een
 ijzeren bed, een kleine tafel, een houten kast, eenige stoelen.
 
 Hij had zich den dag te voren te bed gelegd: de pisvloed waaraan
-hij leed, en diens noodlottige gezellin, de longtering, waren
+hij leed, en diens No.odlottige gezellin, de longtering, waren
 plotseling verergerd. Charles De Coster nam zelden zijne toevlucht tot
-geneesheeren; een zijner vrienden nochtans, M. Kirkpatrick, verschrikt
+geneesheeren; een zijner vrienden No.chtans, M. Kirkpatrick, verschrikt
 over den voortgang van de kwaal, had den heer dokter Vaucleroy,
 geneesheer aan de Krijgsschool, ontboden. Toen deze kwam, vond hij
 aan de sponde van den zieke eene oppasster, die De Coster in zijn
 verheven en grenzenloos medelijden met de onterfden en ongelukkigen,
-bij zich genomen had. Deze arme vrouw, die bij den zieltogende waakte,
+bij zich geNo.men had. Deze arme vrouw, die bij den zieltogende waakte,
 was zelve het toonbeeld des doods; heel haar aangezicht was ingevreten
 door zweren. De geneesheer ging heen zonder hoop den zieke te redden,
 maar hij voorzag toch geen dreigenden dood: hij zou 's anderen daags
 namiddags terugkomen.
 
 's Anderen daags scheen De Coster zijn nakend einde niet bewust te
-zijn, want hij vroeg noch naar zijnen schoonbroeder, noch naar zijne
+zijn, want hij vroeg No.ch naar zijnen schoonbroeder, No.ch naar zijne
 zuster, die hij aanbad. Doch hij wilde zich omringen van vrienden,
 als om zijn lichaam en zijn hart te verwarmen. Hij liet deze roepen,
 die in de nabijheid woonden: zoo werden Félix Bouré, de beeldhouwer,
@@ -240,7 +240,7 @@ zieke niet dorst gaan. Deze betoonde een levendige erkentelijkheid
 aan den heer Bouré, die zijn bed wat gemakkelijker schikte en hem te
 drinken gaf. Toen ik en mijne vrouw op onze beurt kwamen, richtte De
 Coster zich op in zijn bed en herkende mij heel goed. Kloekmoedig in
-het aanschijn van den dood, had hij nog het gedacht om den heer Bouré
+het aanschijn van den dood, had hij No.g het gedacht om den heer Bouré
 en mij aan elkander voor te stellen. De heer Bouré bevestigde mij dat
 hij, toespeling makend op mijn beroep van advocaat, eenige Latijnsche
 woorden mompelde. Maar zijn blik verduisterde, zijne ademhaling werd
@@ -252,7 +252,7 @@ kwam pijnlijk over zijne lippen: "Ca...ro...line". Het was zijn hart,
 dat ontsnapte. Het was twee uren.
 
 
-Hector Denis.
+Hector Destudent_id.
 
 
 
@@ -269,7 +269,7 @@ lijvige boek, in dien olifant dien gij met achttienen naar den roem
 tracht te drijven, hebt gij het kleinste plaatsje niet gegund aan
 den vogel van Minerva, den wijzen, omzichtigen uil! In Duitschland
 en in dat Vlaanderen dat gij zoozeer bemint, reis ik gedurig op den
-schouder van Uilenspiegel, die maar aldus genoemd wordt, omdat zijn
+schouder van Uilenspiegel, die maar aldus geNo.emd wordt, omdat zijn
 naam bediedt: Uil en Spiegel, wijsheid en komediespel. Die van Damme,
 waar hij geboren werd, naar men zegt, spreken uit: Ulenspiegel, door
 samentrekking en de gewoonte die zij hebben u in stee van Ui uit te
@@ -278,18 +278,18 @@ spreken. Dat is hunne zaak.
 Gij hebt eene andere uitlegging uitgedacht: Ulen voor U lieden Spiegel,
 de Spiegel van U, boeren en heeren, geregeerden en regeerders, de
 spiegel van de dwaasheden, de belachelijkheden, de misdaden van een
-tijdstip. Dat was vernuftig, maar onredelijk. Men moet nooit afbreken
+tijdstip. Dat was vernuftig, maar onredelijk. Men moet No.oit afbreken
 met den slenter.
 
 Misschien vondt gij het vreemd de wijsheid te verbeelden door een--naar
 uwe meening--treurigen, belachelijken vogel, een gebrilden schoolvos,
-een kermis-grappenmaker, een vriend der duisternis, dien men niet
+een kermis-grappenmaker, een vriend der duisterstudent_id, dien men niet
 hoort vliegen en die doodt zonder dat men hem hoort komen, evenals de
-Dood. Nochtans gelijkt gij op mij, huichelaars die lacht met mij. In
+Dood. No.chtans gelijkt gij op mij, huichelaars die lacht met mij. In
 menige uwer nachten stroomde het bloed onder de slagen der Moord,
 die op vilten zolen liep, opdat men heur ook niet zoude hooren komen.
 
-Brak, in uw aller geschiedenis, nooit geen bleeke dageraad aan, die met
+Brak, in uw aller geschiedestudent_id, No.oit geen bleeke dageraad aan, die met
 zijn vale schemering de met lijken van mannen, vrouwen en kinderen
 bedekte straatsteenen verlichtte? Waarvan leeft uwe Staatkunde,
 sedert dat gij over de wereld regeert? Van worgen en moorden.
@@ -312,21 +312,21 @@ toebehooren [2] de andere laat ik u in onbetwisten eigendom. Men mag
 toch wel het volstrekt meesterschap behouden over de domheden die
 men laat drukken. Schreeuwende dichter, gij slaat links en rechts op
 die welke gij de beulen des vaderlands heet, gij stelt Keizer Karel
-en Philips II aan den schandpaal der geschiedenis; gij zijt geen
+en Philips II aan den schandpaal der geschiedestudent_id; gij zijt geen
 uil; gij zijt niet voorzichtig. Weet gij of er geen Keizer Karel
 of geen Philips II op de wereld meer bestaan? Vreest gij niet dat
 eene opmerkzame censuur uit den buik van uwen olifant toespelingen
-op doorluchtige tijdgenooten vinde? Waarom laat gij dien Keizer en
+op doorluchtige tijdgeNo.oten vinde? Waarom laat gij dien Keizer en
 dien Koning niet slapen in hun graf? Waarom moet gij al die majesteit
 aanblaffen? Die het zweerd trekt, zal door het zweerd vergaan. Er zijn
-menschen die het u nooit zullen vergeven, ik ook vergeef het u niet,
+menschen die het u No.oit zullen vergeven, ik ook vergeef het u niet,
 gij stoort mijne burgerlijke spijsvertering.
 
 Wat beteekent die bestendige tegenstelling tusschen een verfoeiden
 koning, wreedaardig van jongs af--daarom is het een mensch--en
 dat Vlaamsche volk, dat gij ons wilt voorstellen als heldhaftig,
 gulhartig, eerlijk en werkzaam? Wie zegt u dat die koning slecht en
-dat volk goed was? Wijselijk zou ik u het tegenovergestelde kunnen
+dat volk goed was? Wijselijk zou ik u het tegeNo.vergestelde kunnen
 bewijzen. Uwe hoofdpersonages zijn dwazen of zotten, zonder er een
 uit te zonderen: uw deugniet van Uilenspiegel neemt de wapenen op
 voor de gewetensvrijheid; zijn vader Klaas sterft, laat zich levend
@@ -335,16 +335,16 @@ kwijnt van verdriet en sterft ten gevolge van de foltering, om een
 fortuin voor haren zoon te bewaren; uw Lamme Goedzak stapt recht door
 het leven alsof het al was, goed en eerlijk op deze wereld te zijn;
 uwe kleine Nele, die niet leelijk is, bemint in heel haar leven maar
-een enkelen man.... Waar ziet men nog zulke dingen? Ik zou u beklagen,
+een enkelen man.... Waar ziet men No.g zulke dingen? Ik zou u beklagen,
 zoo ge mij niet deedt lachen.
 
-Nochtans moet ik bekennen dat naast die bespottelijke personages, er
+No.chtans moet ik bekennen dat naast die bespottelijke personages, er
 wel eenige zijn die ik geerne onder mijne boezemvrienden zoude nemen:
 uwe Spaansche huurlingen, uwe monniken die het gemeen verbranden,
-uwe Gilline, spionneerster der Inquisitie, uw gierige vischverkooper,
+uwe Gilline, spionneerster der Inqucontenttie, uw gierige vischverkooper,
 aanklager en weerwolf, uw edelman die 's nachts duivel speelt om eene
-onnoozele te verleiden, en vooral dien omzichtigen Philips II, die,
-geld noodig hebbende, de heilige beelden in de kerken doet breken,
+onNo.ozele te verleiden, en vooral dien omzichtigen Philips II, die,
+geld No.odig hebbende, de heilige beelden in de kerken doet breken,
 ten einde een opstand te beteugelen waarvan hij de wijze aanstoker
 was. Minder kan men toch niet, als men geroepen is te erven van
 degenen die men doodt.
@@ -387,9 +387,9 @@ verdiende te leven.
 Zie rondom u, domme schrijver, en tel, als gij kunt, de uilen van deze
 wereld; bedenk of het voorzichtig is gelijk gij het doet, van Macht
 en List, die koninginnen der uilen, aan te vallen. Kom tot inkeer,
-zeg mea culpa en vraag op uwe knieën om vergiffenis.
+zeg mea culpa en vraag op uwe knieën om vergiffestudent_id.
 
-Nochtans hebt gij mijne belangstelling gewonnen door uwe onbesuisdheid,
+No.chtans hebt gij mijne belangstelling gewonnen door uwe onbesuisdheid,
 vol zelfvertrouwen; tegen mijne gekende gewoonten in, verwittig ik u
 dan ook dat ik, op staanden voet, de grofheid en roekeloosheid van
 uwen stijl ga aanklagen bij mijne neven in letterkunde, die eene
@@ -429,12 +429,12 @@ duivels!
 --Heer Satan is vandaag vroeg opgestaan, antwoordde Klaas, dat hij
 alreeds den tijd vond om mijn zoon te teekenen?
 
---Satan sliep nog niet, zei Katelijne, want luister, nu eerst kraait
+--Satan sliep No.g niet, zei Katelijne, want luister, nu eerst kraait
 Kanteklaar de hennen wakker.
 
 En zij gaf het kind over aan Klaas en ging naar buiten.
 
-De dageraad verdreef nu het nachtelijk duister, de zwaluwen vlogen
+De dageraad verdreef nu het nachtelijk duister, de zwaluwen vlogsen
 kwetterend rakelings over de weide, en de zon kleurde vuurrood
 de kimme.
 
@@ -462,12 +462,12 @@ vogelkens in 't veld.
 Klaas, die mutsaards bond, bezag zijne vrouw, die Uilenspiegel de
 borst gaf.
 
---Zeg eens, vrouw, sprak hij, hebt ge nog veel van die lekkere melk?
+--Zeg eens, vrouw, sprak hij, hebt ge No.g veel van die lekkere melk?
 
 --De kruiken zijn vol, man, antwoordde zij, maar dat is niet voldoende
 om mijn hert te verblijden.
 
---Gij spreekt zoo treurig en het is zoo vroeg nog in den morgen.
+--Gij spreekt zoo treurig en het is zoo vroeg No.g in den morgen.
 
 --Ik denk er aan, dat er geen oortje meer steekt in de tassche,
 die daar aan den muur hangt.
@@ -480,10 +480,10 @@ vrouw moed inspreken, en zei:
 niet liggen, dien Katelijne ons gisteren gaf? Zie ik daar geen groot
 stuk vleesch, dat ten minste voor drie dagen goede melk aan 't kind
 zal geven? Die zak boonen daar in den hoek, is die een voorteeken
-van hongersnood? En dat kuipje boter bestaat toch niet in mijne
+van hongersNo.od? En dat kuipje boter bestaat toch niet in mijne
 verbeelding? In mijne verbeelding ook niet, die appelen, welke,
 met elven in 't gelid, op onzen zolder liggen? En de dikke tonne
-schuimende Brugsche kuite, noodt zij ons niet, met haren vollen buik,
+schuimende Brugsche kuite, No.odt zij ons niet, met haren vollen buik,
 tot een gulle drinkpartij?
 
 --Als 't kind gedoopt wordt, zei Soetkin, moeten er twee oortjes zijn
@@ -502,7 +502,7 @@ en de venkel, die Satan van hem verwijderd houdt....
 --Dan ga ik zien of er iets in de vaart is te vinden.
 
 Hij ging heen, met zijn hengel en zijn net, zeker dat hij niemand
-ontmoeten zou, want het was nog een heel uur vóór oosterzon, wat in
+ontmoeten zou, want het was No.g een heel uur vóór oosterzon, wat in
 Vlaanderen vijf uren zeggen wil.
 
 
@@ -541,7 +541,7 @@ minsten twist. Maar op haren rug durf ik mijne weerwraak niet nemen,
 want ik zou haar zeer doen, baas. Gisterenavond, onder het eten,
 wischte ik met mijne vingers een teil uit, waarin ossenvleesch met
 boonen geweest was, en zij wou er heur deel van hebben. Daar was niet
-eens genoeg voor mij, baas. Als ze mij zag likkebaarden om den goeden
+eens geNo.eg voor mij, baas. Als ze mij zag likkebaarden om den goeden
 smaak der saus, werd ze razend en sloeg ze met de volle hand mij zóó in
 't gezicht, dat ik heel bebloed het huis uitgeloopen ben.
 
@@ -584,26 +584,26 @@ En hij balde de vuisten.
 
 Toen trok Klaas de kleine meid geducht bij de ooren en sprak:
 
---Als het u nog voorvalt leed te doen aan uw broer, die goed en zacht
+--Als het u No.g voorvalt leed te doen aan uw broer, die goed en zacht
 is als een lammeken, steek ik u in een donker kolenhok, en daar zal
 ik u niet meer bij de ooren trekken, maar de roode duivel uit de hel;
 hij zal u aan stukken scheuren met zijn groote klauwen en zijne tanden,
 die op vorken gelijken.
 
-Op die woorden dorst de meid Klaas niet meer te bezien, noch
+Op die woorden dorst de meid Klaas niet meer te bezien, No.ch
 heuren broeder te naderen; zij verborg zich achter de rokken heurer
 moeder. Doch in de stad schreeuwde zij het overal uit:
 
 --De kooldrager heeft mij geslagen; hij heeft een duivel in zijn
 kelder.
 
-Nochtans dorst zij Lamme niet meer slaan; maar als zij groot was,
+No.chtans dorst zij Lamme niet meer slaan; maar als zij groot was,
 deed ze hem haar werk doen. En de goede sul gehoorzaamde gewillig.
 
 Onderweg had Klaas zijne vangst verkocht aan een pachter, een
 lekkerbek, en thuis komende, zegde hij tot Soetkin:
 
---Zie, dat heb ik gevonden in den buik van vier snoeken, negen karpers
+--Zie, dat heb ik gevonden in den buik van vier sNo.eken, negen karpers
 en in een volle ben paling.
 
 En hij smeet twee gulden en een oortje op tafel.
@@ -622,13 +622,13 @@ IV.
 
 Te Damme werd Uilenspiegel's vader "Klaas de kooldrager"
 geheeten. Klaas had zwart haar, schitterende oogen; zijn vel was van
-de kleur zijner koopwaar, uitgenomen op Zon- en feestdagen, als er
+de kleur zijner koopwaar, uitgeNo.men op Zon- en feestdagen, als er
 veel zeep in de stulp was. Hij was klein, hoekig, sterk en blijgezind.
 
 Als zijn werk gedaan was en hij met den valavond naar eene taveerne
 van den Brugschen steenweg ging, om met kuite zijn keelgat te spoelen,
 dat zwart was van koolstof, riepen al de vrouwen, die, op den dorpel
-van heur deur den koelen avond genoten, hem vriendelijk toe:
+van heur deur den koelen avond geNo.ten, hem vriendelijk toe:
 
 --Goên avond en klaar bier, kooldrager!
 
@@ -665,11 +665,11 @@ de zon, en vlug en vlijtig was als een bij.
 
 Zij en Klaas bebouwden getweeën hunnen akker en spanden zich als ossen
 vóór den ploeg. Zwaar was het om hem voort te trekken, doch zwaarder
-nog trok de egge, die met hare houten tanden den harden grond moest
+No.g trok de egge, die met hare houten tanden den harden grond moest
 scheuren. Toch deden zij het blij te moede, met een liedeken op
 de lippen.
 
-En de grond mocht nog zoo hard zijn en de zon hare heetste stralen
+En de grond mocht No.g zoo hard zijn en de zon hare heetste stralen
 op hen neerschieten: zij konden water en bloed zweeten als zij de
 egge trokken dat hunne knieën knikten--al hun lijden vergaten zij,
 als zij even stil stonden en Soetkin heur zacht gelaat naar Klaas
@@ -681,7 +681,7 @@ keerde, want dan kuste Klaas den spiegel van die teedere ziele.
 V.
 
 Den vooravond had men van de pui van 't gemeentehuis uitgeroepen dat
-Mevrouw, echtgenoote van keizer Karel, zwanger was en dat er gebeden
+Mevrouw, echtgeNo.ote van keizer Karel, zwanger was en dat er gebeden
 voor hare aanstaande verlossing moesten worden opgezegd.
 
 Gansch huiverend kwam Katelijne bij Klaas binnen.
@@ -710,7 +710,7 @@ land. Uilenspiegel wordt een meester in kwinkslagen en guitenstreken,
 maar goedhertig zal hij zijn, want zijn vader is Klaas, de wakkere
 arbeider, die in braafheid, eer en deugd zijn brood verdient. Keizer
 Karel en koning Philippus zullen hun leven lang kwaad doen, door
-oorlog en knevelarij en andere misdaden. Klaas, die heel de week werkt,
+oorlogs en knevelarij en andere misdaden. Klaas, die heel de week werkt,
 zal leven volgens recht en wet, bij zijn zuren arbeid zal hij lachen
 in stee van weenen: hij zal het zinnebeeld van de goede Vlaamsche
 werkers zijn. Uilenspiegel, immer jong en onsterfelijk, gaat de wereld
@@ -723,7 +723,7 @@ Uilenspiegel is uw geest; een lief en bevallig meisje, Uilenspiegel's
 gezellin en onsterfelijk als hij, zal uw hert zijn, en Lamme Goedzak,
 een dikke pens, uwe maag. En omhoog zullen de opeters van 't volk gaan,
 en omlaag hunne slachtoffers; omhoog de roovende wespen, omlaag de
-noeste bijen, en in den hemel zullen de wonden van Christus bloeden.
+No.este bijen, en in den hemel zullen de wonden van Christus bloeden.
 
 Toen Katelijne, de goede tooveres, dit gezegd had, viel zij in slaap.
 
@@ -756,7 +756,7 @@ gaf hem het zout en het water en heette hem Thijlbert, wat zeggen wil:
 Uit Onze Lieve Vrouwekerk ging men daar rechtover, in de Langestraat,
 eene taveerne binnen, die voor uithangbord een rozenkrans had, met
 eene pint in het midden. Zij dronken er zeventien pinten dobbele kuite
-en nog meer. Want in Vlaanderen, als men nat is, droogt men zich met
+en No.g meer. Want in Vlaanderen, als men nat is, droogt men zich met
 een vuur van bier in den buik. Zoo werd Uilenspiegel voor de vierde
 maal gedoopt.
 
@@ -777,7 +777,7 @@ Dien dag besloot Zijne Heilige Majesteit keizer Karel, groote feesten
 te houden, om de geboorte van zijn zoon te vieren. Evenals Klaas,
 besloot hij uit visschen te gaan, niet in de vaart, doch in de beurzen
 en tasschen zijner onderdanen. Daaruit is het dat vorstelijke lijnen
-gouden karolussen, gouden lammeren, rozenobels, dubloenen, zilveren
+gouden karolussen, gouden lammeren, rozeNo.bels, dubloenen, zilveren
 daelders en al die wonderbare visschen trekken, die, naar willekeur
 van den visscher, veranderen in fluweelen kleederen en schitterende
 edelgesteenten, in lekkeren wijn en smakelijke gerechten. Want de
@@ -806,14 +806,14 @@ van Zijne Heilige Majesteit begunstigd waren.
 Ten slotte en behalve deze bogen van pais, zouden er andere opgericht
 worden, waarop, in helle kleuren, minder goedertieren kenteekenen
 zouden prijken, zooals arenden, leeuwen, lansen, hellebaarden,
-vlammende spiesen, kanonnen, falkonetten, slangen met wijden mond,
-mitsgaders al ander oorlogstuig, om op zinnebeeldige wijze de macht
+vlammende spiesen, kaNo.nnen, falkonetten, slangen met wijden mond,
+mitsgaders al ander oorlogsstuig, om op zinnebeeldige wijze de macht
 en de kracht van Zijne Heilige Majesteit voor te stellen.
 
 En, voor het verlichten der kerk zou, als een blijk van de genade
 Zijner Majesteit, aan het gilde der keersgieters toegestaan worden,
 voor niet, over de twintig duizend waskeersen te leveren, waarvan de
-onopgebrande einden naar 't kapittel zouden gaan.
+oNo.pgebrande einden naar 't kapittel zouden gaan.
 
 Al de andere kosten zou de keizer zelf betalen, om aldus te toonen,
 dat het Zijner Goedertierenheid behaagde, zijne volkeren niet te zeer
@@ -823,24 +823,24 @@ Als de gemeente die bevelen uitvoerde, kwamen jammerlijke tijdingen uit
 Rome. Oranje, Alençon en Frundsberg, bevelhebbers van den keizer,
 waren binnen de heilige stede gedrongen en hadden er kerken,
 kapellen en huizen verwoest en geplunderd, niemand, priesters,
-nonnen, moeders noch kinderen, sparend. Den Heiligen Vader hadden zij
-gevangengenomen. De plundering duurde reeds een volle week; ridders en
+No.nnen, moeders No.ch kinderen, sparend. Den Heiligen Vader hadden zij
+gevangengeNo.men. De plundering duurde reeds een volle week; ridders en
 landsknechten doolden door Rome, zwelgend en brassend, met de wapens
 zwaaiend, op zoek naar de kardinalen, roepende en tierende, dat zij
 hen allen derwijze verminken zouden, dat geen hunner ooit paus zou
 worden. Enkelen hadden die bedreiging reeds ten uitvoer gebracht en
-dweilden langs de straten met halssnoeren van acht-en-twintig of meer
-bloedige bollen, groot als okkernoten. De wegen leken roode beken,
+dweilden langs de straten met halssNo.eren van acht-en-twintig of meer
+bloedige bollen, groot als okkerNo.ten. De wegen leken roode beken,
 waarin de verminkte lijken der vermoorden lagen.
 
-Onder het volk werd gezegd, dat de keizer, die geld noodig had, er
+Onder het volk werd gezegd, dat de keizer, die geld No.odig had, er
 wilde visschen in het bloed van de priesters, en dat hij bekend met
 het tractaat, den gevangen paus door zijne bevelhebbers opgelegd, hem
 dwong afstand te doen van al de versterkte plaatsen zijner Staten,
 400.000 dukaten te betalen en gevangen te blijven totdat aan die
 voorwaarden voldaan was.
 
-Nochtans was de droefheid van Zijne Majesteit zoo groot, dat hij al
+No.chtans was de droefheid van Zijne Majesteit zoo groot, dat hij al
 de toebereidselen van vreugde, feesten en vermakelijkheden afzegde
 en den heeren en edelvrouwen van zijn huis beval den rouw aan te nemen.
 
@@ -855,7 +855,7 @@ van het koninklijk huis, opdat zij hem, naar aloud gebruik, hunne
 wenschen en giften zouden bieden.
 
 Mevrouw de la Coena hing om zijn hals een zwarten steen tegen het
-vergif, zoo rond en zoo groot als eene hazelnoot, in een gouden
+vergif, zoo rond en zoo groot als eene hazelNo.ot, in een gouden
 ring gevat; Mevrouw de Chaussade bond aan een zijden draadje eene
 schelp, wolfsmuil geheeten, hangende op zijne maag, voor de goede
 spijsvertering; messire Van der Steen, uit Vlaanderen, bood hem een
@@ -911,7 +911,7 @@ Toen sprak Katelijne met eene stem, zacht als een ademtocht:
 
 --De booze geest, de zwarte nacht valt neer.--Daar meldt hij zijne
 komst, met het geschreeuw van den nachtuil.--Rillend aanroep ik--te
-vergeefs--de Heilige Maagd.--Voor hem, muren noch hagen, deuren noch
+vergeefs--de Heilige Maagd.--Voor hem, muren No.ch hagen, deuren No.ch
 vensters.--Licht als een geest, dringt hij overal binnen.--Krakende
 ladder.--Hij is bij mij, op den zolder waar mijne legerstee staat.--Hij
 grijpt mij in zijn koude armen, als marmer zoo hard.--IJskoud is zijn
@@ -934,7 +934,7 @@ Dan kuste zijn vader hem zoo dikwerf niet meer, maar voedde hem streng
 op, opdat hij geen weekeling worden zou.
 
 Als Uilenspiegel thuis kwam en kloeg, dat hij, bij een of anderen
-twist, klop gekregen had, kreeg hij er nog klop bij van Klaas,
+twist, klop gekregen had, kreeg hij er No.g klop bij van Klaas,
 omdat hij de anderen niet geklopt had: en, aldus opgebracht, kreeg
 Uilenspiegel den moed van een jongen leeuw.
 
@@ -948,7 +948,7 @@ En als zij niets gaf, begon Uilenspiegel te blaten als een lam. Maar
 Soetkin maakte dan veel leven met potten en pannen, om te gebaren
 dat ze hem niet hoorde. Dan weende Uilenspiegel, en de zoete moeder
 liet hare geveinsde hardheid af, kwam tot hem, streelde hem en vroeg:
-"Hebt gij genoeg met een denier?" Nu, gij moet weten, dat een denier
+"Hebt gij geNo.eg met een denier?" Nu, gij moet weten, dat een denier
 zes duiten gold.
 
 Zoo beminde zij hem te veel en, als Klaas er niet was, was Uilenspiegel
@@ -974,7 +974,7 @@ niet te boven gaat.
 
 --Wij zijn arm, sprak zij.
 
---Arm, zeide hij,... niet arm genoeg. Er zijn lage zielen, gieren
+--Arm, zeide hij,... niet arm geNo.eg. Er zijn lage zielen, gieren
 en raven, die ons zouden aanklagen, zoowel om een zak kolen als om
 een zak karolussen met Zijne Majesteit te deelen. Wat bezat het arme
 Tanneken, de weduw van Sies den kleermaker, die ze te Heist levend
@@ -983,7 +983,7 @@ van Engelsch tin, waarop eene buurvrouw loerde. Wantje Martens werd
 eerst in 't water geworpen; haar lijf dreef boven, en daarin zag
 men hekserij, weshalve zij als tooveres verbrand werd. Zij had wat
 gebroken meubelen, zeven gouden karolussen in een lederen tassche,
-en de aanklager vroeg er de helft van. Eilaas! nog tot morgen zou ik
+en de aanklager vroeg er de helft van. Eilaas! No.g tot morgen zou ik
 aldus kunnen spreken: maar wat baat het, vrouw: in Vlaanderen is het
 leven onhoudbaar om den wille van de plakkaten. Welhaast zal telken
 nacht de kar van den Dood dof door de straten rijden en wij zullen
@@ -996,7 +996,7 @@ en Brabant; als dusdanig is hij braaf en grootmoedig, geduldig
 en genadig.
 
 --Daarbij zou hij te veel verliezen, antwoordde Klaas, want de
-verbeurdverklaarde goederen komen hem bij erfenis toe.
+verbeurdverklaarde goederen komen hem bij erfestudent_id toe.
 
 Plotseling hoorde men de trompet en de cimbels van den
 stadsuitroeper. Op dat geluid kwamen Klaas en Soetkin, die beurt om
@@ -1030,13 +1030,13 @@ tenzij door een godgeleerde van naam, erkend door eene Universiteit,
 daartoe gemachtigd.
 
 Onder andere straffen besliste Zijne Heilige Majesteit, dat
-de verdachten nooit of nimmer een eerbaar ambt zouden kunnen
+de verdachten No.oit of nimmer een eerbaar ambt zouden kunnen
 bekleeden. En zij, welke in hunne dolingen hervielen of bleven
 volharden, zouden veroordeeld worden met een zacht of hard vuur,
 in een strooien huis of gebonden aan een paal te worden verbrand,
 al naar de sententie van den rechter. De anderen zouden omgebracht
 worden door het zweerd als zij edelen of goede burgers waren, de
-gemeene manslieden aan de galg geknoopt en de vrouwlieden levend
+gemeene manslieden aan de galg gekNo.opt en de vrouwlieden levend
 begraven. Om tot voorbeeld te strekken, zou hun hoofd op een paal
 worden gestoken. Ten profijte van den keizer was er verbeurte hunner
 goederen, overal waar verbeurdverklaring geschieden kon.
@@ -1085,7 +1085,7 @@ borstel in 't vuur, die door het schroeien der haren de lucht met
 een geweldigen stank vervulde.
 
 Dan begonnen de wijven al te gelijk te kijven en elkaar te beschuldigen
-de oorzaak te zijn van den stank: en allen streden het af en vlogen
+de oorzaak te zijn van den stank: en allen streden het af en vlogsen
 weldra elkander in 't haar; en dan wierp Judocus opnieuw borstels in
 het vuur en paardenhaar op den vloer. Als het gevecht zoo verwoed en
 de rook zoo dik werd, en het stof zoo hoog steeg, dat hij niets meer
@@ -1137,7 +1137,7 @@ der staffieren, in ruil waarvan zij den heremiet een halven florijn
 betaalden.
 
 En hunne processie was zoo lang, dat de keersen van de eersten
-opgebrand waren, toen die van de laatsten nog hare volle lengte hadden.
+opgebrand waren, toen die van de laatsten No.g hare volle lengte hadden.
 
 Klaas, Uilenspiegel en de ezel verlustigden zich met aldus een groote
 verscheidenheid breede, hooge, lange, puntige, fiere, ronde of slappe
@@ -1148,7 +1148,7 @@ andere, die phrygische mutsen leken. Sommige pelgrims hoewel met bolle
 wangen en dikke buiken, droegen helmen met uitgespreide vleugelen,
 doch hadden geenerlei zin tot vliegen. Anderen waren gekapt met
 zoogenaamde "salades", door de slakken onwaardig gekeurd omdat ze
-niet groen genoeg waren.
+niet groen geNo.eg waren.
 
 Maar het meerendeel had helmen, zoo oud en verroest, dat ze uit den
 tijd schenen te zijn van Gambrinus, koning van Vlaanderen en koning
@@ -1160,7 +1160,7 @@ Eensklaps begonnen klokken, pijpen, schalmeien, trommelen en het
 oudroest te kleppen, te fluiten, te schallen, te slaan en te kletteren.
 
 Het was het sein voor de pelgrims zich omme te keeren en bij groepen
-van zeven zich nu tegenover elkaar te plaatsen. Als uitdaging stak elk
+van zeven zich nu tegeNo.ver elkaar te plaatsen. Als uitdaging stak elk
 de brandende keers in het gelaat van zijn overman. Daardoor ontstond
 groot genies en daarna regende het stokslagen.
 
@@ -1203,11 +1203,11 @@ bedreven, om elkander zoo wreedelijk te mishandelen?
 Doch zonder hem te aanhooren, riep de heremiet:
 
 --Luieriken! gij verliest den moed. Als de vuisten moede zijn, zijn
-de voeten het immers nog niet! Zijn er onder U, die beenen hebben om
+de voeten het immers No.g niet! Zijn er onder U, die beenen hebben om
 te vluchten als hazen? Wat doet het vuur uit de steenen springen? Het
 ijzer, dat er op slaat!
 
-Op die woorden gingen die onnoozele pelgrims voort te vechten met
+Op die woorden gingen die onNo.ozele pelgrims voort te vechten met
 helmen, met handen en met voeten. 't Was een verwoede strijd, waarvan
 Argus met zijn honderd oogen niets hadde gezien dan stofwolken en
 hier en daar de punt van een helm.
@@ -1239,7 +1239,7 @@ en sprak tot de pelgrims:
 
 En roepend en stompend en zingend, trokken zij naar Meiborg terug. Al
 de vrouwen, oude en jonge, wachtten hen op den dorpel van de huizen,
-waar zij binnenvlogen als soldeniers in een stormenderhand veroverde
+waar zij binnenvlogsen als soldeniers in een stormenderhand veroverde
 stad.
 
 De klokken van Meiborg luidden al te gader: de jongens floten, riepen,
@@ -1326,7 +1326,7 @@ mij, doet niemand kwaad en toch willen ze u dooden!
 Uilenspiegel hield zijn buik vast van 't lachen.
 
 Terwijl Klaas door 't Land van Luik reed, hoorde hij zeggen, dat
-die van Rivage hongersnood leden en dat ze gesteld waren onder
+die van Rivage hongersNo.od leden en dat ze gesteld waren onder
 de jurisdictie van den officiaal, eene vierschaar van geestelijke
 rechters. Zij maakten opstand om brood en om wereldlijke rechters
 te bekomen. Eenigen werden onthoofd of gehangen, anderen uit het
@@ -1362,7 +1362,7 @@ korst brood, moet men het soms opeten, anders komen er wormen in.
 
 --Waarom, zegde Soetkin, veegt gij uwe vettige handen af aan uwe hooze?
 
---Aan mijne hooze? wel, om nooit met natte billen te loopen.
+--Aan mijne hooze? wel, om No.oit met natte billen te loopen.
 
 Daarop dronk Klaas een groote teug bier uit zijn tinnen beker.
 
@@ -1376,7 +1376,7 @@ Klaas antwoordde:
 
 Doch Uilenspiegel hernam:
 
---Gij drinkt al veertig en ik nog maar negen jaar; gij hebt al genoeg
+--Gij drinkt al veertig en ik No.g maar negen jaar; gij hebt al geNo.eg
 gedronken en mijne beurt is gekomen. Geef mij den beker en neem gij
 het kroezeken.
 
@@ -1435,7 +1435,7 @@ is, die U verwekte, arm schaapje, dat in mijn boezem leeft.
 
 Soetkin bracht een zoon en Katelijne eene dochter ter wereld. Beiden
 werden ten doop gebracht als zoon en dochter van Klaas. De knaap werd
-Hans genoemd, maar bleef niet in leven; het meisje werd Nele geheeten
+Hans geNo.emd, maar bleef niet in leven; het meisje werd Nele geheeten
 en groeide flink op.
 
 Aan vier bekers dronk zij levenssap: aan de borsten van Soetkin en
@@ -1446,7 +1446,7 @@ gevraagd van waar die kwam, zonder dat zij moeder was.
 
 Als Nele gespeend was, nam Katelijne heure dochter bij zich en liet
 haar niet eerder naar Soetkin gaan, dan nadat zij heur "moeder"
-genoemd had.
+geNo.emd had.
 
 En de buren zeiden, dat het schoon was van Katelijne, die have en
 goed bezat, het kind op te voeden, want Soetkin en Klaas leefden
@@ -1474,7 +1474,7 @@ paardekop.
 Uilenspiegel sprak:
 
 --Wel, ik zie hier een heelen mensch en die ben ik; verder zie ik
-een halven mensch, te weten, uw hoofd en borst, en daarbij nog den
+een halven mensch, te weten, uw hoofd en borst, en daarbij No.g den
 kop van uw peerd.
 
 --Waar zijn uw vader en moeder? vroeg de man.
@@ -1527,11 +1527,11 @@ Treurig antwoordde Klaas:
 van zijne soort. God was vol wreedheid, toen hij ons zulk een zoon
 gaf. Toen Thijl ter wereld kwam, zag ik in hem de vreugd van onzen
 ouden dag, een werktuig te meer in ons huis; ik meende hem een
-handwerk te leeren, maar 't boosaardige noodlot maakt hem tot een
+handwerk te leeren, maar 't boosaardige No.odlot maakt hem tot een
 schelm, een dagdief.
 
 --Wees niet te gestreng, man, sprak Soetkin. Onze zoon is maar negen
-jaar, hij is nog in den roes van de eerste jeugd. Moet hij, als de
+jaar, hij is No.g in den roes van de eerste jeugd. Moet hij, als de
 boomen, niet eerst zijne hulsels afwerpen, alvorens zich te kunnen
 tooien met zijne bladeren, die, voor den boom des volks, de eer en de
 deugd zijn? 't Is een kleine guit, ik weet het, maar zijne slimheid zal
@@ -1540,8 +1540,8 @@ aanwendt, in stee van ze tot kwade parten te gebruiken. Hij steekt
 geerne den draak met een ieder; maar later zal hij zijn plaats vinden
 in een lustige broederschap. Hij lacht gedurig; maar de gezichten,
 die zuur zien vóór hunne rijpheid, zijn een slecht voorteeken voor
-later. Zoo hij loopt, is 't dat hij zulks noodig heeft om te groeien;
-zoo hij niet werkt, is het dat hij nog niet begrijpt, dat werken een
+later. Zoo hij loopt, is 't dat hij zulks No.odig heeft om te groeien;
+zoo hij niet werkt, is het dat hij No.g niet begrijpt, dat werken een
 plicht is en als hij somwijlen dag en nacht, een halve week uitblijft,
 is het dat hij niet beseft hoeveel verdriet hij ons aandoet, want
 hij heeft een goed hart en ziet ons geerne.
@@ -1604,7 +1604,7 @@ dier te balken en te stampen en uit al zijne kracht aan den paal te
 trekken. Bij den eersten schok ging de kuip los, die tusschen de
 twee haken hing, en al het wijwater kletste op de tent en op hen,
 die er in waren. Weldra stortte de tent in en de aanwezigen, die naar
-de geschiedenis van Maria van Egypte luisterden, lagen als onder een
+de geschiedestudent_id van Maria van Egypte luisterden, lagen als onder een
 natten mantel begraven. En Uilenspiegel en zijne vrienden hoorden van
 onder het doek groote beroering en geweeklaag, want de geloovigen,
 die binnen waren, beschuldigden malkander de kuip omvergetrokken
@@ -1647,10 +1647,10 @@ pijn, deed het hem goed, maar hij lachte niet.
 's Anderen daags haalde hij elders in de gangen van het paleis
 dezelfde streken uit. Edelvrouwen, heeren en schildknapen, die hem
 voorbijgingen, deed hij struikelen, en als zij vielen en zich bezeerden
-deed hem dat genoegen, maar hij lachte niet.
+deed hem dat geNo.egen, maar hij lachte niet.
 
 En zoo iemand hem aanraakte en niet viel, huilde hij alsof hij geslagen
-was: en de ontsteltenis ziende, was hij blij, maar hij lachte niet.
+was: en de ontsteltestudent_id ziende, was hij blij, maar hij lachte niet.
 
 Zijne Majesteit hierover verwittigd, beval, dat men geen acht op den
 infant moest geven, zeggende, zoo hij niet wilde dat men hem trapte,
@@ -1660,7 +1660,7 @@ Zulks mishaagde Philippus, doch hij zei niets; men zag hem niet meer,
 tenzij in den tuin, wanneer hij, bij helderen zomer dag, zijn schraal
 lichaampje in de zonne ging warmen.
 
-En als keizer Karel, van den oorlog teruggekeerd, zijn zoon vol
+En als keizer Karel, van den oorlogs teruggekeerd, zijn zoon vol
 somberheid zag zitten, sprak hij:
 
 --Mijn zoon, hoe zeer verschilt gij van mij! Op uwen leeftijd klom ik
@@ -1697,7 +1697,7 @@ de poëten in mijmering door te brengen? Laat hen hunne perkamenten
 met inkt bemorsen, in stilte, eenzaamheid en bespiegeling; aan u
 zoon van het zweerd, behoort het warme bloed, het oog van den arend,
 de list van den vos, de kracht van een Hercules. Waarom maakt gij het
-teeken des kruises? Een leeuwenwelp mag geen paternosterknauwer zijn!
+teeken des kruises? Een leeuwenwelp mag geen paterNo.sterknauwer zijn!
 
 --Het Angelus, heer vader, antwoordde de infant.
 
@@ -1707,10 +1707,10 @@ teeken des kruises? Een leeuwenwelp mag geen paternosterknauwer zijn!
 XIX.
 
 Bloei- en Zomermaand waren dat jaar oprecht de maanden der
-bloemen. Nooit zag men, in Vlaanderen, zulke welriekende hagedoornen,
+bloemen. No.oit zag men, in Vlaanderen, zulke welriekende hagedoornen,
 in de hovingen zooveel rozen, jasmijn en kamperfoelie. Als de
 Westenwind de geuren van dat bloemenland naar 't Oosten dreef, stak
-iedereen, en meest nog in Antwerpen, verrukt den neus omhoog, zeggende:
+iedereen, en meest No.g in Antwerpen, verrukt den neus omhoog, zeggende:
 
 --Riekt gij dien goeden wind, die uit Vlaanderen waait?
 
@@ -1727,17 +1727,17 @@ De zwermen bestonden uit dertig duizend werkbijen en twee duizend
 zevenhonderd hommels. De honigraten waren zoo lekker en van zulke
 zeldzame hoedanigheid, dat de deken van Damme er elf zond aan keizer
 Karel, als dankzegging omdat hij, door zijne ordonnantiën de Heilige
-Inquisitie weder ingevoerd had. Philippus at de honigraten op, maar
-hij had er geen genot van.
+Inqucontenttie weder ingevoerd had. Philippus at de honigraten op, maar
+hij had er geen geNo.t van.
 
 Schooiers, bedelaars, rabauwen en heel die bende luiaards, die vadsig
-langs de wegen slenteren en zich liever laten opknoopen dan zich aan
+langs de wegen slenteren en zich liever laten opkNo.open dan zich aan
 eenigerhande bezigheid over te leveren, kwamen van heinde en verre
 aanloopen, verlekkerd door den honiggeur. En 's nachts zwierven zij
 in groote menigte door velden en hoven.
 
 Klaas had korven gemaakt om er bijenzwermen heen te lokken; eenige
-waren gevuld, andere nog ledig. Klaas bleef heel den nacht waken om
+waren gevuld, andere No.g ledig. Klaas bleef heel den nacht waken om
 op zijn goed te letten. Als hij moede was, zegde hij tot Uilenspiegel
 zijne plaats in te nemen. Deze deed het gewillig.
 
@@ -1814,17 +1814,17 @@ Als Uilenspiegel tot klant een oudgediende kreeg, liet hij, in stee
 van zijn gezicht, in 't midden van de lijst een schotel vleesch en
 brood zien, en sprak hij:
 
---De oorlog zal u tot gehakt maken; wat geeft gij mij om de
-voorzegging, o snorrebaard, verzot op sakkers met wijden mond?
+--De oorlogs zal u tot gehakt maken; wat geeft gij mij om de
+voorzegging, o sNo.rrebaard, verzot op sakkers met wijden mond?
 
 En als een oud heertje aan Uilenspiegel zijn poezelig wijfje liet
-zien, verborg de snaak zijn gelaat nogmaals en toonde in de lijste een
+zien, verborg de snaak zijn gelaat No.gmaals en toonde in de lijste een
 boompje, aan welks takken messen, koffertjes, kammen en schrijfgerei
 hingen, alles van hoorn vervaardigd, en zeide:
 
 --Vanwaar komen die schoone snuisterijen, messire? is het niet van den
 horenboom, die groeit in den boomgaard der oude manslieden? Wie zal
-nog zeggen, dat horendragers van geenerlei nut zijn in de samenleving?
+No.g zeggen, dat horendragers van geenerlei nut zijn in de samenleving?
 
 En Uilenspiegel toonde in de lijste, nevens den boom, zijn jeugdig
 gezicht.
@@ -1846,10 +1846,10 @@ Aan een dikken monnik, die hem vroeg om zijn tegenwoordig en toekomstig
 gezicht te zien, antwoordde Uilenspiegel:
 
 --Gij zijt eene hespenkast, en een bierkelder zult gij ook zijn,
-want zout noodt tot drinken, niet waar, dikzak? Geef mij een oortje,
+want zout No.odt tot drinken, niet waar, dikzak? Geef mij een oortje,
 omdat ik de waarheid zei.
 
---Mijn zoon, sprak de monnik, nooit dragen wij geld op ons.
+--Mijn zoon, sprak de monnik, No.oit dragen wij geld op ons.
 
 --Dan is het, antwoordde Uilenspiegel, dat het geld u op zich draagt,
 want mij is 't bekend, dat gij het steekt tusschen twee zolen, onder
@@ -1866,7 +1866,7 @@ Daarna toonde hij ook aan de lieden van Damme, van Brugge, van
 Blankenberge, tot zelfs van Oostende, hunnen spiegel.
 
 En in stee van te zeggen in Vlaamsche sprake: "Ik ben Ulieden spiegel",
-zei hij kortweg: "Ik ben Ulen spiegel", gelijk thans nog gezegd wordt
+zei hij kortweg: "Ik ben Ulen spiegel", gelijk thans No.g gezegd wordt
 in Oost- en West-Vlaanderen.
 
 En zóó kwam hij aan zijn bijnaam Uilenspiegel.
@@ -1932,7 +1932,7 @@ spelletje zoo voortging, hij hem de stulp uit zou jagen.
 
 XXII.
 
-De keizer, van den oorlog teruggekeerd, vroeg waarom zijn zoon
+De keizer, van den oorlogs teruggekeerd, vroeg waarom zijn zoon
 Philippus hem niet was komen begroeten.
 
 De aartsbisschop-leermeester van den infant antwoordde, dat hij niet
@@ -1974,8 +1974,8 @@ oogen, waar geenerlei liefde in blonk.
 
 De infant boog het hoofd.
 
---Waart gij wreedaardig genoeg om het te bedrijven, wees dan vrank
-genoeg om het te bekennen.
+--Waart gij wreedaardig geNo.eg om het te bedrijven, wees dan vrank
+geNo.eg om het te bekennen.
 
 De infant zweeg.
 
@@ -2026,12 +2026,12 @@ duivel in een wijwatervat, in zijn slaap het diertje zou bezeeren.
 
 Maar Uilenspiegel deed zijne goesting; hij verzorgde zijn hond zóó
 goed, dat de gekwetste na zes dagen liep zooals de meesten zijner
-verwaande natuurgenooten, met den steert omhoog.
+verwaande natuurgeNo.oten, met den steert omhoog.
 
 En de schoolmeester hiet hem Titus Bibulus Snuffius: Titus in memorie
 van zekeren goeden Romeinschen keizer, dewelke dwalende honden placht
 op te nemen; Bibulus, omdat de hond eene dronkemansliefde voor kuite
-en bruinbier had, en Snuffius omdat hij steeds met den snoet in
+en bruinbier had, en Snuffius omdat hij steeds met den sNo.et in
 rattenholen en mollenritten aan 't snuffelen was.
 
 
@@ -2094,7 +2094,7 @@ Uilenspiegel danste voort en antwoordde:
 
 --Ik heb niet gezegd uwe schoenen aan te trekken, doch er mee te
 dansen. Nu, ik dans, en alles danst mee in mijn voorschoot. Ziet gij
-het niet met uwe paddenoogen? Betaalt mij mijn drie oortjes.
+het niet met uwe paddeNo.ogen? Betaalt mij mijn drie oortjes.
 
 Doch zij jouwden hem uit en schreeuwden, dat zij hunne schoenen
 moesten terughebben.
@@ -2131,7 +2131,7 @@ heur aanbiddelijk erf, het hemelsch privilege van liefde schonk. De
 uitverkorene heurs herten was een schoon en fier ridder. Elken dag
 op vast uur, ging zij tot hem, hetgeen Philippus wist.
 
-Hij zette zich op eene bank tegenover een venster en wachtte. En
+Hij zette zich op eene bank tegeNo.ver een venster en wachtte. En
 als zij hem voorbijging met flikkerend oog en met rozeroode lippen,
 en glanzend van jeugd en van liefde in haar kleed van goudbrocaat,
 zag zij den infant, die, zonder zich van zijne plaats te verheffen,
@@ -2155,13 +2155,13 @@ laas! ik heb het vergeten.
 De arme vrouw zegde een Vader-ons, doch tamelijk vlug, maar hij dwong
 haar telkens tot langzamer spreken.
 
-En aldus noodzaakte hij heur het tot tienmaal toe te zeggen, aan haar,
+En aldus No.odzaakte hij heur het tot tienmaal toe te zeggen, aan haar,
 die op dit uur aan andere gebeden dacht.
 
 Daarna sprak hij vleiend van heure schoone gouden lokken, van heure
 heldere tint, heur klare oogen, maar niets dorst hij zeggen van
-heur gevleesde schouderen, noch van haren fraai gevormden boezem,
-noch van iets anders.
+heur gevleesde schouderen, No.ch van haren fraai gevormden boezem,
+No.ch van iets anders.
 
 Zij meende te mogen heengaan en blikte reeds naar den tuin waar zij
 haren minnaar wachtte, toen hij vroeg of ze wist welke de deugden
@@ -2176,15 +2176,15 @@ Hij ried haar aan zich zedig te kleeden en alles wat heur was,
 zorgvuldiglijk te verbergen.
 
 Zij knikte ten teeken van goedkeuring en zeide, dat zij zich voor
-Zijne Noordpoolachtige Hoogheid liever met tien berenhuiden dan met
+Zijne No.ordpoolachtige Hoogheid liever met tien berenhuiden dan met
 eene el neteldoek bedekken zou.
 
 En terwijl hij onthutst was over dit antwoord, nam zij lachende
 de vlucht.
 
-Nochmaals was het vuur der jeugd in de borst van den infant ontbrand:
+No.chmaals was het vuur der jeugd in de borst van den infant ontbrand:
 maar het was dit gloeiende vuur niet, dat de sterke zielen tot groote
-daden drijft, noch het zoete vuur, dat de teedere herten doet weenen:
+daden drijft, No.ch het zoete vuur, dat de teedere herten doet weenen:
 't was een somber vuur uit de helle, door Satan ontstoken. En het
 glom in zijne grijze oogen, gelijk de maan boven een kerkhof, in
 winternacht. En het brandde hem wreedelijk.
@@ -2196,9 +2196,9 @@ zijne lekkernijen at en waar een groote menigte vliegen waren, om den
 wille van de brokkelingen. Daar streelde hij zichzelven, terwijl hij de
 vliegen met den kop tegen de ruiten plette en er met honderden doodde,
 totdat zijne vingeren te danig beefden om hunne bloedige bezigheid
-voort te zetten. En in die wreede uitspanning vond hij een genot,
+voort te zetten. En in die wreede uitspanning vond hij een geNo.t,
 mits geilheid en wreedheid twee eerlooze zusteren zijn. Als hij
-uit dat hok kwam, was hij nog somberder dan te voren en een ieder
+uit dat hok kwam, was hij No.g somberder dan te voren en een ieder
 ontvluchtte het bleeke gelaat van dien terugstootenden prins.
 
 En de treurige Hoogheid leed, want slecht herte is smerte.
@@ -2225,9 +2225,9 @@ Snuffius, die jankte.
 --Stoute jongen, sprak zij tot Uilenspiegel, wilt ge wel ophouden
 dien armen hond zoo te doen huilen!
 
-Maar Uilenspiegel bezag haar en blies nog harder op zijnen
-doedelzak. En Bibulus Snuffius jankte nog jammerlijker, en Nele
-schaterlachte nog luider.
+Maar Uilenspiegel bezag haar en blies No.g harder op zijnen
+doedelzak. En Bibulus Snuffius jankte No.g jammerlijker, en Nele
+schaterlachte No.g luider.
 
 De bottelier ontstak in woede, wees naar Uilenspiegel en sprak tot
 de edelvrouwe:
@@ -2256,7 +2256,7 @@ in bewondering stond.
 --Zijt gij niet beschaamd, voor een jongen snaak als gij, de vrouwen
 aldus te bezien?
 
-Uilenspiegel bloosde een weinig, speelde voort en bekeek heur nog meer.
+Uilenspiegel bloosde een weinig, speelde voort en bekeek heur No.g meer.
 
 --Ik heb U gevraagd, hernam zij, of de weg niet veranderd is, die
 van Damme naar Dudzele leidt?
@@ -2304,9 +2304,9 @@ Snuffius, die, met den steert in de lucht, fier naast zijn meester
 stapte.
 
 Geruimen tijd reden en gingen zij aldus voort, maar Uilenspiegel was
-niet op zijn gemak; stom als een visch snoof hij den fijnen benjoëreuk
+niet op zijn gemak; stom als een visch sNo.of hij den fijnen benjoëreuk
 op, die opsteeg uit de kleeren van de dame, en hij bekeek, ter sluip,
-heur schoon paardentuig, heure zeldzame kleinooden en juweelen, en ook
+heur schoon paardentuig, heure zeldzame kleiNo.oden en juweelen, en ook
 heur zachtaardig uitzicht, heure schitterende oogen, heuren schoonen
 boezem en heur haar, dat als een gouden helmet in de zonne schitterde.
 
@@ -2348,14 +2348,14 @@ niet gaan?
 
 --Een karolus?
 
---Neen, sprak Uilenspiegel nog. En toch, voegde hij er bij met
+--Neen, sprak Uilenspiegel No.g. En toch, voegde hij er bij met
 een zucht, zou ik dien liever dan eene mosselschelp in moeder heur
 tassche zien.
 
 De dame glimlachte, en eensklaps riep zij uit:
 
 --Ik ben mijne beugeltassche kwijt, een schoone zeldzame tassche van
-zijdelaken, met fijne perelen geborduurd. Te Damme had ik ze nog aan
+zijdelaken, met fijne perelen geborduurd. Te Damme had ik ze No.g aan
 mijne ceintuur bevestigd.
 
 Uilenspiegel verroerde zich niet, maar de bottelier ging naar de
@@ -2450,7 +2450,7 @@ En glimlachend zag hij heur liefderijk aan.
 Uilenspiegel.
 
 --Ga, sprak zij, ga bij uw schoone dame met haar zijden kleed, die
-hebt gij genoeg doen lachen.
+hebt gij geNo.eg doen lachen.
 
 Toen zong Uilenspiegel:
 
@@ -2466,7 +2466,7 @@ Toen zong Uilenspiegel:
     Als Nele vroo wil zijn....
 
 
---Gemeene man, sprak zij, gij lacht mij dan noch uit!
+--Gemeene man, sprak zij, gij lacht mij dan No.ch uit!
 
 --Nele, sprak Uilenspiegel, ik ben een man, dat is waar, maar gemeen
 ben ik niet, want onze adellijke familie, eene schepenfamilie, voert
@@ -2484,7 +2484,7 @@ Uilenspiegel klopte heel zachtjes op heuren rug en sprak:
 --Kus een vrouwtje en ze zal u kloppen; klop een vrouwtje en ze zal
 u kussen. Kus mij dan, liefste, vermits ik u klopte.
 
-Nele keerde zich om. Hij opende zijne armen en, nog weenend, wierp
+Nele keerde zich om. Hij opende zijne armen en, No.g weenend, wierp
 zij er zich in en vroeg:
 
 --Zult ge ginder niet meer gaan, Thijl?
@@ -2524,21 +2524,21 @@ was bij hem, alsmede de prins van Oranje. Het gemeen en de kleine
 ambachten hadden geerne die kinderlijke intrede belet en de tachtig
 duizend man van de stad en den bijvang op de been gebracht; maar de
 hoogpoorters verzetten zich daartegen, want zij vreesden, dat het volk
-de overhand zou krijgen. Nochtans had de stad Gent haren zoon met zijne
-vier duizend peerden in de pan kunnen hakken. Maar zij beminde hem nog,
+de overhand zou krijgen. No.chtans had de stad Gent haren zoon met zijne
+vier duizend peerden in de pan kunnen hakken. Maar zij beminde hem No.g,
 en de kleine ambachten zelven hadden weder vertrouwen gekregen.
 
 Karel ook had haar lief, maar 't was om het geld, dat hij van haar
-in zijne kisten had en nog van haar trekken wilde.
+in zijne kisten had en No.g van haar trekken wilde.
 
 Toen hij zich meester gemaakt had van de stad, stelde hij overal
 krijgswachten en liet hij dag- en nachtronden doen. Daarna sprak hij,
 in groote statie, de sententie over de stede uit.
 
-De voornaamste poorters moesten vóór zijnen troon vergiffenis komen
+De voornaamste poorters moesten vóór zijnen troon vergiffestudent_id komen
 vragen, met een strop om den hals; Gent werd schuldig verklaard aan
 de ergste misdaden, dewelke zijn: ontrouw, inbreuk op de tractaten,
-ongehoorzaamheid, muiterij, opstand en majesteitsschennis. De keizer
+ongehoorzaamheid, muiterij, opstand en majesteitsschenstudent_id. De keizer
 verklaarde alle geschonken privileges, rechten, vrijheden, costumen
 en gebruiken verbeurd en, de toekomst verbindende alsof hij God zelf
 was, bepaalde hij verder, dat zijne opvolgers, bij hunne komst als
@@ -2551,7 +2551,7 @@ kogels kon doorboren.
 
 Als een slechte zoon, die met ongeduld naar den dood zijner ouderen
 wacht, verbeurde hij alle goederen en eigendommen van Gent, inkomsten
-en panden, geschut en oorlogstuig.
+en panden, geschut en oorlogsstuig.
 
 En hij vond, dat de stad te goed verdedigd was: daarom deed hij den
 Rooden Toren, den Paddenhoektoren, de Braampoort, de Steenpoort,
@@ -2566,17 +2566,17 @@ wonderen van: men heeft ons bedrogen.
 
 En die van Gent antwoordden:
 
---Keizer Karel heeft de stad heure krone ontnomen.
+--Keizer Karel heeft de stad heure krone ontNo.men.
 
 En dit zeggende, waren zij grammoedig en beschaamd. En uit het puin
 van de poorten haalde de keizer steenen voor zijne vesting.
 
-Hij wilde, dat Gent arm werd, daar aldus de stad noch door arbeid,
-noch door handel of geld, zich tegen zijne stoutmoedige inzichten
+Hij wilde, dat Gent arm werd, daar aldus de stad No.ch door arbeid,
+No.ch door handel of geld, zich tegen zijne stoutmoedige inzichten
 verzetten kon; daarom veroordeelde hij haar tot het betalen van het
 geweigerde aandeel in de schatting van vierhonderd duizend gouden
 karolusgulden en, daarboven, honderd vijftig duizend karolussen in
-eens, en elk jaar nog zes duizend als eeuwigdurende rente. Hij had
+eens, en elk jaar No.g zes duizend als eeuwigdurende rente. Hij had
 geld van de stad in leening gekregen en moest haar voor hetzelve
 eene rente betalen van honderd vijftig pond grooten. Met geweld deed
 hij zich de schuldbrieven overhandigen en verscheurde ze. En op die
@@ -2587,7 +2587,7 @@ hij stak haar eenen dolk in de borst, om bloed te hebben, daar hij
 geene melk meer vond.
 
 Toen bezag hij Roeland, de schoone klokke, en aan haren klepel liet hij
-den poorter opknoopen, die storm geluid had, om de stad ten strijde
+den poorter opkNo.open, die storm geluid had, om de stad ten strijde
 te roepen, ten einde heur recht te verdedigen. Geene genade had hij
 voor Roeland, de fiere klokke, de tong zijner moeder, waarmee zij
 tot Vlaanderen sprak:
@@ -2655,7 +2655,7 @@ allerlei verwenschingen naar het hoofd stuurde.
 
 Toen sprak Klaas:
 
---Mijn zoon, nooit moogt ge aan mensch of dier de vrijheid ontnemen,
+--Mijn zoon, No.oit moogt ge aan mensch of dier de vrijheid ontnemen,
 want die is het hoogste goed. Laat een iegelijk de zonne zoeken als hij
 koude heeft, en de schaduw als hij het warm heeft. En God oordeele
 Zijne Heilige Majesteit, die het vrije geloof in Vlaanderenland
@@ -2694,9 +2694,9 @@ riep hij gedurig:
 --Snijdt mijne voeten af! Snijdt mijne voeten af!
 
 En van verre hoorde Philippus die bange kreten, en hij trilde van
-genot, maar hij lachte niet.
+geNo.t, maar hij lachte niet.
 
-De eeredames verlieten koningin Maria om de voltrekking van het vonnis
+De eeredames verlieten koningin Maria om de voltrekking van het vonstudent_id
 bij te wonen: na haar volgde de hertoginne van Alva, die bij het hooren
 van de kreten van den Vlaamschen kunstenaar, ook het schouwspel wilde
 zien en de Koningin alleen liet.
@@ -2766,12 +2766,12 @@ Dikwerf dwaalden Uilenspiegel en Nele getweeën langs de wegen. Nele
 ging aan Uilenspiegel's arm en hield hem met hare twee handjes
 vast. Uilenspiegel had dit geerne en sloeg soms zijn arm om Nele's
 middel, om heur beter vast te houden, zegde hij. En dit deed heur
-genoegen, doch zij uitte geen woord.
+geNo.egen, doch zij uitte geen woord.
 
 De wind voerde den balsemgeur der beemden over de wegen; in de verte
 loeide traagzaam de zee. Uilenspiegel stapte fier vooruit; als een
 jonge duivel, en Nele volgde schuchter als eene heilige uit den hemel,
-beschaamd over 't genot dat zij smaakte.
+beschaamd over 't geNo.t dat zij smaakte.
 
 Zij leunde heur hoofdje op den schouder van Uilenspiegel: hij nam
 heure handjes in de zijne en kuste heur, al gaande, op het voorhoofd,
@@ -2819,7 +2819,7 @@ Lamme, die op alle Zon- en feestdagen van zijne moeder drie oortjes
 kreeg, trakteerde de jonge snaken.
 
 Hij trok dus met hen in het Roode Schild, bij Jan van Liebeke, die
-Kortrijkschen dobbelen knollaard opbracht.
+Kortrijkschen dobbelen kNo.llaard opbracht.
 
 De drank verhitte hunne hersenen en, wijl zij over kerken en gebeden
 spraken, uitte Uilenspiegel de meening, dat zielmissen enkel voordeel
@@ -2832,8 +2832,8 @@ dagen bleef hij in den kerker opgesloten, zonder iemand te zien. De
 cipier at de drie kwart van zijn eten op. Intusschentijd deed men
 onderzoek over het gedrag van den beklaagde. Er werd alleen bevonden,
 dat hij een meedoogenlooze spotter was, die met iedereen gekscheerde,
-maar dat hij nooit het minste kwaad gesproken had noch van den Heere
-God, noch van de Maagd Maria, noch van de santen. Weshalve de sententie
+maar dat hij No.oit het minste kwaad gesproken had No.ch van den Heere
+God, No.ch van de Maagd Maria, No.ch van de santen. Weshalve de sententie
 dan ook zacht was; want men hadde hem kunnen brandmerken of geeselen
 met schorpioenen.
 
@@ -2854,7 +2854,7 @@ eene kuip.
 
 En het volk aanhoorde hem devotelijk, doch niet zonder lachen.
 
-Op den Eersten-Sinksendag, moest hij nogmaals de processie volgen; hij
+Op den Eersten-Sinksendag, moest hij No.gmaals de processie volgen; hij
 was barrevoets en blootshoofds, in zijn hemde, met eene waskeers in de
 hand. Bij het binnengaan in 't portaal, met zijne keers eerbiediglijk
 in de hand, hoewel hij moeite deed om niet in lachen uit te bersten,
@@ -2875,7 +2875,7 @@ hem werd tevens opgelegd eene bedevaart naar Rome te doen en terug
 te komen met de Pauselijke absolutie.
 
 Klaas moest drie gulden voor deze sententie betalen, maar hij gaf er
-nog eenen aan zijn zoon en daarboven eene pelgrimspij.
+No.g eenen aan zijn zoon en daarboven eene pelgrimspij.
 
 Op den dag van 't vertrek was Uilenspiegel 't hert in, toen hij
 Klaas en Soetkin kuste, want ze schreide bitter, de arme moeder. Zij
@@ -2903,7 +2903,7 @@ zag voortgaan, liep ze naar hem en sprong hem om den hals:
 --Schoon, misschien, antwoordde Uilenspiegel, maar toch zoo frisch
 niet als gij, want zij zijn allen verbrand van de zonne.
 
-Lang nog stapten zij samen voort: Uilenspiegel was nadenkend en
+Lang No.g stapten zij samen voort: Uilenspiegel was nadenkend en
 prevelde van tijd tot tijd:
 
 --Die zielmissen zullen ze mij betalen.
@@ -2914,7 +2914,7 @@ Uilenspiegel antwoordde:
 
 --Alle dekenen, parochiepapen, geestelijken, kosters en andere
 hooge en lage zotskappen, die ons allerhande domheden willen doen
-slikken. Was ik een noeste arbeider geweest, dan was ik voor drie jaar
+slikken. Was ik een No.este arbeider geweest, dan was ik voor drie jaar
 mijn dagloon bestolen, met hunne bedevaart. Maar 't is de arme Klaas,
 die betaalt. Mijne drie jaar zal ik hun honderdvoudig betaald zetten;
 ik zal hun eene zielmis zingen, die hun aan de ribben zal hangen.
@@ -2947,13 +2947,13 @@ waar het schavot voor haar gereed stond. Uilenspiegel volgde haar
 met de menigte, die achter heur huilde en tierde. Op de Groote Markt
 teruggekomen, werd zij op het schavot gebracht, aan eenen paal
 gebonden, en de beul legde voor hare voeten een hoop gras en een
-klomp aarde: de bediedenis van het graf.
+klomp aarde: de bediedestudent_id van het graf.
 
 Ook zei men aan Uilenspiegel, dat ze vooraf in 't gevang gegeeseld was.
 
 Voortgaande, ontmoette hij Hendrik Marischal, schooier, die in de
 kasselrij West-Ieperen gehangen was geweest; rond den hals toonde
-hij nog het merk van de koorden. Hij hing al in de lucht, zegde hij,
+hij No.g het merk van de koorden. Hij hing al in de lucht, zegde hij,
 en was verlost geworden alleenlijk door een goed gebed te doen tot
 Onze-Lieve-Vrouwe van Halle, zoodanig, dat, toen de baljuws en de
 rechters vertrokken waren, door een echt mirakel de koorden braken
@@ -2965,7 +2965,7 @@ leugen liet rondventen, omdat hij een perkament had, afgegeven door
 den deken van Onze-Lieve-Vrouwe van Halle, die, door het vertelsel
 van dien Hendrik Marischal, de galgenazen in grooten getale met rijke
 offeranden naar zijne kerk lokte. En Onze-Lieve-Vrouwe van Halle werd,
-zeer lang nog, Onze-Lieve-Vrouwe der Gehangenen genoemd.
+zeer lang No.g, Onze-Lieve-Vrouwe der Gehangenen geNo.emd.
 
 
 
@@ -3011,7 +3011,7 @@ aanschouwen van de boomen, van de beemden, van de heldere zonne.
 Als hij drie dagen lang gegaan had, kwam hij omtrent Brussel, in de
 machtige gemeente Ukkel. Vóór het gasthof de Trompet, werd zijn neus
 gestreeld door een hemelschen geur van stoverije. Aan een kleinen
-schooier, die den reuk van de saus opsnoof, vroeg hij ter eere van
+schooier, die den reuk van de saus opsNo.of, vroeg hij ter eere van
 welken heilige die wierook omhoog steeg? De kleine antwoordde, dat
 de broeders van de Goede Tronie na de vespers moesten bijeenkomen
 om de herinnering te vieren van de verlossing der gemeente door hare
@@ -3021,7 +3021,7 @@ Uilenspiegel zag van verre eenen staak met een gaai erop, rond
 denwelken vrouwen met bogen liepen; hij vroeg of de vrouwlieden nu
 boogschieters waren geworden?
 
-De jongen snoof nog eens den reuk van de keuken op en antwoordde, dat,
+De jongen sNo.of No.g eens den reuk van de keuken op en antwoordde, dat,
 in den tijd van den goeden hertog, die zelfde bogen, in de handen der
 Ukkelsche vrouwen, meer dan honderd baanstroopers van het leven naar
 den dood hadden gestuurd.
@@ -3042,8 +3042,8 @@ wijf met een gouden ketting om den hals.
 De schooier, in zijn schik, omdat hij zoo lekker gegeten had, zegde
 tot Uilenspiegel dat die jonge, schoone vrouw de koningin van de
 gaaischieting was, dat zij Mietje heette en de vrouw was van messire
-Renonckel, schepene van de gemeente. Dan vroeg hij aan Uilenspiegel
-nog zes duiten om te drinken: Uilenspiegel gaf ze hem. Toen hij
+ReNo.nckel, schepene van de gemeente. Dan vroeg hij aan Uilenspiegel
+No.g zes duiten om te drinken: Uilenspiegel gaf ze hem. Toen hij
 gegeten en gedronken had, zette hij zich in de zonne op de hurken,
 en kuischte met zijne nagelen zijne tanden.
 
@@ -3086,7 +3086,7 @@ ortolanen, lijsters of sneppen.
 
 --'t Is te zien, spraken zij, maar wij zijn niet te koop.
 
---Noch te geven? vroeg hij.
+--No.ch te geven? vroeg hij.
 
 --Ja, zegden zij, wij geven slagen aan degenen die te stout zijn. Hebt
 gij er van doen, wij zullen op u slaan lijk op kaf.
@@ -3147,7 +3147,7 @@ Toen riepen allen tegelijk:
 --Boonen met spek, hutspot met rundvleesch, kiekens, kalfsvleesch en
 hamelbout. Zijn de worsten voor de honden gemaakt?
 
---'k Heb witte en zwarte pensen geroken; 'k zou ze zien als ik nog
+--'k Heb witte en zwarte pensen geroken; 'k zou ze zien als ik No.g
 mijne lanteernen had.--Waar zijn de koekebakken met Anderlechtsche
 boter? Zij zingen in de pan, sappig, knappend en hijgend naar het bier,
 waarmede wij ze zullen begieten.--Wie geeft de hesp met eieren die
@@ -3175,14 +3175,14 @@ Breng ons den berg, de wegwijzers en de rivier!
 
 En de broeders van de Goede Tronie en hunne vrouwen, die reeds
 met Uilenspiegel aan tafel zaten, zeiden, dat deze voor de blinden
-onzichtbare smulpartij hun slechts de helft van het genot deed smaken.
+onzichtbare smulpartij hun slechts de helft van het geNo.t deed smaken.
 
 Toen de weerd en vier koks den pannekoek opdienden, opgesmukt met
 peterselie en keur van kruiden, wilden de blinden er zich op werpen,
 maar de weerd gaf, niet zonder moeite, eerlijk aan elk zijn deel.
 
 De boogschietsters waren verrukt als zij hen zagen slempen en zuchten
-van genoegen, want zij hadden grooten honger en sloegen de pensen
+van geNo.egen, want zij hadden grooten honger en sloegen de pensen
 binnen lijk oesters. De dobbele peeterman liep in hunne magen gelijk
 een waterval van het hooggebergte.
 
@@ -3214,7 +3214,7 @@ de donzige huid eener vrouw, het harig gezicht van een man--maar niet
 zonder kletsen te krijgen.
 
 De broeders van de Goede Tronie zongen, en zij zongen insgelijks. En
-de vrouwen glimlachten teeder, met stil genoegen, als zij hen zoo
+de vrouwen glimlachten teeder, met stil geNo.egen, als zij hen zoo
 vol vroolijkheid zagen.
 
 Toen die heerlijke uren voorbij waren, sprak de baas:
@@ -3227,7 +3227,7 @@ te schoppen, te slaan en te stompen, maar de broeders van de Goede
 Tronie hielden de vechtenden van elkaar. En 't regende slagen in de
 lucht, behalve een die bij ongeluk terecht kwam op 't aangezicht van
 den baas, die, verwoed, nu allen aftastte en niets anders vond dan een
-versleten schapulier, zeven duiten, drie knoopen en hunne paternosters.
+versleten schapulier, zeven duiten, drie kNo.open en hunne paterNo.sters.
 
 Hij wilde hen in het verkenskot steken en hen daar op water en brood
 zetten, totdat liefdadige zielen voor hen betaald hadden.
@@ -3320,7 +3320,7 @@ nabootsend, zijt gij misschien eensklaps zot geworden, dat gij
 loopt lijk de kreeften? Maar wie van een zot een verstandig antwoord
 verwacht, is zelf niet wijs. Niet waar, mijnheer de kaalkop?
 
-Daar de man nog niet antwoordde, danste en sprong Uilenspiegel voort,
+Daar de man No.g niet antwoordde, danste en sprong Uilenspiegel voort,
 doch hij maakte daarbij zooveel lawijd met zijne zolen, dat de weg
 klonk als een houten kist.
 
@@ -3330,12 +3330,12 @@ klonk als een houten kist.
 tui, Jesu.
 
 --Of misschien doof? zei Uilenspiegel. Dat gaan wij dadelijk zien:
-men zegt, dat dooven vleierij noch beleediging hooren. Laat zien of
+men zegt, dat dooven vleierij No.ch beleediging hooren. Laat zien of
 de trommel van uw ooren van vel of van ijzer is: Meent gij, lanteerne
 zonder keers, mislukte voetganger, dat gij een mensch gelijkt? Ge
 kunt wachten totdat wij van vodden gemaakt zijn. Zag men ooit zulke
 gele tronie, zulk een kletshoofd, elders dan op een galgeveld? Zijt
-ge in uw leven nooit gehangen geweest?
+ge in uw leven No.oit gehangen geweest?
 
 En Uilenspiegel danste steeds voort, en de man, die kwaad werd,
 stapte boosaardig achterwaarts en bad zijn vaderonzen met heimelijke
@@ -3374,7 +3374,7 @@ de kinderen vóór hun geboorte te vermoorden.
 En meteen sloeg hij den leelijken horendrager zoo deerlijk, dat hij
 hem voor dood op den weg liet.
 
-En nog altijd steeg het gehuil der pelgrims en het geluid van  pijpen,
+En No.g altijd steeg het gehuil der pelgrims en het geluid van  pijpen,
 lieren, violen en doedelzakken omhoog, met den geurigen wierook van
 gekook en gebraad.
 
@@ -3397,7 +3397,7 @@ ooit te rusten, tenzij om te eten.
 --De leelijke stouterik! zuchtte Nele.
 
 --Ik geef toe dat hij stout is, sprak Soetkin, maar leelijk is
-hij niet. Als Uilenspiegel Grieksch noch Romeinsch van gezicht is,
+hij niet. Als Uilenspiegel Grieksch No.ch Romeinsch van gezicht is,
 is hij des te schooner; want Vlaamsch zijn zijne vlugge voeten, van
 't Brugsche Vrije zijn levendige bruine oogen; en zijn neus en mond
 zijn gemaakt door twee vossen, ervaren in de kunsten van slimheid
@@ -3424,7 +3424,7 @@ Gemelde Jan Beloen voegde er bij, dat hij gebuur was van Speelman,
 wiens os, schapen en verken zij genezen had en, zoo zij zijne
 koe gedood had, het zeker was op het opstoken van Speelman, die
 jaloersch was, omdat zijne akkers slechter bebouwd waren en minder
-opbrachten dan de zijne--van Beloen namelijk. Op getuigenis van Pieter
+opbrachten dan de zijne--van Beloen namelijk. Op getuigestudent_id van Pieter
 Meulemeester, een man van goed gedrag en zeden, en ook van Jan Beloen,
 die bevestigden dat Katelijne te Damme bekend stond als tooveres,
 en naar allen schijn de koe gedood had, werd Katelijne aangehouden
@@ -3450,7 +3450,7 @@ heure keel, bij zulke groote hoeveelheid, dat zij gansch opgeblazen
 scheen. Vervolgens liet hij de bank nedervallen.
 
 De schout vroeg aan Katelijne of zij hare misdaad wilde bekennen. Zij
-schudde het hoofd. Toen goot de beul nog heet water in haren mond,
+schudde het hoofd. Toen goot de beul No.g heet water in haren mond,
 maar Katelijne gaf het allemaal over.
 
 Op het oordeel van den heelmeester, werd zij toen losgemaakt. Zij
@@ -3461,7 +3461,7 @@ foltering bekomen was, sprak hij:
 --Beken, dat gij tooveres zijt en dat gij de koe betooverd hebt.
 
 --Ik zal niet bekennen, sprak zij. Zooveel het in de macht van mijn
-zwak herte ligt, zie ik alle beesten geerne, en ik deed nog liever leed
+zwak herte ligt, zie ik alle beesten geerne, en ik deed No.g liever leed
 aan mij zelve dan aan hen, daar zij zich niet verdedigen kunnen. Om
 de koe te helpen, heb ik de geneeskruiden gebruikt, die ik moest.
 
@@ -3509,7 +3509,7 @@ Katelijne wilde spreken, maar zij kon niet, en zij zwaaide met hare
 handen als om "neen" te bedieden. Toen zegde de schout:
 
 --Zij zal niet spreken vooraleer zij al heur heksenvet zal voelen
-smelten. Breng haar nog dichter bij het vuur.
+smelten. Breng haar No.g dichter bij het vuur.
 
 Katelijne schreeuwde. De schout zegde heur:
 
@@ -3538,9 +3538,9 @@ woord; doch weldra kwam ze tot heur zelve terug; zij viel ten gronde
 zonder zich te kunnen oprichten ondanks al heure krachtsinspanning,
 en sprak tot den schout:
 
---Vroeger wildet gij mij voor echtgenoote, maar nu zult gij mij niet
+--Vroeger wildet gij mij voor echtgeNo.ote, maar nu zult gij mij niet
 meer hebben. Viermaal drie is een heilig getal, en de dertiende is
-de echtgenoot.
+de echtgeNo.ot.
 
 Vervolgens, daar de schout wilde spreken, zegde zij tot hem:
 
@@ -3589,7 +3589,7 @@ grondgebied van Damme gebracht, want heure voeten waren verbrand.
 XXXIX.
 
 Terwijl Uilenspiegel te 's-Hertogenbosch in Brabant was, wilden de
-heeren van de stad hem tot hunnen nar benoemen, maar die weerdigheid
+heeren van de stad hem tot hunnen nar beNo.emen, maar die weerdigheid
 weigerde hij, zeggende: "Reizende pelgrims mogen zich nergens vestigen;
 hun verblijf is de groote baan."
 
@@ -3602,7 +3602,7 @@ zijn hoofd met vaalrood haar, alsmede zijn mager lichaam en zijne
 schrale beenen. Langzaam en slijmerig sprak hij, alsof hij wolle in
 den mond had.
 
-Te midden van tornooien, steekspelen en feesten, bezocht hij
+Te midden van torNo.oien, steekspelen en feesten, bezocht hij
 achtereenvolgens het vroolijke hertogdom Brabant, het rijke graafschap
 Vlaanderen en zijne andere heerlijkheden. Overal beloofde hij onder
 eede de privileges te zullen eerbiedigen; maar toen hij te Brussel
@@ -3631,20 +3631,20 @@ schoenen aanhad, maar eene worst droeg, met dewelke hij zijn buiksken
 vulde; de Proost van Onbezonnenheid, jonge knaap, die op een schuwe
 geit zat en aldus door het volk reed, ten gevolge waarvan hij slagen
 en stompen in groote menigte ontving; de Abt van den Zilveren Schotel,
-van de stad Le Quesnoy die, te peerd, gebaarde zich neder te zetten
+van de stad Le QuesNo.y die, te peerd, gebaarde zich neder te zetten
 in eenen schotel, zeggende: hoe groot een beest ook weze, het toch
 kan gebraden worden.
 
 En zij vertoonden allerhande onschuldige gekheden, maar de vorst
 bleef somber en stuursch.
 
-'s Avonds nog kwamen de markgraaf van Antwerpen, de burgemeesteren,
+'s Avonds No.g kwamen de markgraaf van Antwerpen, de burgemeesteren,
 hoofdmannen en dekenen bijeen om toch iets te vinden, dat Philippus
 zou doen lachen.
 
 De markgraaf sprak:
 
---Hebt gij nooit hooren spreken van zeker Pierken Jacobsen, den nar
+--Hebt gij No.oit hooren spreken van zeker Pierken Jacobsen, den nar
 van 's-Hertogenbosch, die bekend is voor zijn aardige streken?
 
 --Ja, spraken zij.
@@ -3682,7 +3682,7 @@ de poorters van Antwerpen.
 
 --Hoe gaat gij dat aanleggen? vroeg de markgraaf.
 
---Weet gij wat nog minder weerd is dan eene blaas die berst?
+--Weet gij wat No.g minder weerd is dan eene blaas die berst?
 
 --Neen, sprak de markgraaf.
 
@@ -3691,7 +3691,7 @@ de poorters van Antwerpen.
 De feestherauten reden op hunne schoone peerden met karmozijnpanne
 getoomd, door de straten, markten en pleinen van de stad met slaande
 trom en schallenden hoorn. Op die wijze maakten zij bekend aan de
-signoorkens en signorinnekens, dat Uilenspiegel, de nar van Damme,
+sigNo.orkens en sigNo.rinnekens, dat Uilenspiegel, de nar van Damme,
 op de kaai in de lucht zou vliegen, in de aanwezigheid van koning
 Philippus en zijn eerweerdig, doorluchtig en adelijk gezelschap.
 
@@ -3703,7 +3703,7 @@ Dien dag reed Uilenspiegel door de stad op een ezel. Een voetknecht
 ging nevens hem. Uilenspiegel had het schoon karmozijnzijden kleed
 aangetrokken, hetwelk de heeren van de stad hem gegeven hadden. Tot
 hoofddeksel droeg hij eene kap, mede van karmozijnzijde, waaraan twee
-ezelsooren met een belleken aan. Hij droeg een halssnoer van koperen
+ezelsooren met een belleken aan. Hij droeg een halssNo.er van koperen
 penningen, waarop het schild van Antwerpen prijkte. Aan de mouwen
 van zijn kleed zag men aan een puntigen elleboog een paar vergulde
 bellekens. Ook droeg hij puntleersjes, met een belleken aan elken top.
@@ -3762,7 +3762,7 @@ en goed hadden, om van dezelven te erven. Ha! was ik keizer Karel,
 ik liet guldens voor een iegelijk slaan; zoo iedereen rijk was,
 zou niemand meer hoeven te werken.
 
-Maar Uilenspiegel had niet lang genoegen in 't bezien van zijn geld:
+Maar Uilenspiegel had niet lang geNo.egen in 't bezien van zijn geld:
 weldra verzwond het in 't gerinkel van bottels en pinten.
 
 
@@ -3826,7 +3826,7 @@ dan te komen, Uilenspiegel.
 
 Vervolgens heur verbrand haar toonende, sprak zij:
 
---Ik heb zeer; zij hebben mij mijnen geest afgenomen, maar als hij
+--Ik heb zeer; zij hebben mij mijnen geest afgeNo.men, maar als hij
 komt zal hij mijn hoofd vullen, dat nu hol is van binnen. Hoort
 gij? het klinkt als een klokke; 't is mijne ziel, die aan de deur
 klopt om henen te gaan, daar het brandt in de helle. Als Hansken komt
@@ -3853,7 +3853,7 @@ voortzetten.
 XLI.
 
 Zijn beeweg vervolgend, trad hij in dienst bij zekeren Judocus, de
-kwabakker geheeten, om den wille van zijne zure en norsche tronie. De
+kwabakker geheeten, om den wille van zijne zure en No.rsche tronie. De
 kwabakker gaf hem voor eten drie oudbakken brooden per week en deed
 hem slapen in een kot onder het dak, waar het regende en waaide dat
 het een pleizier was.
@@ -3870,7 +3870,7 @@ Uilenspiegel gehoorzaamde, en builde het meel op den grond, daar waar
 de maan scheen.
 
 Als de kwabakker 's morgens kwam zien naar Uilenspiegel's werk,
-vond hij hem nog aan 't builen.
+vond hij hem No.g aan 't builen.
 
 --Kost het meel dan geen geld meer, sprak hij, dat gij het nu op den
 grond built?
@@ -3931,7 +3931,7 @@ Uilenspiegel en de kwabakker kwamen samen buiten, de bakker hief zijn
 stok op, doch Uilenspiegel sprong ter zijde en sprak:
 
 --Baas, daar het met slagen is dat men mijn meel built, neem gij
-de zemelen: dat is uwe norschheid; ik houd de bloem: dat is mijne
+de zemelen: dat is uwe No.rschheid; ik houd de bloem: dat is mijne
 vroolijkheid.
 
 En zich omkeerende, zei hij: Als ge bakken wilt--hier is de oven.
@@ -4001,7 +4001,7 @@ Uilenspiegel sprak:
 --Gij hadt kunnen denken, dat het als dank was voor mijn eten.
 
 's Anderen daags bestelde de hoofdman een groot festijn voor zich en
-zijne huurlingen, maar Uilenspiegel werd nogmaals vergeten. Zij gingen
+zijne huurlingen, maar Uilenspiegel werd No.gmaals vergeten. Zij gingen
 zich deugd doen aan 't lekkere maal, toen Uilenspiegel alarm blies.
 
 Kornjuin en zijne soldaten, meenende dat de Franschen daar waren,
@@ -4019,7 +4019,7 @@ en van niet te blazen als ge hem wèl ziet.
 --Mijnheer de hoofdman, antwoordde Uilenspiegel, ik heb geblazen om
 mij te verlichten, want in mijn toren was ik zoodanig opgeblazen van
 wind, dat ik vreesde te zullen wegvliegen. Laat mij maar ophangen,
-nu of een andere maal, zoo gij ezelsvel noodig hebt voor uwe trommelen.
+nu of een andere maal, zoo gij ezelsvel No.odig hebt voor uwe trommelen.
 
 De hoofdman ging henen en zei geen woord.
 
@@ -4045,7 +4045,7 @@ Uilenspiegel zette zijn bril op en zag dat het keizer Karel was,
 die hoogstgenadiglijk aan die van Oudenaarde kwam toestaan hem hunne
 beste wijnen en fijnste vleezen op te dienen.
 
-Heel die troep kwam stapvoets af en snoof de frissche lucht op, die
+Heel die troep kwam stapvoets af en sNo.of de frissche lucht op, die
 eetlust doet krijgen; maar Uilenspiegel zei tot zich zelven, dat die
 lieden de vette brokken gewoon waren en zij niet zouden sterven zoo
 zij eens over den pot sprongen, daar vasten gezond is. Hij zag ze
@@ -4053,7 +4053,7 @@ dus komen, maar blies niet op de trompet.
 
 Lachend en pratend kwamen zij nader, terwijl Zijne Heilige Majesteit
 het hoofd voorover boog, als om te zien of er in zijnen buik plaats
-genoeg was voor het festijn van die zijner goede stad Oudenaarde. Doch
+geNo.eg was voor het festijn van die zijner goede stad Oudenaarde. Doch
 hij was verwonderd en ontevreden dat geenerlei klokke luidde, om
 zijne komst te kondschappen.
 
@@ -4066,7 +4066,7 @@ poortwachters door een knaap der gemeente verwittigen. Maar de wacht
 kermiste zonder van iets te weten.
 
 Zijne Majesteit kwam nader, zeer ontstemd, geen klokkengelui of
-kanongebulder te vernemen. Te vergeefs de ooren spitsend, hoorde
+kaNo.ngebulder te vernemen. Te vergeefs de ooren spitsend, hoorde
 hij niets dan de beiaard, die het half uur speelde. Hij kwam vóór de
 poort, vond die gesloten en sloeg er op met de vuisten om opengedaan
 te worden.
@@ -4085,7 +4085,7 @@ de kleinsten waren, dat hij overigens goed wist, dat de Franschen
 spotters van nature waren, en keizer Karel voor 't oogenblik oorloogde
 in Italië, en dus niet voor de poorten van Oudenaarde wezen kon.
 
-Daarop schreeuwden de keizer en de heeren nog luider, zeggende:
+Daarop schreeuwden de keizer en de heeren No.g luider, zeggende:
 
 --Als gij niet opendoet, laten wij U braden op eene lans. En eerst
 zult gij uwe sleutels inslikken.
@@ -4136,7 +4136,7 @@ werd met een goeden bril, met uitdrukkelijk bevel driemaal te blazen,
 zoodra hij den keizerlijken stoet in het gezicht kreeg. Maar hij had
 het niet gedaan.
 
-De keizer, nog immer gram, deed Uilenspiegel komen.
+De keizer, No.g immer gram, deed Uilenspiegel komen.
 
 --Waarom, sprak hij, hebt gij bij mijne komst niet geblazen, terwijl
 gij een goeden bril hadt?
@@ -4199,7 +4199,7 @@ En allen riepen:
 
 --Spreek, Uilenspiegel!
 
---Heilige Majesteit, ik zal U noch geld, noch erfgoederen, noch het
+--Heilige Majesteit, ik zal U No.ch geld, No.ch erfgoederen, No.ch het
 leven vragen, doch enkel iets voor hetwelk gij beloven moet, als
 ik zoo spreken durf, mij niet te zullen doen geeselen of radbraken,
 vóór dat ik naar de andere wereld vertrek.
@@ -4219,7 +4219,7 @@ lang, eenen bril van achteren op het hoofd te dragen, opdat, zegde
 hij, als die van Oudenaarde van voren niet zien, zij tenminste van
 achteren zouden zien.
 
-En, bij keizerlijk decreet, staat die bril nog heden op het wapen
+En, bij keizerlijk decreet, staat die bril No.g heden op het wapen
 van de stad.
 
 En Uilenspiegel ging zediglijk henen, met een kleine tassche vol geld,
@@ -4232,7 +4232,7 @@ XLIII.
 
 Uilenspiegel, die te Luik op de vischmarkt liep, zag een dikken
 jongeling, die een net met allerhande gevogelte onder den arm droeg
-en nog een ander vulde met schelvisch, forellen, paling en karpers.
+en No.g een ander vulde met schelvisch, forellen, paling en karpers.
 
 Uilenspiegel herkende Lamme Goedzak.
 
@@ -4293,8 +4293,8 @@ Doch Lamme antwoordde niet en sprak blijde:
 --Zij heeft mij bezien.
 
 Getweeën kwamen zij aan het huis van Lamme, omtrent eene brug over
-de Maas, en Lamme klopte aan de deur. Een eenoogige dienstmaagd kwam
-opendoen. Uilenspiegel zag dat zij oud, lang, mager en norsch was.
+de Maas, en Lamme klopte aan de deur. Een eeNo.ogige dienstmaagd kwam
+opendoen. Uilenspiegel zag dat zij oud, lang, mager en No.rsch was.
 
 --Sanginne, sprak Lamme tot haar, wilt gij dezen jongen man om u te
 helpen in uw werk?
@@ -4321,7 +4321,7 @@ de Maas.
 --Ja, sprak Uilenspiegel, pensen zijn aangenaam gezelschap voor een
 eenzame ziele.
 
---Hij vraagt nog, Sanginne, sprak Lamme.
+--Hij vraagt No.g, Sanginne, sprak Lamme.
 
 Deze reis gaf Sanginne hem witte pensen.
 
@@ -4367,7 +4367,7 @@ kwam en aldus sprak tot Uilenspiegel:
 --Inderdaad, Lamme, sprak Uilenspiegel, maar als ik hier binnenkwam,
 hebt gij gezegd dat ik zou eten en drinken als gij. Er waren twee
 kiekens: een heb ik gegeten, het ander is voor u; mijne vreugd is
-voorbij, de uwe nog niet; zijt gij niet gelukkiger dan ik?
+voorbij, de uwe No.g niet; zijt gij niet gelukkiger dan ik?
 
 --Ja, sprak Lamme glimlachend, maar doe immer alles wat Sanginne u
 zal zeggen, en gij zult maar half werk hebben.
@@ -4401,12 +4401,12 @@ Lamme en zijne keuken.
 XLIV.
 
 De slachtmaand kwam te Damme en elders, maar 't was een late
-winter. Noch sneeuw, noch koude, noch regen; de zonne scheen van 's
+winter. No.ch sneeuw, No.ch koude, No.ch regen; de zonne scheen van 's
 morgens tot 's avonds, de kinderen stoeiden in het stof van straten en
 wegen; en kooplieden, kramers, goudsmeden, wagenmakers en werklieden
 kwamen 's avonds na het eten, op de zulle hunner deur, kijken naar den
-immerblauwen hemel, naar de boomen, die nog hunne bladeren hadden,
-naar de ooievaars, die op de daken zaten en de zwaluwen, die nog
+immerblauwen hemel, naar de boomen, die No.g hunne bladeren hadden,
+naar de ooievaars, die op de daken zaten en de zwaluwen, die No.g
 niet vertrokken waren. De rozen hadden driemaal gebloeid en botten
 voor de vierde reize; de nachten waren zoel, de vogeltjes kweelden
 in de bosschen.
@@ -4415,14 +4415,14 @@ Die van Damme zegden:
 
 --De winter is dood, laat ons hem verbranden.
 
-En zij maakten een grooten man met een berensnoet, een langen vlassen
+En zij maakten een grooten man met een berensNo.et, een langen vlassen
 baard en haar van schavelingen. Zij deden hem witte kleederen aan en
 verbrandden hem in groote plechtigheid.
 
 Klaas was weemoedig; hij zegende geenszins den immerblauwen hemel,
-noch de zwaluwen die niet wilden vertrekken. Want te Damme brandde
+No.ch de zwaluwen die niet wilden vertrekken. Want te Damme brandde
 niemand meer kolen, tenzij voor de keuken, en daar iedereen er
-daarvoor genoeg had, ging niemand er koopen bij Klaas, die al zijne
+daarvoor geNo.eg had, ging niemand er koopen bij Klaas, die al zijne
 spaarpenningen uitgegeven had om zijn voorraad in te doen.
 
 De kooldrager stond op de zulle zijner deur, toen hij zijn neus door
@@ -4446,13 +4446,13 @@ gemalin, Maria de leelijke, van het koninklijk huis der Tudor's. Hij
 beminde heur niet, doch hoopte die tengere vrouw te bevruchten om
 aan de Engelsche natie een Spaanschen koning te geven.
 
-Maar de verbintenis van een steen met een brandende kool mislukte haar
-doel. Toch waren Philippus en Maria genoeg verbonden om protestanten
+Maar de verbintestudent_id van een steen met een brandende kool mislukte haar
+doel. Toch waren Philippus en Maria geNo.eg verbonden om protestanten
 met honderden te doen sterven door het vuur en het water.
 
 Als Philippus niet uit Londen was, of als hij niet, onder eenige
 vermomming, in het een of ander slecht kot zijn vermaak zocht, bracht
-de nacht de beide echtgenooten bij elkander.
+de nacht de beide echtgeNo.oten bij elkander.
 
 Dan leunde koningin Maria, in schoone Iersche kant en fijn Doornijksch
 lijnwaad gehuld, tegen het echtelijk bed, terwijl Philippus keek of
@@ -4460,11 +4460,11 @@ hij bij zijne vrouw geenerlei teeken van zwangerschap zag; doch niets
 ziende, werd hij kwaad en bekeek de toppen zijner vingeren zonder
 een woord te uiten. Teederlijk zag de vorstinne hem aan; smeekte
 den ijskouden Philippus om liefde. Niets ontzag zij, tranen, kreten,
-noch smeekingen om een kus te ontvangen van hem, die heur zijn minne
+No.ch smeekingen om een kus te ontvangen van hem, die heur zijn minne
 niet schonk.
 
 Als een uitzinnige vrouw lachte en weende zij tegelijk om hem te
-verteederen; doch lachen noch tranen vermochten dit steenen herte
+verteederen; doch lachen No.ch tranen vermochten dit steenen herte
 te smelten.
 
 Als een verliefde slang, kronkelde zij zich, sloeg zij te vergeefs
@@ -4478,7 +4478,7 @@ Philippus bekeek de toppen zijner vingeren.
 
 Soms antwoordde hij:
 
---Zult gij nooit kinderen hebben?
+--Zult gij No.oit kinderen hebben?
 
 Op die rede boog Maria het hoofd.
 
@@ -4513,31 +4513,31 @@ hij zegde tot zich zelven: men kan 't niet altijd naar wensch hebben.
 Toen wierp hij een stuk van zijn brood in 't water, want wie zijn
 maaltijd niet deelt met zijn evennaaste, is niet weerd dat hij leeft.
 
-Een grondeling kwam het brood rieken en opende onnoozel den bek, in
+Een grondeling kwam het brood rieken en opende onNo.ozel den bek, in
 den waan, dat het brood er van zelf ging in vallen. Terwijl hij aldus
 in de lucht keek, werd hij eensklaps ingeslikt door een verradelijken
-snoek, die als een pijl op hem was toegeschoten.
+sNo.ek, die als een pijl op hem was toegeschoten.
 
 Een karper, die argeloos in de lucht naar de vliegen hapte, onderging
-hetzelfde lot. Als de snoek verzadigd was, bleef hij onbeweeglijk stil,
+hetzelfde lot. Als de sNo.ek verzadigd was, bleef hij onbeweeglijk stil,
 de kleine vischjes versmadend, die pijlsnel van hem wegzwommen. Terwijl
 hij aldus in trotschheid zijn gemak nam, schoot een hongerige,
-vraatzuchtige snoek met open muil op hem toe. Een woedend gevecht
+vraatzuchtige sNo.ek met open muil op hem toe. Een woedend gevecht
 ontstond en weldra zag het water rondom hen rood van bloed. De
-verzadigde snoek verdedigde zich slecht tegen den hongerige, die wat
+verzadigde sNo.ek verdedigde zich slecht tegen den hongerige, die wat
 achteruit zwom, zijn aandrift nam en op zijn tegenstrever toeschoot,
 welke hem met open muil afwachtte en de helft van zijn kop inslikte;
 hij wilde hem weder uit den muil stooten, doch hij slaagde er niet in,
 om den wille van zijne haaktanden. En beide spartelden wanhopiglijk.
 
 Aldus aaneengehecht, zagen zij den sterken angel niet, die, aan een
-zijden snoer gebonden, langzaam omhoog kwam en in de vinne drong van
-den verzadigden snoek, beide optrok en ze met krachtigen zwenk op
+zijden sNo.er gebonden, langzaam omhoog kwam en in de vinne drong van
+den verzadigden sNo.ek, beide optrok en ze met krachtigen zwenk op
 het gras smeet.
 
 Uilenspiegel sneed hun de keel af en sprak:
 
---Snoeken, mijne vrienden, mocht gij de paus en de keizer zijn, die
+--SNo.eken, mijne vrienden, mocht gij de paus en de keizer zijn, die
 elkander verslinden, en ik het wakkere volk dat u beiden opscheert,
 op het uur dat God zal believen!
 
@@ -4557,7 +4557,7 @@ vriend Uilenspiegel.
 
 En te Damme bond Klaas zijne mutsaards en verkocht zijne kolen;
 en menigwerf werd hij droefgeestig als hij dacht aan Uilenspiegel,
-den banneling, die nog in langen tijd niet zou mogen terugkeeren naar
+den banneling, die No.g in langen tijd niet zou mogen terugkeeren naar
 de ouderlijke stulp.
 
 Soetkin zat heele dagen aan het venster te kijken of zij heuren zoon
@@ -4568,7 +4568,7 @@ Deze was nu bij Keulen en kreeg lust in 't hovenieren.
 Hij ging zich als knecht verhuren bij Jan van Zuursmoel, die, ten
 tijde dat hij kapitein der landsknechten was, wegens wanbetaling van
 soldij bijna gehangen geweest was, weshalve hij een grooten afkeer
-had van hennep, door de boeren kennep genoemd.
+had van hennep, door de boeren kennep geNo.emd.
 
 Op zekeren dag nam Jan van Zuursmoel Uilenspiegel mede naar zijn akker,
 waarnaast een dagwand, geheel met kennep beplant.
@@ -4611,7 +4611,7 @@ verachting uitgedrukt; gaat ge mij nu slaan omdat ik gehoorzaam was?
 
 --Baas, ge hebt zennep gezeid en niet kennep, antwoordde Uilenspiegel.
 
-Nog langen tijd twistten zij aldus voort, Uilenspiegel op nederigen
+No.g langen tijd twistten zij aldus voort, Uilenspiegel op nederigen
 toon, Jan van Zuursmoel met een woedend geschreeuw, waarin hij de
 woorden hennep, zennep, kemp-zemp, zemp-kemp ondereen mengde als een
 verwarde streng zijde.
@@ -4626,7 +4626,7 @@ Maar Uilenspiegel moest de deur uit.
 
 XLVIII.
 
-Nele was nog zeer bedroefd voor heur zelve en voor heure uitzinnige
+Nele was No.g zeer bedroefd voor heur zelve en voor heure uitzinnige
 moeder.
 
 Als Uilenspiegel zich bij een kleermaker verhuurde, zei deze tot hem:
@@ -4659,7 +4659,7 @@ boerenwambuis is.
 
 Eenigen tijd naderhand zegde hij hem:
 
---Jongen, gooi nog eens gauw de mouwen aan dien bovenkerel daar,
+--Jongen, gooi No.g eens gauw de mouwen aan dien bovenkerel daar,
 eer gij slapen gaat.
 
 Uilenspiegel hing den bovenkerel aan eenen nagel en bracht heel den
@@ -4671,7 +4671,7 @@ Op het leven dat hij maakte, kwam de kleermaker kijken.
 
 --Gij heet dat een kwade poets? antwoordde Uilenspiegel. Bezie die
 mouwen, heel den nacht gooi ik ze naar den bovenkerel, en ze blijven
-er nog niet op.
+er No.g niet op.
 
 --Dat spreekt van zelf, zei de kleermaker, daarom gooi ik u op straat,
 misschien blijft gij er op.
@@ -4744,13 +4744,13 @@ En de poorters kwamen bij Uilenspiegel en vroegen hem van zijne
 zaadkorrels.
 
 Maar Uilenspiegel, die groote winsten wilde opstrijken, antwoordde dat
-zij niet rijp genoeg waren, en hij hield het oog op twee rijke joden,
+zij niet rijp geNo.eg waren, en hij hield het oog op twee rijke joden,
 die langs de markt slenterden.
 
 --Ik zou wel eens willen weten, sprak een der poorters, wat er geworden
 zal van mijn schip, dat op zee is.
 
---Het zal ten hemel varen, als de baren hoog genoeg rijzen, antwoordde
+--Het zal ten hemel varen, als de baren hoog geNo.eg rijzen, antwoordde
 Uilenspiegel.
 
 Een ander liet hem zijn dochter zien, een blozende, poezele meid,
@@ -4827,7 +4827,7 @@ een groote vertroosting. Laat ons een van die zakjes koopen.
 
 --Vijftig gulden, antwoordde Uilenspiegel. Is het te veel, trekt dan
 maar op. Wie den akker niet koopt, heeft ook den vetten mest niet
-van noode.
+van No.ode.
 
 Ziende dat Uilenspiegel zoo vastberaden was, telden zij hem de
 somme en namen zij een van de zakjes. Zij trokken er mee naar
@@ -4838,16 +4838,16 @@ voorzeggen.
 
 Zoodra dit gekend was, wilden allen, zonder betalen, aan het zakje
 zuigen; maar de oudste, die het zakje gekocht en betaald had en Jehu
-hiet, wilde alleen de eer en 't genot hebben.
+hiet, wilde alleen de eer en 't geNo.t hebben.
 
 --Zonen van Israël, sprak hij, het zakje in de hand houdend, de
 Christenen bespotten ons; zij maken jacht op ons, en roepen achter
 ons alsof wij cahorsijnen of woekeraars waren. De Philistijnen willen
-ons nog dieper dan den grond doen buigen; zij spuwen ons in 't gelaat,
+ons No.g dieper dan den grond doen buigen; zij spuwen ons in 't gelaat,
 want God heeft onze bogen ontspannen en de teugels losgelaten. Heere,
-God van Abraham, van Isaäc en van Jacob, hoelang nog moet het kwaad
+God van Abraham, van Isaäc en van Jacob, hoelang No.g moet het kwaad
 ons geworden, terwijl wij het goede verbeiden; hoelang moeten de
-duisternissen heerschen, terwijl wij het licht verwachten? Goddelijke
+duisterstudent_idsen heerschen, terwijl wij het licht verwachten? Goddelijke
 Messias, zult gij weldra op de aarde nederdalen? Wanneer zullen de
 Christenen zich verschuilen in holen en spelonken, bevend voor de
 kastijding, die zij bij uwe verschijning zullen ontvangen?
@@ -4907,7 +4907,7 @@ volgde om hem niet te missen. Het was valavond. Klaas kon enkel een
 zwarte stip onderscheiden. Hij schoot den pijl af en zag een ooievaar
 in de lochting vallen.
 
-Klaas was er droef om, maar Soetkin nog meer, en zij riep:
+Klaas was er droef om, maar Soetkin No.g meer, en zij riep:
 
 --Nu hebt gij den vogel Gods gedood!
 
@@ -4927,7 +4927,7 @@ den bek.
 
 Hij volgde Klaas als een hondje, maar liefst bleef hij in de keuken,
 alwaar hij zijne maag warmde en met den snavel op Soetkin sloeg,
-terwijl zij het noenmaal bereidde, als om heur te vragen:
+terwijl zij het No.enmaal bereidde, als om heur te vragen:
 
 --Is er niets bij voor mij?
 
@@ -4972,7 +4972,7 @@ vervolgens vriendelijk op den schouder.
 --Leve mijn broeder Judocus, de goede heremijt! riep hij uit, terwijl
 hij de tassche deed rinkelen. God beware hem in vreugd, in vet en in
 gezondheid. 't Is Judocus vol zegen, Judocus vol overvloed, Judocus
-met zijne vette soep! De ooievaar heeft geenszins gelogen!
+met zijne vette soep! De ooievaar heeft geenszins gelogsen!
 
 En hij legde de tassche op de tafel. Jammerend sprak Soetkin toen:
 
@@ -5008,7 +5008,7 @@ op den brandstapel brengen!
 --Dus, vervolgde Klaas, Judocus heeft aan dezen braven bode gezegd,
 aangezien hij strijden ging onder de troepen van Frederik van Saksen,
 wien hij vijftig goed gewapende mannen bezorgde, hij zooveel geld
-niet van noode had, want dat het, bij rampspoed, toch zou worden
+niet van No.ode had, want dat het, bij rampspoed, toch zou worden
 gestolen door een of anderen landsknecht. Breng dus, zoo sprak hij,
 met mijnen zegen, die zevenhonderd karolusgulden aan Klaas, mijnen
 broeder en zeg hem dat hij goed leve en het heil zijner ziel gedenke.
@@ -5030,8 +5030,8 @@ terwijl de blikken des Heeren op hen zijn gevestigd.
 
 De man antwoordde:
 
---De geloovigen zullen hunne zielen aan de aardsche genoegens mogen
-wijden, als de Babylonische Hoer ten gronde zal liggen!
+--De geloovigen zullen hunne zielen aan de aardsche geNo.egens mogen
+wijden, als de Babylostudent_idche Hoer ten gronde zal liggen!
 
 Daar Klaas en Soetkin een kruis sloegen, wilde hij heengaan.
 
@@ -5078,12 +5078,12 @@ zijn zoon hem schreef:
 de gevloekte ketteren vermenigvuldigen als vlooien, rupsen en
 sprinkhanen. Het vuur en het zweerd zouden niet te veel zijn om ze
 te rukken van den stam des levendmakenden booms die onze Moeder de
-Heilige Kerk is. Alsof mijn leed nog niet voldoende ware, beschouwen
-mijne onderdanen mij niet als een koning, maar als den echtgenoot
+Heilige Kerk is. Alsof mijn leed No.g niet voldoende ware, beschouwen
+mijne onderdanen mij niet als een koning, maar als den echtgeNo.ot
 van hunne koningin, die zonder haar geenerlei gezag zou hebben. Zij
 spotten met mij, zeggende in kwaadwillige boekskens, waarvan niemand
 den schrijver of drukker kan vinden, dat de Paus mij betaalt om
-stoornis en verderf te brengen in het koninkrijk, door ketteren te
+stoorstudent_id en verderf te brengen in het koninkrijk, door ketteren te
 hangen en te branden en, zoo ik een dringende schatting opleggen
 wil--want meermaals laten zij mij met opzet zonder geld--antwoorden
 zij in boosaardige paskwils, dat ik er maar te vragen heb aan Satan,
@@ -5095,7 +5095,7 @@ voorgesteld word als een vadermoorder, gereed om Uwe Majesteit te
 treffen, om van hem te erven.
 
 "Maar gij weet, Heer en Vader dat onaangezien rechtmatigen trots,
-ik aan Uwe Majesteit nog lange en glorierijke dagen wensch.
+ik aan Uwe Majesteit No.g lange en glorierijke dagen wensch.
 
 "Ook verspreiden zij in de stad eene prent, geëtst op koper,
 waarop ik afgebeeld word staande bij eene klavecimbel, in dewelke
@@ -5149,8 +5149,8 @@ wil herstellen, ben ik van zins, Mijnheer en Zoon, U mijne rijken af
 te staan.
 
 "Heb dus geduld en doe ondertusschen uwen plicht tegen de ketterijen,
-van dewelke gij niemand moet sparen, noch mannen, noch vrouwlieden,
-noch kinderen, want mij is niet zonder leed ter kennis gekomen,
+van dewelke gij niemand moet sparen, No.ch mannen, No.ch vrouwlieden,
+No.ch kinderen, want mij is niet zonder leed ter kenstudent_id gekomen,
 dat Mevrouw de koninginne hun dikwijls genade wil schenken.
 
 "Uw verkleefde vader,
@@ -5210,7 +5210,7 @@ samen avondmalen?
 --Den paus spreken, antwoordde Uilenspiegel.
 
 --Laas! sprak zij, den paus spreken! Ik, die hier vandaan ben, heb
-het nog nooit gekunnen.
+het No.g No.oit gekunnen.
 
 --Ik zal het kunnen, sprak Uilenspiegel.
 
@@ -5244,7 +5244,7 @@ hem niet zien.
 
 Hoewel zijne beenen vermoeid waren, doorliep hij 's anderen daags
 de stad en vernam hij, dat de paus dien dag de misse zou lezen in de
-kerk van San Giovanni in Laterano. Uilenspiegel toog er henen, ging
+kerk van San Giovanni in LateraNo.. Uilenspiegel toog er henen, ging
 zoo dicht bij den paus staan als hij kon, en telkens dat de paus den
 kelk of de hostie ophief, keerde Uilenspiegel den rug naar het autaar.
 
@@ -5274,7 +5274,7 @@ deemoedig.
 
 --Zijt gij pelgrim? vroeg hem de paus.
 
---Ja, sprak hij, en 'k kom uit Vlaanderen om vergiffenis voor mijne
+--Ja, sprak hij, en 'k kom uit Vlaanderen om vergiffestudent_id voor mijne
 zonden te vragen.
 
 De paus zegende hem en Uilenspiegel ging henen met de weerdin, die
@@ -5282,7 +5282,7 @@ hem honderd florijnen telde. Met de tassche gevuld, verliet hij Rome
 om naar Vlaanderenland terug te keeren.
 
 Maar zeven dukaten moest hij betalen voor het perkament, op hetwelk
-zijne vergiffenis geschreven stond.
+zijne vergiffestudent_id geschreven stond.
 
 
 
@@ -5295,10 +5295,10 @@ met kant bezet.
 
 Aan de deur der kerke, bij helder weder, en onder 't portaal als het
 regenachtig was, hingen zij hun tarief uit; daarin gaven zij voor zes
-duiten, voor een oortje, voor een half pond parisis, voor zeven, voor
+duiten, voor een oortje, voor een half pond parcontents, voor zeven, voor
 twaalf karolusgulden, honderd, tweehonderd, driehonderd, vierhonderd
 jaar aflaat, en, al naarvolgens de prijzen, halven aflaat en vollen
-aflaat en de vergiffenis voor de afschuwelijkste schelmstukken, ja
+aflaat en de vergiffestudent_id voor de afschuwelijkste schelmstukken, ja
 zelfs voor het koesteren van begeerten ten opzichte van de Heilige
 Maagd. Maar dát kostte zeventien gulden.
 
@@ -5336,7 +5336,7 @@ hunne smerte in 't leven te komen. En 't is een gedurig geween en
 tandengeknars. Ontferm U onzer, genadige God! Ja, daar ligt gij in de
 helle, arme verdoemde, al die smerten te lijden. Zoo men voor u maar
 éénen denier gaf, dan zoudt gij bereids verlichting aan de rechterhand
-gevoelen; met nog een halven denier bij, waren uwe twee handen uit
+gevoelen; met No.g een halven denier bij, waren uwe twee handen uit
 het vuur. Maar de rest van uw lichaam? Voor één gulden slechts, zou
 de dauw des aflaats op u nedervallen. O, verkwikkende koelte! En in
 tien dagen, in honderd dagen, in duizend jaar, al naar gelang dat men
@@ -5354,7 +5354,7 @@ soms geen zoon, geene dochter, geen kindje, dat gij lief hadt? Zij
 schreeuwen, zij weenen, zij roepen U. Zoudt gij doof blijven voor hun
 bange klachte? Dat kunt gij niet; uw hert van ijs gaat smelten, maar
 dat zal u een karolus kosten. En kijk, bij den klank van dien karolus
-op dit verachtelijk metaal ... (de andere monnik schudde nogmaals
+op dit verachtelijk metaal ... (de andere monnik schudde No.gmaals
 zijn schotel) maakt zich eene ruimte in het vuur, en stijgt de arme
 ziele tot aan den mond van eenen vuurberg. Daar is zij in de versche,
 in de vrije lucht! Waar zijn de smerten des vuurs? De zee is nabij,
@@ -5427,17 +5427,17 @@ De weerdinne sprak:
 
 --Liefste bazinne, antwoordde Uilenspiegel, gij ziet er geen slechte
 betaalster uit; integendeel, gij ziet er zoo eerlijk, zoo rechtschapen
-uit, dat gij mij nog liever achttien gulden zoudt geven, dan mij de
+uit, dat gij mij No.g liever achttien gulden zoudt geven, dan mij de
 zes te weigeren die gij mij schuldig zijt. Wat schoone oogen! 't is
 de zonne, die mij bestraalt, die mijne liefde hooger doet schieten dan
 't hondsgras in een verlaten kluis.
 
 De weerdinne sprak:
 
---Ik heb geen zaken noch met uwe liefde noch met uw hondsgras, betaal
+--Ik heb geen zaken No.ch met uwe liefde No.ch met uw hondsgras, betaal
 mij en trek op!
 
---Optrekken, sprak Uilenspiegel, en u niet meer zien. 'k Zei nog
+--Optrekken, sprak Uilenspiegel, en u niet meer zien. 'k Zei No.g
 liever vaarwel aan 't leven. Bazinne, zoete bazinne, ik, arme pelgrim,
 pleeg niet voor zes gulden te eten; ik heb mij vol gepropt en straks
 laat ik de tong hangen als een hond in de zonne: wil mij betalen, ik
@@ -5456,10 +5456,10 @@ uw haar als gebraden fazant, en uwe lippen als rijpe kersen! Maar
 zijn er lekkerder kersen dan gij?
 
 --Ik vind het goed, leelijke stouterik, sprak zij glimlachend, mij op
-den koop toe nog zes gulden te vragen! Wees tevreden dat ik u eten gaf,
+den koop toe No.g zes gulden te vragen! Wees tevreden dat ik u eten gaf,
 zonder betaling te eischen.
 
---Wist gij, sprak Uilenspiegel, hoeveel plaats er nog is!
+--Wist gij, sprak Uilenspiegel, hoeveel plaats er No.g is!
 
 --Vertrek, sprak de hospita, eer mijn man komt!
 
@@ -5470,7 +5470,7 @@ geef mij slechts één gulden voor den dorst, die zal komen.
 
 En zij gaf hem een gulden.
 
---Mag ik nog terugkomen? vroeg Uilenspiegel.
+--Mag ik No.g terugkomen? vroeg Uilenspiegel.
 
 --Wilt gij wel heengaan! sprak zij.
 
@@ -5587,7 +5587,7 @@ ik ga het ergens berijden of verkoopen.
 
 Zonder een woord te spreken, kocht hij een maatje haver, hetwelk
 hij den ezel vóór zette. Hij sprong vervolgens gezwind op den rug
-van het dier, nam den teugel vast, keerde zich naar het Noorden,
+van het dier, nam den teugel vast, keerde zich naar het No.orden,
 het Oosten en het Westen en zegende de oude wijven. Dezen, van schrik
 bevangen, vielen op de knieën, en 's avonds vertelden zij aan den hoek
 van den heerd, dat een engel verschenen was met een vilten hoed met
@@ -5600,7 +5600,7 @@ peerden huppelden, en koeien en veerzen loom in de zonne herkauwden.
 En hij heette hem Jef.
 
 De ezel was blijven staan en deed zich deugd aan de distelen. Somwijlen
-nochtans, huiverde hij over gansch zijne huid en sloeg hij met den
+No.chtans, huiverde hij over gansch zijne huid en sloeg hij met den
 steert op zijne zijden om de vraatzuchtige horzels te verdrijven die,
 evenals hij, wilden eten, doch van zijn vleesch en zijn bloed.
 
@@ -5613,14 +5613,14 @@ sterfelijk zijt, dat wil zeggen geboren om te lijden en te verduren.
 ... Evenals gij, vervolgde hij, heeft de man met de Heilige Muil zijne
 horzel en dat is mijnheer Luther; en Zijne Genadige Majesteit Karel
 heeft ook de zijne, dat is messire Frans de eerste, de koning met
-zijn langen neus en zijn nog langeren degen. Ik, arme zwerveling,
+zijn langen neus en zijn No.g langeren degen. Ik, arme zwerveling,
 mag dus ook mijne horzel wel hebben, mijnheer de ezel. Laas! in
 al mijne zakken zijn gaten, en langs de gaten schaveelen dukaten,
 guldens en daalders, gelijk een legioen muizen die vluchten voor den
 klauw eener kat. Ik weet niet waarom het geld van mij niet houdt,
-ik houde nochtans zooveel van het geld. 't Is eene leugen, dat de
+ik houde No.chtans zooveel van het geld. 't Is eene leugen, dat de
 Fortuin eene vrouw is, want zij bemint maar de oude gierigaards, die
-haar vrekkig sluiten in kisten, in koffers, in zakken, en haar nooit
+haar vrekkig sluiten in kisten, in koffers, in zakken, en haar No.oit
 met het tipje van heur gouden neusje aan 't venster laten komen. Dat
 is de horzel die mij bijt en mij knaagt, die mij kittelt zonder mij
 te doen lachen. Maar gij luistert niet, mijnheer de ezel, gij denkt
@@ -5680,7 +5680,7 @@ toonen.
 kapitein, ik zal u bij mijnen meester brengen.
 
 Toen Uilenspiegel bij den landgraaf was, groette hij hem drie reizen
-en nog meer.
+en No.g meer.
 
 --Uwe Hoogheid, sprak hij, verweerdige mij aan zijne edele voeten eene
 schilderij neder te leggen, die ik voor hem maakte, en op dewelke
@@ -5723,11 +5723,11 @@ was vol vreugd, maar de landgraaf bleef nadenkend.
 
 --Schilder, sprak hij eensklaps, gij zult mijn portret moeten maken,
 want 't is een groote voldoening voor een sterfelijken vorst, aan
-zijne nazaten de geheugenis zijner trekken te laten.
+zijne nazaten de geheugestudent_id zijner trekken te laten.
 
 --Sire, antwoordde Uilenspiegel, uw wensch is mijn wil, maar 't
 schijnt mij, nietsweerdige, dat uwe Edelheid in de toekomende eeuwen
-niet veel genoegen zal smaken, zoo alleene op het doek te staan. Hij
+niet veel geNo.egen zal smaken, zoo alleene op het doek te staan. Hij
 moet vergezelschapt wezen door zijne adellijke gemalinne, mevrouw de
 Landgravin, door zijne edelvrouwen en heeren, door zijne dapperste
 kapiteins, te midden waarvan zijne Hoogheid en Mevrouwe schitteren
@@ -5752,7 +5752,7 @@ van den landgraaf. 't Was een dikke vent, die verging in zijn vet. Hij
 naderde Uilenspiegel en fluisterde hem deze woorden in 't oor:
 
 --Als gij mij op de schilderij de helft van mijnen buik niet afneemt,
-laat ik u opknoopen door mijne soldaten.
+laat ik u opkNo.open door mijne soldaten.
 
 En de hertog ging voort.
 
@@ -5817,7 +5817,7 @@ Uilenspiegel gezegd had, dat niemand mocht binnenkomen.
 
 --Mag ik ze zien?
 
---Nog niet.
+--No.g niet.
 
 Den zes en dertigsten kwam hij weer met zijn neus voor de deur.
 
@@ -5845,7 +5845,7 @@ en gij, hertog van Luneburg, en gij allen, schoone damen en
 dappere kapiteins, achter dit gordijn heb ik, op mijn beste, uw
 lieve of krijgshaftige gezichten geschilderd. Een iegelijk zal zich
 dadelijk herkennen. Gij zijt nieuwsgierig uw konterfeitsel te zien;
-'t is redelijk, doch verweerdigt u geduld te nemen en laat mij nog
+'t is redelijk, doch verweerdigt u geduld te nemen en laat mij No.g
 een woord of vijf zeggen. Gij, schoone damen en dappere kapiteins,
 die allen van edelen bloede zijt, kunt mijn schilderwerk zien en
 bewonderen, maar mocht onder u zich iemand bevinden van onadellijk
@@ -5929,7 +5929,7 @@ van keizer Karel.
 geschilderd. Daar zit een man van vier en vijftig jaar, grijs en kaal,
 met blonden baard op een vooruitstekende kin, met onheilspellenden
 blik in zijne sluwe, wreede en listige oogen. Dien man heet men
-Heilige Majesteit. Hij is aamborstig en hoest. Naast hem zit nog
+Heilige Majesteit. Hij is aamborstig en hoest. Naast hem zit No.g
 een man, jonger, met een afschuwelijk gelaat gelijk een aap met een
 waterhoofd. Ik zag hem te Antwerpen, 't is koning Philippus. Zijne
 Heilige Majesteit verwijt hem, dat hij zeker weer bij eene of andere
@@ -5969,7 +5969,7 @@ Dubois.
 
 --Dubois, zegt hij, geef mij een stukje suiker met Madeira: ik heb den
 hik. Als mij dat maar niet overkomt terwijl ik het woord voer. Zal
-die gans van gisteren dan nooit zakken? Als ik een beker wijn van
+die gans van gisteren dan No.oit zakken? Als ik een beker wijn van
 Orléans dronk? Neen, die is te hard. Als ik eenige ansjovisjes at? Ze
 zijn zoo vettig. Dubois, geef mij een glas Romagne-wijn.
 
@@ -5981,7 +5981,7 @@ schepter en den wereldbol, op zijn hoofd zet men de krone.
 Zijne Heilige Majesteit treedt uit het huis der Waranda, gezeten op een
 muilezel en gevolgd door koning Philippus en hooge personages. Zij gaan
 naar een groot gebouw, dat zij het Paleis heeten, en vinden daar in een
-kamer een rijkgekleeden, grooten mageren man, dien zij Oranje noemen.
+kamer een rijkgekleeden, grooten mageren man, dien zij Oranje No.emen.
 
 Zijne heilige Majesteit spreekt dien man aan en zegt:
 
@@ -5992,7 +5992,7 @@ Zijne heilige Majesteit spreekt dien man aan en zegt:
 Daarop zegt Zijne Heilige Majesteit--half lachend, half grammoedig:
 
 --Neef, zult gij dan altijd zwijgen, zelfs om aan een oude pruik de
-waarheid te zeggen? Moet ik nog regeeren of moet ik afstand doen,
+waarheid te zeggen? Moet ik No.g regeeren of moet ik afstand doen,
 Zwijger?
 
 --Heilige Majesteit, antwoordt de magere man, als de winter daar is,
@@ -6036,7 +6036,7 @@ Nu staat koning Philippus recht en, op de knieën vallend, roept
 hij uit:
 
 --Heilige Majesteit, is het mij toegelaten die krone uit uwe handen
-te ontvangen, terwijl gij nog zoo bekwaam zijt die met eere te dragen?
+te ontvangen, terwijl gij No.g zoo bekwaam zijt die met eere te dragen?
 
 Zijne Heilige Majesteit fluistert hem toe een welwillende aanspraak
 te houden tot de mannen, die op de gestoffeerde banken zitten.
@@ -6044,7 +6044,7 @@ te houden tot de mannen, die op de gestoffeerde banken zitten.
 Koning Philippus keert zich naar hen en zegt op gemelijken toon,
 zonder recht te staan:
 
---Ik ken tamelijk goed Fransch, doch niet genoeg om het woord tot
+--Ik ken tamelijk goed Fransch, doch niet geNo.eg om het woord tot
 ulieden te richten. Gij zult hooren wat de bisschop van Atrecht,
 mijnheer Granvelle, u mijnentwege zal zeggen.
 
@@ -6066,7 +6066,7 @@ Majesteit schaterlacht en zegt tot koning Philippus, die niet lacht:
 --Hebt gij gezien hoe gauw men met spreken, hikken en lachen die
 menschen verteedert? Wat tranenvloed! En die dikke Maes die, op 't
 einde zijner aanspraak, begon te weenen gelijk een kind. Gij zelf
-scheent ontroerd, doch niet genoegzaam. Dat zijn de vertooningen die
+scheent ontroerd, doch niet geNo.egzaam. Dat zijn de vertooningen die
 't volk moet hebben. Wij mannen, hebben die minnaressen 't liefst,
 die ons 't duurst kosten. En zoo ook is het volk. Hoe meer wij
 ze doen betalen, hoe liever ze ons zien. In Duitschland duldde ik
@@ -6095,7 +6095,7 @@ met den Roomschen godsdienst, maar omdat zij, in de Nederlanden,
 eindigen zou met ons gezag te vernielen; zij die den Paus met zijne
 drie kronen aanvallen, zouden gauw gedaan krijgen met vorsten die er
 maar ééne dragen. Maak als ik van de vrijheid van geweten eene daad
-van majesteitsschennis, met verbeurte van goederen, en gij zult erven,
+van majesteitsschenstudent_id, met verbeurte van goederen, en gij zult erven,
 gelijk ik heel mijn leven geërfd heb; en als gij hen zult verlaten
 om afstand te doen of te sterven, zullen zij zeggen: Heil! de goede
 vorst! En zij zullen weenen!
@@ -6133,7 +6133,7 @@ rommelpot speelde, in de hope wat te vermageren.
 Zij waren aan hun laatsten gulden; als zij Uilenspiegel
 zagen komen, riepen zij hem eene afspanning binnen om hem te
 trakteeren. Uilenspiegel nam gereedelijk aan. Daar hij zag dat de
-Smadelijke Broeders tot elkaar knipoogden en heimelijk lachten,
+Smadelijke Broeders tot elkaar kteacher_idoogden en heimelijk lachten,
 terwijl zij hem inschonken, begreep hij dat men hem eene poets wilde
 bakken. Hij ging buiten, doch bleef aan de deur luisteren. Hij hoorde
 den dikzak zeggen:
@@ -6182,7 +6182,7 @@ steken?
 guldens en daalders ons dienen tot trechters om de goddelijke dranken
 van den baas in onze kelen te gieten.
 
-En hij zei tot den baas van nog wijn en nog worsten te brengen.
+En hij zei tot den baas van No.g wijn en No.g worsten te brengen.
 
 Terwijl zij aten en dronken, sprak Uilenspiegel:
 
@@ -6229,7 +6229,7 @@ Toen voer hij heftig uit tegen de Smadelijke Broeders.
 al uwe kleederen gelaten hebt, behalve uwe hemde, sprak hij.
 
 En zij moesten zich uitkleeden om hun gelag te betalen. In hun hemde
-reden zij aldus over velden en wegen, want zij hadden hun peerd noch
+reden zij aldus over velden en wegen, want zij hadden hun peerd No.ch
 hun wagen willen verkoopen.
 
 En een iegelijk onderweg had medelijden met hen en gaf hun geerne wat
@@ -6247,7 +6247,7 @@ op den rommelpot spelend.
 LX.
 
 Intusschen reed Uilenspiegel op zijn ezel door de landen en sompen
-van den hertog van Lunenburg, het Watersignoorken, zooals de Vlamingen
+van den hertog van Lunenburg, het WatersigNo.orken, zooals de Vlamingen
 hem heetten.
 
 Jef gehoorzaamde Uilenspiegel als een hondje, dronk bruinbier, danste
@@ -6272,7 +6272,7 @@ En Uilenspiegel wischte zich de oogen en Jef begon te balken.
 
 --Wij leven samen gelukkig, vervolgde Uilenspiegel, of rampspoedig,
 naarvolgens de omstandigheden; gedenk dat, Jef!--De ezel balkte
-voort, want hij had honger.--En nooit zult ge mij vergeten, sprak
+voort, want hij had honger.--En No.oit zult ge mij vergeten, sprak
 zijn meester, want welke liefde is sterker dan die, welke dezelfde
 vreugde beleeft en denzelfden rampspoed beweent? Jef, jongen, gij
 moet u op den rug leggen.
@@ -6301,8 +6301,8 @@ De hertog antwoordde:
 --Genadige heer, antwoordde Uilenspiegel, met een paar gulden zou ik
 er rapper buitenrollen.
 
---Nietdeug, sprak de hertog, het is u niet genoeg ongehoorzaam te zijn,
-ge vraagt er mij nog geld bij!
+--Nietdeug, sprak de hertog, het is u niet geNo.eg ongehoorzaam te zijn,
+ge vraagt er mij No.g geld bij!
 
 --Ik moet het wel vragen, heer, mits ik het niet nemen kan.
 
@@ -6324,7 +6324,7 @@ de straat. En Soetkin sprak tot Nele:
 
 --Liefste, ziet gij mijn zoon Uilenspiegel niet komen?
 
---Neen, sprak Nele, dien leelijken landlooper zien wij nooit meer
+--Neen, sprak Nele, dien leelijken landlooper zien wij No.oit meer
 terug.
 
 Nele, antwoordde Soetkin, gij moogt niet kwaad zijn, maar gij moet
@@ -6348,14 +6348,14 @@ Maar Klaas, die stil in zijn hoekje mutsaards bond, antwoordde:
 
 --Ziet gij dan niet dat Nele verliefd is?
 
---Wel, sprak Soetkin, wat doortrapte meid, die mij daar nooit een
+--Wel, sprak Soetkin, wat doortrapte meid, die mij daar No.oit een
 woord over sprak. Is 't waar, liefste, hebt gij er zin in?
 
 --Geloof er niets van, sprak Nele.
 
 --Gij zult, zei Klaas, een goeden man aan hem hebben, met een grooten
 mond, een hollen buik en een lange tonge, die van de guldens duiten
-zal maken en nooit een oortje van zijnen arbeid, een straatlooper en
+zal maken en No.oit een oortje van zijnen arbeid, een straatlooper en
 een nietdeug.
 
 Doch, blozend en kwaad, antwoordde Nele:
@@ -6374,10 +6374,10 @@ in de medicijnen, overwinnaar van alle kwalen, wereldberoemd
 lichaamzuiveraar, die pest, koorts en alle ziekten verdreef.
 
 In het gasthuis van die stad lagen zooveel zieken dat men ten einde
-raad was. De overste had de komst van Uilenspiegel vernomen; hij ging
+raad was. De overste had de komst van Uilenspiegel verNo.men; hij ging
 hem bezoeken en vroeg of hij werkelijk allerlei ziekten genezen kon?
 
---Uitgenomen de laatste, antwoordde Uilenspiegel; maar beloof mij
+--UitgeNo.men de laatste, antwoordde Uilenspiegel; maar beloof mij
 tweehonderd gulden voor genezing der overigen; doch ik wil geen duit,
 als al uwe zieken niet zeggen, dat zij genezen zijn en het gasthuis
 kunnen verlaten.
@@ -6426,8 +6426,8 @@ LXIII.
 
 Als de tweehonderd gulden verteerd waren, kwam Uilenspiegel te Weenen,
 alwaar hij zich verhuurde bij eenen wagenmaker, die zijne gasten
-gedurig beknorde, omdat zij den blaasbalg van de smidse niet vlug
-genoeg trokken.
+gedurig bekNo.rde, omdat zij den blaasbalg van de smidse niet vlug
+geNo.eg trokken.
 
 --Op maat schreeuwde hij, en volgt met den blaasbalg.
 
@@ -6464,7 +6464,7 @@ De baas sprak tot hem:
 van de week de helft van den nacht op mijn bed en de andere helft
 onder mijn bed te slapen.
 
---Zoo, antwoordde de meester, maar ik heb nog een tweede gewoonte, dat
+--Zoo, antwoordde de meester, maar ik heb No.g een tweede gewoonte, dat
 is van mijne onbeschaamde gasten op straat te smijten, met toelating
 de eerste week boven den grond, en de tweede onder den grond door
 te brengen.
@@ -6572,7 +6572,7 @@ omdat het mij behaagt. Waarom ben ik geen keizer? Die hagelsteenen
 willen, lijk slechte woorden, halsstarrig in mijne ooren dringen.--En
 hij liep.--Arme neus, voegde hij erbij, weldra zijt gij doorboord,
 en kunt gij dienen tot pepervat op de festijnen van de grooten der
-aarde, op wie het nooit te hagelen pleegt. En zijne kaken afwisschend,
+aarde, op wie het No.oit te hagelen pleegt. En zijne kaken afwisschend,
 sprak hij:--Deze kunnen weldra dienen tot schuimspanen voor de koks,
 die het te warm bij hunne ovens hebben. Ha! verre herinnering aan
 heerlijke pastijen van weleer! Ik heb honger. Ledige buik, beklaag
@@ -6588,13 +6588,13 @@ met hangende tong en puilende oogen.
 --Dat beest is razend, riep Uilenspiegel. Hij raapte een grooten steen
 op en klom gezwind in een boom; nauwelijks had hij den eersten tak
 bereikt, of de hond was dáár, en Uilenspiegel smeet hem den steen op
-den kop. De hond bleef staan, trachtte nog Uilenspiegel te bijten,
+den kop. De hond bleef staan, trachtte No.g Uilenspiegel te bijten,
 maar hij kon niet en viel dood ten gronde.
 
-Dat deed Uilenspiegel geen genoegen en te minder daar hij, beneden
+Dat deed Uilenspiegel geen geNo.egen en te minder daar hij, beneden
 gekomen, zag dat de hond geen drogen muil had, gelijk gewoonlijk bij
 dolle honden 't geval is. Vervolgens het vel beziende, zei hij tot
-zich zelven dat het schoon genoeg was om te verkoopen; hij stroopte
+zich zelven dat het schoon geNo.eg was om te verkoopen; hij stroopte
 het, waschte het, hing het aan een paal, liet het in de zonne wat
 drogen en stak het in zijne tassche.
 
@@ -6629,7 +6629,7 @@ Zeer Heilige Heiligheid.--Ik, heer kardinaal, antwoordde ik, ik
 kom opzettelijk uit Vlaanderen om de voeten van den Paus te kussen
 en zijnen hond van het slijm te verlossen.--Ha! zijt gij het,
 Uilenspiegel? sprak de Paus langs den anderen kant, achter een
-deurken. Het zou mij veel genoegen doen u te zien, maar nu is dat
+deurken. Het zou mij veel geNo.egen doen u te zien, maar nu is dat
 onmogelijk. De heilige Decretalen verbieden mij mijn gezicht aan de
 vreemdelingen te toonen, als men er met het heilige scheermes over
 gaat--Laas! zei ik, het slaat mij erg tegen, ik was uit verre landen
@@ -6648,7 +6648,7 @@ wachten. De deur ging toen open en daar kwam een hond te voorschijn,
 om de waarheid te zeggen, een ruige, kuchende hond met loopende oogen
 en zoo opgeblazen, dat hij schier niet gaan kon.
 
-De Heilige Vader verweerdigde zich nog mij te zeggen:--Uilenspiegel,
+De Heilige Vader verweerdigde zich No.g mij te zeggen:--Uilenspiegel,
 gij ziet mijnen hond; hij heeft slijm en andere ziekten gekregen met
 te knagen aan het gebeente van geradbraakte ketteren. Genees hem,
 mijn zoon, gij zult er u wel mee bevinden.
@@ -6663,7 +6663,7 @@ aan één stuk, en was toen genezen.
 --Jezus, Maria! sprak de oude, laat mij u kussen, doorluchtige pelgrim,
 die den Paus gezien hebt en ook mijn hond kunt genezen.
 
-Doch Uilenspiegel, die niet erg ingenomen was met de kussen der oude,
+Doch Uilenspiegel, die niet erg ingeNo.men was met de kussen der oude,
 sprak:--Zij, wier lippen de heilige muilen aangeraakt hebben, mogen,
 twee jaar lang, geene kussen van eenige vrouwe ontvangen. Geef mij
 wat goede karbonaden, een koppel bloedworsten en bier in overvloed,
@@ -6706,10 +6706,10 @@ vriend, dien ik op aarde bezat? Nu mag ik sterven!
 
 --Ik zal hem weder in 't leven roepen, sprak Uilenspiegel.
 
---Weder in 't leven! sprak zij. En hij zal mij nog streelen, nog
-aankijken, nog likjes geven? Doe het, mijnheer de dokter; niet
-alleenlijk zult gij voor niet een lekker maal hebben genoten, maar
-'k geef u nog een gulden op den koop toe.
+--Weder in 't leven! sprak zij. En hij zal mij No.g streelen, No.g
+aankijken, No.g likjes geven? Doe het, mijnheer de dokter; niet
+alleenlijk zult gij voor niet een lekker maal hebben geNo.ten, maar
+'k geef u No.g een gulden op den koop toe.
 
 --Ik zal hem weder in 't leven roepen, sprak Uilenspiegel, maar ik
 moet warm water hebben, siroop om de voegen van het nieuw vel toe
@@ -6719,7 +6719,7 @@ mij alleen laten.
 De oude gaf hem alles wat hij vroeg; en hij trok met het vel van den
 dooden hond naar den stal.
 
-Daar streek hij saus aan den snoet van den ouden hond, die hem liet
+Daar streek hij saus aan den sNo.et van den ouden hond, die hem liet
 begaan; van onderen op zijnen buik en aan zijne pooten maakte hij
 groote streepen met siroop.
 
@@ -6776,7 +6776,7 @@ blijde geritsel der bladeren en het vroolijk gekweel der vogelen in
 de boomen. Eensklaps zag hij op den weg van Maldegem een man van
 lange gestalte afkomen, maar seffens zag hij dat het Uilenspiegel
 niet was. Hij zag hem stilstaan bij een rapenveld en gulzig eenige
-dier knollen opeten.
+dier kNo.llen opeten.
 
 --Die moet grooten honger hebben, sprak Klaas.
 
@@ -6802,7 +6802,7 @@ en sedert dien voed ik mij met rapen en wortelen langs de wegen.
 
 --'t Is dus tijd eenige versterking te nemen. Hier is, sprak Klaas,
 de schapraai openend, hier is eene teil vol boonen, hier zijn eieren,
-pensen, hesp, Gentsche worst, en nog hier is waterzooi. Beneden in
+pensen, hesp, Gentsche worst, en No.g hier is waterzooi. Beneden in
 den kelder ligt Leuvensche wijn te rusten, die bereid is naar de wijze
 van Bourgondië, als robijn zoo rood en zoo klaar. Hij vraagt maar om
 gedronken te worden. Nu, wij gaan wat hout op het vuur doen. Hoort
@@ -6837,7 +6837,7 @@ voor een zijner neven. Ik kom alhier, omdat hij mij zeide: Ga bij mijn
 broeder Klaas, als gij voor 't geloove niet sterft als ik; zeg hem van
 in den vrede des Heeren te leven, door werken van bermhertigheid te
 plegen en zijn zoon heimelijk in de wet van Christus op te brengen. Het
-geld dat ik hem gaf, werd genomen van het arme, onwetende volk; dat hij
+geld dat ik hem gaf, werd geNo.men van het arme, onwetende volk; dat hij
 het gebruike om Thijl op te voeden in de leering van God en zijn woord.
 
 Op die rede, gaf de bode aan Klaas den vredekus.
@@ -6868,12 +6868,12 @@ aanveerden dan twee karolussen, om onderwege te eten en te slapen.
 LXVIII.
 
 Nele en Soetkin waren van Brugge teruggekomen. Klaas zat in de keuken
-als een kleermaker, knoopen aan een oude hooze te naaien. Nele stond
+als een kleermaker, kNo.open aan een oude hooze te naaien. Nele stond
 naast hem en hitste tegen den ooievaar Titus Bibulus Snuffius op, die
 beurtelings vooruit en achteruit sprong en kefte. De ooievaar stond,
 op één poot, hem ernstig te bezien, met zijn langen hals in de pluimen
 zijner borst. Als Titus Bibulus Snuffius hem zoo vreedzaam zag, kefte
-hij nog meer. Maar de vogel, wien die muziek op den duur verveelde,
+hij No.g meer. Maar de vogel, wien die muziek op den duur verveelde,
 gaf eensklaps eenen slag met zijn bek in den rug van den hond, die
 jankend en jammerend wegvluchtte.
 
@@ -6967,7 +6967,7 @@ LXIX.
 
 Weldra liep de mare in de omliggende dorpen, dat een man gevangengezet
 was uit hoofde van ketterije en dat de kettermeester Titelman, deken
-van Ronse, bijgenaamd de Inquisiteur Zonder Genade, het onderzoek
+van Ronse, bijgenaamd de Inqucontentteur Zonder Genade, het onderzoek
 zou bestieren.
 
 Uilenspiegel verbleef toen te Koolkerke, in de beste vriendschap met
@@ -7028,7 +7028,7 @@ de vrouwen buiten en allen vroegen hem te gelijk:
 is uwe arme moeder? Zit zij ook in het Steen? Laas! als zij hem maar
 niet levend verbranden!
 
-Uilenspiegel liep nog harder.
+Uilenspiegel liep No.g harder.
 
 Hij kwam Nele tegen, die hem zegde:
 
@@ -7087,13 +7087,13 @@ en de griffier.
 Op het geluid van de klokke kwam het gemeen in groote menigte
 toegeloopen, en het sprak:
 
---Vele onder de rechters zitten daar niet om naar recht te vonnissen,
+--Vele onder de rechters zitten daar niet om naar recht te vonstudent_idsen,
 maar als slaven in dienst van den Keizer.
 
 De griffier verklaarde dat de rechtbank zich voorafgaandelijk
 ter vierschare rond den lindeboom vergaderd hebbende, beslist had
-dat, gehoord de aantijgingen en getuigenissen, de genaamde Klaas,
-koolbrander, geboortig van Damme, echtgenoot van Soetkin, dochter van
+dat, gehoord de aantijgingen en getuigestudent_idsen, de genaamde Klaas,
+koolbrander, geboortig van Damme, echtgeNo.ot van Soetkin, dochter van
 Joostens, bij den lijve moest gevat worden. En nu, voegde hij er bij,
 gaan wij tot het verhoor der getuigen over.
 
@@ -7101,10 +7101,10 @@ Hans Barbier, buurman van Klaas, werd eerst onderhoord. Nadat hij den
 eed afgelegd had, sprak hij: "Op mijner ziele zaligheid bevestig en
 verzeker ik dat Klaas, alhier tegenwoordig, door mij gekend is meer
 dan vijftien jaar; dat hij altijd eerlijk geleefd heeft volgens de
-wetten Onzer Moeder de Heilige Kerk; dat hij nooit smadelijk over
-haar gesproken of bij mijn wete nooit eenigen ketter geherbergd heeft,
-noch het boek van Luther verborgen, noch over gemeld boek gesproken,
-noch iets gedaan dat hem in verdenking kan brengen, de wetten en
+wetten Onzer Moeder de Heilige Kerk; dat hij No.oit smadelijk over
+haar gesproken of bij mijn wete No.oit eenigen ketter geherbergd heeft,
+No.ch het boek van Luther verborgen, No.ch over gemeld boek gesproken,
+No.ch iets gedaan dat hem in verdenking kan brengen, de wetten en
 ordonnantiën van het keizerrijk overtreden te hebben. Zoo helpen mij
 God en al zijne santen."
 
@@ -7117,7 +7117,7 @@ betreft te zeggen of de andere man al of niet een ketter was, dat kon
 hij niet, daar hij hem van verre gezien had. Maar wat Klaas betreft,
 vervolgde hij, in volle waarheid moet ik zeggen dat hij, sedert ik hem
 ken, geregeld zijn Paschen houdt, op de groote heiligdagen Onzen Heere
-ontvangt, en alle Zondagen naar de misse gaat, uitgenomen nochtans
+ontvangt, en alle Zondagen naar de misse gaat, uitgeNo.men No.chtans
 dien van het Heilig Bloed en de volgende. Meerder weet ik niet. Zoo
 helpen mij God en al zijne santen."
 
@@ -7140,9 +7140,9 @@ groette hem. De man was in 't zwart gekleed. Hij ging bij Klaas
 binnen en de deur bleef half open. Nieuwgierig om te weten wie
 die man was, ging de aanbrenger in de gang en hoorde Klaas met den
 vreemdeling spreken over zekeren Judocus, zijn broeder, die, onder
-de protestantsche troepen gevangengenomen, omtrent Aken geradbraakt
+de protestantsche troepen gevangengeNo.men, omtrent Aken geradbraakt
 werd. De vreemdeling zei tot Klaas: aangezien het geld hetwelk
-zijn broeder hem gegeven had, genomen was van het arme, onwetende
+zijn broeder hem gegeven had, geNo.men was van het arme, onwetende
 volk, hij het moest gebruiken om zijn zoon op te brengen in den
 hervormden eeredienst. Ook zette hij Klaas aan om den schoot Onzer
 Moeder de Heilige Kerk te verlaten, en nadat hij allerlei goddelooze
@@ -7150,13 +7150,13 @@ woorden uitgesproken had, antwoordde Klaas alleenlijk: De beulen! De
 moordenaars! Mijn arme broeder! En dusdoende lasterde de beschuldigde
 Onzen Heiligen Vader den Paus en Zijne Koninklijke Majesteit, omdat zij
 de ketterije terecht willen straffen als eene misdaad van goddelijke
-en menschelijke majesteitsschennis. Als de man gedaan had met eten,
+en menschelijke majesteitsschenstudent_id. Als de man gedaan had met eten,
 hoorde de aanbrenger Klaas uitroepen: "Arme Judocus, dat God zich
 uwer ontferme; zij waren wreed jegens u." Daardoor beschuldigde hij
 God zelf van goddeloosheid, door te willen veronderstellen dat Hij
 ketteren in zijnen hemel zou ontvangen. En Klaas hield niet op te
 zeggen: "Mijn arme broeder!" Gelijk een kettersch predikant, riep
-de vreemdeling toen in woede uit: "Zij zal vallen, de Babylonische
+de vreemdeling toen in woede uit: "Zij zal vallen, de Babylostudent_idche
 Hoer, en het verblijf worden van duivelen en roofdieren." Klaas
 riep daarop: "De beulen, de moordenaars! Mijn arme broeder!" De
 vreemdeling, zijne rede vervolgende, sprak: "Want de engel zal eenen
@@ -7165,7 +7165,7 @@ zee smijten en zeggen: Zoo wordt het groot Babylon weggeworpen en
 nimmermeer teruggevonden."--"Heer, sprak Klaas, uw mond is vol
 grammoedigheid; maar zeg mij wanneer de heerschappij zal komen
 in dewelke de zachtmoedigen in pais op de wereld zullen kunnen
-leven?"--"Nooit! antwoordde de vreemdeling, zoolang de antichrist
+leven?"--"No.oit! antwoordde de vreemdeling, zoolang de antichrist
 regeert, dat is de paus, die een vijand van licht en waarheid
 is."--"Ha! sprak Klaas, gij spreekt zonder eerbied van Onzen Heiligen
 Vader. Hij is onwetend van de wreede folteringen waarmede de arme
@@ -7296,7 +7296,7 @@ den landsknecht welke, met waggelenden kop in de lucht spuwde, maar
 het speeksel viel terug op zijn wambuis. Een flesch lag nevens hem.
 
 --Nele, sprak Uilenspiegel stille, die dronken soldaat heeft niet
-genoeg gedronken, hij moet nog meer drinken. Eerst dan zullen wij
+geNo.eg gedronken, hij moet No.g meer drinken. Eerst dan zullen wij
 hem meester zijn. Laat ons de flesch nemen.
 
 Bij den klank hunner stemmen, keerde de soldenier zijn zwaren kop
@@ -7315,11 +7315,11 @@ vloekte toen in het Hoogduitsch, spuwde weer, liet den kop rechts en
 links vallen, knauwde een onverstaanbaar vaderons en sliep in.
 
 Uilenspiegel, die begreep dat die slaap niet van langen duur wezen
-zou, zegde dat zij hem nog zwaarder moesten doen ronken; hij kroop
+zou, zegde dat zij hem No.g zwaarder moesten doen ronken; hij kroop
 door de haag, nam de flesch van den dronkenlap, gaf ze aan Nele,
 die ze met brandewijn vulde.
 
-De soldaat snorkte door; Uilenspiegel kroop weder door het gat van
+De soldaat sNo.rkte door; Uilenspiegel kroop weder door het gat van
 de haag, stak de volle flesch tusschen de beenen van den dronkaard
 en keerde terug in het boonenveld, waar hij met Nele bleef wachten.
 
@@ -7331,7 +7331,7 @@ Zijn dronkaards-instinct zei hem, dat het wel eene volle flesch kon
 wezen, en hij greep ze vast. Uilenspiegel zag hem, in den maneschijn,
 de flesch schudden om te hooren of er iets in was, er van proeven,
 lachen en verwonderd zijn dat zij zoo vol was, dan een slok drinken,
-de flesch neerzetten, weernemen en nog drinken.
+de flesch neerzetten, weernemen en No.g drinken.
 
 Toen zong hij:
 
@@ -7365,7 +7365,7 @@ die de meester der vrouwen is. Hij zong dus:
 Na elk referein nam hij een slok en na het laatste ledigde hij de
 flesch. En toen viel hij in slaap. En hij hoorde niet dat Nele zegde:
 "Ze steken in eenen pot achter den brandmuur van den schoorsteen",
-noch dat Uilenspiegel langs het stalleken in de keuken van Klaas
+No.ch dat Uilenspiegel langs het stalleken in de keuken van Klaas
 drong. Uilenspiegel hief de plaat van den brandmuur op, nam den pot en
 de karolussen en ging toen de karolussen begraven naast den steenput
 van Katelijne, daar hij wel wist dat men ze misschien in den put,
@@ -7385,7 +7385,7 @@ LXXII.
 Den volgenden dag riep de burgstorm de rechters ter vierschare.
 
 Als zij op de vier banken rond den boom der justitie zaten,
-onderhoorden zij nogmaals Klaas en vroegen hem of hij zijne dolingen
+onderhoorden zij No.gmaals Klaas en vroegen hem of hij zijne dolingen
 wilde herroepen.
 
 Klaas hief de handen ten hemel en sprak:
@@ -7405,14 +7405,14 @@ Goedertieren Heere zou doen.
 En allen die hem aanhoorden, moesten weenen, behalve de rechters en
 Judocus Grijpstuiver.
 
-Toen vroeg hij of er voor hem geenerlei vergiffenis was, zeggende:
+Toen vroeg hij of er voor hem geenerlei vergiffestudent_id was, zeggende:
 
 --Ik heb altijd veel gewrocht en weinig gewonnen; ik was goed jegens
 den arme en gedienstig voor elkeen. Ik heb de Roomsche Kerke verlaten
 om te gehoorzamen aan den geest Gods, die tot mij sprak. Ik smeek om
 geen andere gratie dan de verandering van de straffe des vuurs in die
 van eeuwigdurende verbanning uit Vlaanderenland, op verbeurte mijns
-levens, straffe die voorwaar streng genoeg is.
+levens, straffe die voorwaar streng geNo.eg is.
 
 Allen riepen:
 
@@ -7443,13 +7443,13 @@ middel van de torture, dwingen hunne dolingen af te gaan, opdat zij
 aan 't volk het gevaarlijk schouwspel niet geven van ketteren, die
 in onboetveerdigheid sterven.
 
-Op die rede weenden de vrouwen nog meer en zeiden de mannen:
+Op die rede weenden de vrouwen No.g meer en zeiden de mannen:
 
 --Hij heeft het stuk bekend: 't is dus de straffe, maar niet de
 torture.
 
 De rechtbank besliste dat, mits de tortuur niet voorgeschreven was
-door de ordonnantiën, Klaas die niet moest verduren. Nogmaals tot
+door de ordonnantiën, Klaas die niet moest verduren. No.gmaals tot
 afzweren vermaand, antwoordde hij:
 
 --Ik kan niet.
@@ -7465,10 +7465,10 @@ voorbeeld te dienen en daarna gevoerd worden ter plaatse patibulaire,
 zooals zij het galgeveld heetten.
 
 De rechtbank kende den aanbrenger Judocus Grijpstuiver--wiens' naam
-niet genoemd werd--vijftig gulden op de eerste honderd karolusgulden
-der erfenis en den tienden penning op het overige toe.
+niet geNo.emd werd--vijftig gulden op de eerste honderd karolusgulden
+der erfestudent_id en den tienden penning op het overige toe.
 
-Als Klaas dat vonnis hoorde, sprak hij tot den deken der
+Als Klaas dat vonstudent_id hoorde, sprak hij tot den deken der
 vischverkoopers:
 
 --Gij zult een kwaden dood sterven, slecht mensch, die voor een kleine
@@ -7487,7 +7487,7 @@ En Klaas werd terug naar het Steen gebracht.
 
 LXXIII.
 
-Den volgenden dag, werd het vonnis aan Nele, Uilenspiegel en Soetkin
+Den volgenden dag, werd het vonstudent_id aan Nele, Uilenspiegel en Soetkin
 bekend gemaakt.
 
 Zij vroegen den rechters om in het gevang te mogen gaan, hetwelk hun
@@ -7529,7 +7529,7 @@ Uilenspiegel antwoordde met stille stemme:
 
 --Gisteren heb ik met Nele alles gered.
 
---Dat doet mij genoegen, antwoordde Klaas; de aanbrenger zal niet
+--Dat doet mij geNo.egen, antwoordde Klaas; de aanbrenger zal niet
 lachen op mijn lijk.
 
 --Hij sterve, de judas, sprak Soetkin met haatvollen blik.
@@ -7540,14 +7540,14 @@ Maar Klaas dacht aan de karolussen en sprak:
 Soetkin, zal dus in haren ouden dag geen honger hoeven te lijden.
 
 En Klaas omhelsde heur, drukte heur tegen zijne borst, en zij snikte
-nog harder, bij de gedachte dat zij weldra heuren braven beschermer
+No.g harder, bij de gedachte dat zij weldra heuren braven beschermer
 zou kwijt zijn.
 
 Klaas bezag Uilenspiegel en sprak:
 
 --Mijn zoon, dikwijls deedt gij kwaad, door langs de wegen te
 slenteren als de rabauwen; dat moogt gij nimmermeer doen, mijn kind,
-noch uw moeder alleen laten, want gij, als man, moet heur beschermer
+No.ch uw moeder alleen laten, want gij, als man, moet heur beschermer
 en verdediger zijn.
 
 --Dat zal ik, vader, sprak Uilenspiegel.
@@ -7566,7 +7566,7 @@ tegen het zijne, en de tranen van Soetkin maakten zijne wangen nat,
 en heel heur lichaam trilde en huiverde in zijne armen. Hij vroeg om
 heur bij hem te laten.
 
-De cipier zei nog dat ze moesten henengaan en trok Soetkin uit de
+De cipier zei No.g dat ze moesten henengaan en trok Soetkin uit de
 armen van Klaas.
 
 Klaas sprak tot Uilenspiegel:
@@ -7594,10 +7594,10 @@ Schuddebollend dwaalde Katelijne door de stad, roepende:
 --Maakt open: de ziel wil er uit!
 
 Te negen uren werd Klaas in zijn hemde, met de handen op den rug
-gebonden, uit de gevangenis gehaald. Volgens de sententie, was de
+gebonden, uit de gevangestudent_id gehaald. Volgens de sententie, was de
 brandstapel opgericht in de Onze-Lieve-Vrouwestraat, rondom een staak,
 die vóór de pui van 't schepenhuis geplaatst was. De beul en zijne
-knechten waren nog bezig met het hout opeen te stapelen.
+knechten waren No.g bezig met het hout opeen te stapelen.
 
 Klaas, omringd door zijne serjanten, wachtte geduldig, terwijl de
 provoost te peerd, de staffieren van 't baljuwschap en de negen uit
@@ -7673,11 +7673,11 @@ nagelen het hert uitrukke?
 
 En de doodklok klepte.
 
-Soetkin hoorde Klaas nog een grooten kreet slaken, maar zij zag noch
+Soetkin hoorde Klaas No.g een grooten kreet slaken, maar zij zag No.ch
 zijn lichaam dat zich wrong en kronkelde door de smerte des vuurs,
-noch zijn gezicht dat ineentrok, zijn hoofd dat hij langs alle kanten
+No.ch zijn gezicht dat ineentrok, zijn hoofd dat hij langs alle kanten
 keerde en draaide en tegen den staak sloeg. Het volk ging voort met
-roepen en fluiten, de vrouwen en kinderen smeten nog steenen, toen
+roepen en fluiten, de vrouwen en kinderen smeten No.g steenen, toen
 plotseling heel de brandstapel ontgloeide, en allen, te midden van
 rook en van vlammen, Klaas hoorden zuchten:
 
@@ -7742,7 +7742,7 @@ Dan opnieuw hoorde hij stappen, en, achter zich, tegen zijn hoofd,
 een bangen zucht.--Wie is daar? sprak hij.
 
 Niemand antwoordde, maar hij hoorde drie kloppen op de
-tafel. Uilenspiegel, verschrikt en huiverend, vroeg nogmaals:--Wie is
+tafel. Uilenspiegel, verschrikt en huiverend, vroeg No.gmaals:--Wie is
 daar? Hij kreeg geen antwoord, maar hoorde drie kloppen op de tafel
 en voelde twee armen die hem vastgrepen, en over zijn gelaat zich
 een ruig lichaam buigen, dat een groot gat in de borst had en naar
@@ -7762,7 +7762,7 @@ en de stroozakken schudden en de gordijnen gingen open en toe en
 'k hoorde eene stemme die sprak: "Soetkin"; eene stemme die zwak
 als een ademtocht was, en stappen zoo licht als het dansen der
 muggen. Vervolgens tot den Geest van Klaas sprekend, zegde zij:
-"Man, zoo gij iets begeert in den hemel alwaar God U opgenomen heeft,
+"Man, zoo gij iets begeert in den hemel alwaar God U opgeNo.men heeft,
 moet gij het zeggen, opdat wij uwen wil kunnen volbrengen."
 
 Eensklaps sloeg de wind met geweld de deur open en de kamer werd
@@ -7771,7 +7771,7 @@ akelig ravengekras.
 
 Zij kwamen samen buiten en gingen naar den brandstapel.
 
-Het was stikdonker, behalve wanneer de gure Noordenwind de wolken in
+Het was stikdonker, behalve wanneer de gure No.ordenwind de wolken in
 den hemel als herten voortjoeg en de bleeke maan heur zilveren licht
 ter aarde zond.
 
@@ -7782,7 +7782,7 @@ verte beantwoord door andere raven.
 
 Als Uilenspiegel en Soetkin bij den brandstapel waren, viel de raaf
 op Klaas' schouderen neer, en zij hoorden heur pikken in het lijk,
-en andere raven vlogen weldra bij.
+en andere raven vlogsen weldra bij.
 
 Uilenspiegel wilde op den brandstapel springen om de raven te verjagen;
 de serjant sprak tot hem:
@@ -7793,8 +7793,8 @@ als die van gehangenen.
 
 --Heer serjant, antwoordde Uilenspiegel, ik ben geen tooveraar, maar
 de wees van hem die daar hangt, en deze vrouw is zijne weduwe. Wij
-willen hem nogmaals kussen en een weinig van zijne assche meenemen,
-tot gedenkenis. Laat het ons toe, heer, gij die geen vreemd soldenier,
+willen hem No.gmaals kussen en een weinig van zijne assche meenemen,
+tot gedenkestudent_id. Laat het ons toe, heer, gij die geen vreemd soldenier,
 maar een zoon van Vlaanderen zijt.
 
 --Doet als gij vraagt, antwoordde de serjant.
@@ -7805,7 +7805,7 @@ lijk; weenend kusten zij Klaas zijn gezicht.
 Ter plaats van het hert, waar de vlam een groot gat had geknaagd, nam
 Uilenspiegel een weinig asch van den doode. Vervolgens nederknielend,
 begonnen zij te bidden. En toen de ochtendschemering de kimmen lichtte,
-zaten beiden daar nog; doch de sergeant deed hen heengaan, uit vreeze
+zaten beiden daar No.g; doch de sergeant deed hen heengaan, uit vreeze
 voor straf.
 
 Thuis, nam Soetkin een stukje roode en een stukje zwarte zijde; zij
@@ -7845,13 +7845,13 @@ rijkdom, alle die herinneringen van vroeger, alle die vrienden
 ontnemen. De omroeper stak de keers aan en het huisraad werd stuk
 voor stuk verkocht. De keers was bijkans op, als de deken der
 vischverkoopers alles tegen een spotprijs gekocht had om het voort
-te verkoopen. Hij scheen vergenoegd als een wezel, die de hersenen
+te verkoopen. Hij scheen vergeNo.egd als een wezel, die de hersenen
 eener henne uitzuigt.
 
 Uilenspiegel zei in zich zelven: "Gij zult niet blijven lachen,
 moordenaar."
 
-De verkoop was gedaan en nochtans bleven de serjanten overal zoeken,
+De verkoop was gedaan en No.chtans bleven de serjanten overal zoeken,
 zonder de karolussen te vinden. De vischverkooper riep:
 
 --Gij zoekt slecht: ik weet dat Klaas voor zes maanden zevenhonderd
@@ -7868,7 +7868,7 @@ den vischverkooper wijzend:
 
 --Duldt gij, sprak zij, dat hij uws vaders bloed erve?
 
---Nog liever zat ik een heelen dag op de pijnbank, antwoordde
+--No.g liever zat ik een heelen dag op de pijnbank, antwoordde
 Uilenspiegel.
 
 --Ik ook, sprak Soetkin, maar spreek niet uit medelijden, hoe groot
@@ -7910,8 +7910,8 @@ had, dat Klaas een spaarzam man was en dat hij dus die groote som
 niet verteerd had, maar dat ze ergens verborgen moest zijn.
 
 De baljuw vroeg hem wat kwaad Uilenspiegel en Soetkin hem hadden gedaan
-om, na den eenen zijn vader en de andere heuren man te hebben ontnomen,
-hen nu nog zoo wreedelijk te vervolgen.
+om, na den eenen zijn vader en de andere heuren man te hebben ontNo.men,
+hen nu No.g zoo wreedelijk te vervolgen.
 
 De vischverkooper antwoordde dat hij, als hoogpoorter van Damme,
 de wetten van den lande wilde doen eerbiedigen om 's keizers
@@ -7921,7 +7921,7 @@ Daarop liet hij in handen van den baljuw een geschrevene aanklacht en
 hij bracht getuigen, die, in volle waarheid sprekende, huns ondanks
 moesten bevestigen, dat de vischverkooper niet loog.
 
-Op die getuigenissen verklaarden de heeren van de Schepenkamer,
+Op die getuigestudent_idsen verklaarden de heeren van de Schepenkamer,
 dat de vermoedens van plichtigheid voldoende waren om de torture toe
 te passen. Dienvolgens lieten zij het huis opnieuw afzoeken door de
 serjanten, die last hadden moeder en zoon naar het Steen te brengen,
@@ -7941,7 +7941,7 @@ En ook Soetkin, die zei:
 
 --Gij, die eenen wees vervolgt, zult een kwaden dood sterven!
 
-Toen die van Damme aldus vernomen hadden dat het op een tweede
+Toen die van Damme aldus verNo.men hadden dat het op een tweede
 aanklacht van Grijpstuiver was, dat men moeder en zoon naar 't gevang
 bracht, jouwden zij den vischverkooper uit en smeten 's avonds steenen
 in zijne ruiten. En zijne deur werd vol vuiligheid bestreken.
@@ -7968,10 +7968,10 @@ achterhouden.
 --Voor zeven maanden, antwoordde hij, erfden wij zevenhonderd
 karolussen; eenigen daarvan zijn verteerd. En ik weet niet waar de
 andere zijn, maar ik denk dat de reiziger, die tot onzen rampspoed
-ten onzent verbleef, die heeft medegenomen, want nooit heb ik thuis
+ten onzent verbleef, die heeft medegeNo.men, want No.oit heb ik thuis
 karolussen gezien.
 
-De baljuw vroeg toen nog eens of beiden in hun gezegde bleven
+De baljuw vroeg toen No.g eens of beiden in hun gezegde bleven
 volherden.
 
 Zij antwoordden, dat zij geenerlei goed achterhielden dat den keizer
@@ -7980,7 +7980,7 @@ toekwam.
 Ernstig doch vol medelijden, sprak de baljuw:
 
 Mits de lasten tegen u beiden zwaar zijn, zult gij, zoo gij geen
-bekentenis doet, de pijnbank moeten verduren.
+bekentestudent_id doet, de pijnbank moeten verduren.
 
 --Spaar de weduw, sprak Uilenspiegel. De vischverkooper heeft alles
 gekocht wat er was.
@@ -7989,7 +7989,7 @@ gekocht wat er was.
 vrouwen verdragen.
 
 Als zij zag dat Uilenspiegel om harentwille wit als een doode was,
-zeide zij nog:
+zeide zij No.g:
 
 --Ik haat en 'k ben sterk.
 
@@ -8022,7 +8022,7 @@ in heure plaats, breekt mijne vingeren en teenen, maar spaart heur!
 
 --De vischverkooper! riep Soetkin. Ik haat en 'k ben sterk.
 
-Uilenspiegel werd nog bleeker, beefde en zweeg.
+Uilenspiegel werd No.g bleeker, beefde en zweeg.
 
 De stokskens, die van palmhout waren, werden tusschen de vingeren
 gestoken. Door middel van koordjes waren zij tot een zoo vernuftigen
@@ -8059,7 +8059,7 @@ En Uilenspiegel zweeg.
 Doch, als hij zag dat de beul de stokskens harder deed spannen,
 riep hij opnieuw:
 
---Erbarming, heeren! Daar breekt gij heure vingeren die zij noodig
+--Erbarming, heeren! Daar breekt gij heure vingeren die zij No.odig
 heeft om te werken. Laas! heure voeten, nu zal zij niet meer kunnen
 gaan! Erbarming, heeren!
 
@@ -8120,15 +8120,15 @@ Soetkin bezag heuren zoon, doch zij had de kracht niet om te roepen
 of te spreken; zij stak alleenlijk heure bloedige handen uit, ten
 teeken dat men die folteringen zou staken.
 
-Maar de beul trok Uilenspiegel nogmaals op, om hem te laten vallen. En
+Maar de beul trok Uilenspiegel No.gmaals op, om hem te laten vallen. En
 het vel der polsen en enkels scheurde erger en zijn voeten werden
-nog erger ontwricht; doch hij schreeuwde niet.
+No.g erger ontwricht; doch hij schreeuwde niet.
 
 Soetkin weende en zwaaide met heure bloedige handen.
 
---Belijd, sprak de baljuw, en gij krijgt vergiffenis.
+--Belijd, sprak de baljuw, en gij krijgt vergiffestudent_id.
 
---De vischverkooper heeft vergiffenis noodig, antwoordde Uilenspiegel.
+--De vischverkooper heeft vergiffestudent_id No.odig, antwoordde Uilenspiegel.
 
 --Is 't om met de rechters te spotten? vroeg een der schepenen.
 
@@ -8167,7 +8167,7 @@ Soetkin schudde het hoofd tot teeken dat zij niets te zeggen
 had. Uilenspiegel knarste op zijne tanden, en weenend keek Soetkin
 met verwilderde oogen naar heuren zoon.
 
-Nochtans toen de beul de keersen uitgeblazen had en het gloeiend
+No.chtans toen de beul de keersen uitgeblazen had en het gloeiend
 fornuis onder Uilenspiegels voeten plaatste riep zij uit:
 
 --Heeren rechters, hebt medelijden met hem, hij weet niet wat hij zegt.
@@ -8176,7 +8176,7 @@ fornuis onder Uilenspiegels voeten plaatste riep zij uit:
 
 --Ondervraagt heur niet, heeren rechters, sprak Uilenspiegel, gij
 ziet wel dat de smert heur waanzinnig maakt. De vischverkooper heeft
-gelogen.
+gelogsen.
 
 --Spreekt gij als hij, vrouw? vroeg de baljuw.
 
@@ -8192,7 +8192,7 @@ riep zij uit:
 --Heere God! Heilige Maria, die in de hemelen zijt, stelt toch een
 einde aan die marteling! Ontferming! Doe het vuur weg!
 
---De vischverkooper! zuchtte Uilenspiegel nog.
+--De vischverkooper! zuchtte Uilenspiegel No.g.
 
 Hij spuwde bloed door den mond en de neusgaten, en hij bleef met
 gebogen hoofde, boven de gloeiende kolen hangen.
@@ -8235,7 +8235,7 @@ hebt, man, verklaart de vierschaar u beiden vrij en staat u toe,
 niettegenstaande uwe armoede, te wonen bij hem of heur van de stede,
 waar het u believen zal.
 
-"Aldus gewijsd ende geprononcieerd te Damme, den drij en twintigsten
+"Aldus gewijsd ende geproNo.ncieerd te Damme, den drij en twintigsten
 van Wijnmaand van 't jaar onzes Heeren 1558."
 
 --Weest gezegend, heeren rechters, sprak Soetkin.
@@ -8256,7 +8256,7 @@ Soetkin binnen en sprak:
 "Dezen nacht heb ik mij laten vervoeren, door middel van eenen stok
 met zalve bestreken, naar den Onze-Lieve-Vrouwetoren. Daar zag ik de
 sylphen de gebeden der menschen overgeven aan de engelen, dewelke naar
-het hoogste der hemelen vlogen om ze naar den troon Gods te dragen. En
+het hoogste der hemelen vlogsen om ze naar den troon Gods te dragen. En
 heel het hemelrijk was met fonkelende sterren bezaaid. Eensklaps
 verhief zich van op een brandstapel een zwarte gedaante, die omtrent
 mij op den toren kwam zitten. Ik herkende Klaas gelijk hij was in
@@ -8272,12 +8272,12 @@ opstaan en spade werken, zijn gezegend door God.
 
 En heel den nacht hoorde ik de trompet van den engel schallen. En ik
 zag een andere gedaante omhoog stijgen; ze kwam uit Spanje; deze was
-oud en afgeleefd; siroop van kweeperen hing nog aan hare lippen. Om de
+oud en afgeleefd; siroop van kweeperen hing No.g aan hare lippen. Om de
 schouders droeg zij een karmozijnpannen mantel, gevoerd met hermelijn,
 op het hoofd eene keizerskroon, in de eene hand eene ansjovis, in de
 andere een beker bier.
 
-Zij kwam, zeker uit vermoeienis, op Onze-Lieve-Vrouwetoren
+Zij kwam, zeker uit vermoeiestudent_id, op Onze-Lieve-Vrouwetoren
 zitten. Nederknielend vroeg ik haar: Gekroonde Majesteit, vol eerbied
 lig ik voor U neder, doch ik ken U niet. Van waar komt gij, wat doet
 gij op de wereld?--Ik kom, sprak zij, van Sint-Just in Estramadura,
@@ -8288,14 +8288,14 @@ het antwoord, naar het oordeel.
 Als de keizer zijne ansjovis wilde eten en zijn bier wilde drinken,
 schalde de trompet van den engel. En de keizer verhief zich in de
 lucht, grommend omdat hij niet voorteten kon. Ik volgde Zijne Heilige
-Majesteit. Hij vloog door het luchtruim, hijgend van vermoeienis,
+Majesteit. Hij vloog door het luchtruim, hijgend van vermoeiestudent_id,
 blazend van aamborstigheid, en soms brakend, want hij was van overdaad
 gestorven. Wij klommen hooger en hooger, gelijk de pijlen uit eenen
-boog van kornoelje-hout. De sterren vlogen ons voorbij en lieten
+boog van korNo.elje-hout. De sterren vlogsen ons voorbij en lieten
 vurige strepen na. De trompet des engels weerschalde, met een machtig,
 klaterend geweld. Bij elk geschal dat door de ruimte klonk, sloeg
 de lucht uiteen, alsof een orkaan had geblazen. En aldus werd de weg
-gebaand. Duizend uren hoog en nog meer, zagen we Christus, in al zijn
+gebaand. Duizend uren hoog en No.g meer, zagen we Christus, in al zijn
 heerlijkheid op een sterrentroon gezeten. Aan zijne rechterzijde, zat
 de engel die de daden der menschen opteekent in een bronzen boek, en
 aan zijne linkerzijde, Maria, zijne moeder, die de zondaren voorsprak.
@@ -8335,7 +8335,7 @@ en te zweerd, met put en galg.
 --Leugenaar, sprak de engel, gij wilt ons bedriegen. In Duitschland
 duldet gij de ketteren, want gij vreesdet hen, maar gij deedt ze
 onthalzen, branden, hangen en levend begraven in de Nederlanden,
-dáár waar gij vreesdet niet genoeg te erven van die noeste bijen, zoo
+dáár waar gij vreesdet niet geNo.eg te erven van die No.este bijen, zoo
 rijk aan honig. Honderd duizend menschen werden ter dood gebracht,
 niet omdat gij Christus, mijnen Heere, bemindet, maar omdat gij
 een dwingeland, een landverwoester waart, die niemand bemindet, dan
@@ -8357,7 +8357,7 @@ Maria sprak toen:--Arme martelaar! doch in het hemelrijk zijn frissche
 bronnen, fonteinen die melk en wijn spuiten; kom mee, kooldrager,
 ik zal u leiden.
 
-Nogmaals schalde de trompet van den engel en, van uit het diepste des
+No.gmaals schalde de trompet van den engel en, van uit het diepste des
 afgronds, zag ik een schoonen, naakten man verrijzen, met een ijzeren
 krone op 't hoofd. En op den band van de krone stond geschreven:
 Droef tot op den dag der gerechtigheid.
@@ -8366,9 +8366,9 @@ Hij naderde den troon en zeide tot Christus:
 
 --Ik ben uw slaaf tot dat ik uw meester worde.
 
---Satan, sprak Maria, eens komt een dag waarop er geen meesters noch
+--Satan, sprak Maria, eens komt een dag waarop er geen meesters No.ch
 slaven meer zijn, waarop Christus dewelke liefde is, en Satan, die
-de hoogmoed is, beteekenen zullen: Macht en kennis.
+de hoogmoed is, beteekenen zullen: Macht en kenstudent_id.
 
 --Vrouwe, gij zijt goed en schoon, zegde Satan.
 
@@ -8387,14 +8387,14 @@ der radbraking, die de ledematen plettert; of de pijne der olie;
 telkens dat een vrije ziel op den brandstapel den laatsten snik
 zal geven, moet hij op zijne beurt dien dood, die smerten verduren,
 opdat hij leere hoeveel kwaad een onrechtveerdig man doen kan, die
-over millioenen gebiedt; hij verga in de gevangenissen, hij sterve
+over millioenen gebiedt; hij verga in de gevangestudent_idsen, hij sterve
 op de brandstapels, zuchte in ballingschap, ver van het Vaderland;
 hij worde geschavotteerd, ontpoorterd, gegeeseld, gebrandmerkt; hij
 weze rijk, opdat de bedezetters hem alles ontnemen; de afgunstige
 klage hem aan en de verbeurdverklaring brenge hem ten onder. Gij zult
 van hem maken een ezel, opdat hij zachtzinnig, mishandeld en slecht
 gevoed weze; een arme, opdat hij bedele en beleedigingen erlange; een
-arbeider, opdat hij zich afbeule en niet genoegzaam te eten krijge;
+arbeider, opdat hij zich afbeule en niet geNo.egzaam te eten krijge;
 vervolgens, als hij als mensch naar ziel en lichaam alles geleden
 heeft, maakt gij van hem een hond, opdat hij braaf weze en slagen
 krijge; een slaaf, omdat hij aan den meestbiedende verkocht worde;
@@ -8404,7 +8404,7 @@ aldus alle smerten, alle ellenden geproefd heeft, zult gij er een
 vrijen man van maken. Is hij in dien staat goed, gelijk Klaas was,
 geef dan in een lachend, lommerig oord, onder een schoonen boom, de
 eeuwige ruste aan zijn gebeente, en zijne vrienden zullen aan zijn
-graf komen weenen en bloemen strooien ter zijner gedachtenis.
+graf komen weenen en bloemen strooien ter zijner gedachtestudent_id.
 
 --Genade, mijn zoon, zeide Maria, hij wist niet wat hij deed, want
 macht doet het herte versteenen.
@@ -8417,7 +8417,7 @@ Andalusië.
 --Kom, sprak Satan, 't is uit met wijn, met gebraad en gevogelte.
 
 En naar het diepste der helle bracht hij de ziele van den armen keizer,
-die nog van zijn stukje ansjovis at.
+die No.g van zijn stukje ansjovis at.
 
 Uit medelijden liet Satan hem begaan. Dan zag ik die Heilige Maagd,
 die Klaas naar het hoogste des hemelrijks leidde, daar waar de sterren
@@ -8448,7 +8448,7 @@ van waanzin was.
 Heure rede vervolgend, sprak Katelijne:
 
 --Driemaal drie is negen, een heilig getal. Hij alleen die 's nachts
-fonkelende oogen als katoogen heeft, ziet de geheimenis.
+fonkelende oogen als katoogen heeft, ziet de geheimestudent_id.
 
 Toen Soetkin heur op een avond zoo bezig hoorde, schudde zij
 vertwijfeld het hoofd. Doch Katelijne sprak:
@@ -8538,7 +8538,7 @@ een schreeuwende vrouwenstem, een dreigende mannenstem, herhaalde
 slagen, nieuwe kreten, eene deur met gedruis toeslaan en angstige
 stappen de trap opklimmen.
 
-Uilenspiegel snorkte en hoorde er niets van; de deur van den
+Uilenspiegel sNo.rkte en hoorde er niets van; de deur van den
 zolder vloog open en, schier naakt, sprong Nele hijgend en snikkend
 binnen. En in haast schoof zij eene tafel, stoelen, een oud komfoor en
 al het huisraad dat zij vinden kon, tegen de deur. De laatste sterren
@@ -8578,7 +8578,7 @@ stookijzer gevonden had, dat in eenen hoek lag.
 --Niemand, sprak Nele, ga niet beneden, Uilenspiegel!
 
 Maar hij luisterde niet, liep naar de deur, trok stoelen, tafels en
-komfoor uit den weg. Katelijne schreeuwde nog altijd beneden. Nele
+komfoor uit den weg. Katelijne schreeuwde No.g altijd beneden. Nele
 en Soetkin hielden Uilenspiegel vast, om zijn lijf, bij zijne beenen,
 en spraken:--Ga niet beneden, Uilenspiegel, 't zijn duivelen.
 
@@ -8630,7 +8630,7 @@ Bij dit verhaal vouwde Soetkin de handen, om voor Katelijne te
 bidden. Katelijne sprak blijde:
 
 --Mijn lijf en mijn geest, alles zij hem. Hansken, mijn liefste,
-leid mij nog naar den Sabbat. 't Is Nele, die nooit komen wil! Nele
+leid mij No.g naar den Sabbat. 't Is Nele, die No.oit komen wil! Nele
 is stout.
 
 --Bij de ochtendschemering toog hij henen, vervolgde het meisje,
@@ -8652,7 +8652,7 @@ naar visch. Ik stiet hem weg; hij wilde mij nemen met geweld, maar
 kwetste mij aan mijn aangezicht en herhaalde: Wees aan mij, 'k zal
 u rijk maken.--Ja, zei ik, lijk mijne moeder, wier laatsten duit gij
 nemen zult.--Toen verdubbelde hij zijne pogingen, maar hij vermocht
-niets tegen mij. Hij was nog leelijker dan een doode, en ik krabde
+niets tegen mij. Hij was No.g leelijker dan een doode, en ik krabde
 hem zoo geweldig met mijne nagelen in zijne oogen, dat hij kermde. Zoo
 geraakte ik los, en kwam ik bij Soetkin vluchten.
 
@@ -8693,7 +8693,7 @@ Katelijne ontving heuren zwarten heer en zijnen vriend in de keete,
 die tot waschhuis diende en waar de broodoven stond. En zij onthaalde
 ze op ouden wijn en gerookte ossetong. De zwarte sprak tot Katelijne:
 
---Om een groot werk te verrichten, hebben wij veel geld van noode;
+--Om een groot werk te verrichten, hebben wij veel geld van No.ode;
 geef ons wat gij kunt.
 
 Toen Katelijne hun maar één gulden geven wilde, dreigden ze heur met
@@ -8742,7 +8742,7 @@ de deur staan. Zij vroeg hem:
 
 --Hij zal niet meer komen.
 
-Hij omhelsde en kuste haar. En zij vond hem nog kouder dan gewoonte. En
+Hij omhelsde en kuste haar. En zij vond hem No.g kouder dan gewoonte. En
 Katelijne was goed bij heur verstand. Toen hij heenging, eischte hij
 twintig gulden, alles wat zij bezat: zij gaf er hem zeventien.
 
@@ -8758,7 +8758,7 @@ nachtuil.
 
 LXXXII.
 
-Telkens dat Uilenspiegel geld noodig had om Katelijne 't
+Telkens dat Uilenspiegel geld No.odig had om Katelijne 't
 gemeenschappelijk verteer te betalen, ging hij 's nachts den steen
 opheffen van het gat nabij den waterput, en nam hij eenen karolus.
 
@@ -8766,7 +8766,7 @@ Op een avond zaten de drie vrouwen te spinnen; Uilenspiegel maakte
 eene doos, die de baljuw hem besteld had. Met veel vaardigheid sneed
 hij er een schoone jachtpartij op, met eenen koppel Henegouwsche
 honden, groote, bloeddorstige honden van Candia, Brabantsche honden
-die getweeën loopen en ooreneters genoemd worden, verders allerhande
+die getweeën loopen en ooreneters geNo.emd worden, verders allerhande
 dikke en magere honden, alsmede mopsen en hazewinden.
 
 Terwijl Katelijne daar was, vroeg Nele aan Soetkin of ze heuren
@@ -8820,20 +8820,20 @@ zwaaide met een stuk perkament en vervolgde:
 en schoon. Op zijn gelaat had hij dien witten schijn niet meer, die mij
 steeds zoo verschrikte. Hij sprak mij liefdevol aan. Ik was verrukt en
 mijn hert hoorde hem toe. Hij zegde mij: Nu ben ik rijk en weldra breng
-ik duizend gouden florijnen.--Ja, zeide ik, dat doet mij meer genoegen
+ik duizend gouden florijnen.--Ja, zeide ik, dat doet mij meer geNo.egen
 voor u dan voor mij, Hansken, mijn liefste.--Maar is hier niemand,
 in huis, dien gij liefhebt en voor wien ik iets doen kan?--Neen,
-antwoordde ik, zij die hier zijn, hebben niemand van noode.--Zijn
+antwoordde ik, zij die hier zijn, hebben niemand van No.ode.--Zijn
 Soetkin en Uilenspiegel dan rijk? vroeg hij.--Zij leven zonder
 iemands hulpe, antwoordde ik.--Niettegenstaande de verbeurte?--Daarop
 antwoordde ik dat gij liever de pijnbank onderstaan hadt, dan uwe have
 te laten ontnemen.--Dat wist ik, sprak hij. En stille en zachtjes
 giegelend, begon hij te spotten met den baljuw en de schepenen,
-omdat zij u geenerlei belijdenis konden ontrukken. En toen lachte ik
+omdat zij u geenerlei belijdestudent_id konden ontrukken. En toen lachte ik
 insgelijks. 't Ware ook dom geweest, sprak hij, van hunnen schat in
 het huis te verbergen.... Ik lachte. "Of in den kelder?" Ik knikte
 van neen. "Of in de lochting?" Ik antwoordde niet.--Ha! sprak hij,
-dit ware zeer onvoorzichtig.--Integendeel, sprak ik, want water noch
+dit ware zeer onvoorzichtig.--Integendeel, sprak ik, want water No.ch
 muur zullen iets uitbrengen. En hij lachte voort.
 
 --Dien nacht vertrok hij vroeger dan gewoonte, na mij een poeierken
@@ -8933,7 +8933,7 @@ de hangman was. En geschuwd door een iegelijk, dwaalde hij eenzaam in
 er hem met den vinger, en, al bleef hij er slechts een korte wijl,
 de andere klanten ledigden hun glas en gingen heen.
 
-Daarom zagen de weerden hem noode komen, en zij sloten liever de deur
+Daarom zagen de weerden hem No.ode komen, en zij sloten liever de deur
 vóór zijn neus. Toen deed de vischverkooper hun nederig zijn beklag,
 maar zij antwoordden hem, dat zij wel mochten tappen, maar dat zij
 daartoe geenszins waren gedwongen.
@@ -8942,7 +8942,7 @@ Eindelijk ging de vischverkooper drinken in den Rooden Valk, eene
 kleine herberg buiten de stad, aan de vaart naar Sluis. Daar wilde
 men hem bedienen, want 't waren arme lieden, wien alle geldstukken
 welkom waren. Maar de weerd of de weerdin uit den Rooden Valk spraken
-nooit een woord tot hem. Daar waren twee kinderen en een hond: als
+No.oit een woord tot hem. Daar waren twee kinderen en een hond: als
 de vischverkooper de kleinen wilde streelen, liepen zij weg; en als
 hij den hond riep, toonde deze brommend zijn tanden.
 
@@ -8953,13 +8953,13 @@ kuiper, hem zoo droomerig zag, zeide hij hem:
 
 --De assche van Klaas klopt op mijne borst, antwoordde Uilenspiegel.
 
---Ha! zei Mathijssen, de ellendige vischverkooper leidt een nog
+--Ha! zei Mathijssen, de ellendige vischverkooper leidt een No.g
 treuriger leven dan gij. Niemand spreekt tot hem en elkeen schuwt hem,
-zoodat hij genoodzaakt is bij de arme lieden uit den Rooden Valk te
+zoodat hij geNo.odzaakt is bij de arme lieden uit den Rooden Valk te
 gaan, om zijn kapperken bruinbier in eenzaamheid te drinken. 't Is
 een groote straffe.
 
---De assche klopt! sprak nogmaals Uilenspiegel.
+--De assche klopt! sprak No.gmaals Uilenspiegel.
 
 Dien zelfden avond, terwijl het negen uren sloeg op
 Onze-Lieve-Vrouwetoren, ging Uilenspiegel naar den Rooden Valk en,
@@ -8977,13 +8977,13 @@ gaf hij hem een vuistslag in 't gezicht.
 
 --Laas! sprak de vischverkooper, ik herken u, gij zijt de zoon, heb
 medelijden, ik ben oud en krachteloos! Wat ik deed was geenszins uit
-haat, maar om Zijne Majesteit te dienen. Schenk mij vergiffenis. Ik
+haat, maar om Zijne Majesteit te dienen. Schenk mij vergiffestudent_id. Ik
 zal u het huisraad afstaan dat ik gekocht heb, en gij moet er mij
-geen oortje voor geven. Is 't niet genoeg? Ik kocht het voor zeven
-gouden florijnen. Ik geef u alles en nog een halven gulden daarbij,
+geen oortje voor geven. Is 't niet geNo.eg? Ik kocht het voor zeven
+gouden florijnen. Ik geef u alles en No.g een halven gulden daarbij,
 want ik ben niet rijk, dat moet gij niet denken.
 
-En knielend vroeg hij vergiffenis.
+En knielend vroeg hij vergiffestudent_id.
 
 Als Uilenspiegel hem zoo verachtelijk, zoo bang en zoo lafhertig zag,
 smeet hij hem in de vaart.
@@ -9018,7 +9018,7 @@ ontvangen en overdragen aan de engelen, om ze naar den troon des
 hemelrijks te brengen.
 
 --Help mij daartoe, sprak hij, en 'k zal u met mijn bloed betalen,
-als 't noodig is.
+als 't No.odig is.
 
 Katelijne sprak:
 
@@ -9048,11 +9048,11 @@ Het scheen hun beiden, dat hunne elkander rakende lichamen de zachte
 warmte hadden van de zonne, in de maand van de rozen.
 
 Zij stonden op, gelijk zij later zeiden, klommen op de vensterbank,
-vlogen van daar in de ruimte en voelden, dat de lucht hen droeg als
+vlogsen van daar in de ruimte en voelden, dat de lucht hen droeg als
 het water de schepen draagt.
 
-Toen zagen zij niets meer, noch de aarde waar de arme menschenkinderen
-sliepen, noch den hemel waarin zoo even de wolken voor hunne voeten
+Toen zagen zij niets meer, No.ch de aarde waar de arme menschenkinderen
+sliepen, No.ch den hemel waarin zoo even de wolken voor hunne voeten
 holden. En zij zetten den voet op Sirius, de koude sterre. Van daar
 werden zij op de pool geworpen.
 
@@ -9061,7 +9061,7 @@ Winter, met ruig haar, op schotsen, met den rug tegen eenen ijsmuur
 gezeten. Een huilende troep ijsberen en zeehonden zwommen in de
 plassen rond hem. Met heesche stemme riep hij op: hagel, sneeuw, koude
 regenbuien, donderwolken, rosse, stinkende nevelen, dwarrelwinden en de
-snerpende noordenwinden. En allen woedden te gelijk in dit akelig oord.
+snerpende No.ordenwinden. En allen woedden te gelijk in dit akelig oord.
 
 De reus lachte al dien rampspoed toe en vlijde zich neer op de bloemen
 die zijne hand verwelkt, op de bladeren die zijn adem verdroogd
@@ -9132,7 +9132,7 @@ bij mij: ik ben uw man.
 
 --Ik heb honger en dorst alleen naar u, zegde zij.
 
-De koning riep nog zeven reizen met verschrikkelijke stemme. En er was
+De koning riep No.g zeven reizen met verschrikkelijke stemme. En er was
 een groot gedruisch van donders en bliksemen, en achter hen verrees een
 gehemelte van zonnen en sterren. En beiden zetten zich op den troon.
 
@@ -9158,7 +9158,7 @@ Uilenspiegel en Nele zagen daar de ruige, gebochelde, grijnzende en
 mismaakte dwergen, die de schatten bewaren; de vorsten der gesteenten;
 de boschmannen, die leven als boomen en, in stee van mond en maag,
 onderaan 't gezicht vezelige wortels dragen, om aldus hun voedsel uit
-de aarde te zuigen; de bergvorsten, die niet kunnen spreken, hert noch
+de aarde te zuigen; de bergvorsten, die niet kunnen spreken, hert No.ch
 ingewand hebben, zich bewegen als ledepoppen in schittergewaad. Daar
 waren dwergen van vleesch en beenderen, met hagedissteerten en
 kikvorschkoppen, met eene lanteern op het hoofd, die 's nachts op
@@ -9196,7 +9196,7 @@ Licht! levenssap! glorie aan den koning Lente!
 Hoewel het geschal van dien roep machtiger was dan 't geloei van de
 woedende zee, en van 't losgeketend orkaan, klonk het als een zoete
 muziek in de ooren van Nele en Uilenspiegel, die, stom en onbeweeglijk,
-achter den knoestigen stam van een eikeboom neergehurkt zaten.
+achter den kNo.estigen stam van een eikeboom neergehurkt zaten.
 
 Maar heviger werd hunne vrees, toen de geesten, bij duizenden
 zich zetten op zetels van reusachtige spinnekoppen, kikvorschen met
@@ -9283,9 +9283,9 @@ die ze kaatsend naar malkander smeten en spraken:
 en het meideken? Zij komen ons bezoeken, de weekelingen.
 
 --Genade! riepen Nele en Uilenspiegel, die van den een naar den
-anderen vlogen.
+anderen vlogsen.
 
-Maar de geesten luisterden niet, en beiden vlogen in't ronde, met het
+Maar de geesten luisterden niet, en beiden vlogsen in't ronde, met het
 hoofd omlaag en de beenen omhoog, lijk pluimpjes in den winterwind,
 terwijl de geesten spraken:
 
@@ -9319,7 +9319,7 @@ Wat komt gij hier doen, nietelingen?
 
 Zij antwoordden niet?
 
---Ik ken u, tooveresseknop, voegde de koning er bij, en ook u,
+--Ik ken u, tooveressekNo.p, voegde de koning er bij, en ook u,
 kooldragerswelp; maar zoo gij door allerlei toovermiddelen in deze
 werkplaats der Natuur zijt gedrongen, waarom houdt gij nu den bek
 als volgepropte kapoenen?
@@ -9330,7 +9330,7 @@ Uilenspiegel hernam zijne mannelijke stoutmoedigheid en antwoordde:
 --De assche van Klaas klopt op mijn hert. Doorluchtige vorst, in
 naam des Pausen maait de Dood de krachtigste mannen, de bevalligste
 vrouwlieden van Vlaanderenland; zijne privileges zijn verbroken, zijne
-keuren vernietigd, de hongersnood ondermijnt het, zijne wollenwevers
+keuren vernietigd, de hongersNo.od ondermijnt het, zijne wollenwevers
 verlaten het, om in den vreemde vrijen arbeid te zoeken. Het zal
 sterven, als men het niet ter hulpe komt. Ik ben maar een arme
 nieteling, die op de wereld kwam als een iegelijk, leefde als hij
@@ -9382,7 +9382,7 @@ begrijp niets van uwe tale. Zeker spot gij met mij.
 Doch zonder hem te aanhooren, gingen zij voort:
 
 
-    Raakt het Noorden
+    Raakt het No.orden
     Kussend het Westen
     Rampspoed is uit.
     Vind de Zeven
@@ -9391,7 +9391,7 @@ Doch zonder hem te aanhooren, gingen zij voort:
 
 En dat met zooveel overeenstemming en machtigen maatklank, dat de aarde
 beefde en de hemelen sidderden. En de vogelen floten, de raven krasten,
-de musschen tjilpten, de nachtuilen kloegen en vlogen uitzinnig in
+de musschen tjilpten, de nachtuilen kloegen en vlogsen uitzinnig in
 het ronde. En de dieren der aarde, leeuwen, slangen, beren, herten,
 gemsen, wolven, honden en katten brulden, sisten, bromden, schreeuwden,
 huilden, jankten, mauwden verschrikkelijk.
@@ -9469,7 +9469,7 @@ omdat hij, ingespannen, de distelen niet kon bereiken, begon te balken.
 
 --Niets, antwoordde Uilenspiegel, maar hij zou zich willen vergasten
 aan de distelen, die naast u groeien; en deze hond zou evenmin boos
-zijn, nadere kennis te maken met het been, dat gij in de hand hebt. In
+zijn, nadere kenstudent_id te maken met het been, dat gij in de hand hebt. In
 afwachting daarvan, kan hij beginnen met de lever, die ik hier heb.
 
 Toen de hond de lever binnen had, keek de man naar zijnen bout. Hij
@@ -9496,7 +9496,7 @@ En hij langde hem de bottel.
 
 Uilenspiegel nam ze, dronk en gaf ze hem terug.
 
---Ge moogt mij Maraan heeten, sprak hij, als er genoeg overbleef voor
+--Ge moogt mij Maraan heeten, sprak hij, als er geNo.eg overbleef voor
 eene musch.
 
 Lamme bezag de bottel, zuchtte en nam uit zijne tassche een andere
@@ -9523,7 +9523,7 @@ lichaam, licht als de vlinder, vlug als de bliksem, en zij zong als een
 leeuwerik! Maar toch hield zij te veel van schoone kleeren. Laas! zij
 hingen heur zoo goed! Immers, hebben de bloemen ook geen schitterenden
 dos? Zie, hadt gij heure handjes gezien, die tot streelen gemaaakt
-schenen, nooit hadt gij heur potten of pateelen laten aanraken. Het
+schenen, No.oit hadt gij heur potten of pateelen laten aanraken. Het
 vuur van de keuken hadde heure hagelblanke tint verzengd. En die
 oogen! Ik moest ze maar bezien, en ik verging van liefde.--Drink
 een slok wijn, Thijl, 'k zal na u drinken.--Ha! waarom is zij niet
@@ -9532,8 +9532,8 @@ ik veegde den vloer, maakte het huwelijksbed, in hetwelk zij zich
 's avonds behaaglijk uitstrekte, ik waschte de schotels, alsmede het
 linnen, hetwelk ik zelven ook streek.--Eet, Thijl, 't is Gentsche
 worst.--Soms, als zij gaan wandelen was, kwam zij te laat naar huis
-voor het noenmaal, maar heur zien was zulk een groote vreugde voor mij,
-dat ik niet kijven dorst, hoogst gelukkig nog, als ze mij 's nachts
+voor het No.enmaal, maar heur zien was zulk een groote vreugde voor mij,
+dat ik niet kijven dorst, hoogst gelukkig No.g, als ze mij 's nachts
 den rug niet toekeerde. Ik heb alles verloren.--Drink dien wijn, Thijl,
 't is Brusselsche wijn, bereid naar de wijze van Bourgondië.
 
@@ -9544,11 +9544,11 @@ narent kwam om heure hand te vragen, en zij vluchtte,--uit vreeze en
 uit liefde? Als heure armen bloot waren, schoone, ronde, en blanke
 armen, sloeg zij plotseling heure mouwen neer als zij zag, dat ik
 er naar keek. Andere malen mocht ik heur zoenen, en 'k kuste heure
-schoone oogen, die zij dicht hield van zalig genot; dan trilde zij
+schoone oogen, die zij dicht hield van zalig geNo.t; dan trilde zij
 en slaakte kleine kreten, of boog heur hoofd achterover en gaf er
 mij een stoot op den neus mee. En zij lachte als ik riep: Ai! en ik
 gaf haar dan kleine duwtjes, want tusschen ons was niets anders dan
-gestoei en gejoel.--Thijl, is er nog wijn in die bottel?
+gestoei en gejoel.--Thijl, is er No.g wijn in die bottel?
 
 --Ja, sprak Uilenspiegel.
 
@@ -9556,7 +9556,7 @@ Lamme dronk en ging voort:
 
 --Andere reizen viel ze vol minne rond mijnen hals en zei: gij zijt
 schoon! En honderd maal kuste ze mij op de kaken of op 't voorhoofd,
-maar nooit op den mond. En als ik vroeg waarom, antwoordde zij
+maar No.oit op den mond. En als ik vroeg waarom, antwoordde zij
 blozend, dat moeder heur vroeger dikwijls gewaarschuwd had dat dit voor
 meidekens gevaarlijk is. Ha! zoete oogenblikken, zalige tijd!--Thijl,
 zie eens of gij soms een hammetje vindt in de weitasch?
@@ -9568,7 +9568,7 @@ Uilenspiegel gaf het hem en Lamme at het heel op.
 --Dat hammetje deed mij deugd, sprak Uilenspiegel, als Lamme gedaan
 had.
 
---Mij ook, sprak deze. Maar nooit zal ik mijn liefste terugzien,
+--Mij ook, sprak deze. Maar No.oit zal ik mijn liefste terugzien,
 zij is weggeloopen uit Damme. Rijdt gij mede om ze te zoeken?
 
 --Ik wil wel, antwoordde Uilenspiegel.
@@ -9590,7 +9590,7 @@ II.
 
 De kar reed op den dijk, tusschen eenen vijver en eene vaart,
 en droomerig drukte Uilenspiegel de assche van Klaas tegen zijne
-borst. Hij vroeg zich af of het visioen leugen of waarheid was,
+borst. Hij vroeg zich af of het vcontentoen leugen of waarheid was,
 of die geesten met hem den spot gedreven hadden, of wel hem op
 raadselachtige wijze gezegd hadden wat hij doen moest om 't land
 zijner vaderen gelukkig te maken.
@@ -9599,7 +9599,7 @@ En te vergeefs trachtte hij te vatten, wat de Zeven en de Gordel
 bediedden.
 
 Aan den dooden keizer, den levenden koning, de landvoogden, den paus
-van Rome, den groot-inquisiteur, den generaal der jezuïeten denkend,
+van Rome, den groot-inqucontentteur, den generaal der jezuïeten denkend,
 vond hij in hen zes groote beulen, die hij onverwijld levend had
 willen verbranden. Maar hij dacht, dat er van hen geen sprake was,
 dat zij zelven te geerne anderen brandden, dat hij elders moest zoeken.
@@ -9607,7 +9607,7 @@ dat zij zelven te geerne anderen brandden, dat hij elders moest zoeken.
 En gedurig herhaalde hij in zich zelven:
 
 
-    Raakt het Noorden
+    Raakt het No.orden
     Kussend het Westen
     Rampspoed is uit.
     Vind de Zeven
@@ -9673,7 +9673,7 @@ sprak zij:
 
 --Nele, sprak Uilenspiegel, als ge mij wilt slaan, heb ik thuis
 eenen stok. Hij slaat goed, en laat merkteekenen na, want hij is
-zwaar en knoestig.
+zwaar en kNo.estig.
 
 --Thijl, vroeg Nele, gaat gij naar de Zeven?
 
@@ -9684,7 +9684,7 @@ Uilenspiegel en sprak:
 
 --Thijl, ik heb gedacht dat het voor een man ongezond is van op reis
 te gaan, zonder een goede vette gans, een hesp en wat Gentsche worsten
-bij zich. En dit moet gij eten te mijner gedenkenis.
+bij zich. En dit moet gij eten te mijner gedenkestudent_id.
 
 Daar Uilenspiegel Nele bezag en er geenszins aan dacht de weitasch
 te nemen, stak Lamme het hoofd door een ander gat van de huif en sprak:
@@ -9714,12 +9714,12 @@ hij tot Lamme:
 --Daar? vroeg Lamme, zou het de mijne zijn? Zij is niet gekleed als
 een poorteresse.
 
---Twijfelt gij nog, blinde mol? sprak Uilenspiegel.
+--Twijfelt gij No.g, blinde mol? sprak Uilenspiegel.
 
 --En als zij het niet was?
 
 --Daar zoudt gij niets bij verliezen, want op de linkerhand, naar
-het Noorden, is een kaberdoesken waar men lekker bruinbier tapt. Daar
+het No.orden, is een kaberdoesken waar men lekker bruinbier tapt. Daar
 zullen wij u vinden. En hier is hesp, om u te vergezelschappen.
 
 Lamme kwam uit de kar en liep met groote schreden naar de vrouw in
@@ -9774,7 +9774,7 @@ Maar Lamme kwam zweetend en blazend terug.
 Laas! sprak hij, ik ben onder een slecht gesternte geboren. Nadat
 ik mij het hert afgeloopen had achter die vrouw, zag ik, dat het de
 mijne niet was en reeds bedaagd; ze moest diep in de veertig zijn,
-en aan heure kap zag ik, dat ze nooit getrouwd geweest was. Ze vroeg
+en aan heure kap zag ik, dat ze No.oit getrouwd geweest was. Ze vroeg
 mij bits wat ik met mijn dikken buik in heure klaveren kwam doen?
 
 Ik zoek mijne vrouw, die mij liet zitten, antwoordde ik zachtjes,
@@ -9805,16 +9805,16 @@ verleende. Ondertusschen smeet zijne meesteresse kluiten aarde naar
 mij, bij gebreke aan steenen, en ik weer op den loop!
 
 Laas! is het niet wreed en onrechtveerdig voor eene vrouw, zich op
-een onschuldigen jongen als ik te wreken, omdat zij niet schoon genoeg
+een onschuldigen jongen als ik te wreken, omdat zij niet schoon geNo.eg
 is om aan eenen man te geraken?
 
 En treurig stapte ik naar het kaberdoesken, dat gij mij gewezen
 hadt, om met bruinbier mijnen schrik af te drinken. Maar ik was
-nogmaals bedrogen, want als ik binnenkwam, zag ik man en vrouw
+No.gmaals bedrogen, want als ik binnenkwam, zag ik man en vrouw
 bezig met vechten. Ik vroeg, dat zij zouden uitscheiden om mij eenen
 pot bruinbier te tappen, al was 't maar eene pinte of zeven; maar
 de vrouw, een echte stokvisch, antwoordde mij woedend, dat als ik
-niet dadelijk wegkwam, zij mij in kennis zou brengen met den blok,
+niet dadelijk wegkwam, zij mij in kenstudent_id zou brengen met den blok,
 waarmede zij op den kop van heuren man trommelde. En nu ben ik hier,
 vriend, zweetend en af van vermoeidheid; hebt gij niets te eten?
 
@@ -9862,7 +9862,7 @@ eten zult vinden; want ik ken de kruiden en kan de vogelkens bijroepen.
 willen ophouden, die naar de Zeven moet zoeken en mijne vrouw helpen
 terugvinden.
 
---Nog niet! sprak Nele, en zij weende: doch lachte, te midden heurer
+--No.g niet! sprak Nele, en zij weende: doch lachte, te midden heurer
 tranen, Uilenspiegel liefderijk toe.
 
 Dit ziende antwoordde deze:
@@ -9885,9 +9885,9 @@ roestige hengsels. Dat geknars wijst aan de arme mannen, die hunne
 liefste verloren, den weg, langs welken zij haar zullen terugvinden.
 
 Maar vooreerst moet men met een hazelaarstaksken, zeven reizen, op elk
-muurvlak slaan. Als de hengsels knarsen, terwijl de wind uit 't noorden
+muurvlak slaan. Als de hengsels knarsen, terwijl de wind uit 't No.orden
 blaast, is 't die kant dien gij nemen moet, doch met omzichtigheid,
-want Noordenwind is oorlogswind; blaast hij uit 't Zuiden, ga dan
+want No.ordenwind is oorlogsswind; blaast hij uit 't Zuiden, ga dan
 maar blijgemoed: 't is minnewind; uit het Oosten, loop dan gezwind:
 't is licht en en vroolijkheid; uit het Westen, ga traagzaam, want
 die wind brengt regen en tranen. Ga, Lamme, en wacht mij te Koolkerke.
@@ -9931,7 +9931,7 @@ Zij ging, doch opnieuw keerde ze terug, zeggende:
 
 --Ik ga henen.
 
-En zoo wel twintig reizen en nog meer.
+En zoo wel twintig reizen en No.g meer.
 
 Eindelijk vertrok zij, en Uilenspiegel bleef alleen. Toen ging hij
 ook henen om Lamme weder te vinden.
@@ -9955,7 +9955,7 @@ V.
 
 Dagen en nachten bracht Philippus tusschen zijne papieren en
 perkamenten door. Aan hen vertrouwde hij de gedachten van zijn
-ongevoelig herte. Daar hij nooit bemind had, maar ook wist dat niemand
+ongevoelig herte. Daar hij No.oit bemind had, maar ook wist dat niemand
 hem liefhad, wilde hij zelf zijn onmetelijk rijk bestieren, en de
 droefgeestige Atlas bukte onder den last. Weemoed en bovenmatige
 arbeid ondermijnden zijn zwak lichaam. Hij had een afschuw van een
@@ -9964,7 +9964,7 @@ kooplieden, om hunne weelde en hunnen rijkdom; tegen onzen adel, om
 zijne vrijmoedigheid en het vuur zijner kloeke blijgeestigheid. Hij
 wist--men had het hem gezegd--dat lang reeds vóór dat kardinaal
 de Couza, omtrent het jaar 1380, op de misbruiken der Kerk en op
-de noodzakelijkheid der hervormingen gewezen had, de opstand tegen
+de No.odzakelijkheid der hervormingen gewezen had, de opstand tegen
 Paus en de Roomsche Kerk, die zich in onze landen onder verschillende
 sektevormen geuit had, in de gemoederen borrelde als kokend water in
 een ketel.
@@ -9976,7 +9976,7 @@ eenige hervorming te erlangen. Hij wilde, dat Zijne Heilige Moeder:
 de Katholieke, Apostolische en Roomsche kerk één, geheel en algemeen,
 ongewijzigd en onveranderd zou zijn, alléén omdat hij het wilde,
 en alzoo handelde hij als een onredelijke vrouw. En 's nachts woelde
-hij in zijn bed als op een leger van doornen, werd hij onophoudelijk
+hij in zijn bed als op een leger van doornen, werd hij oNo.phoudelijk
 gefolterd door zijne gedachten.
 
 --Ja, Heilige Philippus, Heere God, al moest ik van de Nederlanden
@@ -9992,12 +9992,12 @@ halle van 't Escuriaal, die gekroonde spinnekop, met heure lange,
 ruige pooten, heure geopende grijpers, het net spannen, dat hen vangen
 moest om het beste van hun bloed te zuigen.
 
-Hoewel, onder de regeering van keizer Karel, de pauselijke inquisitie
+Hoewel, onder de regeering van keizer Karel, de pauselijke inqucontenttie
 honderd duizend Christenen gedood had: hoewel de goederen dier
 martelaren in de kisten van keizer en koning gevloeid waren als
 regen in eene goot, oordeelde Philippus dat dit niet voldoende was,
 en hij legde den lande de nieuwe bisdommen op en wilde er de Spaansche
-inquisitie invoeren.
+inqucontenttie invoeren.
 
 En overal lazen de stadsherauten, bij geschal van bazuinen, en geroffel
 van trommen, de plakkaten af waarbij kond werd gegeven, dat al de
@@ -10021,15 +10021,15 @@ Parma. In rangen van vieren beklommen zij de groote trap van 't paleis.
 Binnengeleid in de zaal waar Mevrouwe zich bevond, boden zij heur
 een klaagschrift aan, bij hetwelk zij heure tusschenkomst vroegen om
 den koning te bewegen, de plakkaten op 't stuk der religie, alsmede
-de Spaansche inquisitie op te heffen, verklarende, dat er in onze
-misnoegde landen anders niets uit kon voortvloeien dan muiterij,
+de Spaansche inqucontenttie op te heffen, verklarende, dat er in onze
+misNo.egde landen anders niets uit kon voortvloeien dan muiterij,
 puinhoopen en algemeene ellende.
 
 En dat verzoekschrift werd Het Eedverbond geheeten.
 
 Berlaymont, die later zoo valsch en wreed was voor den grond zijner
 vaderen, stond naast Hare Hoogheid en sprak, om te spotten met de
-armoede dier edele eedgenooten:
+armoede dier edele eedgeNo.oten:
 
 --Mevrouwe vrees niets, het zijn maar geuzen!
 
@@ -10041,9 +10041,9 @@ Om de woorden van Berlaymont met verachting te bejegenen, verklaarden
 zij er eere in te stellen "geuzen" geheeten en genaamd te worden,
 voor den dienst des konings en het welzijn dezer landen.
 
-Zij besloten een gouden penning te dragen, met de beeltenis des
+Zij besloten een gouden penning te dragen, met de beeltestudent_id des
 konings op de eene zijde, en op de andere twee ineengelegde handen,
-saamgesnoerd door de riemen van eenen bedelzak, en deze woorden: "Den
+saamgesNo.erd door de riemen van eenen bedelzak, en deze woorden: "Den
 koning getrouw tot den bedelzak". En op hunne hoeden en mutsen droegen
 zij ook gouden juweelen in den vorm van nappen en van bedelaarsmutsen.
 
@@ -10153,7 +10153,7 @@ groeikracht. Dat is het oogenblik om te hangen en te branden voor het
 geloof. Daar zijn zij, de goede ketterjagers. Wat edele gezichten! Zij
 hebben het vermogen een iegelijk te straffen, te tuchtigen, af te
 zetten, aan de wereldlijke rechters over te leveren, en ook hun eigen
-gevangenis te hebben.--Ha! wat een schoone Bloeimaand!--in hechtenis
+gevangestudent_id te hebben.--Ha! wat een schoone Bloeimaand!--in hechtestudent_id
 nemen, in rechte vervolgen zonder vorm van proces, branden, hangen,
 onthalzen en vrouwen en meidekens voorbarig begraven. De vinken slaan
 in de boomen. De goede kettermeesters houden de rijken in 't oog. En
@@ -10171,9 +10171,9 @@ en het zweerd gereed houden in de sombere dagen, die op handen zijn.
 VIII.
 
 Uilenspiegel kwam eens, in de Oogstmaand, op den Vlaamschen steenweg,
-te Brussel, voorbij de woning van Jan Sapermillemente, aldus genoemd
+te Brussel, voorbij de woning van Jan Sapermillemente, aldus geNo.emd
 omdat zijn grootvader, als hij kwaad was, met dien uitroep placht te
-vloeken, om den zeer heiligen naam Gods niet te lasteren noch ijdelijk
+vloeken, om den zeer heiligen naam Gods niet te lasteren No.ch ijdelijk
 te gebruiken. Gemelde Sapermillemente was meester-borduurder; doch
 daar hij zich blind en doof gedronken had, borduurde zijne vrouw--een
 oud wijf met een bitsige tronie--de kleederen, wambuizen, mantels en
@@ -10205,7 +10205,7 @@ doch zes uren lang tot middernacht, spring ik uit mijn bed, ga ik
 drie stappen achterweerts naar het venster en zing ik het liedeken;
 vervolgens keer ik terug naar mijn bed, met drie stappen achterweerts,
 en te middernacht ga ik slapen om te droomen van den mij bestemden
-echtgenoot. Maar de maanden zijn spotters van nature, en 't is niet
+echtgeNo.ot. Maar de maanden zijn spotters van nature, en 't is niet
 van één man dat ik droom, maar van twaalf te gelijk; gij zijt de
 dertiende, zoo gij lust hebt.
 
@@ -10225,7 +10225,7 @@ Wachten, sprak Uilenspiegel, neen. Een huis kan op mijn hoofd vallen,
 de wind mij in eene beek smijten, een dolle hond in mijn been bijten;
 neen, wachten doe ik niet.
 
---Ik ben nog te jong, sprak ze, en roep maar naar het aloud gebruik.
+--Ik ben No.g te jong, sprak ze, en roep maar naar het aloud gebruik.
 
 Uilenspiegel werd achterdochtig, als hij er aan dacht, dat het op
 Maartavond en geenszins in de Oogstmaand was, dat de Brabantsche
@@ -10233,13 +10233,13 @@ meidekens naar een man riepen.
 
 Glimlachend herhaalde zij:
 
---Ik ben nog te jong en roep maar naar het aloud gebruik.
+--Ik ben No.g te jong en roep maar naar het aloud gebruik.
 
---Gaat gij wachten totdat gij te oud zijt? 't Ware jammer! Nog nooit
+--Gaat gij wachten totdat gij te oud zijt? 't Ware jammer! No.g No.oit
 zag ik zoo'n ronden hals, zoo'n blanken boezem, een Vlaamschen boezem
 vol goede melk, die kloeke mannen maakt.
 
---Vol? sprak zij, nog niet; gij zijt er rap bij, gij!
+--Vol? sprak zij, No.g niet; gij zijt er rap bij, gij!
 
 --Wachten? herhaalde Uilenspiegel; totdat ik geene tanden meer heb
 om u levend op te eten, liefste? Gij antwoordt niet en glimlacht met
@@ -10258,7 +10258,7 @@ Zij antwoordde:
 --Dat is 't niet wat ik wil weten. Gaat gij naar de misse? Zijt
 gij goed Christene? Zoudt gij durven zeggen, dat gij een bedelaar,
 een echte bedelaar, een geus zijt, die opstaat tegen de plakkaten en
-tegen de inquisitie?
+tegen de inqucontenttie?
 
 De assche van Klaas klopte op Uilenspiegel's borst.
 
@@ -10268,7 +10268,7 @@ liefdevuur, dat voor u brandt, is het vuur van de jeugd. God stak
 het aan, het brandt lijk de zonne gloort, totdat het uitdoove. Doch
 God stak ook het vuur aan der wrake, dat smeult in mijn hert. Het
 zal wezen het zweerd, het vuur, de koorde, de brand, de verwoesting,
-de oorlog en de val van de beulen!
+de oorlogs en de val van de beulen!
 
 --Gij zijt schoon, zegde zij treurig, hem op beide wangen kussend;
 maar zwijg toch.
@@ -10311,7 +10311,7 @@ Uilenspiegel antwoordde niet.
 
 --Hebt gij ze niet gezien in de straten, gekleed met hun wambuis en
 hun grijs opperste kleed, gelijk het gemeen draagt, met hunne lange,
-hangende mouwen, met kalbasfleschjes en nopjes om den hals? Op al
+hangende mouwen, met kalbasfleschjes en No.pjes om den hals? Op al
 de opperste kleederen staat de narrenstok geborduurd. Ik heb er wel
 zeven en twintig gemaakt en mijne dochter voor 't minst vijftien. Als
 de Roode Hond die narrenstokken ziet, is hij grammoedig.
@@ -10320,7 +10320,7 @@ Vervolgens zeide zij stille tot Uilenspiegel:
 
 --Ik weet, dat de heeren besloten hebben den narrenstok te vervangen
 door eene korenschoof, tot teeken van eendracht. Ja, ja, zij gaan
-strijden tegen den koning en tegen de inquisitie. Zij hebben gelijk,
+strijden tegen den koning en tegen de inqucontenttie. Zij hebben gelijk,
 niet waar, heer?
 
 Uilenspiegel antwoordde niet.
@@ -10331,7 +10331,7 @@ Uilenspiegel zeide geen woord en ging buiten.
 
 Hij trok een taveerne binnen om het drinken niet te verleeren. De
 taveerne was vol drinkers, die zich onvoorzichtig uitlieten over den
-koning, de gehate plakkaten, de inquisitie en den Rooden Hond, dien
+koning, de gehate plakkaten, de inqucontenttie en den Rooden Hond, dien
 men het land moest uitjagen. Daar zag hij de oude, in lompen gehuld,
 die gebaarde te slapen naast een kapperken brandewijn. Aldus bleef
 ze langen tijd zitten; eindelijk trok zij een schaaltje uit den zak;
@@ -10343,7 +10343,7 @@ een oortje.
 
 In de hoop van het meisje te weten wat de oude Sapermillemente hem
 verborg, ging Uilenspiegel opnieuw voorbij de woning; het meideken
-riep nu niet meer, doch lachte hem, knipoogend, liefelijk toe.
+riep nu niet meer, doch lachte hem, kteacher_idoogend, liefelijk toe.
 
 Doch de oude kwam plotseling achter hem binnen.
 
@@ -10397,8 +10397,8 @@ Pausen, zet hier geen voet meer.
 --Ja, zegde zij blozend. Weet gij waar ze nu is? Daar waar het brandt,
 om te luisteren wat er gezegd wordt. En fluks gaat zij bij den Rooden
 Hond, hem alles overdragen en het beulswerk voorbereiden. Vlucht,
-Uilenspiegel, ik red u, vlucht. Nog een kus, doch kom nooit meer terug;
-nog één, gij zijt schoon, maar vertrek!
+Uilenspiegel, ik red u, vlucht. No.g een kus, doch kom No.oit meer terug;
+No.g één, gij zijt schoon, maar vertrek!
 
 --Braaf meideken, sprak Uilenspiegel, heur in de armen drukkend.
 
@@ -10407,11 +10407,11 @@ nog één, gij zijt schoon, maar vertrek!
 Hoe sprak hij, dat liedeken, die zoete oproep tot de verliefde mannen?
 
 --Ja, zegde zij. Moeder wilde het, u red ik, omdat ik u uit
-liefde beminne. De anderen zal ik redden te uwer gedenkenis, mijn
-geliefde. Zal uw hert nog denken aan het boetveerdige meideken,
+liefde beminne. De anderen zal ik redden te uwer gedenkestudent_id, mijn
+geliefde. Zal uw hert No.g denken aan het boetveerdige meideken,
 als gij verre van hier zijt? Geef mij een kus. Voor geld zal zij
 geene slachtofferen naar de galge meer sturen. Ga heen; neen, blijf
-nog. Hoe zacht is uwe hand! Zie, ik kus uwe hand, tot teeken van
+No.g. Hoe zacht is uwe hand! Zie, ik kus uwe hand, tot teeken van
 onderdanigheid; gij zijt mijn heer, mijn meester. Luister, dichtbij,
 en zwijg. Dezen nacht zijn rabauwen en diepers en ander slecht volk,
 waaronder een Italiaan, de een na den ander hier geweest in ons
@@ -10504,12 +10504,12 @@ de ketters altijd wetten bestonden. Hij werd te recht veroordeeld,
 omdat hij de wet had geschonden. En nu willen ze de edicten en
 plakkaten als nietig aanzien. Ha! Jezus, welke vermaledijding wilt gij
 over deze landen doen vallen! Allerheiligste Moeder Gods, was keizer
-Karel nog in leven en kon hij het schandaal zien van die verbonden
+Karel No.g in leven en kon hij het schandaal zien van die verbonden
 edelen, die zoo stoutmoedig waren de landvoogdes een vertoogschrift
-aan te bieden tegen de inquisitie en tegen de plakkaten, die met het
+aan te bieden tegen de inqucontenttie en tegen de plakkaten, die met het
 beste inzicht gemaakt, na zoo langdurige en voorzichtige overwegingen
 opgesteld en uitgevaardigd zijn tot uitroeiing van alle sekten en
-ketterijen! En nu ze dat meer van noode zijn dan brood en dan kaas,
+ketterijen! En nu ze dat meer van No.ode zijn dan brood en dan kaas,
 willen zij ze vernielen! In welken smerigen, stinkenden, afgrond
 wil men ons lokken? Luther, die razende os, zegepraalt in Saksen, in
 Brunswijk, in Luneburg, in Mecklenburg; Brentius, de vuile Brentius,
@@ -10534,7 +10534,7 @@ goede lieden, naakt door de straten, en schaamteloos hun mager lichaam
 aan de menschen toonen. Er was er maar één, zult ge zeggen;--ja,
 't kan zijn--maar één is honderd, en honderd zijn één. En werd hij
 verbrand, vraagt ge? hij werd levend verbrand op het aanzoek van
-Calvinisten en Lutheranen. Die wolven verslinden elkander, zeg ik u!
+Calvistudent_idten en Lutheranen. Die wolven verslinden elkander, zeg ik u!
 
 "Ja, wat ziet men in Vlaanderen, in Gelderland, in Friesland, in
 Holland, in Zeeland? Wederdoopers, vrijheidsapostelen, die leeren dat
@@ -10544,34 +10544,34 @@ de Roomsche Kerke. En daar, in die verdoemde stad Antwerpen, waar
 al het kettergespuis van de wereld bijeenkomt, dorsten zij preeken,
 dat wij onze hostiën met hondenvet bakken! Een ander durft zeggen:
 't is die geus, die op dien waterpot zit, op den hoek van de straat:
-"Er is geen God, geen eeuwig leven, geene verrijzenis des vleesches,
-geen eeuwige verdoemenis". "Men mag, zegt die andere ginder,
+"Er is geen God, geen eeuwig leven, geene verrijzestudent_id des vleesches,
+geen eeuwige verdoemestudent_id". "Men mag, zegt die andere ginder,
 men mag doopen zonder zout, zonder vet, zonder speeksel, zonder
 duivelbezwering en zonder keerse". "Er is geen vagevier", zegt een
 ander. Geen vagevier, goede lieden! Zaliger voor u goede lieden,
 ware het van te zondigen met uwe moeder, uwe zuster, uwe dochter,
 dan een oogenblik te twijfelen aan 't bestaan van het vagevier!
 
-"Ja, en zij lachten met den inquisiteur, den heiligen man, ja. Ze
-zijn hieromtrent, te Bellem, geweest met vier duizend Calvinisten,
+"Ja, en zij lachten met den inqucontentteur, den heiligen man, ja. Ze
+zijn hieromtrent, te Bellem, geweest met vier duizend Calvistudent_idten,
 gewapende mannen, met trommels en vaandels. Ja. En van hier riekt gij
-den stank hunner keuken. Zij hebben Sinte-Katelijnekerk genomen om
+den stank hunner keuken. Zij hebben Sinte-Katelijnekerk geNo.men om
 ze te onteeren, te ontwijden, te ontheiligen met hunne vermaledijde
 predikatiën.
 
 "Is die verdraagzaamheid niet goddeloos en niet schandalig? Bij
 de duizenden duivelen uit de helle, waarom steekt gij ook de
 handen niet uit naar de wapenen, weekhertige katholieken? Als dat
-calvinistengebroed, hebt gij ook harnassen, lansen, hellebaarden,
+calvistudent_idtengebroed, hebt gij ook harnassen, lansen, hellebaarden,
 zweerden, kruismessen, alsmede de falkonetten, bussen, slangen en
 serpenten van de gemeente.
 
 "Zij zijn vreedzaam, zult gij zeggen; zij willen, in volle rust en
 vrede, Gods woord aanhooren. 't Is eender. Trekt de stad uit! verjaagt
-mij, doodt mij, smijt mij al die Calvinisten uit den Tempel! Zijt
-gij nog niet weg! Foei, gij zijt precies lijk verschrikte hennen,
+mij, doodt mij, smijt mij al die Calvistudent_idten uit den Tempel! Zijt
+gij No.g niet weg! Foei, gij zijt precies lijk verschrikte hennen,
 die op eenen mesthoop staan te beven! Ik zie het oogenblik aankomen,
-op hetwelk die verdoemde Calvinisten op den buik uwer vrouwen en
+op hetwelk die verdoemde Calvistudent_idten op den buik uwer vrouwen en
 dochteren zullen trommelen en gij zult ze laten begaan, weekelingen
 van mannen die gij zijt. Gaat niet naar Bellem, blijft hier, gij zoudt
 uwe kousen verslijten. Foei, Bruggelingen! foei, katholieken! Schande
@@ -10599,7 +10599,7 @@ die hunne ooren verbergen. Hebt gij ooit de ooren van een predikant
 gezien? Ooren! ha! ja, hunne ooren toonen; de beul is er mee weg:
 zij zijn allen gekortoord!
 
-"En nochtans is 't rond die schelmen, rond die diepers, rond
+"En No.chtans is 't rond die schelmen, rond die diepers, rond
 die schoenlappers die hunnen spanriem ontliepen, rond die luizige
 predikanten, dat die van 't gemeen riepen: "Leve de geus!" alsof zij
 allen razend, zat of zot waren.
@@ -10632,7 +10632,7 @@ pesten, branden, verwoestingen, kankers, Engelsche zweetkoortsen en
 zwarte pesten zullen over de Nederlanden vallen. Ja, en aldus zal God
 gewroken worden over uw vuil getier van "Leve de geus!" En er blijft
 geen steen uwer huizen over of geen splinter van uw verdoemde beenen,
-die zoo haastig naar die vervloekte Calvinisterij en predikanterij
+die zoo haastig naar die vervloekte Calvistudent_idterij en predikanterij
 liepen. Het zij zoo! Amen!
 
 --Laat ons gaan, sprak Uilenspiegel tot Lamme.
@@ -10676,7 +10676,7 @@ niet kunnen recht staan.
 
 Uilenspiegel dacht treurig aan Nele. Ook dacht hij, dat hij misschien
 in eene of andere afspanning een goed maal, een goed onderkomen en
-een lieftallige bazinne zou vinden; hij sprak nogmaals:
+een lieftallige bazinne zou vinden; hij sprak No.gmaals:
 
 --Laat ons iets drinken!
 
@@ -10699,7 +10699,7 @@ Uilenspiegel vervolgde:
 
 --Wellicht bewaart zij voor de arme zwervers een schotel gestoofd
 ossevleesch, niet te vet, niet te droog, malsch lijk rozeblaadjes,
-zwemmend tusschen menigvuldige kruidnagelen, notemuskaat,
+zwemmend tusschen menigvuldige kruidnagelen, No.temuskaat,
 hanekammetjes, kalfszwezerikken en andere hemelsche lekkernijen.
 
 --Deugniet! sprak Lamme, gij wilt mij zeker doen sterven. Weet gij dan
@@ -10720,7 +10720,7 @@ Lanteern binnen. Daar zag de weerd er vriendelijker uit.
 Zij deden uitspannen en den ezel op stal zetten, in gezelschap van
 een maatje haver. Zij lieten zich een keurig avondmaal opdienen,
 aten hunne bekomst, sliepen als dassen en stonden 's morgens op,
-om nog te eten. Lamme schitterde van genoegen en sprak:
+om No.g te eten. Lamme schitterde van geNo.egen en sprak:
 
 --In mijne maag hoor ik een hemelsche muziek.
 
@@ -10743,9 +10743,9 @@ en hemd uittrekken.
 Lamme, dien de drank moedig maakte, stond recht en riep uit:
 
 --En als ik wil eten en drinken, ja, eten en drinken voor zeven en
-twintig gulden en nog meer, zal ik het doen! Of meent gij, dat er
+twintig gulden en No.g meer, zal ik het doen! Of meent gij, dat er
 geen rooden duit in dezen buik steekt? Bij God! tot hiertoe werd hij
-uitsluitend met ortolanen gevoed. Dergelijken buik zult gij nooit onder
+uitsluitend met ortolanen gevoed. Dergelijken buik zult gij No.oit onder
 uw vettigen gordelriem dragen. Bij mij ligt het vet drie duim dik op
 den buik, terwijl gij het op den kraag van uw wambuis moet zoeken.
 
@@ -10755,12 +10755,12 @@ moest niezen als een hond, die uit 't water komt. Middelerwijl wipte
 Uilenspiegel bollekens brood naar zijn aangezicht. En Lamme, meer en
 meer opgewonden, vervolgde:
 
---Ja, ik bezit genoeg voor uw drie magere hennen, uw vier schurftige
+--Ja, ik bezit geNo.eg voor uw drie magere hennen, uw vier schurftige
 kiekens en dien grooten dwazerik van een pauw, die met zijn morsigen
 steert het neerhof ginds ronddwijlt. En als uwe huid niet verrimpeld
 was als die van een ouden haan, als uw beenderen niet vaneen vielen in
-uwe borstkas, dan had ik nog genoeg om u ook op te eten, u, en uwen
-snotterigen knecht, en uw halfblinde meid, en uwen kok, die gelukkig
+uwe borstkas, dan had ik No.g geNo.eg om u ook op te eten, u, en uwen
+sNo.tterigen knecht, en uw halfblinde meid, en uwen kok, die gelukkig
 mag zijn als hij 't schurft niet heeft, daar zijne armen te kort zijn
 om zich ordentelijk te krabben.
 
@@ -10780,7 +10780,7 @@ met spieren als ijzer zoo sterk? Achttien gulden voor 't minst, is
 't niet, armoedige baas? Hoeveel verroeste nagelen hebt gij wel,
 om zulk schoon beest te betalen?
 
-De baas blies nog meer door zijnen neus, doch dorst zich niet roeren.
+De baas blies No.g meer door zijnen neus, doch dorst zich niet roeren.
 
 Lamme sprak:
 
@@ -10795,7 +10795,7 @@ Hetgene geschiedde, want allen kende Lamme. En inderdaad, voor ezel
 en kar kreeg hij vier en veertig gulden en tien oortjes. Toen deed
 hij het goud rinkelen onder den neus van den weerd, en sprak hij:
 
---Hewel, baas is hier geld genoeg om nog iets te peuzelen?
+--Hewel, baas is hier geld geNo.eg om No.g iets te peuzelen?
 
 --Ja, sprak de baas.
 
@@ -10885,12 +10885,12 @@ Uilenspiegel ging in de taveernen en, sprekende over de plakkaten,
 zeide hij tot goede Vlamingen, tot hervormden, ja zelfs tot
 vrijheidminnende katholieken:
 
---Zij brengen ons de inquisitie mede, zoogezegd om ons lijf van
+--Zij brengen ons de inqucontenttie mede, zoogezegd om ons lijf van
 de ketterije te zuiveren, maar 't is ook voor onze beurze, dat die
 rabarber zal dienen. Wij, die niets innemen tegen onze goesting, wij
 zullen ons verzetten, muitmaken en de hand aan de wapenen slaan. Dat
 weet de koning. Als hij ziet, dat wij zijne rabarber niet willen, zal
-hij afkomen met lavementpijpen: dat zijn groote en kleine kanonnen,
+hij afkomen met lavementpijpen: dat zijn groote en kleine kaNo.nnen,
 falkonetten, slangen met wijden mond. Een koninklijk lavement,
 kortom. En in het derwijze gepurgeerde Vlaanderenland zal geen begoede
 burger meer overblijven. Gelukkige landen, die zulk een koninklijken
@@ -10939,7 +10939,7 @@ maar Uilenspiegel nam hem bij den kraag en sprak:
 Zich vervolgens tot eenige Antwerpsche vrienden wendend, die daar
 waren, zeide hij:
 
---Signoorkens en pagadders (naar de havelooze kerels wijzend),
+--SigNo.orkens en pagadders (naar de havelooze kerels wijzend),
 betrouwt ze niet, 't zijn valsche Vlamingen, lafaards en verraders,
 die betaald zijn om ons in kwaad, in ellende en in rampspoed te lokken.
 
@@ -10955,7 +10955,7 @@ Toen begonnen zij allen samen te schelden, sprekende van
 Onze-Lieve-Vrouwe:
 
 --Maaiken heeft een schoon kleed! Maaiken heeft een schoone kroon! Ik
-zal ze geven aan eene loddege van mijne kennis.
+zal ze geven aan eene loddege van mijne kenstudent_id.
 
 Zij gingen buiten, terwijl een onverlaat den predikstoel beklom om
 er zotte reden te houden, en zij kwamen terug, roepende:
@@ -10990,14 +10990,14 @@ kerk. Eenigen speelden met den bal en hinkelden met steentjes over
 den vloer en zeiden: "Maaiken, nimmer speelt gij in het hemelrijk,
 en gij verveelt u: kom spelen met ons".
 
-En onophoudelijk hoonden zij het beeld, riepen, huilden en floten.
+En oNo.phoudelijk hoonden zij het beeld, riepen, huilden en floten.
 
 De markgraaf gebaarde bang te zijn en ging henen. Hij deed de deuren
 sluiten behalve ééne.
 
 En hoewel het gemeen er zich niet mee bemoeide, werden de galgenazen
-stoutmoediger en riepen zij nog luider. Het gewelf weergalmde als onder
-'t gebulder van kanonnen.
+stoutmoediger en riepen zij No.g luider. Het gewelf weergalmde als onder
+'t gebulder van kaNo.nnen.
 
 Op den predikstoel klom er toen een. Hij scheen gezag te hebben;
 met een gebaar deed hij allen zwijgen, en hij begon te preeken:
@@ -11006,19 +11006,19 @@ met een gebaar deed hij allen zwijgen, en hij begon te preeken:
 drie zijn één en één is drie; God beware ons in 't hemelrijk van
 dergelijke cijferkunde; op heden, vijftienden van de Oogstmaand, is
 Maaiken met heur schoonste kleeren in triomf uitgegaan om haar houten
-gezicht te toonen aan alle signoorkens en pagadders van de goede stad
+gezicht te toonen aan alle sigNo.orkens en pagadders van de goede stad
 Antwerpen. Maar onderwege in den ommegang, is Maaiken den duivel Satan
 tegengekomen en Satan sprak lachend tot haar: "Zijt gij nu te fier
 om den armen pagadder Satan goeden dag te zeggen, omdat gij gekleed
-zijt als eene koningin, en gij gedragen wordt door vier signoren?" En
-Maaiken antwoordde: "Gaat van hier, Satan, of ik verbrijzel u nogmaals
+zijt als eene koningin, en gij gedragen wordt door vier sigNo.ren?" En
+Maaiken antwoordde: "Gaat van hier, Satan, of ik verbrijzel u No.gmaals
 den kop!" "Maaiken, dat doet gij nu reeds vijftienhonderd jaar, maar
 de Geest van den Heer uwen meester heeft mij verlost. Ik ben sterker
 dan gij; gij zult mij op den kop niet meer trappen, en nu ga ik u een
 dansken leeren. Satan nam een duchtige lederen zweep en begon er mee
 te kletsen op Maaiken, die niet dorst schreeuwen om niet te laten
 zien dat ze bang was; en toen is ze op den loop gegaan en deed zij
-de signoorkens die haar droegen insgelijks loopen, opdat ze met heur
+de sigNo.orkens die haar droegen insgelijks loopen, opdat ze met heur
 gouden kroon en rijke juweelen niet onder 't arme gemeene volk zou
 vallen. En nu zit Maaiken koes en bevend in heur kot, te kijken naar
 Satan, die daar omhoog op gindsche zuil zit, met de zweep in de hand,
@@ -11040,23 +11040,23 @@ Het volk aanhoorde hen zonder iets te zeggen.
 Doch Uilenspiegel klom op den predikstoel, stampte met geweld den
 spreker van de trappen en zei tot het volk:
 
---Dwazen, onnoozele dwazen, ziet gij dan niet verder dan uw neus lang
+--Dwazen, onNo.ozele dwazen, ziet gij dan niet verder dan uw neus lang
 is? Begrijpt gij dan niet, dat dit alles verraderswerk is? Zij willen
 u tot heiligschenners en tot beeldbrekers maken, om u tot muiters te
 kunnen verklaren, uwe kisten te ledigen, u te onthalzen en levend
-te verbranden! En de koning zal erven! Signoorkens en pagadders,
+te verbranden! En de koning zal erven! SigNo.orkens en pagadders,
 hecht geen geloof aan de woorden dier bewerkers van rampspoed: laat
-Onze-Lieve-Vrouw in heure nis, leeft kloekmoedig, werkt blijgezind en
+Onze-Lieve-Vrouw in heure student_id, leeft kloekmoedig, werkt blijgezind en
 geniet van uwe winsten en profijten. De zwarte duivel des rampspoeds
 heeft u in 't oog, en 't is door plundering en vernieling, dat hij het
 vijandelijke leger zal roepen om u als rebellen te behandelen en Alva
-over u te doen regeeren door dictatuur, inquisitie, verbeurdverklaring
+over u te doen regeeren door dictatuur, inqucontenttie, verbeurdverklaring
 en dood!
 
 ... En hij zal erven!
 
---Laas, sprak Lamme, plundert niet, signoorkens en pagadders; de
-koning is al kwaad genoeg. De dochter van de borduurster heeft het
+--Laas, sprak Lamme, plundert niet, sigNo.orkens en pagadders; de
+koning is al kwaad geNo.eg. De dochter van de borduurster heeft het
 tot mijn vriend Uilenspiegel gezegd. Plundert niet, mijne heeren!
 
 Maar het gemeen kon hen niet hooren.
@@ -11068,7 +11068,7 @@ toch boven!
 
 Uilenspiegel klampte zich aan den preekstoel vast en riep tevergeefs:
 
---Signoorkens en pagadders, duldt de plundering niet! Brengt uwe stad
+--SigNo.orkens en pagadders, duldt de plundering niet! Brengt uwe stad
 niet ten onder!
 
 En hij werd weggerukt met gekwetst gelaat, wambuis en hoos gescheurd,
@@ -11088,7 +11088,7 @@ Allen begonnen te breken, te plunderen, te vernielen. Vóór middernacht
 was die groote kerk, in dewelke zeventig autaren, allerhande schoone
 schilderijen en kostbaarheden waren, teenemaal ledig. De autaren
 werden aan stukken geslagen, de beelden werden van hunne pedestalen
-getrokken, uit hunne nissen gerukt, op den vloer geworpen en met
+getrokken, uit hunne student_idsen gerukt, op den vloer geworpen en met
 hamers verbrijzeld en de gewijde olie tot schoensmeer gebezigd. Toen
 er niets meer te breken viel, trok de bende naar de Minderbroeders,
 De Franciscanen, Sint-Pieters, Sint-Andries, Sint-Jacobs, Sint-Joris,
@@ -11098,18 +11098,18 @@ kerken en kapellen van de stad, om er te werk te gaan als in
 Onze-Lieve-Vrouwe. Zij namen waskeersen en flambouwen en liepen er
 mee overal rond.
 
-En onder hen was geen getwist nog krakeel; geen hunner werd gekwetst
+En onder hen was geen getwist No.g krakeel; geen hunner werd gekwetst
 in die groote afbraak van steen, van hout en andere stoffen.
 
 Zij trokken naar den-Haag, om er de beelden en autaren weg te nemen;
-doch daar noch elders verleenden de protestanten hun hulp.
+doch daar No.ch elders verleenden de protestanten hun hulp.
 
 In den-Haag vroeg de magistraat hun, waar hunne lastgeving was.
 
 --Hier, sprak een hunner, en hij sloeg op zijn hert.
 
---Hoort gij, signoorkens en pagadders? Hunne lastgeving! sprak
-Uilenspiegel, die het feit vernomen had. Er is dus iemand, die hun
+--Hoort gij, sigNo.orkens en pagadders? Hunne lastgeving! sprak
+Uilenspiegel, die het feit verNo.men had. Er is dus iemand, die hun
 last geeft het werk van heiligschenners te doen! Als een dief mijne
 hut binnendringt, zal ik doen als de magistraat van den-Haag, en
 zal ik, mijn hoedeken afnemend, vragen: Lieve schelm, beminnelijke
@@ -11166,7 +11166,7 @@ brandende lanteerne kan geven.
 --Ik wil er wel tienmaal van hebben, als ik in uw hoofd zulk eene
 lanteerne kan steken, dat gij klaar ziet tot in 't Escuriaal.
 
---Ik heb zaken met uwe lanteerne noch met 't Escuriaal, antwoordde
+--Ik heb zaken met uwe lanteerne No.ch met 't Escuriaal, antwoordde
 de graaf.
 
 --Wel, antwoordde Uilenspiegel, ik kan mij niet weerhouden u een
@@ -11194,7 +11194,7 @@ driemaal zegevierende troepen kan stellen.
 --Red onze landen, gij alleen vermoogt het, sprak Uilenspiegel.
 
 De graaf wilde hem slaan met zijne zweep, doch Uilenspiegel bleef op
-de slagen niet wachten, wegvluchtend riep hij nog:
+de slagen niet wachten, wegvluchtend riep hij No.g:
 
 --Eet lanteernen, eet lanteernen, heer graaf. Red onze landen!
 
@@ -11226,7 +11226,7 @@ XVII.
 
 Uilenspiegel en Lamme, elk gezeten op een ezel, dien zij kregen van
 Simon Simonsen, een der getrouwen van den prins van Oranje, reden
-overal rond om de poorters te verwittigen van de snoode inzichten
+overal rond om de poorters te verwittigen van de sNo.ode inzichten
 van den bloedigen koning en om tijdingen uit Spanje te vernemen.
 
 Zij verkochten groenten, waren gekleed als boeren en liepen de
@@ -11272,7 +11272,7 @@ binnenlaten, hij zal ons zijne avonturen vertellen.
 mijn arme Lamme, die geen honderd pond op den rug kan dragen, doch
 gemakkelijk met vijfhonderd pond eten en drinken op de maag loopt.
 
---Jongen, zei Lamme, spot niet met mij; 't is al ongelukkig genoeg,
+--Jongen, zei Lamme, spot niet met mij; 't is al ongelukkig geNo.eg,
 dat mijn buik mij zoo duur kost.
 
 --Vandaag kost hij u geen duit, sprak de dame. Komt beiden binnen.
@@ -11296,7 +11296,7 @@ de keukenmeid:
 --Ik zou een jongen met een vroolijk gezicht willen, als ik eene
 vrouw was, antwoordde zij.
 
---Wat zijt gij dan, als gij vrouw noch ezelin zijt? vroeg Lamme.
+--Wat zijt gij dan, als gij vrouw No.ch ezelin zijt? vroeg Lamme.
 
 --Eene maagd, sprak zij, eene maagd is geene vrouw, en eene ezelin
 evenmin: begrijpt gij, dikzak?
@@ -11318,7 +11318,7 @@ Uilenspiegel vouwde de handen te zamen.
 
 --Hesp, sprak hij, is heerlijk eten; bruinbier, hemelsche drank,
 hamelbout, goddelijk vleesch; een gevulde pastei doet de tong van
-genoegen trillen; een geurige salade is een vorstelijke spijs. Doch
+geNo.egen trillen; een geurige salade is een vorstelijke spijs. Doch
 zalig is hij, die uwe schoonheid tot nagerecht krijgt.
 
 --Hoor hem eens bezig. Toe, eet, ondeugende jongen!
@@ -11337,11 +11337,11 @@ Maar Lamme was jammerlijk aan 't zuchten:
 bekommert zijt dan over uwen buik.
 
 --Ha! en mijne vrouw, zuchtte Lamme, als om heur gezegde te
-logenstraffen.
+logsenstraffen.
 
 Maar die woorden stelden de meid teleur. Lamme en Uilenspiegel aten
 buik-sta-bij en dronken als tempeliers. En de dame gaf dien nacht
-nog te eten aan Uilenspiegel en ook 's anderen daags en volgende dagen.
+No.g te eten aan Uilenspiegel en ook 's anderen daags en volgende dagen.
 
 De ezels kregen een dobbel maatje haver en Lamme dobbel rantsoen. Eene
 week lang bleef hij in de keuken geplakt en sloeg hij menigerhande
@@ -11377,7 +11377,7 @@ weg, rap als de wind. 's Anderen daags waren de poorters te wapen.
 Doch Uilenspiegel en Lamme, die hunne ezels op stal gezet hadden
 bij eenen pachter van Simon Simonsen, moesten zich schuil houden,
 uit vreeze voor den grave van Meghem, die hen overal deed zoeken om
-ze te hangen; want hij had vernomen, dat twee heretieken van zijn
+ze te hangen; want hij had verNo.men, dat twee heretieken van zijn
 vleesch gegeten en van zijnen wijn gedronken hadden.
 
 De grave was jaloersch, en zeide het tot de schoone edelvrouwe,
@@ -11452,7 +11452,7 @@ droegen zij fijn lijnwaden kappen, met goud afgelegd, en met schoone
 wapperende struisvogelpluimen. Aan heure goudlinnen gordelbanden,
 gestikt met rood satijn, hingen de goudlakensche scheeden heurer
 dolkmessen. En heure schoenen, kousen en hozen, heure wambuizen en
-rijgsnoeren waren van witte zijde en klatermeerse.
+rijgsNo.eren waren van witte zijde en klatermeerse.
 
 Anderen waren insgelijks als landsknechten gekleed, doch in blauwe,
 groene, scharlaken, paarse, karmozijnen stoffen, uitgebekt, geborduurd
@@ -11464,7 +11464,7 @@ deden hem lachen door heur grappige woorden en bekoorlijke gebaren,
 en naar zijne vermaningen luisterden zij niet.
 
 Uilenspiegel, in zijn pelgrimspij, ging naast de twee vendels,
-gelijk een speeljacht, dat vaart naast een oorlogsschip. En hij
+gelijk een speeljacht, dat vaart naast een oorlogssschip. En hij
 knauwde steeds voort Onze-Vaders.
 
 Eensklaps sprak Lamotte tot hem:
@@ -11473,7 +11473,7 @@ Eensklaps sprak Lamotte tot hem:
 
 --Heer kapitein, antwoordde Uilenspiegel die honger had, weleer
 bedreef ik een groote zonde, en 't kapittel van Onze-Lieve-Vrouwekerk
-veroordeelde mij, te voet naar Rome vergiffenis te gaan vragen aan
+veroordeelde mij, te voet naar Rome vergiffestudent_id te gaan vragen aan
 den Heiligen Vader, die ze mij verleende. Nu kom ik gereinigd in deze
 landen terug, op voorwaarde onderwege de Heilige Mysteriën te prediken
 voor alle soldaten, die ik zou ontmoeten en die mij, in ruil mijner
@@ -11514,7 +11514,7 @@ die jaloersch was, snauwde tot Uilenspiegel:
 En Uilenspiegel verwijderde zich van den wagen, dorstige blikken
 werpend naar de frissche deernen, die de zonne met licht overstroomde.
 
-Men kwam te Berchem; Philip de Lannoy, heere van Beauvoir, aanvoerder
+Men kwam te Berchem; Philip de LanNo.y, heere van Beauvoir, aanvoerder
 der Vlamingen, beval daar halt te houden.
 
 Daar stond een eik van middelbare grootte, met een enkelen tak
@@ -11525,7 +11525,7 @@ De soldaten bleven staan, en de marketensters kwamen bij hen
 om hun brood, vleesch, wijn, bier en allerhande toespijzen te
 verkoopen. Aan de lustige wijvekens verkochten zij suikergebak,
 krakelingen, amandelen, taartjes. Als Uilenspiegel dat zag, kreeg
-hij nog grooteren honger.
+hij No.g grooteren honger.
 
 Vlug als een aap, klom Uilenspiegel op den boom en zette zich op
 den dikken tak, zeven voet boven den grond. Daar sloeg hij zich met
@@ -11542,7 +11542,7 @@ en rijstpap, die gij in 't hemelrijk zult eten met zilveren lepels.
 
 Vervolgens jammerend:
 
---Ziet gij niet door welke wreede smerten ik beproef, vergiffenis
+--Ziet gij niet door welke wreede smerten ik beproef, vergiffestudent_id
 mijner zonden te bekomen? Zoudt gij de bijtende pijn dier geeseling
 niet lenigen, die tot bloedens toe mijnen rug kwetst?
 
@@ -11570,7 +11570,7 @@ Uilenspiegel greep de flesch en, met kleine slokjes drinkend,
 sprak hij:
 
 --Zoo razende honger schadelijk is voor 't lichaam des menschen, is
-er nog iets, dat even nadeelig is: te weten de angst van den armen
+er No.g iets, dat even nadeelig is: te weten de angst van den armen
 pelgrim, die van goedhertige soldaten een klein stukje hesp en een
 heele bottel bier kreeg. Want gewoonlijk is de pelgrim sober van aard,
 en zoo hij dronk met te weinig eten in de maag, ware hij dadelijk zat.
@@ -11598,12 +11598,12 @@ zoo'n ijzeren tegen mijn maag.
 mergbeen zal ik eene pijp maken om uwen lof te bezingen, goedhertige
 hellebaardier.
 
-... Nochtans, ging hij voort, terwijl hij het been afknaagde, wat
-is een bout, hij moge nog zoo lekker en sappig wezen, zoo den armen
+... No.chtans, ging hij voort, terwijl hij het been afknaagde, wat
+is een bout, hij moge No.g zoo lekker en sappig wezen, zoo den armen
 pelgrim geen vriendelijk taartje komt toelachen?
 
 Terwijl hij dus sprak, sloeg hij de hand vóór het gezicht, want twee
-taartjes, die uit de vrouwengroep kwamen, vlogen het een op zijn
+taartjes, die uit de vrouwengroep kwamen, vlogsen het een op zijn
 oog, het andere op zijne kaak. De meidekens schaterden van lachen en
 Uilenspiegel sprak:
 
@@ -11650,7 +11650,7 @@ Eenige soldaten, die meenden dat zijn been waarlijk gebroken was,
 hadden spijt dat men een christenmensch zoo maar liet liggen, want ze
 vonden dat hij een lustige kwant was. Zij gaven hem vleesch en wijn
 voor twee dagen. De meidekens hadden hem geerne geholpen, doch wijl zij
-niet mochten, smeten zij hem de krakelingen toe, die zij nog hadden.
+niet mochten, smeten zij hem de krakelingen toe, die zij No.g hadden.
 
 Als de troep verre was, koos Uilenspiegel het hazenpad. Hij kocht
 een peerd en rende vlug als de wind, over wegen en paden, naar
@@ -11679,7 +11679,7 @@ altoos in naargeestige gedachten verslonden. En Uilenspiegel was
 verwonderd dat hij, als hij 's nachts bij toeval wakker werd, hoorde
 kloppen met een hamer.
 
-En hij mocht nog zoo vroeg opstaan, Simon Praet was altijd vóór hem
+En hij mocht No.g zoo vroeg opstaan, Simon Praet was altijd vóór hem
 op, en droever was zijn gelaat, en somberder zijne blikken, als iemand
 die bereid is tot sterven of strijden.
 
@@ -11733,7 +11733,7 @@ herstel ik het kwaad, dat ik bedrijf in den dag.
 
 Inderdaad, uit die heilige drukkerij was het, dat de Vlaamsche bijbels
 kwamen, die verspreid werden in Brabant, in Vlaanderen, in Holland,
-in Zeeland, Utrecht, Noord-Brabant, Overijsel, Gelderland, tot den
+in Zeeland, Utrecht, No.ord-Brabant, Overijsel, Gelderland, tot den
 dag, waarop Simon veroordeeld werd tot het schavot en aan Christus
 en de gerechtigheid zijn leven offerde.
 
@@ -11746,11 +11746,11 @@ Eens vroeg Simon aan Uilenspiegel:
 
 --Hebt gij moed, broeder?
 
---Ik heb er genoeg, antwoordde Uilenspiegel, om eenen Spanjaard te
+--Ik heb er geNo.eg, antwoordde Uilenspiegel, om eenen Spanjaard te
 geeselen totdat de dood er op volge, om eenen moordenaar te dooden,
 eenen beul onschadelijk te maken.
 
---Zoudt gij, vroeg de drukker, geduld genoeg hebben om in eenen
+--Zoudt gij, vroeg de drukker, geduld geNo.eg hebben om in eenen
 schoorsteen te blijven, ten einde te luisteren wat in eene kamer
 gezegd wordt?
 
@@ -11851,7 +11851,7 @@ Hoorne. Gij moet, schreef hij, u van de vriendelijkste zijde aan hen
 toonen en hun zeggen dat de koning erkentelijk is voor hunne trouw. Wat
 betreft Montigny en Bergen: Zij blijven waar zij behooren te zijn.
 
---Ha! dacht Uilenspiegel, ik zit nog liever in een rookende schouw
+--Ha! dacht Uilenspiegel, ik zit No.g liever in een rookende schouw
 in Vlaanderenland, dan in een goed verlucht gevang in Spanje; want
 daar verrijzen schavotten tusschen de vochtige muren.
 
@@ -11936,7 +11936,7 @@ Toen zegde Lodewijk van Nassau:
 --De slachter is voor het schaap, en de roem voor den moedigen
 strijder, die den grond der vaderen redt.
 
---Ik mag, noch ik wil, sprak Egmond.
+--Ik mag, No.ch ik wil, sprak Egmond.
 
 --Het bloed van de slachtoffers valle op het hoofd van den hoveling,
 sprak Uilenspiegel.
@@ -11965,7 +11965,7 @@ I.
 De Zwijger gaat henen, God leide hem!
 
 De twee graven zijn reeds gevangen; Alva belooft aan den Zwijger
-goedertierenheid en vergiffenis, zoo hij vóór hem wil verschijnen.
+goedertierenheid en vergiffestudent_id, zoo hij vóór hem wil verschijnen.
 
 Op die tijding sprak Uilenspiegel tot Lamme:
 
@@ -11982,7 +11982,7 @@ een venster.
 slag op uwen kop, dat hij in uwe borstkas zal zinken en gij door uwe
 ribben zult kijken, lijk een dief door de traliën van zijnen kerker.
 
-De andere antwoordde:--"Al beloofdet gij mij honderdmaal meer, nog
+De andere antwoordde:--"Al beloofdet gij mij honderdmaal meer, No.g
 kwam ik niet beneden". Zoo kunnen Oranje en de anderen antwoorden. En
 zoo deden zij ook, en zij weigerden vóór Alva te verschijnen. Egmond
 en Hoorne deden niet als zij. En zwakheid bij het vervullen van den
@@ -12005,7 +12005,7 @@ ter oorzake van de pijne, riepen de soldaten:--Hoe, Lutheranen,
 doet het u dan zeer, zoo vroegtijdig te worden verbrand?
 
 En hij, die hen verraden had, hiet Diederik Slosse. Hij had hen naar
-het nog katholieke Enkhuizen gelokt, om ze den beulsknechten van den
+het No.g katholieke Enkhuizen gelokt, om ze den beulsknechten van den
 hertog over te leveren.
 
 En zij stierven als helden.
@@ -12113,15 +12113,15 @@ Nederlanden langs drie kanten tegelijk aanvallen.
 En Uilenspiegel zeide in eene vergadering van Wilde Geuzen van
 Marenhout:
 
---Op advies van die der inquisitie heeft koning Philippus een iegelijk
-inwoner der Nederlanden plichtig verklaard aan majesteitsschennis,
+--Op advies van die der inqucontenttie heeft koning Philippus een iegelijk
+inwoner der Nederlanden plichtig verklaard aan majesteitsschenstudent_id,
 zoowel om de ketterije aangehangen, als om haar niet bestreden te
 hebben. En uit hoofde dier afschuwelijke misdaden veroordeelt hij
 allen, zonder onderscheid van kunne of ouderdom, met uitzondering
-van hen, die met name genoemd zijn, tot de straffen voor dergelijke
+van hen, die met name geNo.emd zijn, tot de straffen voor dergelijke
 gruweldaden bepaald; en dit zonder de minste hoop op genade. En de
-koning erft. De dood maait in de rijke streek tusschen de Noordzee,
-het graafschap Emden, de rivier Amisia, de landen van Westfalen,
+koning erft. De dood maait in de rijke streek tusschen de No.ordzee,
+het graafschap Emden, de rivier Amcontenta, de landen van Westfalen,
 van Kleef, van Gulik en van Luik, de bisdommen Keulen en Trier,
 het land van Lotharingen en Frankrijk. De dood maait in een land van
 driehonderd veertig uren omtrek, binnen tweehonderd ommuurde steden,
@@ -12145,14 +12145,14 @@ de ambachtsman werkt voor den dief. De koning erft.
 Bloed en tranen! De dood maait op de brandstapels, op de boomen,
 die langsheen de groote wegen tot galgen dienen, in de gapende
 kuilen, in dewelke de arme meidekens levend worden geworpen, in de
-kerkers der gevangenissen, in de kransen van brandende takkebossen,
+kerkers der gevangestudent_idsen, in de kransen van brandende takkebossen,
 te midden waarvan de slachtofferen met zacht vuur verbranden, in de
 gloeiende stroohutten, waarin de veroordeelden sterven door rook en
 door vuur. De koning erft.
 
 Aldus wilde de Paus van Rome.
 
-De steden zijn vol spionnen, die loeren op hun deel van de erfenis
+De steden zijn vol spionnen, die loeren op hun deel van de erfestudent_id
 der slachtofferen. Hoe rijker, hoe schuldiger. De koning erft.
 
 Maar de wakkere mannen van den lande zullen zich niet laten kelen
@@ -12165,7 +12165,7 @@ onder de gedaante van gouden en zilveren kandeleers, fierters of
 reliquieënkastjes, kostbare ciboriën, patenen en heilige vaten. Niet
 waar, goede lieden? Zij drinken den wijn, dien de monniken voor zich
 zelven bewaarden. De gesmolten of verkochte vaten zullen dienen tot
-den heiligen oorlog. Vive le geus!
+den heiligen oorlogs. Vive le geus!
 
 Zij bestoken, dooden, plunderen de soldaten des Konings en vluchten
 vervolgens naar hunne holen. Dag en nacht ziet men in de bosschen
@@ -12182,7 +12182,7 @@ En Uilenspiegel zong:
 
     Slaat op den trommel van dirre dom deijne,
     Slaat op den trommel van dirre dom dom.
-    Oorlog om Oorlog! Leve de Geus!
+    Oorlogs om Oorlogs! Leve de Geus!
 
     Rukt den hertog Zijn ingewand uit!
     Klopt met de zweep in Zijn aanzicht!
@@ -12191,7 +12191,7 @@ En Uilenspiegel zong:
 
     Werpt den honden den bloedhond voor! Leve de Geus!
     Hangt hem bij de tong op, bij den arm op,
-    Bij de tong, die het vonnis velt,
+    Bij de tong, die het vonstudent_id velt,
     Bij den arm, die 't onderschrijft.
     Slaat op de krijgstrom. Leve de Geus!
 
@@ -12223,7 +12223,7 @@ tijgers. Verslindt de honden van den bloedigen koning.
 
     Slaat op den trommel van dirre dom deijne,
     Slaat op den trommel van dire dom dom.
-    Oorlog om Oorlog! Leve de Geus!
+    Oorlogs om Oorlogs! Leve de Geus!
 
 
 
@@ -12241,7 +12241,7 @@ De proost was vet als een sleksken, of liever, als een kalkoen,
 vetgemest en pas voor het braadspit. Weldra werd Uilenspiegel gewaar,
 hoe hij het aan boord legde om zoo vollijvig te wezen. Naarvolgens
 hij hoorde zeggen door den klokluider en met eigen oogen zag, was de
-proost gewoon te negen uren het noenmaal en te vier uren het avondmaal
+proost gewoon te negen uren het No.enmaal en te vier uren het avondmaal
 te nemen. Hij bleef slapen tot halfnegen; vervolgens, alvorens te eten,
 deed hij een ronde in zijne kerk, om te zien of de offerblokken voor
 den arme goed gevuld waren.
@@ -12257,7 +12257,7 @@ Spaanschen wijn; vervolgens legde hij zich te bed, om zich door een
 middagslaapje te verkwikken.
 
 Wakker geworden, at hij een stuksken zalm en dronk hij een
-grooten beker Antwerpschen dobbelen knol, om zijn eetlust te
+grooten beker Antwerpschen dobbelen kNo.l, om zijn eetlust te
 scherpen. Vervolgens ging hij naar de keuken, en daar zette hij zich
 neer voor het schoon houtvuur, dat in den heerd flikkerde. Hij zag
 het groot stuk kalfsvleesch of het speenverkentje voor de monniken
@@ -12265,10 +12265,10 @@ der abdij braden en bruineeren. Hij had er in gebeten, zoo lekker
 scheen het. Maar de eetlust ontbrak hem een weinig. En hij bewonderde
 het braadspit, dat van zelf ronddraaide. Het was werk van Pieter van
 Steenkiste, den smid, wonende in de kasselrij Kortrijk. De proost
-had elk dier braadspitten met vijftien pond parisis betaald.
+had elk dier braadspitten met vijftien pond parcontents betaald.
 
 Vervolgens keerde hij terug naar zijn bed, alwaar hij insluimerde, uit
-vermoeienis. Daarna werd hij weder wakker om een weinig verkensgelei
+vermoeiestudent_id. Daarna werd hij weder wakker om een weinig verkensgelei
 te nemen met een slokje Romagne-wijn van tweehonderd veertig gulden
 het stuk. Te drie uren peuzelde hij een vogelken met Madeirasuiker,
 besproeid met twee glaasjes Malvezij van zeventien gulden het
@@ -12277,15 +12277,15 @@ mede. Goed wakker, nam hij toen een zijner voeten in de handen en
 bleef hij in diepe overweging zitten rusten.
 
 Als de tijd van 't avondmaal dáár was, kwam de pastoor van Sint Jans
-hem dikwijls bezoeken op dit genoeglijk uur. Soms wedden zij om 't
+hem dikwijls bezoeken op dit geNo.eglijk uur. Soms wedden zij om 't
 meeste visch, gevogelte, wild of vleesch te eten. En die 't eerste
 vol was, moest karbonaden betalen, die volgens den toen heerschenden
 smaak moesten bereid zijn met drie soorten warmen wijn, vier soorten
 specerijen en zeven soorten groenten.
 
 Terwijl zij dus dronken en aten, spraken zij samen over de ketteren,
-die men, naar hun eenstemmig gevoelen, niet genoeg uitroeien kon. Ook
-was er onder hen nooit eenig krakeel, behalve als zij spraken over
+die men, naar hun eenstemmig gevoelen, niet geNo.eg uitroeien kon. Ook
+was er onder hen No.oit eenig krakeel, behalve als zij spraken over
 de negen en dertig verschillende wijzen om goede bierpap te maken.
 
 Vervolgens neigden hunne eerbiedige hoofden over hunne heilige buiken,
@@ -12315,8 +12315,8 @@ slaapt er mee.... 's Nachts, als hij slaapt, ga ik de sleutels van
 op zijnen buik nemen, en ik leg ze dan weder, doch niet zonder beven;
 want als hij het wist, zou hij mij zeker in de olie doen koken.
 
---Pompilius, sprak Uilenspiegel, al die moeite en schrik zijn onnoodig:
-neem de sleutels nog eenmaal; ik zal er van maken hetzelfde model en
+--Pompilius, sprak Uilenspiegel, al die moeite en schrik zijn onNo.odig:
+neem de sleutels No.g eenmaal; ik zal er van maken hetzelfde model en
 de andere zullen wij gerust laten liggen op den buik van den goeden
 proost, onzen heer.
 
@@ -12328,7 +12328,7 @@ was, gingen zij beneden en namen zij hunne gading uit vleezen en
 flesschen. Uilenspiegel droeg de flesschen en Pompilius de spijzen,
 omdat Pompilius altoos beefde als een riet en dat hespen en bouten
 toch niet breken als zij vallen. Verscheidene reizen stalen zij
-gevogelte, als het nog rauw was, welke feiten ten laste gelegd werden
+gevogelte, als het No.g rauw was, welke feiten ten laste gelegd werden
 van meerdere katten uit de gebuurte, dewelke deze dieften met den
 dood moesten bekoopen.
 
@@ -12376,13 +12376,13 @@ al onze kwalen voort. Gaat in vrede.
 
 En hij gaf hun zijn zegen.
 
-En hij zoog nogmaals aan zijn mergbeen, en hij dronk nog een grooten
+En hij zoog No.gmaals aan zijn mergbeen, en hij dronk No.g een grooten
 slok wijn.
 
 Uilenspiegel en Pompilius gingen henen.
 
---De leelijke vrek, sprak Uilenspiegel, hij had u nog geen slokje
-van zijn wijn laten drinken. Als wij nog stelen, zal 't wèl besteed
+--De leelijke vrek, sprak Uilenspiegel, hij had u No.g geen slokje
+van zijn wijn laten drinken. Als wij No.g stelen, zal 't wèl besteed
 zijn. Maar wat hebt gij toch, dat gij zoo beeft?
 
 --Heel mijne hooze is nat, zei Pompilius.
@@ -12390,7 +12390,7 @@ zijn. Maar wat hebt gij toch, dat gij zoo beeft?
 --Dat is gauw droog, kameraad, sprak Uilenspiegel. Maar wees verheugd:
 dezen avond zal er flesschenmuziek zijn, bij onze lievekens in de
 Ketelstraat. En de drie nachtwachten zullen wij dronken maken, en
-snorkend zullen zij de stede bewaken.
+sNo.rkend zullen zij de stede bewaken.
 
 Zoo gezegd, zoo gedaan.
 
@@ -12399,8 +12399,8 @@ den heiligdag. Uilenspiegel en Pompilius gingen 's nachts de kerk
 binnen en sloten goed de deur. Vervolgens staken zij al de waskeersen
 aan; zij namen eene viool en eene doedelzak, en begonnen daarop om
 het best te spelen. En de keersen vlamden als zonnen. Maar het was
-nog niet alles. Als hun werk verricht was, gingen zij bij den proost,
-dien zij, hoewel het al laat was, nog op vonden. Hij knabbelde een
+No.g niet alles. Als hun werk verricht was, gingen zij bij den proost,
+dien zij, hoewel het al laat was, No.g op vonden. Hij knabbelde een
 lijster en dronk een glas Rijnwijn. De ruiten der kerk verlicht ziende,
 trok hij de oogen wijd open.
 
@@ -12411,18 +12411,18 @@ en uwen wijn uitdrinkt?
 wijzend. Ha! Heere God, laat gij den heiligen Martinus nu toe,
 's nachts zonder betalen, de keersen der arme monniken te branden?
 
---Hij doet nog andere dingen, heer proost, sprak Uilenspiegel. Kom
+--Hij doet No.g andere dingen, heer proost, sprak Uilenspiegel. Kom
 maar zien.
 
 De proost nam zijnen staf en ging mede. Zij traden de kerk binnen.
 
 Daar zag hij, in 't midden van den grooten beuk, al de heiligen uit
-hunne nissen gedaald, in een rondeken staan. De heilige Martinus,
+hunne student_idsen gedaald, in een rondeken staan. De heilige Martinus,
 wel een kop grooter dan de anderen, scheen de meester te zijn. En
 op den wijsvinger der rechterhand, die zegenend uitgestrekt was,
 stak een gebraden kalkoen. De anderen hadden in de hand of in den
 mond stukken kieken of gans, worst, hesp, versche visch en gekookte
-visch en, onder andere, eenen snoek wel veertien pond zwaar. En elke
+visch en, onder andere, eenen sNo.ek wel veertien pond zwaar. En elke
 sant had eene flesch wijn voor zijne voeten staan.
 
 Als de proost dat zag, kon hij zich van woede niet inhouden; hij zag
@@ -12431,7 +12431,7 @@ en Uilenspiegel meenden dat hij ging bersten; maar, zonder op hen te
 letten, ging hij met gebalde vuist recht op den heiligen Martinus
 af, alsof hij hem aanzag voor den dief. Hij rukte hem den kalkoen
 van zijnen vinger en sloeg op Martinus als de duivel op Geeraard,
-zoodat de arm, de neus, de staf en de mijter aan stukken vlogen.
+zoodat de arm, de neus, de staf en de mijter aan stukken vlogsen.
 
 De anderen kregen mede hun deel en meer dan één liet er bij armen,
 handen, mijter, staf, zeis, bijl, rooster, zaag en andere kenteekenen
@@ -12445,7 +12445,7 @@ slaapkamer binnen, dat hij drie bottels wijn dronk.
 Toen Uilenspiegel zeker was dat hij sliep, peuzelden de beide vrienden
 de beste brokken op, en legden zij de beentjes vóór de voeten der
 heiligen. Vervolgens gingen zij naar de Ketelstraat met al wat de
-proost meende gered te hebben en ook met hetgeen nog lag in de kerk.
+proost meende gered te hebben en ook met hetgeen No.g lag in de kerk.
 
 Den volgenden morgen ging Pompilius de metten luiden, terwijl
 Uilenspiegel naar boven trok om zijnen meester te wekken.
@@ -12473,10 +12473,10 @@ ik wist niet wat ik deed.
 Zich naar Uilenspiegel wendend, terwijl de bange Pompilius zich aan
 het klokzeel liet hangen, sprak hij:
 
---Nooit zal men tegen Zondag den heiligen-Martinus kunnen
+--No.oit zal men tegen Zondag den heiligen-Martinus kunnen
 herstellen. Wat zullen de menschen zeggen en wat staat mij te doen?
 
---Heere, antwoordde Uilenspiegel, nood breekt wet: wij moeten tot
+--Heere, antwoordde Uilenspiegel, No.od breekt wet: wij moeten tot
 een onschuldig bedrog onze toevlucht nemen. Wij zullen eenen baard
 plakken op 't gezicht van Pompilius, die er eerbiedweerdig uitziet,
 daar hij altijd weemoedig is. Wij zullen hem den mijter opzetten, hem
@@ -12534,7 +12534,7 @@ kruis als zij voorbijging. En de zonne was heet.
 
 De deken werd 't eerst het poeder gewaar en krabde een weinig achter
 zijn oor. Allen, priesters, boogschutters, dragers, krabden zich aan
-den hals, de beenen, de polsen, zonder het nog openlijk te durven;
+den hals, de beenen, de polsen, zonder het No.g openlijk te durven;
 doch de klokluider, die meer uitstond dan de anderen, ter oorzake van
 de brandende zon, dorst zich niet verroeren, uit vreeze van levend in
 de olie te worden gekookt. Hij neep zijn neus toe, trok een leelijk
@@ -12581,8 +12581,8 @@ stemmetjes stegen liefelijk ten hemel.
 Allen trokken er trouwens van door zooals zij konden: krabbend, redde
 de deken 't heilig sacrament; het geloovige volk droeg de fierters
 terug in de kerk; de vier dragers van Sint Maarten smeten Pompilius
-ruwweg ten gronde. En daar nog dorst de arme klokluider zich niet
-krabben noch roeren, doch hij sloot devotelijk de oogen.
+ruwweg ten gronde. En daar No.g dorst de arme klokluider zich niet
+krabben No.ch roeren, doch hij sloot devotelijk de oogen.
 
 Twee jonge knapen wilden hem oprichten, doch daar zij hem te zwaar
 vonden, stelden zij hem recht tegen den muur en daar begon Pompilius
@@ -12599,9 +12599,9 @@ wegens de krieuweling, met zijn neus de koddigste gebaren.
 Doch daar de tranen over zijne wangen rolden, spraken de vrouwen:
 
 --Groote heilige Maarten, weent gij over de zonden der stede
-Ieperen? Niet waar, uwe edele neus verroert zich? Wij hebben nochtans
+Ieperen? Niet waar, uwe edele neus verroert zich? Wij hebben No.chtans
 de raadgevingen gevolgd van Lodewijk Vives, en den armen van Ieperen
-zal het aan werk noch aan brood ontbreken. Ho! wat groote tranen! Het
+zal het aan werk No.ch aan brood ontbreken. Ho! wat groote tranen! Het
 zijn kostbare perelen. Onze redding is hier!
 
 De mannen spraken:
@@ -12655,14 +12655,14 @@ Uilenspiegel keerde naar Luik terug.
 Onderweg zette hij zich te droomen in een bosch. Den helderen hemel
 beziende, sprak hij tot zich zelven:
 
---De oorlog, altijd de oorlog, opdat de Spaansche vijand het arme
+--De oorlogs, altijd de oorlogs, opdat de Spaansche vijand het arme
 volk vermoorde, onze goederen roove, onze vrouwen en dochteren
-verkrachte. Nochtans vlieden ons schoone penningen heen en stroomt
+verkrachte. No.chtans vlieden ons schoone penningen heen en stroomt
 ons bloed bij beken door de straten, zonder het minste voordeel voor
 iemand, tenzij voor dien koninklijken schoft, die eene perel van gezag
 te meer aan zijne krone wil hechten. Perel, die hij glorierijk waant,
 doch die maar eene perel van bloed en van rookwalm is. Ha! kon ik U
-perelen naar mijnen zin, vliegen alleen zouden uw gezelschap nog wezen.
+perelen naar mijnen zin, vliegen alleen zouden uw gezelschap No.g wezen.
 
 Terwijl hij daaraan dacht, zag hij eene bende herten voorbijrennen. Er
 waren er groote en oude, die hun gewei met negen takken fier in
@@ -12686,18 +12686,18 @@ IX.
 
 In de Herfstmaand, als de muggen niet meer bijten, stak de Zwijger
 te Sint-Vijt den Rijn over met zes stukken veldgeschut en vier zware
-kanonnen, en met veertienduizend Vlamingen, Walen en Duitschers.
+kaNo.nnen, en met veertienduizend Vlamingen, Walen en Duitschers.
 
 Onder de geel-en-roode vendels van Alva, den bloedigen hertog, stapten
 zes en twintigduizend vijfhonderd man, vergezeld van zeventien stukken
-veldgeschut en negen zware kanonnen.
+veldgeschut en negen zware kaNo.nnen.
 
 Maar de Zwijger kon in dien strijd geenerlei voordeel behalen, want
 Alva weigerde gedurig 't gevecht.
 
 En zijn broeder Lodewijk, die reeds vele steden gewonnen en vele booten
 op den Rijn gekaapt had, verloor bij Jemmingen, in Friesland, tegen
-den zoon des hertogen, zestien kanonnen, vijftien honderd peerden en
+den zoon des hertogen, zestien kaNo.nnen, vijftien honderd peerden en
 twintig vendels, door de schuld der lafhertige huurknechten, die geld
 vroegen als er te vechten viel.
 
@@ -12718,7 +12718,7 @@ Door het Walenland reizend, zag Uilenspiegel, dat de prins daar weinig
 hulp te verwachten had, en zoo kwam hij omtrent de stad Bouillon.
 
 Weldra zag hij op den weg bultenaars van de beide geslachten, van allen
-leeftijd en allen stand verschijnen. Allen, met groote paternosters
+leeftijd en allen stand verschijnen. Allen, met groote paterNo.sters
 in de hand, baden devotelijk.
 
 En hunne gebeden geleken op het gerikkik van kikvorschen in eenen
@@ -12736,7 +12736,7 @@ en kinderen?
 
 De man antwoordde:
 
---'t Is de begankenis van St. Remaclus; wij gaan naar het graf van
+--'t Is de begankestudent_id van St. Remaclus; wij gaan naar het graf van
 den heilige, om van hem te verkrijgen wat onze herten verlangen:
 ons ontlasten van dat vernederend pak op onzen rug.
 
@@ -12776,7 +12776,7 @@ De pelgrim staarde hem aan en zeide:
 Uilenspiegel kromde zijnen rug en zuchtte, terwijl hij er aan voelde:
 
 --Genade, doorluchtige heilige. 't Is de kastijding. Tusschen
-mijne schouderen voel ik een geweldige pijn. Laas! ai! Vergiffenis,
+mijne schouderen voel ik een geweldige pijn. Laas! ai! Vergiffestudent_id,
 mijnheer Sint-Remaclus, Ga voort, pelgrim, en laat mij hier, als een
 vadermoorder, in alleenigheid weenen met mijn berouwhebbend herte.
 
@@ -12814,7 +12814,7 @@ En allen liepen naar hem om den rampzalige te zien.
 
 Uilenspiegel schudde treurig het hoofd.
 
---Ha! sprak hij, ik verdien genade noch medelijden; doodt mij als
+--Ha! sprak hij, ik verdien genade No.ch medelijden; doodt mij als
 een razenden hond.
 
 En de bultenaars riepen verheugd:
@@ -12851,7 +12851,7 @@ De deken, die giste dat er look in de meersch was, sprak:
 
 Toen de deken getast had, sprak hij:
 
---Hij is nieuw en nog nat. Ook hoop ik, dat de groote heilige U
+--Hij is nieuw en No.g nat. Ook hoop ik, dat de groote heilige U
 genadig zal wezen. Kom mede.
 
 Uilenspiegel volgde den deken en ging mee in de kerk.
@@ -12874,7 +12874,7 @@ stilzwijgend hunne bulten wreven. En aldus hoopten zij er van verlost
 te worden. En zij, die hunne bulten tegen de plaat wreven, wilden de
 plaats niet afstaan aan degenen, die volgden; en er werd gevochten,
 doch zonder gerucht, want zij dorsten niet dan heimelijk stompen,
-uit vreeze van heiligschennis.
+uit vreeze van heiligschenstudent_id.
 
 De deken zegde tot Uilenspiegel op de zerk te klimmen, opdat alle
 pelgrims hem goed konden zien.
@@ -12958,7 +12958,7 @@ hem, zeggende:
 --Ja, pelgrim, spraken al de bultenaars ondereen, ja, mijnheer de
 rechtgemaakte; wij dreven den spot met u; vergeef het ons, wij wisten
 niet wat wij deden. Christus, de Zaligmaker, vergaf aan het kruis,
-wilt gij ons ook vergiffenis schenken?
+wilt gij ons ook vergiffestudent_id schenken?
 
 --Ik vergeef u, sprak Uilenspiegel op hooghertigen toon.
 
@@ -13055,7 +13055,7 @@ en hopmans van 't gevolg van den Zwijger.
 
 En weldra kwamen in het kamp twee partijen tot stand, die gedurig met
 elkander in twist waren. De eenen spraken: De prins is een verrader. De
-anderen antwoordden, dat de beschuldigers logen en dat zij hun hunne
+anderen antwoordden, dat de beschuldigers logsen en dat zij hun hunne
 leugentaal zouden doen slikken. Het wantrouwen werd langzamerhand
 grooter. Zij werden handgemeen bij troepen van zes, acht, twaalf man,
 vochten in tweegevecht met alle wapenen, ja zelfs met vuurroeren.
@@ -13063,7 +13063,7 @@ vochten in tweegevecht met alle wapenen, ja zelfs met vuurroeren.
 Op het gerucht kwam de prins eens toegeloopen; hij drong tusschen de
 beide partijen. Een kogel rukte zijn degen aan zijne zijde weg. Hij
 stelde een einde aan 't gevecht en bezocht heel het kamp om zich te
-toonen, opdat men niet zeggen zou: "De Zwijger is dood, de oorlog
+toonen, opdat men niet zeggen zou: "De Zwijger is dood, de oorlogs
 is gedaan".
 
 's Anderen daags, omtrent middernacht, bij mistig weder, stond
@@ -13095,7 +13095,7 @@ den koning. Oranje gaat alleen met hem onderhandelen.
 waarin de prins geenszins zal vallen; hij kent 't lot van Egmond en
 Hoorne. Zij weten wel dat kardinaal Granvelle zegde, toen hij te Rome
 de aanhouding der graven vernam: Men vangt de twee blieken, maar men
-laat den snoek ontsnappen; men heeft niets gevangen, zoolang men den
+laat den sNo.ek ontsnappen; men heeft niets gevangen, zoolang men den
 Zwijger niet heeft.
 
 --De verdeeldheid is dus groot in het kamp? vroeg de boer.
@@ -13108,7 +13108,7 @@ klein venster loerend, zag Uilenspiegel hen twee verzegelde brieven
 openen, die lezen met merkbare vreugde, een glas wijn drinken en
 eindelijk weggaan, in het Spaansch tot den boer zeggende:
 
---Kamp verdeeld, Oranje genomen. Daar zal een ferme beker afmogen.
+--Kamp verdeeld, Oranje geNo.men. Daar zal een ferme beker afmogen.
 
 --Die, sprak Uilenspiegel in zich zelven, die mogen in't leven niet
 blijven.
@@ -13167,7 +13167,7 @@ van den markgraaf van Hessen, van Diederik van Schoonenberg, van
 graaf Albrecht van Nassau, van den graaf van Hoogstraten, van Antonius
 van Lalaing, stadhouder van Mechelen, alsmede van de soldaten en van
 Lamme, die beefde als een riet. Op de edellieden werden verzegelde
-brieven van Granvelle en Noircarmes gevonden, waarbij zij aangezocht
+brieven van Granvelle en No.ircarmes gevonden, waarbij zij aangezocht
 werden verdeeling te zaaien in 's prinsen gevolg, om zijne krachten te
 verzwakken, hem te dwingen zich te onderwerpen en hem aldus te leveren
 aan den hertog van Alva, ten einde onthoofd te worden, naarvolgens
@@ -13176,7 +13176,7 @@ bedekte woorden doen gelooven aan die van het leger, dat de Zwijger,
 in zijn eigen voordeel alleen, reeds met den hertog heeft onderhandeld;
 zijn vertoornde hoofdmannen en soldaten zullen hem gevangennemen. Als
 belooning werd aan elk hunner een wissel van vijfhonderd dukaten
-gezonden op het huis Függer van Antwerpen; zij zouden nog duizend
+gezonden op het huis Függer van Antwerpen; zij zouden No.g duizend
 dukaten krijgen, zoodra in Zeeland de Spaansche schepen aankwamen,
 met de vierhonderd duizend dukaten die men verwachtte.
 
@@ -13224,7 +13224,7 @@ de slagen zal hij deemoedig verdragen.
 --En overigens, sprak Uilenspiegel, daar mijn geweten zuiver is, heb ik
 niet van doen gewasschen of gespoeld te worden met stokken of zweepen.
 
---Ja, zuchtte Lamme Goedzak opnieuw, Uilenspiegel heeft niet van noode
+--Ja, zuchtte Lamme Goedzak opnieuw, Uilenspiegel heeft niet van No.ode
 gewasschen of gespoeld te worden. Zijn geweten is zuiver. Wascht hem
 niet, mijne heeren, wascht hem toch niet!
 
@@ -13237,13 +13237,13 @@ Uilenspiegel.
 
 --Een schoonen, goed getakten esch, die met zijn frischgroene bladeren
 in de zonne prijkt, zie ik geerne, hernam Uilenspiegel; maar ik koester
-een doodelijken haat tegen die leelijke stokken, die nog nat zijn,
+een doodelijken haat tegen die leelijke stokken, die No.g nat zijn,
 zonder twijgen of bladeren, die hard en woest zijn van uitzicht,
 
 --Zijt gij gereed? vroeg de provoost.
 
 --Gereed, herhaalde Uilenspiegel, gereed tot wat? Om geslagen te
-worden? Neen, dat ben ik niet en zal het nooit wezen, mijnheer de
+worden? Neen, dat ben ik niet en zal het No.oit wezen, mijnheer de
 stokmeester. Uw baard is ros en gij ziet er vreeselijk uit; maar
 ik ben zeker, dat gij zachtmoedig van aard zijt en met tegenzin een
 armen man, als ik, zoudt afranselen. Ik moet het u zeggen, maar slaan
@@ -13312,9 +13312,9 @@ hoofd en hunne bussen omhoog; vervolgens kwamen de ammunitiewagens,
 de haakbussen, de geleiders, de stukrijders, de slangen, de dubbele
 slangen, de falkonetten, de dubbele falkonetten, de serpenten, de
 halve serpenten, de dubbele serpenten, de slangen met wijden mond, de
-kanonnen, de halve kanonnen, de dubbele kanonnen, de donderbussen, de
+kaNo.nnen, de halve kaNo.nnen, de dubbele kaNo.nnen, de donderbussen, de
 sakers, de kleine stukken bereden veldgeschut, geladen op voorwagens,
-met twee peerden bespannen, en die in alles geleken op de kanonnen,
+met twee peerden bespannen, en die in alles geleken op de kaNo.nnen,
 die men de Pistolen des keizers heette; daarna kwamen Vlaamsche
 ruiters en landsknechten, die de achterhoede moesten dekken.
 
@@ -13323,7 +13323,7 @@ boogschutter Riesencraft, een Hoogduitscher, een mager, reusachtig
 en wreedaardig man, die nevens hem op zijn peerd zat te ronken,
 rook geweldig naar brandewijn. Uilenspiegel zocht naar de flesch
 op het kruis van zijn peerd, en vond ze aan zijnen schouderband
-geknoopt. Hij sneed het koordeken door, nam de flesch en dronk lustig
+gekNo.opt. Hij sneed het koordeken door, nam de flesch en dronk lustig
 van het verkwikkende nat. De gezellen boogschutters zeiden tot hem:
 
 --Geef ons ook een slok.
@@ -13380,7 +13380,7 @@ groote vuren om zich te warmen, met hunne onttuigde peerden.
 
 De aanval der stad werd uitgesteld tot 's anderen daags; en Alva,
 hoogst verbaasd over den stoutmoedigen overtocht, vernam door zijne
-spionnen, dat de soldaten van den Zwijger nog niet bereid waren tot
+spionnen, dat de soldaten van den Zwijger No.g niet bereid waren tot
 den aanval.
 
 Daarop deed hij Luik en heel de omliggende streek bedreigen alles in
@@ -13406,10 +13406,10 @@ Reeds van den vroegen morgen had Riesencraft zijne kleedij van
 boogschutter aan: de salade, dat is de helm, met ijzeren halsstuk,
 zonder vizier, alsmede een maliënhemd zonder mouwen. Daar zijn ander
 hemd aan stukken vaneen viel, stak hij het in zijnen helm om er in
-geval van nood, pluksel van te maken. Hij nam eenen voetboog van goed
+geval van No.od, pluksel van te maken. Hij nam eenen voetboog van goed
 hout der Ardennen, eenen koker met dertig pijlen, een lange dagge,
 doch geen tweehandig zweerd, dat een wapen der busschutters was. En hij
-kwam naar het strijdperk op zijn handpeerd, dat met den oorlogszadel,
+kwam naar het strijdperk op zijn handpeerd, dat met den oorlogsszadel,
 het met pluimen versierde hoofdharnas, en met een ijzeren borstharnas
 opgetuigd was.
 
@@ -13418,21 +13418,21 @@ had hij een ezel; tot zadel de rokken eener deerne; het hoofdharnas
 was van wisschen, versierd met wuivende schavelingen. Het borstharnas
 van zijn rijdier was van spek, want zeide hij, het ijzer kost te duur,
 het staal is buiten prijs en, wat het koper betreft, in de laatste
-dagen heeft men er zooveel van noodig gehad om kanonnen te gieten,
-dat er niet genoeg meer overblijft om een konijn uit te rusten; tot
-hoofddeksel had hij een schoonen saladestruik, dien de slekken nog
+dagen heeft men er zooveel van No.odig gehad om kaNo.nnen te gieten,
+dat er niet geNo.eg meer overblijft om een konijn uit te rusten; tot
+hoofddeksel had hij een schoonen saladestruik, dien de slekken No.g
 niet opgegeten hadden; op de salade stak eene zwanepluim, om hem te
 doen zingen als hij soms stierf.
 
 Zijn stootdegen was een goede, lange, dikke stok van dennenhout, waarop
 een bezem van dennentakken. Aan den linkerkant van zijnen zadel hing
-zijn mes, van hout, aan zijne rechterzijde slingerde zijne strijdknots:
+zijn mes, van hout, aan zijne rechterzijde slingerde zijne strijdkNo.ts:
 een vliertak met eene raap opgestoken. Zijn harnas bestond uit niets
 dan gaten, met andere woorden: hij had er geen aan.
 
 Als hij, aldus toegetakeld, plechtstatig het strijdperk binnenreed,
 schoten de getuigen van Riesencraft in een luiden schaterlach, doch
-de Hoogduitscher bleef norsch kijken met zijn bittere tronie.
+de Hoogduitscher bleef No.rsch kijken met zijn bittere tronie.
 
 Toen vroegen de getuigen van Uilenspiegel aan die van Riesencraft, dat
 de Duitscher zijne uitrusting van maliën en ijzer zou uitdoen, vermits
@@ -13461,7 +13461,7 @@ Daar Uilenspiegel opnieuw verklaarde, dat hij zijnen bezem wilde
 gebruiken, drongen de vier getuigen niet verder aan en zeiden zij
 dienvolgens, dat alles in regel was.
 
-Beiden stonden tegenover elkander: Riesencraft op zijn peerd,
+Beiden stonden tegeNo.ver elkander: Riesencraft op zijn peerd,
 dat met ijzer geharnast, Uilenspiegel op zijnen ezel, die met spek
 gepantserd was.
 
@@ -13515,7 +13515,7 @@ en averechts over zijn aangezicht en sprak:
 
 --Roep om genade, of ik doe u den bezem slikken!
 
-En hij wreef en herwreef, tot groot genoegen van de omstanders,
+En hij wreef en herwreef, tot groot geNo.egen van de omstanders,
 en zeide altijd:
 
 --Roep om genade, of ik doe u hem slikken!
@@ -13536,14 +13536,14 @@ Het was het einde van Wijnmaand. Geld ontbrak aan den prins; zijne
 soldaten hadden honger. Zij morden; de prins marcheerde naar Frankrijk
 en bood den hertog 't gevecht aan, maar deze weigerde het.
 
-Uit Quesnoy-le-Comte vertrokken om naar het land van Kamerijk te gaan,
+Uit QuesNo.y-le-Comte vertrokken om naar het land van Kamerijk te gaan,
 ontmoette hij tien compagnieën Duitschers, acht vendels Spanjaards
 en drie kornetten ruiterij, aangevoerd door don Ruffele Henricis,
 zoon des hertogen, die te midden van het gevecht in het Spaansch riep:
 
 --Slaat dood! Slaat dood! Geen kwartier! Leve de Paus!
 
-Don Henricis met zijne mannen, tegenover de compagnie busschutters,
+Don Henricis met zijne mannen, tegeNo.ver de compagnie busschutters,
 waarbij Uilenspiegel tiendenier was, wierp zich op hen.
 
 Uilenspiegel zeide tot den bentserjant:
@@ -13585,19 +13585,19 @@ Uilenspiegel vóór zich. De prins beet op de koord van zijn maliënhemd.
 
 Uilenspiegel antwoordde:
 
---Mijne ooren zijn gevangenispoorten; men komt er gemakkelijk binnen,
+--Mijne ooren zijn gevangestudent_idpoorten; men komt er gemakkelijk binnen,
 maar uitgeraken is een andere zaak.
 
 De Zwijger sprak:
 
 --Ga door Namen, Henegouw, Vlaanderen, Zuid-Brabant, Antwerpen,
-Noord-Brabant, Gelderland, Overijsel, Noord-Holland overal verkondigen,
+No.ord-Brabant, Gelderland, Overijsel, No.ord-Holland overal verkondigen,
 dat, zoo het geluk onze heilige en kerstene zaak te lande verlaat,
 de strijd tegen onrecht en geweld ter zee voortgezet wordt. God
 bestiere genadig deze zaak, in voor- als in tegenspoed. Te Amsterdam
 gekomen, zult gij Pauwel Buys, mijn getrouwe, rekenschap geven van
 uwe zending. Hier zijn drie passen, door Alva zelven onderteekend en
-gevonden op verslagenen te Quesnoy-le-Comte. Mijn schrijver heeft ze
+gevonden op verslagenen te QuesNo.y-le-Comte. Mijn schrijver heeft ze
 behoorlijk ingevuld. Wellicht vindt gij onderwege een goeden gezel,
 in wien gij vertrouwen moogt stellen. Goeden zijn zij, die op 't
 gezang van den leeuwerik antwoorden met 't krijgshaftig gekraai van
@@ -13618,7 +13618,7 @@ opperste kleed en eene hooze met gaten aan; naar Spaansche wijs zette
 hij eene toque met wuivende pluim op en gordde een zweerd om. Aldus
 verliet hij het leger en stapte naar Maastricht.
 
-De winterkoninkjes, voorboden der koude, vlogen rond de huizen, om
+De winterkoninkjes, voorboden der koude, vlogsen rond de huizen, om
 eene schuilplaats te zoeken. Den derden dag viel het aan 't sneeuwen.
 
 Menigwerf moest Uilenspiegel onderwege zijne vrijgeleide vertoonen. Men
@@ -13645,7 +13645,7 @@ zijne bus. Onder die ongelukkigen zag hij jongelieden en grijsaards,
 naakt, bibberend, verkleumd, ineengedrongen, angstig voortloopend om
 de zweep te ontvluchten van de twee soldaten, die, warm gekleed, rood
 van brandewijn en goeden kost, er vermaak in schepten, het lichaam
-dier naakte menschen tot bloedens toe te striemen, om ze nog sneller
+dier naakte menschen tot bloedens toe te striemen, om ze No.g sneller
 te doen aanstappen.
 
 Uilenspiegel sprak:
@@ -13709,7 +13709,7 @@ waarvan hij er dertig aan de verloste gevangenen gaf.
 Eenzaam voortgaande, sprak hij in zich zelven:
 
 --Ik ga langs puinhoopen, dood en bloed, zonder iets te vinden. De
-duivelen hebben zeker gelogen. Waar is Lamme? Waar is Nele? Waar zijn
+duivelen hebben zeker gelogsen. Waar is Lamme? Waar is Nele? Waar zijn
 de Zeven?
 
 En de assche van Klaas klopte op zijne borst. En hij hoorde eene stem
@@ -13735,9 +13735,9 @@ Toen hij zijn vriend Uilenspiegel op den oever van de Maas naar de
 stadspoort zag stappen, was hij aangenaam verrast; hij stak zijn bootje
 naar wal, klaverde den oever op, niet zonder blazen, en kwam naar hem.
 
-Stamelend van genoegen, sprak hij:
+Stamelend van geNo.egen, sprak hij:
 
---Zijt gij daar, mijn zoon, want ik mag u zoo noemen: mijn buik is
+--Zijt gij daar, mijn zoon, want ik mag u zoo No.emen: mijn buik is
 tweemaal zoo dik als de uwe. Waar gaat gij? Wat doet gij? Gij zijt
 toch niet dood? Hebt gij mijne vrouw niet gezien? Gij zult visch uit
 de Maas eten, de beste, die in dit tranendal bestaat; hier maken ze
@@ -13747,7 +13747,7 @@ zoon, mijn vriend Uilenspiegel, de lustige zwerver!
 
 En stille vroeg hij hem:
 
---Hoeveel Spanjolen hebt gij geknipt? Hebt gij mijne vrouw niet
+--Hoeveel Spanjolen hebt gij gekteacher_idt? Hebt gij mijne vrouw niet
 gezien in hunne karren met loddegen? En gij zult wijn van de Maas
 drinken; hij is heerlijk en bevordert de spijsvertering. Zijt gij
 gekwetst, mijn zoon? Gij blijft dus hier, frisch, gezond en wel te
@@ -13814,7 +13814,7 @@ Toen de regen opgehouden had, schudde Uilenspiegel zich, zeggende:
 
 --De hemel drinkt zooveel dampen op, dat hij zich soms moet ontlasten.
 
-Maar het begon weer te regenen en te hagelen, en nog meer dan de
+Maar het begon weer te regenen en te hagelen, en No.g meer dan de
 eerste maal. De twee gezellen waren doornat.
 
 Lamme zuchtte:
@@ -13837,7 +13837,7 @@ Doch Uilenspiegel sprak:
 --Wij jammeren en weeklagen; maar is het niet van ons zelven, dat
 al onze kwalen ons komen? Het regent en hagelt op onze schouderen,
 doch die winterregen kweekt malsche meiklaver. En de runderen zullen
-loeien van genoegen. Wij zijn zonder schuilplaats, maar waarom trouwen
+loeien van geNo.egen. Wij zijn zonder schuilplaats, maar waarom trouwen
 wij niet? Ik toch, ten minste, waarom trouw ik niet met Nele, die zoo
 schoon en zoo braaf is, en die mij nu een goeden schotel boonen met
 gestoofd vleesch zou voorzetten? Wij hebben dorst, niettegenstaande het
@@ -13893,7 +13893,7 @@ bekeek zij hem gestadig. Hij ging buiten om tot heur te gaan. Lamme
 volgde hem. Aan de haag van de lochting zocht Uilenspiegel eene
 opening om door te geraken, doch te vergeefs.
 
-Als het meideken hem zoo bezig zag, gluurde zij nogmaals glimlachend
+Als het meideken hem zoo bezig zag, gluurde zij No.gmaals glimlachend
 tusschen heure vingeren.
 
 Uilenspiegel wilde door de haag geraken, maar Lamme hield hem met
@@ -13904,7 +13904,7 @@ Spanjaard: wij worden levend verbrand.
 
 Toen wandelde het meisje rond in de lochting, met heur voorschoot
 over heur gezicht, doch keek door de gaatjes om te zien of heur nieuwe
-vriend nog niet kwam.
+vriend No.g niet kwam.
 
 Uilenspiegel wilde met een forsigen wip over de haag springen, doch
 hij werd weerhouden door Lamme, die hem, bij zijn been grijpend,
@@ -13926,7 +13926,7 @@ Eene deur werd luidruchtig gesloten.
 
 En hij was gansch weemoedig.
 
-Lamme, die hem nog altoos vasthield, zeide tot hem:
+Lamme, die hem No.g altoos vasthield, zeide tot hem:
 
 --Met spijt denkt gij aan den verloren schat. Maar 't is eene
 verklikster, die u in heur spionnennet zou lokken. En gij merkt het
@@ -13976,7 +13976,7 @@ Lamme glimlachte op die rede, en Uilenspiegel vervolgde:
 zondigt, en meer dan één dwaze meester, die zijn overtollig vet op den
 zadel eens ezels ten toon spreidt, zou mij daar lessen in geven. Als
 mijne zweep zich vergat ten opzichte van uw achterste, vergat gij u
-nog meer ten opzichte van mijne beenen, door hun te beletten achter
+No.g meer ten opzichte van mijne beenen, door hun te beletten achter
 het meisje te loopen, dat in de lochting mij zoo lodderlijk wenkte.
 
 --Aas voor de raven, zei Lamme, 't was dus uit wraaklust?
@@ -14024,11 +14024,11 @@ lezen: Bij Marlaire.
 Zij dronken menige bottel wijn van de Maas, bereid naar de wijze van
 Bourgondië, en aten veel waterzooi; daarna begonnen zij te praten met
 den baas, een eersten paapschgezinde, maar die gestadig heimelijk
-knipoogde, en babbelde als een ekster, ter oorzake van den wijn,
+kteacher_idoogde, en babbelde als een ekster, ter oorzake van den wijn,
 dien hij gedronken had.
 
-Uilenspiegel, die in de gaten had dat achter dat knipoogen iets
-schuilde, deed hem nog meer drinken, zoodat de weerd begon te dansen
+Uilenspiegel, die in de gaten had dat achter dat kteacher_idoogen iets
+schuilde, deed hem No.g meer drinken, zoodat de weerd begon te dansen
 en te schaterlachen. Vervolgens kwam hij weer aan de tafel zitten
 en sprak:
 
@@ -14073,7 +14073,7 @@ Uilenspiegel.
 
 De weerd sprak:
 
---Dat ben ik of was ik nooit. Ik bewaar de geheimen der vorsten. Laat
+--Dat ben ik of was ik No.oit. Ik bewaar de geheimen der vorsten. Laat
 ons drinken!--Had ik eene vrouw, zij zou ze mij ontstelen op 't
 oorkussen, om mij te doen hangen, en weduwe zijn vóór de Natuur het
 beliefde. Bij God! Zij komen.... Waar zijn de nieuwe reispassen? Op
@@ -14127,7 +14127,7 @@ het gekraak van het rad van de bus.
 en een hunner is een kop grooter dan de anderen.
 
 Uilenspiegel zette zich neer op den weg, de beenen vooruit,
-paternosters te mompelen, lijk de bedelaars doen. En zijn hoedeken
+paterNo.sters te mompelen, lijk de bedelaars doen. En zijn hoedeken
 lag tusschen zijne knieën.
 
 Als de drie predikanten voorbijkwamen, stak hij hun zijn hoedeken
@@ -14143,7 +14143,7 @@ voor u bidden. En God zal uwe bermhertigheid hier op de aarde met
 vreugde beloonen.
 
 --Mijn zoon, sprak een der predikanten, een sterke vent, voor ons geene
-vreugde op aarde, zoolang de Paus en de Inquisitie zullen heerschen.
+vreugde op aarde, zoolang de Paus en de Inqucontenttie zullen heerschen.
 
 Uilenspiegel zuchtte als hij, en sprak:
 
@@ -14151,8 +14151,8 @@ Uilenspiegel zuchtte als hij, en sprak:
 belieft. Maar geeft mij een oortje.
 
 --Mijn zoon, antwoordde een kleine predikant met een strijdlustige
-tronie, wij, arme martelaren, hebben maar juist oortjes genoeg om
-onderwege onze nooddruft te koopen.
+tronie, wij, arme martelaren, hebben maar juist oortjes geNo.eg om
+onderwege onze No.oddruft te koopen.
 
 Uilenspiegel viel op de knieën.
 
@@ -14287,7 +14287,7 @@ Lamme sprak:
 
 En zij stegen weder op hunne ezels.
 
-Aan de poorten van Hoei, bloedden de wonden nog altijd; de vrienden
+Aan de poorten van Hoei, bloedden de wonden No.g altijd; de vrienden
 gebaarden daar twist te krijgen, stegen van hunne ezels en schermden
 met hunne kruismessen. Na het gevecht, dat zeer wreed in schijn was,
 stegen zij weder op hunne dieren en kwamen binnen de stede, nadat
@@ -14315,7 +14315,7 @@ XXIII.
 --Maar, mijn zoon, men zegt dat het leger des hertogen rond Maastricht
 samengebracht is en dat Alva zelf in die stede verblijft. Onze
 reispassen zullen niet voldoende zijn. En al hadden de Spaansche
-soldeniers er mede genoegen, wij zouden niettemin in de stad gehouden
+soldeniers er mede geNo.egen, wij zouden niettemin in de stad gehouden
 en ondervraagd worden. Ondertusschen zouden zij den moord van de
 predikanten vernemen en zouden wij aan het leven vaarwel mogen zeggen.
 
@@ -14385,7 +14385,7 @@ was, hoe krijgt gij ze zoo geurig, zoo smakelijk en zoo fijn van vet?
 
 Vervolgens vroeg hij aan Uilenspiegel:
 
---Hoort Edzard, grave van Friesland, nog steeds tot den aanhang
+--Hoort Edzard, grave van Friesland, No.g steeds tot den aanhang
 des prinsen?
 
 Uilenspiegel antwoordde:
@@ -14428,7 +14428,7 @@ Uilenspiegel zei tot Thomas Utenhove:
 --Nu, luister. Bezorg mij eene vrouw, rijk of arm. Ik ga met heur
 naar de kerk en doe het huwelijk inzegenen door den pastoor. Deze
 geeft ons een huwelijksbewijs, hoewel ongeldig, daar het komt van een
-aanhanger der Inquisitie; wij doen er in schrijven, dat wij goede
+aanhanger der Inqucontenttie; wij doen er in schrijven, dat wij goede
 kerstenen zijn, die gebiecht hebben en ten avondmaal gegaan zijn,
 dat wij apostolisch leven volgens de regelen Onzer Heilige Moeder de
 Roomsche Kerk,--die heure kinderen verbrandt,--om aldus over ons den
@@ -14465,7 +14465,7 @@ dochteren zullen heure mannen en minnaren willen volgen.
 --Wij gaan mee op Gods genade, sprak een minzaam meideken, dat het
 hoofd binnenstak.
 
---Als het noodig is, zei Thomas Utenhove, kunnen er vier wagens zijn;
+--Als het No.odig is, zei Thomas Utenhove, kunnen er vier wagens zijn;
 aldus zouden wij meer dan vijf en twintig man aan den prins kunnen
 sturen.
 
@@ -14586,7 +14586,7 @@ De bruiloft hield halt, en de hertog van Alva kwam zelf toegeloopen
 op het gerucht en zag de jonge bruid op een van de wagens en, naast
 heur, Uilenspiegel, heuren bruidegom, met zijn hoed vol bloemen; en
 al de boeren en boerinnen waren van de wagens gesprongen en dansten
-rond het jonge paar, en noodden de soldaten tot drinken.
+rond het jonge paar, en No.odden de soldaten tot drinken.
 
 Alva en de zijnen waren grootendeels verwonderd over den eenvoud
 dier buitenlieden, die zongen en dansten, te midden van een leger,
@@ -14638,7 +14638,7 @@ zeeën, heel Europa te gebieden.
 
 Hij dacht aan die zegepraal, maar hij lachte niet.
 
-Gedurig was hij huiverig; de wijn verwarmde hem niet, noch het
+Gedurig was hij huiverig; de wijn verwarmde hem niet, No.ch het
 vuur van het welriekend hout, dat altijd brandde in de zaal waar
 hij verbleef. Daar zat hij te midden van zoovele brieven, dat men
 er wel honderd tonnen mede had kunnen vullen; hij dacht aan de
@@ -14646,7 +14646,7 @@ alleen-heerschappij over gansch de aarde, zooals die uitgeoefend
 werd door de Roomsche keizers, en aan den naijver en den haat die
 hij zijnen zoon don Carlos toedroeg, sedert deze de plaats van den
 hertog van Alva in de Nederlanden had willen innemen. En als hij hem
-zag, mismaakt, zot en boosaardig, kwam er een nog grootere haat over
+zag, mismaakt, zot en boosaardig, kwam er een No.g grootere haat over
 hem. Maar niemand sprak hij er over.
 
 Zij, die den koning en zijnen zoon dienden, wisten niet wien zij
@@ -14733,7 +14733,7 @@ is dit geene gave van tooverij, maar van gezondheid.
 
 De vrouwen antwoordden:
 
---Katelijne nochtans wordt verdacht.
+--Katelijne No.chtans wordt verdacht.
 
 --Hecht geen geloof aan de woorden der boozen, antwoordde
 Nele. Katelijne is geene tooveres. De heeren der vierschaar hebben werk
@@ -14786,15 +14786,15 @@ En Uilenspiegel en Lamme, schrijlings op hunne ezels gezeten,
 vervolgden hunnen weg.
 
 --Nu, Lamme, luister goed, sprak Uilenspiegel, de Nederlandsche edelen,
-naijverig op den prins van Oranje, verrieden de zaak der eedgenooten,
+naijverig op den prins van Oranje, verrieden de zaak der eedgeNo.oten,
 het heilig verbond, het kloekmoedig eedverbond, dat geteekend was
 voor het welzijn van den grond onzer vaderen. Egmond en Hoorne waren
 ontrouw, doch zij vonden er niet het minste voordeel bij, integendeel;
-Brederode is dood; in dezen oorlog blijven ons niets anders over dan
+Brederode is dood; in dezen oorlogs blijven ons niets anders over dan
 het arme volk van Brabant en Vlaanderen, dat op eerlijke hoofdmannen
 wacht om op te rukken; en vervolgens, mijn jongen, de eilanden van
-Zeeland en Noord-Holland, waarvan de prins stadhouder is; en verder
-nog, op zee, Edzard, graaf van Emden en van Oost-Friesland.
+Zeeland en No.ord-Holland, waarvan de prins stadhouder is; en verder
+No.g, op zee, Edzard, graaf van Emden en van Oost-Friesland.
 
 --Laas! sprak Lamme, ik word het wel gewaar: wij dwalen rond tusschen
 rad, galg en brandstapel, stervend van honger, stikkend van dorst,
@@ -14803,7 +14803,7 @@ zonder hoop ergens ruste te vinden.
 --'t Is maar een begin, antwoordde Uilenspiegel. Ge moet toch bekennen,
 dat ons bestaan heel vroolijk is: wij dooden onze vijanden; wij
 spotten met hen, hebben onze tasschen vol florijnen en daalders; wij
-zijn goed gevoed met vleesch, met brood en met wijn. Wat wilt gij nog
+zijn goed gevoed met vleesch, met brood en met wijn. Wat wilt gij No.g
 meer, pluimzak? Willen wij onze ezels verkoopen om peerden te koopen?
 
 --Thijl, zeide Lamme, de draf van een peerd is tamelijk hard voor
@@ -14824,7 +14824,7 @@ goede papieren voorzien.
 
 Lamme antwoordde niet.
 
---En de zwarte paternosters die wij verkoopen? vervolgde
+--En de zwarte paterNo.sters die wij verkoopen? vervolgde
 Uilenspiegel. Wij beiden zijn ruiters, gij Vlaming, ik Duitscher,
 wij reizen op uitdrukkelijk bevel van den hertog, om de ketters
 dezer landen tot het heilig katholiek geloove terug te brengen,
@@ -14835,7 +14835,7 @@ ontstelen. Verblijd u van te voren, mijn zachtaardige vriend.
 
 --Jongen, sprak Lamme, wat wij doen is werk van spionnen.
 
---Krachtens recht en oorlogswet, antwoordde Uilenspiegel.
+--Krachtens recht en oorlogsswet, antwoordde Uilenspiegel.
 
 --Als zij de zaak der drie predikanten vernemen, worden wij
 geradbraakt, zei Lamme.
@@ -14871,9 +14871,9 @@ Uilenspiegel antwoordde:
 
 --De assche van Klaas klopt op mijn hert en drijft mij ten
 strijde. Maar gij, zachtmoedige Lamme, die den dood van uwen vader
-noch uwe moeder moet wreken, noch het verdriet van hen die gij bemint,
-nog uw huidige armoede, laat mij alleen gaan, daar waar de plicht
-mij roept, zoo de vermoeienissen des oorlogs u afschrikken.
+No.ch uwe moeder moet wreken, No.ch het verdriet van hen die gij bemint,
+No.g uw huidige armoede, laat mij alleen gaan, daar waar de plicht
+mij roept, zoo de vermoeiestudent_idsen des oorlogss u afschrikken.
 
 --Alleen? sprak Lamme.
 
@@ -14884,7 +14884,7 @@ en nam deel aan 't ezelsfestijn.
 
 --Alleen? sprak Lamme. Dát zult gij niet doen; mij alleen laten
 ware een groote wreedheid. Alreeds mijne vrouw kwijt, en vervolgens
-mijn vriend, dat ware te veel. Ik zal nooit meer klagen, ik beloof
+mijn vriend, dat ware te veel. Ik zal No.oit meer klagen, ik beloof
 het u. En, als het nu toch moet zijn,--en hij hief kloekmoedig het
 hoofd op,--zal ik gaan onder den kogelregen, ja! En in 't midden
 der zweerden, ja! vlak in 't gezicht van die leelijke huurlingen,
@@ -14937,7 +14937,7 @@ rammeling gaven op zijne boot? Wat dunkt u er van?
 Toen sprak eene vrouw:
 
 --Als gij niet wilt voortgaan met uwe armen af, uwe ribben gebroken,
-uwen snoet aan stukken, laat Sterke Pier dan maar balken zooveel het
+uwen sNo.et aan stukken, laat Sterke Pier dan maar balken zooveel het
 hem lust.
 
 --Hi han! hi han! hi han! balkte de schipper.
@@ -14996,7 +14996,7 @@ komen om met ons en onze ezels te spotten?
 --Ja, durft gij? vroeg Lamme.
 
 --Hi han! hi han! hi han! ging de schipper maar voort. Heeren
-langooren, ik noodig u op mijne boot.
+langooren, ik No.odig u op mijne boot.
 
 --Doe maar altijd lijk ik, zei Uilenspiegel stille tot Lamme. En den
 schipper riep hij toe:
@@ -15023,7 +15023,7 @@ haringen, van keerswieken, van stokvischvellen, te oordeelen naar uw
 magere beenen, die door uw gescheurde hooze steken.
 
 --Die gaan malkander in 't haar vliegen, zeiden de omstanders, vol
-ongeduldig genoegen.
+ongeduldig geNo.egen.
 
 --Hi han! hi han! riep de schipper.
 
@@ -15056,7 +15056,7 @@ kinderen die op hunne vaders stonden te zien, dewelke boonen aten met
 gekookt vleesch, allen lachten, klapten in de handen bij de gedachte
 aan een nakend gevecht en hoopten, met onverholen blijdschap, dat een
 der strijders zijn kop zou ingeslagen worden, of deerlijk gehavend
-in de vaart zou vliegen, tot groot genoegen van elkeen.
+in de vaart zou vliegen, tot groot geNo.egen van elkeen.
 
 --Mijn jongen, zei Lamme, die minder strijdlustig werd, hij gaat ons in
 't water smijten.
@@ -15092,7 +15092,7 @@ tot den schipper, die glimlachte en pinkoogde, terwijl hij naar
 Lamme keek.
 
 Vervolgens zond hij hem allerlei scheldwoorden naar het hoofd, hiet
-hem deugniet, galgenaas, gevangenisgebroed, papeter, vetbol, en zei:
+hem deugniet, galgenaas, gevangestudent_idgebroed, papeter, vetbol, en zei:
 
 --Dikke walvisch, hoeveel tonnen traan levert gij wel, als men u
 eenen steek in den buik geeft?
@@ -15103,7 +15103,7 @@ hij deed hem niet veel zeer, omdat er niet veel kracht in zijne vette
 armen stak.
 
 De schipper gebaarde dat hij zich verweerde, doch liet hem begaan en
-Uilenspiegel zei op snoevenden toon:
+Uilenspiegel zei op sNo.evenden toon:
 
 --Die nietdeug kan maar zien, dat hij ons te drinken betaalt.
 
@@ -15151,7 +15151,7 @@ ook om den wijn en de worsten, vroeg hem, wijzend naar een groote
 schouw waaruit een zwarte, dikke rook opsteeg, wat voor stoverije
 hij maakte in het ruim.
 
---'t Is oorlogskeuken, antwoordde Sterke Pier met een glimlach.
+--'t Is oorlogsskeuken, antwoordde Sterke Pier met een glimlach.
 
 De menigte werklieden, vrouwen en kinderen was uiteengegaan om
 zich naar den arbeid of naar huis te begeven, en van mond tot mond
@@ -15181,12 +15181,12 @@ En zij dronken.
 
 Lamme stond verstomd; hij wist niet goed of hij het wel was, geboortig
 uit Damme, welke dien sterken, gespierden man afgerost had, en dorst
-hem nog slechts ter sluips bezien en zonder den minsten hoogmoed,
+hem No.g slechts ter sluips bezien en zonder den minsten hoogmoed,
 want hij vreesde dat de schipper lust kreeg hem op te pakken gelijk
-hij de ezelen opgenomen had, en hem levend in de Maas te smijten,
+hij de ezelen opgeNo.men had, en hem levend in de Maas te smijten,
 uit weerwraak.
 
-Maar glimlachend noodde de schipper hem nogmaals tot drinken, en Lamme
+Maar glimlachend No.odde de schipper hem No.gmaals tot drinken, en Lamme
 herstelde zich van zijne vrees en bezag hem opnieuw met zegevierend
 zelfvertrouwen.
 
@@ -15203,7 +15203,7 @@ zelf, om door de voerlieden niet bestolen te worden op den prijs van
 het voeder.
 
 Toen de ezelen het maatje haver zagen, prevelden zij binnensmonds
-paternosters van vraatzucht, terwijl zij weemoedig den vloer van de
+paterNo.sters van vraatzucht, terwijl zij weemoedig den vloer van de
 boot bekeken, want uit vreeze van uit te glijden, dorsten zij geen
 stap verzetten.
 
@@ -15212,9 +15212,9 @@ Goedzak:
 
 --Laat ons naar de keuken gaan.
 
---'t Is oorlogskeuken, zei Lamme ongerust.
+--'t Is oorlogsskeuken, zei Lamme ongerust.
 
---Ja, 't is oorlogskeuken, maar zonder vrees moogt gij beneden komen,
+--Ja, 't is oorlogsskeuken, maar zonder vrees moogt gij beneden komen,
 mijn overwinnaar.
 
 --Ik ben niet bevreesd, sprak Lamme, en ten blijke daarvan zal ik
@@ -15230,7 +15230,7 @@ De schipper opende de deur eener smidse en zei:
 --Vermits gij mannen zijt met kloekmoedig hert, die het gezang kent
 van den leeuwerik, die het zinnebeeld der vrijheid is, en het dappere
 gekraai van den haan, en 't gebalk van den ezel, dien zachtmoedigen
-werker, wil ik u mijne oorlogskeuken toonen. Deze kleine smidse vindt
+werker, wil ik u mijne oorlogsskeuken toonen. Deze kleine smidse vindt
 men in de meeste booten, die op de Maas varen. Ze kan niet verdacht
 voorkomen, want zij dient om het ijzerwerk aan boord te herstellen;
 doch alle schepen hebben den schoonen voorraad niet, die steekt in
@@ -15253,7 +15253,7 @@ aan Uilenspiegel.
 
 Deze antwoordde:
 
---Naar Nijmegen, waar gij zult binnenvaren met uwe boot nog zwaarder
+--Naar Nijmegen, waar gij zult binnenvaren met uwe boot No.g zwaarder
 beladen met echte groenten, die de boeren u brengen te Elsen,
 te Stevensweert en te Roermond. En die ook zullen zingen lijk de
 leeuwerik, zinnebeeld der vrije mannen, en gij zult ook antwoorden met
@@ -15271,7 +15271,7 @@ te varen, de netten te ruilen tegen ijzer en lood, aan uwe boeren
 kleederen te geven naar de dracht van de eilanden Marken, Vlieland
 of Ameland, een weinig van de kust af te blijven, te visschen en uwe
 vangst in te zouten, niet om ze te verkoopen, doch om ze te bewaren,
-want zout eten en een goeden pot drinken is geoorloofd in oorlogstijd.
+want zout eten en een goeden pot drinken is geoorloofd in oorlogsstijd.
 
 --Als het zoo is, sprak de schipper, laat ons drinken!
 
@@ -15294,7 +15294,7 @@ en sprak:
 --Mijne keel is verschroeid, mijne tong brandt af; dat is geen
 hutsepot dàt.
 
---Zout eten en dapper drinken is geoorloofd in oorlogstijd, zoo staat
+--Zout eten en dapper drinken is geoorloofd in oorlogsstijd, zoo staat
 er geschreven, antwoordde Uilenspiegel.
 
 De schipper vulde de bekers en sprak:
@@ -15303,14 +15303,14 @@ De schipper vulde de bekers en sprak:
 
 Uilenspiegel sprak:
 
---Ik drink op den haan, die oorlog kraait!
+--Ik drink op den haan, die oorlogs kraait!
 
 Lamme sprak:
 
 --Ik drink op de gezondheid mijner vrouw; mocht dorst de welbeminde
-nooit kwellen!
+No.oit kwellen!
 
---Gij gaat langs de Noordzee naar Emden, zei Uilenspiegel tot den
+--Gij gaat langs de No.ordzee naar Emden, zei Uilenspiegel tot den
 schipper. Emden is eene schuilplaats voor ons.
 
 --De zee is groot, sprak de schipper.
@@ -15341,13 +15341,13 @@ afrossen door iemand lijk ik?
 --Dit deed hij, antwoordde Uilenspiegel, opdat de vreeze u zou
 voorafgaan in alle oorden, waarheen wij ons zullen begeven. Dat is
 een veiliger geleide dan twintig landsknechten te zamen. Wie dan zou
-voortaan nog een minachtend woord durven richten tot Lamme den sterke,
+voortaan No.g een minachtend woord durven richten tot Lamme den sterke,
 tot den zegevierenden Lamme; tot Lamme den stier, die zijn gelijken
 niet heeft, die, onder eens iegelijks oogen, met eenen stoot met
 den kop, Sterken Pier nedervelde, Sterken Pier, die ezelen op zijne
 schouderen draagt alsof het lammekens waren en geheele bierwagens
 opheft? Iedereen kent u hier reeds. Gij zijt de geduchte Lamme,
-de onoverwinbare Lamme, en in de schaduw uwer bescherming, rijd ik
+de oNo.verwinbare Lamme, en in de schaduw uwer bescherming, rijd ik
 onbevreesd door. Op den weg, dien wij zullen volgen, zal iedereen
 u kennen, niemand zal zich durven vermeten u scheef te bezien en,
 gezien de lafheid der mannen, zult gij nergens op uwen weg iets
@@ -15361,7 +15361,7 @@ zadel hield.
 nieuwsgierige gezichten aan de eerste huizen van het dorp? Men toont
 elkander Lamme, den schrikverwekkenden overwinnaar. Ziet gij die
 mannen u bekijken met afgunst, en die lafhertige weekelingen hunne
-muts afnemen voor u? Beantwoord hunne groeten, Lamme; veracht nooit
+muts afnemen voor u? Beantwoord hunne groeten, Lamme; veracht No.oit
 het zwak van het volk. Zie, de kinderen kennen uwen naam en herhalen
 hem met schrik en met eerbied.
 
@@ -15384,11 +15384,11 @@ in verzekerde plaatsen bergen, met het kruit en de kogels, totdat
 Gods ure zou slaan.
 
 En Lamme reed steeds voort met Uilenspiegel, altijd voorafgegaan
-door zijnen roem van onoverwinbaren vuistvechter, tot dusverre dat
+door zijnen roem van oNo.verwinbaren vuistvechter, tot dusverre dat
 hij zelf aan zijn groote kracht begon te gelooven en, hoogmoedig en
 strijdlustig geworden, zijnen baard liet groeien.
 
-En Uilenspiegel noemde hem: Lamme de Leeuw.
+En Uilenspiegel No.emde hem: Lamme de Leeuw.
 
 Doch Lamme bleef niet standvastig in zijn voornemen, want den vierden
 dag begon zijn baard hem onuitstaanbaar te steken.
@@ -15417,7 +15417,7 @@ erwten, granen, vleesch en meel, gezouten huiden; wijn van Leuven, van
 Namen, van Luxemburg, van Luik, landwijn van Brussel en van Aarschot,
 wijn van Buley, uit den wijngaard omtrent de poort van La Plante,
 te Namen, Rijnwijn, heerlijke Spaansche- en Portugeesche wijnen;
-druivenolie van Aarschot, die zij Landolium heeten; Bourgondische,
+druiveNo.lie van Aarschot, die zij Landolium heeten; Bourgondische,
 Malvezij- en vele andere wijnen. En de kaaien staan vol koopwaren.
 
 ... Die rijkdommen der aarde en der menschelijke bedrijvigheid trekken
@@ -15445,11 +15445,11 @@ bloed, dat in hunne aderen vloeide? Het is preisap geworden. En vechten
 de mannen niet tegen elkander met messen, met daggen, met zweerden, tot
 den dood, om heure gunst te verkrijgen? De bleeke en bloedende lijken,
 die men wegbrengt, zijn lijken van arme, waanzinnige verliefden. Als
-de vader knort en gestreng blijft zitten, als zijn witte haren er
+de vader kNo.rt en gestreng blijft zitten, als zijn witte haren er
 witter en stijver uitzien, als uit zijne droge oogen, die branden van
 verdriet over het verderf van zijn kind, geene tranen meer vloeien;
 als de moeder, stilzwijgend en bleek als de dood, weent alsof voor
-haar de wereld nog slechts wee en ramp moest baren, wie dan is de
+haar de wereld No.g slechts wee en ramp moest baren, wie dan is de
 schuld van dat verdriet, van die tranen? De lustige meidekens beminnen
 niemand dan zich zelven en het geld, en heel de denkende, werkende,
 zwoegende wereld houden zij aan heure rokken gebonden. Ja, Lamme,
@@ -15460,7 +15460,7 @@ vinden wij daar uwe vrouw: zóó vangen wij twee vliegen in één slag.
 
 Toen was men in de hooimaand, in het midden van den zomer, als de zon
 de bladeren der kastanjeboomen roostert, de vogeltjes in het loover
-kweelen en de insecten van genoegen gonzen, omdat het gras zoo warm is.
+kweelen en de insecten van geNo.egen gonzen, omdat het gras zoo warm is.
 
 Lamme doolde met gebogen hoofde naast Uilenspiegel door de straten
 van Antwerpen; hij sleepte zijn lichaam voort, alsof het zwaar als
@@ -15487,7 +15487,7 @@ En Uilenspiegel sprak:
 zonnestraal. Gij lacht dat uw buik er van schokt. Zoo zie ik u geerne,
 met uwe darmen, die dansen van vreugde.
 
---Mijn vriend, antwoordde Lamme, zij zouden nog meer dansen, zoo ik
+--Mijn vriend, antwoordde Lamme, zij zouden No.g meer dansen, zoo ik
 het geluk had mijne vrouw weder te vinden.
 
 --Wij zullen ze zoeken, zei Uilenspiegel.
@@ -15504,7 +15504,7 @@ laag vet. Op eene der tonnen flikkert eene vetkeers en aan de balken
 der zoldering hangt eene lanteerne. Het is daar donker en klaar:
 donker voor de liefde en klaar voor 't gelag.
 
---Maar, sprak Lamme, 't is een klooster van duivelsche nonnen, en
+--Maar, sprak Lamme, 't is een klooster van duivelsche No.nnen, en
 uwe bazinne is de abdis.
 
 --Ja, sprak Uilenspiegel, zij is het, die, in naam van den heer
@@ -15541,7 +15541,7 @@ keersen: de zaal is groot, met heure zwart geworden eiken zoldering
 van bewalmde kepers en planken. Rondom, langsheen de muren, staan
 stoelen en hinkende tafelen, dewelke bedekt zijn met glazen, pinten,
 bekers, kroezen, kruiken, flesschen, bottels en ander drinkgerief. In
-'t midden der zaal staan nog tafelen en stoelen, waarop huiken, dat
+'t midden der zaal staan No.g tafelen en stoelen, waarop huiken, dat
 zijn vrouwenkappen, gulden gordelriemen, fluweelen steltschoenen,
 doedelzakken, pijpen en schalmeien liggen. In den hoek is eene ladder,
 die naar boven leidt. Een kale bultenaar speelt op eene klavecimbel,
@@ -15556,7 +15556,7 @@ laat het weifelend licht der keersen, dat heure blonde lokken komt
 streelen, hare blauwe oogen in het duister, zoodat men er enkel het
 vochtige vuur in ziet flikkeren. Anderen zien naar de zoldering en
 neuren, op de maat van den vedel, een droeve Duitsche ballade. Anderen
-nog, ronde, bruine, dikke, drinken met volle bekers Spaanschen wijn en
+No.g, ronde, bruine, dikke, drinken met volle bekers Spaanschen wijn en
 toonen heure ronde, tot de schouderen ontbloote armen, en schaamteloos
 roepen en tieren de eenen na den anderen en allen te zamen. Hoor wat
 ze zeggen: Het is onze mesdag! Heden willen wij niets verdienen! Heden
@@ -15594,8 +15594,8 @@ En zich tot de plaagzieke meiden wendend, ging hij voort:
 
 --Juffer, als 't u belieft, trek mij zoo bij mijn haar niet; het is
 geene pruik, ik mag het u verzekeren. Hulp! Hulp! Vindt gij mijne ooren
-niet rood genoeg, dat gij ze nijpt en er het bloed in doet stijgen? En
-die andere, die mij gedurig knippen voor den neus geeft! Gij doet mij
+niet rood geNo.eg, dat gij ze nijpt en er het bloed in doet stijgen? En
+die andere, die mij gedurig kteacher_idpen voor den neus geeft! Gij doet mij
 zeer. Laas! wat wrijft gij nu in mijn aangezicht? Een spiegel! Ik
 zie zwart als een ovengat. Als gij niet uitscheidt, maak ik mij
 kwaad; gij moest beschaamd zijn een armen, weerloozen man aldus te
@@ -15608,15 +15608,15 @@ mij kwaad maken.
 maken, zou men niet zeggen! Lach liever, en zing ons een liedeken
 van zoete minne.
 
---Ik zal een liedeken zingen van slagen, als gij wilt. Maar nog eens,
+--Ik zal een liedeken zingen van slagen, als gij wilt. Maar No.g eens,
 laat mij los.
 
 --Wie van ons ziet gij 't liefst?
 
---Niemand; noch u, noch eene van de anderen. Ik ga mijne klacht doen
+--Niemand; No.ch u, No.ch eene van de anderen. Ik ga mijne klacht doen
 bij den magistraat, en hij zal u doen geeselen.
 
---Hallo, spraken zij, doen geeselen? En zoo wij u vóór de geeseling
+--Hello, spraken zij, doen geeselen? En zoo wij u vóór de geeseling
 eens vastnamen en kusten?
 
 --Mij? sprak Lamme.
@@ -15624,7 +15624,7 @@ eens vastnamen en kusten?
 --Ja, u! antwoordden allen.
 
 En al de vrouwen, schoone en leelijke, frissche en verslenste, bruine
-en blonde, vlogen naar Lamme.
+en blonde, vlogsen naar Lamme.
 
 Zij smeten zijne toque, zijn opperste kleed omhoog, streelden hem,
 kusten hem, zoenden hem uit al heure kracht, daar waar zij konden,
@@ -15668,7 +15668,7 @@ en roode schouderen.
 --Neem mij, sprak een zestienjarig meideken, met een gezichtje zoo
 scherp als dat van een eekhorentje.
 
---Ik houd niet van notenkrakers, antwoordde Lamme.
+--Ik houd niet van No.tenkrakers, antwoordde Lamme.
 
 --We zullen hem moeten geeselen, zeiden zij. Waarmede? Met schoone
 zweepen van droog leder. En dapper geklitskletst! Het hardste vel is
@@ -15707,15 +15707,15 @@ Hebt genade en medelijden met mij; ik heb mijne arme vrouwe trouw
 gezworen en ik zal mijn eed gestand doen, hoewel ze heel slecht deed,
 mij te verlaten. Uilenspiegel, help mij, verlos mij, mijn vriend!
 
-Doch Uilenspiegel was te hooren noch te zien.
+Doch Uilenspiegel was te hooren No.ch te zien.
 
 Lamme zeide tot de deernen:
 
 --Aanschouwt mij, ik lig aan uwe voeten. Ootmoediger kan mijne
-houding niet wezen. Bediedt dit niet genoeg dat ik, als heiligen,
+houding niet wezen. Bediedt dit niet geNo.eg dat ik, als heiligen,
 uwe bekoorlijkheden vereer? Gelukzalig hij, die niet getrouwd is en
 uwe koozerijen mag genieten! Ik twijfel er niet aan, dat gij hemelsche
-genoegens doet smaken, maar slaat mij niet, als 't u belieft.
+geNo.egens doet smaken, maar slaat mij niet, als 't u belieft.
 
 Doch de bazinne, tusschen heure twee keersen gezeten, sprak eensklaps
 met donderende en dreigende stemme:
@@ -15725,7 +15725,7 @@ bijaldien gij, door lachen en koozerijen, dien man niet dadelijk
 tot u krijgt, ik de nachtwacht ga halen en u allen in zijne plaats
 doe geeselen. Gij verdient geenszins den naam van dienaressen van de
 godin der liefde, zoo gij met uwen mond, uwe handen, uwe vurige oogen
-niet bij machte zijt de mannen te verleiden. En om uwe onnoozelheid
+niet bij machte zijt de mannen te verleiden. En om uwe onNo.ozelheid
 wordt gij zonder mededoogen gegeeseld!
 
 Op die rede, begonnen de vrouwen en meidekens te beven en blonk
@@ -15787,9 +15787,9 @@ Uilenspiegel zeide tot Lamme:
 Dat is smid Wasteele, die ploegscharen maakt, het ijzer smeedt als het
 warm is om er schoone hekken voor kerkkoren van te verveerdigen, en
 zeer dikwijls, 's nachts, wapenen smeedt en slijpt voor de soldaten van
-het vrije geweten. Hij is vet noch gezond geworden bij dien dubbelen
+het vrije geweten. Hij is vet No.ch gezond geworden bij dien dubbelen
 arbeid, want hij is bleek als een spook, treurig als een verdoemde,
-en zoo mager dat zijne beenderen door zijn vel steken. Hij is nog
+en zoo mager dat zijne beenderen door zijn vel steken. Hij is No.g
 niet slapen, zeker heeft hij wederom heel den nacht gewrocht.
 
 --Komt binnen, gij beiden, zeide smid Wasteele, en brengt uwe ezelen
@@ -15809,7 +15809,7 @@ Uilenspiegel antwoordde:
 --De Prins is met zijn leger uit de Nederlanden verjaagd, ter oorzake
 van de lafheid zijner huurlingen, die roepen: Geld! Geld! als er
 te vechten valt. Met zijn trouwe soldaten en zijn broeder, graaf
-Lodewijk, trok hij den koning van Navarra en den hugenoten ter hulp;
+Lodewijk, trok hij den koning van Navarra en den hugeNo.ten ter hulp;
 van daar toog hij naar Duitschland, naar Dillenburg, alwaar vele
 vluchtelingen uit de Nederlanden tot hem kwamen. Gij moet wapenen
 zenden en het geld dat gij opgehaald hebt, terwijl wij op zee moeten,
@@ -15868,10 +15868,10 @@ losgelaten. Sedert dien tijd hebben de justitieraden ongetwijfeld
 brieven gezonden aan de baljuws. De baas zei, dat hij anders niemand
 gezien had dan boeren en boerinnen op ezelen; daaruit is te voorzien,
 dat men jacht zal maken op allen die men schrijlings op ezelen zal
-aantreffen. En de prins heeft u noodig, mijne kinderen.
+aantreffen. En de prins heeft u No.odig, mijne kinderen.
 
 --Verkoop onze ezelen, zeide Uilenspiegel, en de opbrengst kunt gij
-voegen bij den oorlogsschat van den prins.
+voegen bij den oorlogssschat van den prins.
 
 De dieren werden verkocht.
 
@@ -15910,7 +15910,7 @@ mijn werk niet afkrijgen.
 
 --Hebt gij bier of wijn? vroeg Uilenspiegel.
 
---Ik zelf drink er nooit, antwoordde Wasteele; doch als gij er hebben
+--Ik zelf drink er No.oit, antwoordde Wasteele; doch als gij er hebben
 wilt, zal ik er halen in den Pelikaan, hier dichtbij.
 
 --Ja, sprak Lamme, en breng meteen wat hesp mee.
@@ -15918,7 +15918,7 @@ wilt, zal ik er halen in den Pelikaan, hier dichtbij.
 --Ik zal doen wat gij vraagt, sprak Wasteele, die Lamme met groote
 verachting bekeek.
 
-Toch bracht hij dobbelen klauwaard en hesp. En, van genoegen, at
+Toch bracht hij dobbelen klauwaard en hesp. En, van geNo.egen, at
 Lamme voor vijven.
 
 En hij sprak:
@@ -15965,7 +15965,7 @@ veronachtzaamt gij uw lichaam, uw edel lichaam, dat gij laat vergaan
 van ellende en zelfvernedering. Daarom is het niet, dat de goede
 God u schiep. Vergeet niet dat onze ziel, die de adem des levens is,
 boonen, ossevleesch, bier, wijn, hesp, worsten, pensen, alsmede rust
-noodig heeft tot haar bestaan; gij, gij leeft van brood, water en
+No.odig heeft tot haar bestaan; gij, gij leeft van brood, water en
 slapeloosheid!
 
 --Van waar komt u die ongewone woordenvloed? vroeg Uilenspiegel.
@@ -15977,17 +15977,17 @@ Maar Lamme vervolgde:
 --Ik weet het beter dan gij. Ik zeg dat wij zot zijn, ik, gij en
 Uilenspiegel insgelijks, onze oogen te bederven voor al die prinsen
 en heeren, die zeker zouden lachen met ons, als zij ons, overvallen
-door vermoeienis, den nacht zagen doorbrengen met wapenen te slijpen
+door vermoeiestudent_id, den nacht zagen doorbrengen met wapenen te slijpen
 en kogels te gieten, te hunnen dienste. Terwijl zij wijn uit gouden
 bekers drinken en kapoenen in tinnen schotels eten, vragen zij zich
 niet af of hunne vijanden met hunne zeisen onze beenen niet afkappen
 en ons in den doodenkuil niet werpen. Intusschen zullen zij, die in
-den grond noch hervormden, noch calvinisten, noch lutheranen, noch
-katholieken zijn, maar aan God noch duivel gelooven, heerlijkheden
+den grond No.ch hervormden, No.ch calvistudent_idten, No.ch lutheranen, No.ch
+katholieken zijn, maar aan God No.ch duivel gelooven, heerlijkheden
 koopen en bemachtigen, het goed van monniken, abten en konventen
 inslikken. Alles zal voor hen zijn: en vrouwen en maagden en meidekens;
 uit hunne gouden bekers zullen zij drinken op hun eeuwig welzijn,
-op onze altijddurende onnoozelheid en op de zeven hoofdzonden, die
+op onze altijddurende onNo.ozelheid en op de zeven hoofdzonden, die
 zij gedurig bedrijven; ja, smid Wasteele, en dàt onder uwen neus,
 die mager is van geestdrift. Aanschouw de velden, de weiden, zie naar
 de oogsten, de boomgaarden, de ossen, het goud dat opstijgt uit de
@@ -16003,13 +16003,13 @@ zij onze lijken uit hunnen weg schoppen en tot onze moeders zeggen:
 Uilenspiegel lachte goedmoedig zonder iets te zeggen; Lamme blies
 van verontweerdiging, doch Wasteele zeide op zachtmoedigen toon:
 
---Gij spreekt lichtzinnig. Ik leef niet voor hesp, voor bier, noch
+--Gij spreekt lichtzinnig. Ik leef niet voor hesp, voor bier, No.ch
 voor ortolanen, maar voor de zegepraal van het vrije geweten. Voor de
 vrijheid, doet de prins lijk ik. Hij offert zijn goed, zijne rust,
 zijn geluk op om de beulen en de dwingelandij uit de Nederlanden
 te verdrijven. Doe lijk hij en tracht mager te worden. Het is niet
 met den buik dat men de volkeren redt, maar met fieren moed en met
-geduldige vermoeienis. En nu,... ga maar slapen, zoo gij vaak hebt.
+geduldige vermoeiestudent_id. En nu,... ga maar slapen, zoo gij vaak hebt.
 
 Maar Lamme wilde niet slapen gaan, want de smid had hem beschaamd.
 
@@ -16027,15 +16027,15 @@ afspanning den Zwaan.
 
 Lamme zwierf door de straten van Gent en verkocht gewetensvol zijne
 oliekoeken, want hij kreeg zin in zijn bedrijf, maar toch vergat
-hij zijne vrouw niet, want hij zocht ze gedurig, noch zijnen buik,
+hij zijne vrouw niet, want hij zocht ze gedurig, No.ch zijnen buik,
 want hij ledigde menigvuldige pinten en at zonder ophouden.
 
 Uilenspiegel had brieven van den prins van Oranje besteld aan Jacob
 Scoelap, licentiaat in de medicijnen, aan Lieven Smet, kleermaker,
 aan Jan de Wulfslaeger, aan Gillis Coorne, roodverver, en aan Jan de
 Roose, ticheldekkker, welke hem het geld ter hand stelden, dat zij
-voor den prins opgehaald hadden, en hem zeiden nog eenige dagen te
-Gent en in 't ronde te blijven, daar zij hem nog meer zouden geven.
+voor den prins opgehaald hadden, en hem zeiden No.g eenige dagen te
+Gent en in 't ronde te blijven, daar zij hem No.g meer zouden geven.
 
 Die mannen werden later aan de Nieuwe Galge uit hoofde van ketterije
 gehangen, en hunne lijken werden begraven op het Galgeveld, omtrent
@@ -16153,13 +16153,13 @@ lijk gij beweert te zijn. Ga weg, ik zal alleen voortloopen.
 vier pooten sneller loopt dan een mensch op twee? Ziedaar waarom wij,
 met vier beenen, sneller zullen loopen.
 
---Ge spreekt nog al krachtig voor een deugdzaam mensch.
+--Ge spreekt No.g al krachtig voor een deugdzaam mensch.
 
 --Ja, zeide hij.
 
 --Maar, sprak zij, ik heb altijd gezien dat de deugd een stille,
 ingesluimerde, dikke en kouwelijke hoedanigheid is, een masker, dat
-knorrende gezichten verbergt, een fluweelen opperste kleed om een man
+kNo.rrende gezichten verbergt, een fluweelen opperste kleed om een man
 van graniet. Ik minne die, in welker borst een mannelijk vuur blakert,
 dat tot lustige en dappere ondernemingen aanzet.
 
@@ -16171,7 +16171,7 @@ Twintig stappen verder lag eene afspanning langs den weg.
 --Gij hebt goed gesproken, vervolgde Uilenspiegel, nu moet gij goed
 drinken.
 
---Ik heb nog geen dorst, zei de vrouw.
+--Ik heb No.g geen dorst, zei de vrouw.
 
 Zij gingen de afspanning binnen.
 
@@ -16205,7 +16205,7 @@ buik te gieten?
 
 Uilenspiegel antwoordde niet, doch sprak tot den baas:
 
---Breng ons een hammeken met brood, en nog een volle flesch klauwaard,
+--Breng ons een hammeken met brood, en No.g een volle flesch klauwaard,
 dat wij eten en drinken.
 
 Zoo deden zij.
@@ -16230,7 +16230,7 @@ ontvluchten; niet durven verroeren of niet durven niezen, uit vreeze
 van kwaad te doen; geëerd zijn door allen, gevreesd door een iegelijk;
 alleen en verlaten als een melaatsche; treurig als een hond, die zijn
 meester kwijt is, en, na een dergelijk vijftigjarig martelaarsleven,
-weemoedig op eenen stroozak verrekken. De boete was langdurig genoeg;
+weemoedig op eenen stroozak verrekken. De boete was langdurig geNo.eg;
 kus mij, liefste, en laat ons getweeën het vagevuur verlaten.
 
 --Ha! zeide zij, bereidwillig gehoorzamend, de deugd is een schoon
@@ -16316,9 +16316,9 @@ toeroepende dat hij er om loog, lijk een smerige vuilbaard die hij was;
 daarbij bedreigde hij hem met eene aftelling naar de eerste goesting,
 als hij niet dadelijk opkraamde.
 
-... De andere wilde nog antwoorden, doch Michielken deed als hij
+... De andere wilde No.g antwoorden, doch Michielken deed als hij
 gezegd had: hij sloeg tweemaal met de vuist op zijn aangezicht en
-trok hem bij den snoet op de straat, alwaar hij hem, zonder deernis,
+trok hem bij den sNo.et op de straat, alwaar hij hem, zonder deerstudent_id,
 gansch bebloed en gekneusd op een mesthoop smeet.
 
 ... Als Pieter de Roose, die in alleenigheid niet kon leven, genezen
@@ -16333,7 +16333,7 @@ werd hij er geslagen, want hij is twistziek van aard.
 ... Toen provoost Spelle met zijne beide hangmannen te Meulestede
 kwam, volgde Pieter de Roose hem overal op als een hond; op dezes
 kosten propte Spelle zich vol met wijn, met vleesch en smaakte alle
-genoegens, die voor geld te koop zijn. Zoo werd Pieter de Roose hun
+geNo.egens, die voor geld te koop zijn. Zoo werd Pieter de Roose hun
 vriend en metgezel en deed hij alles wat zijn slecht karakter hem
 ingaf om degenen te folteren, die hij verfoeide, en dat waren al de
 inwoners van Meulestede, doch mijn armen broeder het meest.
@@ -16346,7 +16346,7 @@ had in de taveerne den Valk, en dat hij daarenboven voor 't minst
 driehonderd florijnen in eene kist liggen had.
 
 ... Alhoewel de getuigen geenszins van goed en zedelijk gedrag
-waren, werd Michielken gevangengenomen. Daar Spelle en zijne knechten
+waren, werd Michielken gevangengeNo.men. Daar Spelle en zijne knechten
 verklaard hadden, dat de bewijzen voldoende waren om den beschuldigde
 op de pijnbank te leggen, werd Michielken bij de armen gehangen aan
 eene katrol, die in de zoldering vastgemaakt was, nadat men aan elken
@@ -16360,27 +16360,27 @@ wel Pieter de Roose was, maar hij niet.
 Michielken op te trekken tot aan de zoldering en hem vervolgens in eens
 te laten nedervallen, met de gewichten aan zijne voeten. Dat deden zij,
 en wel zoo wreedelijk, dat de huid en de spieren van den ongelukkige
-vaneenscheurden en dat de voeten nog nauwelijks aan de beenen hingen.
+vaneenscheurden en dat de voeten No.g nauwelijks aan de beenen hingen.
 
 ... Michielken volhardde in zijne verklaring, dat hij onschuldig was;
 Spelle deed hem opnieuw folteren en liet hem verstaan dat hij hem
 vrijelijk zou laten henengaan, zoo hij hem honderd gulden wilde ter
 hand stellen.
 
-... Michielken zei, dat hij nog liever alle tormenten verduurde.
+... Michielken zei, dat hij No.g liever alle tormenten verduurde.
 
-... Toen die van Meulestede de gevangenneming vernomen hadden, wilden
+... Toen die van Meulestede de gevangenneming verNo.men hadden, wilden
 zij bij hoopen voor Michielken komen getuigen.
 
 ... Michielken is geen ketter, zeiden eenstemmig al de goede burgers
 van de gemeente, want hij ging alle Zondagen naar de misse en
 naderde alle hoogdagen de heilige tafel; zij getuigden verder, dat
-hij over Onze-Lieve-Vrouwe nooit eenig andere rede gehouden had dan
-heure hulp in te roepen in moeilijke aangelegenheden; dat hij nooit
+hij over Onze-Lieve-Vrouwe No.oit eenig andere rede gehouden had dan
+heure hulp in te roepen in moeilijke aangelegenheden; dat hij No.oit
 kwaad gesproken had van eenige vrouw op aarde, en hij dienvolgens
-het nog minder hadde gedurfd van de hemelsche moeder Gods. Wat de
+het No.g minder hadde gedurfd van de hemelsche moeder Gods. Wat de
 godslasteringen betreft, die de valsche getuigen, naar hun zeggen,
-in de taveerne den Valk hadden hooren uitbraken, dat was gelogen van
+in de taveerne den Valk hadden hooren uitbraken, dat was gelogsen van
 't begin tot het einde, zeiden de getuigen.
 
 ... Toen werd Michielken losgelaten, en de valsche getuigen
@@ -16389,7 +16389,7 @@ verschijnen, doch liet hem weder los, zonder een onderzoek te doen
 of hem op de pijnbank te leggen, mits honderd gulden aanstonds betaald.
 
 ... Pieter de Roose vluchtte uit Meulestede, uit vreeze dat het
-hem nog blijvende geld opnieuw de aandacht van Spelle zou wekken,
+hem No.g blijvende geld opnieuw de aandacht van Spelle zou wekken,
 terwijl Michielken, mijn arme broeder, stierf van den kanker, die
 zich aan zijne voeten gezet had.
 
@@ -16431,7 +16431,7 @@ Uilenspiegel nam het konterfeitsel en sprak:
 
 --Hoe zult ge dat doen? vroeg zij.
 
---Moest gij het weten, antwoordde hij, dan zoudt gij geenerlei genoegen
+--Moest gij het weten, antwoordde hij, dan zoudt gij geenerlei geNo.egen
 meer smaken als gij het ziet.
 
 Boelkin schudde het hoofd en zei met jammerende stemme:
@@ -16456,7 +16456,7 @@ er wel een brokje van, doch daar sloeg hij geen acht op, want heel
 aandachtig beschouwde hij het konterfeitsel van Boelkin's broeder.
 
 Toen de klei gekneed was, maakte hij daarvan een masker, met een neus,
-eenen mond, oogen en ooren, dat zulke groote gelijkenis had met de
+eenen mond, oogen en ooren, dat zulke groote gelijkestudent_id had met de
 trekken van den doode, dat Boelkin er oprecht over verwonderd was.
 
 Daarna legde hij het masker in den oven te drogen. Toen het droog
@@ -16502,7 +16502,7 @@ geld der onschuldige slachtofferen.
 
 Maar de taveerne de Valk werd niet meer bezocht zooals in de schoone
 dagen dat het dorpje in vrede leefde, den Heer rechtzinnig diende en
-nog niet gekweld werd op het stuk van religie. Nu, echter, was het
+No.g niet gekweld werd op het stuk van religie. Nu, echter, was het
 als in rouw gehuld; dat zag men aan zijn menigvuldige ledige huizen,
 aan zijn eenzame straten, waar enkel eenige magere honden rondzwierven,
 die in de mesthoopen wroetten, om hun eten te zoeken.
@@ -16529,7 +16529,7 @@ Hij sloot de keukendeur achter zich en bezag Uilenspiegel vlak in
 de oogen.
 
 --Gij zijt geen koopman in brandewijn, sprak hij, wat beteekent uw
-knipoogen? Wie zijt gij?
+kteacher_idoogen? Wie zijt gij?
 
 Uilenspiegel antwoordde:
 
@@ -16548,7 +16548,7 @@ Uilenspiegel antwoordde:
 --Ga bij den parochiepaap, die, als een goede herder, de vijand van
 Spelle is. Verzamel uwe vrienden en kom morgen, na de slaapklok,
 met hen op de Evergemsche baan, voorbij het huis van Spelle, tusschen
-den Valk en het huis van dien snoodaard. Gij moet allen in de schaduw
+den Valk en het huis van dien sNo.odaard. Gij moet allen in de schaduw
 blijven en moogt geen witte kleeren aanhebben. Op klokslag tien zult
 gij Spelle uit de herberg zien komen, terwijl van den anderen kant
 een wagen zal komen aanrijden.
@@ -16650,7 +16650,7 @@ En de twee beulsknechten klappertandden en fluisterden:
 
 Op het gerucht kwamen de zeventien vrienden bij, om het schouwspel
 te zien, en allen verschrikten toen zij, bij het zilveren licht van
-de maan, de treffende gelijkenis zagen van Michielken, den armen doode.
+de maan, de treffende gelijkestudent_id zagen van Michielken, den armen doode.
 
 En de gedaante zwaaide steeds met de bloedige voeten.
 
@@ -16691,7 +16691,7 @@ het spook van Michielken, den pasteibakker, die onschuldig stierf
 in zijn bed, ten gevolge van de pijnen der foltering; en de twee
 bloedige voeten zijn die, aan ieder derwelke ik een gewicht van
 vijftig pond deed hangen. Ha! Michielken, ontferm u mijner, schenk
-mij vergiffenis; die Pieter de Roose heeft mij in bekoring gebracht;
+mij vergiffestudent_id; die Pieter de Roose heeft mij in bekoring gebracht;
 hij bood mij vijftig gulden, en ik heb ze aanveerd, om uwen naam in
 het doodenboek te schrijven.
 
@@ -16703,7 +16703,7 @@ staan, bereid om mij te verslinden. Ik zal alles bekennen. Verwijder
 die oogen van vuur! Ik heb hetzelfde gedaan te Doornijk, met vijf
 onschuldige poorters, en ook te Brugge, met vier andere. Ik weet hunne
 namen niet meer, maar ik zal ze opzoeken en ze u zeggen, als gij wilt;
-elders nog heb ik insgelijks gezondigd, heer, en door mijn toedoen
+elders No.g heb ik insgelijks gezondigd, heer, en door mijn toedoen
 zijn negen en zestig onschuldige martelaren ten grave gedaald.
 
 ... Michielken, de koning moest geld hebben. Men had het mij laten
@@ -16734,7 +16734,7 @@ de Spaansche jagers.
 
 Intusschen nam Pieter de Roose in aller ijl de vlucht.
 
-En Spelle werd gevonnist en gehangen, en zijne goederen
+En Spelle werd gevonstudent_idt en gehangen, en zijne goederen
 verbeurdverklaard.
 
 En de koning erfde.
@@ -16755,7 +16755,7 @@ Uilenspiegel zei tot hem:
 hoornen kroon op het hoofd zette?
 
 --Mijn vriend, antwoordde Lamme weemoedig, zij was mij altijd getrouw,
-en beminde mij genoegzaam, lijk ik ze te zeer beminde, mijn zoete
+en beminde mij geNo.egzaam, lijk ik ze te zeer beminde, mijn zoete
 Jezus. Eens dat zij naar Brugge gegaan was, kwam zij teenemaal
 veranderd terug. Sedertdien, als ik heur van liefde sprak, gaf zij
 mij tot antwoord:
@@ -16771,7 +16771,7 @@ de koninklijke ordonnantiën tegen de weelde, zijden en goudlakensche
 kleeren te laten dragen? Bemint ge mij dan niet meer, liefste?
 
 --Ik bemin u, sprak zij, volgens God en Zijne wetten, volgens de
-heilige voorschriften en de boetveerdigheid. Nochtans zal ik een
+heilige voorschriften en de boetveerdigheid. No.chtans zal ik een
 deugdzame gezellin voor u wezen.
 
 --Met uwe deugdzaamheid heb ik niets te maken, antwoordde ik; u is het,
@@ -16783,7 +16783,7 @@ die ik hebben wil, u, mijne vrouw!
 ons huis, om mij het koken en het braden te sparen; tot heden streekt
 gij onze lakens, kragen en hemden, omdat de ijzers mij te zwaar vielen;
 gij deedt de wasch, gij kuischtet het huis en de straat vóór de deur,
-om mij de minste vermoeienis te sparen. Thans wil ik werken in uwe
+om mij de minste vermoeiestudent_id te sparen. Thans wil ik werken in uwe
 plaats, doch verder niets, mijn vriend.
 
 --Ik geef daar niet om, antwoordde ik; ik zal als voorheen uwe
@@ -16795,7 +16795,7 @@ ons zoo innig verbindt.
 --Het moet, antwoordde zij.
 
 --Laas! zeide ik, is het te Brugge, dat gij dit harde besluit hebt
-genomen?
+geNo.men?
 
 Zij antwoordde:
 
@@ -16869,7 +16869,7 @@ de bladeren? 't Is als eene hoos, die voorbijvliegt. Zie eens deze
 gebroken takken, de bladeren, waarmede de grond teenemaal bedekt
 is. Nu heeft het een nieuwen kogel in de bil; fluks eten wij het op.
 
---Het is nog niet gebraden, zeide Lamme. Laat die arme dieren maar
+--Het is No.g niet gebraden, zeide Lamme. Laat die arme dieren maar
 loopen. He! wat is het warm! Ge moogt mij gelooven: ik ga er bij
 vallen om nimmermeer op te staan.
 
@@ -16952,8 +16952,8 @@ luidkeels om het wild schrik aan te jagen.
 
 --Het zijn de dieren, die ik achternagezet heb, zeide Uilenspiegel.
 
---Wij zullen ze opeten, sprak de oude man. Maar zeg mij nog: hoe
-noemt men die van Eindhoven, in Limburg?
+--Wij zullen ze opeten, sprak de oude man. Maar zeg mij No.g: hoe
+No.emt men die van Eindhoven, in Limburg?
 
 --De pinnemakers, antwoordde Uilenspiegel. Eens was de vijand vóór de
 poort hunner stede, en zij grendelden die vast met eenen wortel. De
@@ -17000,13 +17000,13 @@ het zal een gebakken pleister zijn, antwoordde Uilenspiegel. Maar
 weet gij hoe die van Leuven worden geheeten? Gij weet het niet,
 mijn arme vriend? Hewel, ik zal het u zeggen, maar gij moogt niet
 meer schreien. Men heet ze de koeienschieters: want eens waren
-ze zoo onnoozel naar weerlooze koeien te schieten, die zij voor
+ze zoo onNo.ozel naar weerlooze koeien te schieten, die zij voor
 vijandelijke soldaten aanzagen. Wat ons betreft, wij schieten naar
 de Spaansche bokken, hun vleesch stinkt als de pest, maar hun vel is
 goed om trommelen van te maken. En die van Thienen? Weet gij het? Ook
 al niet? Zij hebben den glorierijken naam van kwekkers. Want bij
 hen vliegt, op Sinksen, in de groote kerk, een eendvogel van het
-oksaal naar het autaar, en dat is de beeltenis van hunnen Heiligen
+oksaal naar het autaar, en dat is de beeltestudent_id van hunnen Heiligen
 Geest. Leg eenen heete koek op uwe wonde. Het zal niet erg zijn,
 want ik zie dat gij, zonder een woord te vertellen, de mooren en
 stoverije opraapt, die het hert omver gesmeten heeft. Uw moed behoort
@@ -17031,7 +17031,7 @@ in de afspanning de Wapens van Vlaanderen moest komen vernachten,
 de baas niet wist hoe hij het bed warm zou krijgen, want hij had
 geene vuurpan. Hij deed het bed verwarmen door zijne dochter, die,
 zoodra zij den prins hoorde bovenkomen, ijlings de vlucht nam, en de
-prins vroeg waarom men de pan uit het bed had genomen. God believe
+prins vroeg waarom men de pan uit het bed had geNo.men. God believe
 dat koning Philippus, in een gloeienden ijzeren trommel gestoken,
 tot vuurpan diene voor het leger van Astarte.
 
@@ -17043,7 +17043,7 @@ die gij verkoopt. Trek mij niet af van mijne sausen.
 dichter en dichter, de honden huilen, de trompetten weerschallen. Pas
 op voor het hert.
 
-Op die woorden nam Lamme de vlucht, en Uilenspiegel riep hem nog
+Op die woorden nam Lamme de vlucht, en Uilenspiegel riep hem No.g
 achterna:
 
 --Hoort gij de jachthorens?
@@ -17053,7 +17053,7 @@ man. 't Zijn de honden, die hun deel van het wild krijgen; het hert
 is dood.
 
 --Dat zal ons een lekkeren maaltijd bezorgen, sprak Lamme. Ik hoop
-wel dat gij mij zult nooden, ter oorzake van de moeite, die ik mij
+wel dat gij mij zult No.oden, ter oorzake van de moeite, die ik mij
 geef voor ulieden. De saus van de vogelen zal lekker zijn, maar ze
 kraakt toch een weinig. Dat kan ook niet missen, want de vogelen
 zijn in het zand gevallen, als die groote duivel van een hert op mij
@@ -17063,18 +17063,18 @@ trok. Maar zeg eens, vreest gij de houtvesters niet?
 --Wij zijn al te talrijk, sprak de oude man; zij zijn bevreesd en
 verontrusten ons niet. Ook de serjanten, beulsknechten en rechters
 laten ons met vrede. De inwoners van de steden zien ons geerne,
-want wij doen hun geen kwaad. Wij zullen hier nog eenigen tijd
+want wij doen hun geen kwaad. Wij zullen hier No.g eenigen tijd
 leven in vrede, ten ware het Spaansche leger ons omsingelde. Mocht
 dat gebeuren, zoo zouden wij, grijsaards, jonge mannen, vrouwen,
 dochteren, knapen en meidekens, ons leven duur verkoopen, en liever
-nog doodden wij elkander, dan duizend folteringen te lijden door de
+No.g doodden wij elkander, dan duizend folteringen te lijden door de
 hand van den bloedigen hertog.
 
 Uilenspiegel sprak:
 
 De tijd is voorbij, dat men den gruwzamen beul te lande bestreed. 't
 Is op zee, dat wij zijne macht moeten fnuiken. Gaat naar den kant van
-de Zeeuwsche eilanden, over Brugge, Heist en Knokke, langs het duin.
+de Zeeuwsche eilanden, over Brugge, Heist en KNo.kke, langs het duin.
 
 --Wij bezitten geen duit, spraken zij.
 
@@ -17099,7 +17099,7 @@ Het brood werd uit de weitasschen gehaald, de messen uit de scheeden
 getrokken. Het hert werd aan stukken gesneden, gestroopt, geruimd,
 en met het kleinere wild aan het braadspit gestoken.
 
-En, na den maaltijd, zag men Lamme tegen eenen boom zitten snorken,
+En, na den maaltijd, zag men Lamme tegen eenen boom zitten sNo.rken,
 met het hoofd op de borst.
 
 Toen de avond gevallen was, trokken de Broeders van het Woud in holen
@@ -17131,7 +17131,7 @@ zoodra hij het gezang des leeuweriks hoorde.
 Daar leefden zij als vischjes in 't water. Toen de weerd de brieven
 des prinsen gezien had, stelde hij Uilenspiegel vijftig karolussen ter
 hand voor den Zwijger; bovendien wilde hij niets voor den kalkoen,
-dien hij opgediend had, noch voor den dubbelen klauwaard, waarmede
+dien hij opgediend had, No.ch voor den dubbelen klauwaard, waarmede
 hij hem rijkelijk besproeide. Ook verwittigde hij hem, dat er spionnen
 van den Bloedraad in Kortrijk rondliepen, weshalve hij en zijn gezel
 goed op hunne tong moesten letten.
@@ -17175,7 +17175,7 @@ benzoë rook, op zijnen mond.
 
 --Zijt gij rijk?
 
---Rijk genoeg om een hemelsch genot te betalen, niet genoeg om mijne
+--Rijk geNo.eg om een hemelsch geNo.t te betalen, niet geNo.eg om mijne
 ziel af te koopen.
 
 --Hebt gij geen peerd, dat gij te voet gaat?
@@ -17201,7 +17201,7 @@ haast gedaan met mij te ondervragen?
 honger heeft, zou zeggen eene pateel ortolanen te laten staan. Van
 u wil ik eten.
 
---Maar gij hebt mij nog niet gezien, zeide zij.
+--Maar gij hebt mij No.g niet gezien, zeide zij.
 
 En zij opende eene lanteerne, die plotseling heur aangezicht
 verlichtte.
@@ -17293,7 +17293,7 @@ wij met zijnen kop op de vloersteenen.
 
 --De baas komt ons redden, fluisterde Uilenspiegel tot Lamme.
 
-De baas, die eene of andere geheimenis ried, wierp zich tusschen
+De baas, die eene of andere geheimestudent_id ried, wierp zich tusschen
 de vechters.
 
 Lamme zei hem in der haast deze woorden in 't oor:
@@ -17346,7 +17346,7 @@ niet zeggen, dat zij lust heeft tot bijten?--Wees niet bevreesd.--Al
 de vrouwen, die oprecht beminnen, doen zooals zij.--Zij wil slechts
 uw goed.--Zie eens hoe 't lachen haar in goede luim heeft gebracht!
 
-En, inderdaad, Stevenijne lachte, doch knipoogde intusschen tot
+En, inderdaad, Stevenijne lachte, doch kteacher_idoogde intusschen tot
 Gilline, de deerne met heur goudlinnen kleed.
 
 De baas dronk, betaalde en vertrok.
@@ -17355,7 +17355,7 @@ De zeven beenhouwers deden teeken van verstandhouding tot de serjanten
 en tot Stevenijne.
 
 Een van de zeven maakte een gebaar om te bedieden, dat hij Uilenspiegel
-voor een onnoozele hield en dat hij hem leelijk ging beethebben.
+voor een onNo.ozele hield en dat hij hem leelijk ging beethebben.
 
 En in Uilenspiegel's oor zeide hij, terwijl hij spottend de tong
 uitstak naar Stevenijne, die lachte en heure tanden liet zien:
@@ -17377,7 +17377,7 @@ En de meidekens zeiden tot elkander:
 
 --Ziet die verklikster, die den Spanjaard aanhangt en die, door
 heure schoonheid, meer dan zeven en twintig hervormden naar de wreede
-pijnbank en naar den nog wreederen marteldood bracht. Zie, Gilline
+pijnbank en naar den No.g wreederen marteldood bracht. Zie, Gilline
 is buiten zich zelve van vreugde; zeker denkt ze aan het geld, dat
 zij als aanbrengster krijgt,--de eerste honderd karolusgulden op de
 nalatenschap der slachtofferen. Maar zij lacht niet, want zij denkt
@@ -17505,14 +17505,14 @@ Stevenijne.
 --Hyena's leven van lijken, antwoordde Uilenspiegel.
 
 --Ja, sprak een van de serjanten, die twee diepers hebben 't geld van
-de predikanten genomen: meer dan driehonderd karolusgulden. Daar zal
+de predikanten geNo.men: meer dan driehonderd karolusgulden. Daar zal
 een goede stuiver voor Gilline afmogen.
 
 Deze zong:
 
 
     Zoek elders zoeter blikken,
-      Neem alles, mijn lief genoot,
+      Neem alles, mijn lief geNo.ot,
     Vreugden, kussen, en snikken,
       En, zoo ge 't wilt, den Dood.
 
@@ -17589,13 +17589,13 @@ Uilenspiegel opnieuw.
 --Ge zoudt zooveel praat niet maken als gij gehangen werdt, sprak
 Stevenijne, en uwe lievelinge zou komen zien hoe gij het stelt.
 
---Ja, sprak Uilenspiegel, maar ik weeg nogal zwaar, en licht kon het
+--Ja, sprak Uilenspiegel, maar ik weeg No.gal zwaar, en licht kon het
 gebeuren, dat ik op uw goddelijk wipneusje bonsde: laat ons drinken!
 
 --Wat zoudt gij zeggen zoo gij gekortoord werd, en op het voorhoofd
 en op den schouder met eenen sleutel gebrandmerkt?
 
---Ik zou zeggen, dat men een verkeerd beest heeft genomen, antwoordde
+--Ik zou zeggen, dat men een verkeerd beest heeft geNo.men, antwoordde
 Uilenspiegel, en dat men, in stee van met de zeug Stevenijne, met
 den beer Uilenspiegel bezig is: laat ons drinken!
 
@@ -17608,9 +17608,9 @@ gesmeten worden om den haaien te dienen tot voedsel, en wat zij
 overlaten is voor u, mijn hertje: laat ons drinken!
 
 --Eet liever, sprak zij, eet liever deze keersen, zij zullen u dienstig
-zijn in de helle, om uw eeuwige verdoemenis te verlichten.
+zijn in de helle, om uw eeuwige verdoemestudent_id te verlichten.
 
---Ik zie klaar genoeg om uw lichtenden snoet te onderscheiden,
+--Ik zie klaar geNo.eg om uw lichtenden sNo.et te onderscheiden,
 o slecht gebrande zeug, hernam Uilenspiegel.
 
 Eensklaps sloeg hij met den voet van zijn glas op de tafel, daarbij
@@ -17637,7 +17637,7 @@ De serjanten vroegen tot elkaar:
 
 --Zouden die zeven met hen zijn?
 
-Maar de beenhouwers knipoogden om hen gerust te stellen, terwijl zij
+Maar de beenhouwers kteacher_idoogden om hen gerust te stellen, terwijl zij
 gedurig luider en luider zeiden met Uilenspiegel:
 
 't Is van te beven den klinkaard! 't Is van te beven den klinkaard!
@@ -17657,7 +17657,7 @@ krijgszuchtig en eentonig referein:
 
 --Laas! zuchtte Stevenijne, zij gaan hier alles aan stukken slaan!
 
-En de schrik deed heure scherpe tanden nog langer uitsteken dan
+En de schrik deed heure scherpe tanden No.g langer uitsteken dan
 gewoonte.
 
 En, van woede en grammoedigheid begon het bloed van de zeven en van
@@ -17689,7 +17689,7 @@ de tapijtsiers, die wolle kloppen:
 --'t Is van te beven den klinkaard! 't Is van te beven den klinkaard!
 
 Intusschen had Uilenspiegel eenen vuistslag gegeven op Stevenijne's
-neus en hare sleutels uit heure tassche genomen, en nu wilde hij met
+neus en hare sleutels uit heure tassche geNo.men, en nu wilde hij met
 alle geweld haar heure keersen doen eten.
 
 De schoone Gilline krabde, als eene verschrikte kattin, met heure
@@ -17711,8 +17711,8 @@ hadden gekapt.
 En, naarmate Uilenspiegel met geweld Stevenijne keersen deed eten,
 sprak hij:
 
---Deze is voor de pijne der galge; deze voor de kortooring; nog eene
-voor de brandmerking; deze hier voor de tongboring; kom, hier nog twee
+--Deze is voor de pijne der galge; deze voor de kortooring; No.g eene
+voor de brandmerking; deze hier voor de tongboring; kom, hier No.g twee
 dikke vette voor de galeien des konings en voor de vierendeeling;
 deze is voor uwe spelonk van spionnen; deze is voor uwe deerne met
 heur goudlinnen kleed; en al deze hier voor mijn eigen rekening.
@@ -17822,7 +17822,7 @@ En zij zong:
 
 
     Bloedig was de gedachte
-    Die nog mijn hart ontstelt.
+    Die No.g mijn hart ontstelt.
     Ik ben van Eva's geslachte
     Door Satan, den fellen held.
 
@@ -17846,7 +17846,7 @@ rokken, kleeren en hemden wasschen.
 
 Uilenspiegel antwoordde:
 
---Lang genoeg hebt gij heure meesteresse gespeeld, lang genoeg
+--Lang geNo.eg hebt gij heure meesteresse gespeeld, lang geNo.eg
 hebt gij rijkelijk geleefd op heur lijf, terwijl gij ze in armoede
 en ontbering liet sukkelen. Nu moogt gij schreeuwen en ruchelen,
 't is vergeefs. Zooals ik zeg, zal geschieden.
@@ -17873,7 +17873,7 @@ En de drie deernen wendden zich tot Gilline:
 
 --Gij waart heure dochter, heure broodwinster, zeiden zij, met heur
 deeldet gij de vruchten van uw eerloos spionbedrijf. Zoudt gij ons
-nog durven slaan en beleedigen, met uwe goudlinnen kleeren? Voor
+No.g durven slaan en beleedigen, met uwe goudlinnen kleeren? Voor
 ons koesterdet gij niets dan verachting, omdat wij maar bombazijn
 droegen. Als gij zoo schoon gekleed waart, was het alleen met den
 prijs van het bloed uwer slachtofferen. Wij zullen heur kleed van
@@ -17933,11 +17933,11 @@ gekomen waren om zich te vermaken. Zij hebben zelfs reispassen van den
 hertog en wij hebben die met eigen oogen gezien. De twee schuldigen
 zijn twee kooplieden van Gent, een magere en een heel dikke, die naar
 Frankrijk getogen zijn, nadat zij alles aan stukken hebben geslagen bij
-Stevenijne, dewelke zij medegenomen hebben met heure vier meidekens,
+Stevenijne, dewelke zij medegeNo.men hebben met heure vier meidekens,
 voor hun pleizier. Wij hadden ze wel bij den kraag gepakt, doch daar
 waren zeven beenhouwers in het kot, van de sterksten der stad, die
 voor de booswichten aantrokken. Zij hebben ons allen gekneveld en ons
-maar losgelaten als zij verre in Frankrijk waren. Hier ziet gij nog
+maar losgelaten als zij verre in Frankrijk waren. Hier ziet gij No.g
 het merk van de koorden. De vier andere serjanten zijn achter hunne
 hielen, en wachten op versterking, om de hand op hen te leggen.
 
@@ -17978,7 +17978,7 @@ De geneesheeren en de chirurgijns-baardemakers verklaarden, dat het
 tanden waren van een grooten wolf.
 
 --Dieven waren ongetwijfeld gekomen na den wolf, en hadden den
-slachtofferen geld en kleederen afgenomen, zeiden zij.
+slachtofferen geld en kleederen afgeNo.men, zeiden zij.
 
 Verscheidene aanzienlijke poorters, die zich kloekmoedig zonder
 geleide op weg hadden begeven, verdwenen zonder dat men wist wat zij
@@ -17989,7 +17989,7 @@ naakt lijk ontblootte, waarop men, in den nek of onder het oor, de
 tanden van den wolf zag, en menigwerf ook in de beenen, doch altijd
 van achteren. En altijd was het nekbeen gebroken.
 
-De ontstelde boer ging dan schielijk kennis geven van zijne akelige
+De ontstelde boer ging dan schielijk kenstudent_id geven van zijne akelige
 vondst aan den baljuw, die met zijn griffier-crimineel, twee schepenen
 en een chirurgijn-baardemaker, ter plaatse kwam, waar het lijk des
 vermoorden lag. Na een neerstig en zorgvuldig onderzoek, lukte het hun
@@ -17997,7 +17997,7 @@ soms, als het gezicht niet afgeknaagd was door de wormen, den stand,
 zelfs den naam en den toenaam van den verslagene te ontdekken.
 
 Doch ze waren ten zeerste verwonderd, dat de wolf, die uit honger
-slechts menschen aanvalt, nooit het kleinste stuk uit het lijk had
+slechts menschen aanvalt, No.oit het kleinste stuk uit het lijk had
 gebeten.
 
 En die van Damme waren met schrik bevangen en dorsten 's nachts zonder
@@ -18043,7 +18043,7 @@ en in het been en met gebroken nek, lijk de andere slachtofferen.
 
 Hij lag op den rug, met zijn zweerd in de toegenepen hand; zijne bus
 lag op het zand. Naast hem waren drie afgesneden vingeren, die de zijne
-niet waren, en die zij meedroegen. Zijne gordeltasch was hem ontnomen.
+niet waren, en die zij meedroegen. Zijne gordeltasch was hem ontNo.men.
 
 Zij namen het lijk van hunnen gezel op de schouderen; zijn flink
 zweerd en zijn dappere bus droegen zij insgelijks mede, en, grammoedig
@@ -18067,7 +18067,7 @@ XXXVII.
 
 Het was in den tijd der rijpe druiven, de vierde dag van de Wijnmaand,
 als wanneer men te Brussel, na de hoogmis, van op Sint-Nicolaastoren,
-zakken okkernoten te grabbel smijt.
+zakken okkerNo.ten te grabbel smijt.
 
 Des nachts werd Nele gewekt door kreten, die kwamen van de straat. Zij
 zocht Katelijne in de kamer, maar vond ze niet. Zij liep naar beneden
@@ -18165,7 +18165,7 @@ helder gekraai.
 --Gewichtige tijdingen, antwoordde de ruiter. Op raadgeving van
 mijnheer de Châtillon, die in Frankrijk admiraal is, heeft de
 prins kaperbrieven uitgegeven; buiten de vaartuigen van Emden en
-Oost-Friesland, worden allerwegen oorlogsschepen uitgerust. De dappere
+Oost-Friesland, worden allerwegen oorlogssschepen uitgerust. De dappere
 mannen, die de brieven ontvingen, zijn: Adriaan van Bergen, heer van
 Dolhain; de baron de Montfaucon, Lodewijk van Brederode; Albrecht van
 Egmond, zoon van den gehalsrechte en geen verrader lijk zijn broeder;
@@ -18191,14 +18191,14 @@ tusschen rooven en moorden? Oranje is ten gronde.
 bouwt men schepen voor de vrijheid!
 
 --Tot zijn profijt, sprak Lamme. Maar, nu alle gevaar verdwenen is,
-konden wij ezelen koopen, dunkt mij. Ik zit nog al geerne op mijn gemak
+konden wij ezelen koopen, dunkt mij. Ik zit No.g al geerne op mijn gemak
 als ik reis, en ben geen liefhebber van veeren op mijne voetzolen.
 
 --Wij zullen langooren koopen, zeide Uilenspiegel; die kunnen wij
 steeds verkoopen zonder verlies.
 
 Zij trokken naar de merkt en kochten er twee schoone ezelen met het
-noodige tuig.
+No.odige tuig.
 
 
 
@@ -18210,7 +18210,7 @@ alwaar een groot bosch is, hetwelk aan de vaart paalt.
 
 Op zoek naar lommer en naar liefelijke geuren, traden zij er in,
 zonder iets anders te zien dan lange dreven, die in alle richtingen
-naar Gent, Brugge, Zuid- en Noord-Vlaanderen liepen.
+naar Gent, Brugge, Zuid- en No.ord-Vlaanderen liepen.
 
 Eensklaps sprong Uilenspiegel van zijnen ezel.
 
@@ -18244,7 +18244,7 @@ te huis in de Nederlanden.
 
 --Of het een Egyptische hond is, weet ik niet juist.... Maar zij
 is het.... Ha! mijn vriend, ik sta het niet langer uit. Zij licht
-heur kleed nog hooger op, om heur ronde beenen nog hooger te laten
+heur kleed No.g hooger op, om heur ronde beenen No.g hooger te laten
 zien. Zij lacht om heur witte tanden te toonen, en schatert om den
 klank heurer zoete stem te laten hooren. Zij opent heur wambuis
 van boven en werpt zich achterover. Ha! die zwanenhals, die bloote
@@ -18363,7 +18363,7 @@ Doch zonder te luisteren, vervolgde Uilenspiegel tot den zwerver:
 
 De Egyptenaar antwoordde droefgeestig:
 
---Dan heeft zij genot en profijt. Zij die heur krijgen, betalen hun
+--Dan heeft zij geNo.t en profijt. Zij die heur krijgen, betalen hun
 pleizier, en het geld dient om heur te kleeden en ook tot de behoeften
 der grijsaards en vrouwen.
 
@@ -18408,7 +18408,7 @@ hongerig maken, ik hoef andere festijnen.
 van een deugdzame vasten. De best gevulde buiken zijn daartegen niet
 bestand; zij nemen langzamerhand af en maken de zwaartste mannen
 als een vlinder zoo licht. En weldra zal men Lamme, mijnen vriend,
-genoegzaam ontvet, zien loopen als een hert,
+geNo.egzaam ontvet, zien loopen als een hert,
 
 --Laas! sprak Lamme, zou dit voortaan mijn armzalig lot moeten
 wezen? Ik heb honger, mijn vriend, en zou willen eten.
@@ -18425,7 +18425,7 @@ nedergeslagen.
 --Ja, antwoordde Uilenspiegel.
 
 Zij stapten af in de Meermin, afspanning, die van verre kennelijk was
-door de gouden meermin, die, als windwijzer, bovenop den trappengevel
+door de gouden meermin, die, als windwijzer, boveNo.p den trappengevel
 stond.
 
 De beide wandelaars brachten hunne ezelen op stal, en Uilenspiegel
@@ -18435,8 +18435,8 @@ De weerd grijnslachte bij het opdienen van dien schamelen
 maaltijd. Lamme at met lange tanden, en zag vertwijfeld naar
 Uilenspiegel, die het oudbakken brood en de te jonge kaas
 binnenspeelde alsof hij ortolanen at. En Lamme dronk zijn dun bier
-zonder genoegen. Uilenspiegel lachte in zich zelven als hij hem
-zoo jammerend zag zitten. En daar was nog iemand, die lachte in het
+zonder geNo.egen. Uilenspiegel lachte in zich zelven als hij hem
+zoo jammerend zag zitten. En daar was No.g iemand, die lachte in het
 binnenhof van de afspanning, en die van tijd tot tijd den neus voor
 het venster kwam steken. Uilenspiegel zag dat het eene vrouw was, die
 heur aangezicht verborg. In den waan dat het een oolijke dienstmaagd
@@ -18451,7 +18451,7 @@ sprak, met zijne muts in de hand:
 --Als die doorluchtige heeren een beter avondmaal wenschen, moeten
 zij maar spreken en zeggen wat hun zal believen.
 
-Lamme sperde de oogen wijd open en den mond nog wijder, en bezag
+Lamme sperde de oogen wijd open en den mond No.g wijder, en bezag
 Uilenspiegel met angstige onrust.
 
 Deze antwoordde:
@@ -18468,7 +18468,7 @@ heeren gelieven te eten en te drinken? een pannekoek met vette, lekkere
 hesp? Soezels?--wij hebben er dezen avond gereedgemaakt. Krakelingen,
 een kapoen, die zoo malsch is dat hij smelt in den mond? Geurige
 karbonaden met saus, bereid met de vier specerijen? Antwerpsche
-dobbelen knol, Brugsche dobbele kuite, Leuvenschen wijn bereid naar
+dobbelen kNo.l, Brugsche dobbele kuite, Leuvenschen wijn bereid naar
 de wijs van Bourgondië? En dit alles zonder een duit te betalen.
 
 --Breng dan maar alles op, sprak Lamme.
@@ -18476,15 +18476,15 @@ de wijs van Bourgondië? En dit alles zonder een duit te betalen.
 Weldra stond de tafel gedekt en schepte Uilenspiegel er oprecht
 vermaak in den armen Lamme bezig te zien, die, hongeriger dan ooit,
 beurtelings alle gerechten aanviel: den pannekoek, de soezels,
-den kapoen, de hesp, de karbonaden, en heele stoopen dobbelen knol,
+den kapoen, de hesp, de karbonaden, en heele stoopen dobbelen kNo.l,
 dobbele kuite en Leuvenschen wijn, bereid naar de wijs van Bourgondië,
 door zijn keelgat zond.
 
-Toen Lamme zijne bekomst had, blies hij lijk een walvisch van genoegen;
+Toen Lamme zijne bekomst had, blies hij lijk een walvisch van geNo.egen;
 en hij keek rondom zich op de tafel om te zien of er niets meer te
-peuzelen viel. En zorgvuldig snoepte hij de brokken der krakelingen.
+peuzelen viel. En zorgvuldig sNo.epte hij de brokken der krakelingen.
 
-Hij noch Uilenspiegel hadden het lieve gezichtje gezien, dat in het
+Hij No.ch Uilenspiegel hadden het lieve gezichtje gezien, dat in het
 binnenhof, glimlachend voor de ruiten kwam lonken. De baas had warmen
 wijn opgebracht, die met kaneel en Madeira-suiker gekookt was. En de
 beide vrienden dronken en zongen.
@@ -18507,7 +18507,7 @@ Uilenspiegel, die veel gedronken had en viel van den vaak, liet hem
 slapen gaan en deed als hij.
 
 's Anderen daags, rond den middag, trad hij in de kamer zijns vriends
-en vond hem nog in zijne koets aan 't ronken. Naast hem lag een fijn
+en vond hem No.g in zijne koets aan 't ronken. Naast hem lag een fijn
 geborduurde beugeltasch. Hij opende die en zag dat ze met gouden
 karolussen en zilveren oortjes gevuld was.
 
@@ -18518,7 +18518,7 @@ wreef zich de oogen en, ongerust rondom zich kijkend, vroeg hij:
 
 En, naar de ledige plaats naast zich in het bed wijzend, sprak hij:
 
---Straks was ze daar nog.
+--Straks was ze daar No.g.
 
 Hij sprong vervolgens uit zijn bed en keek opnieuw overal rond, in
 alle hoeken en kanten der kamer, in de alkoof, tot in de schapraaien.
@@ -18544,7 +18544,7 @@ En, de beurze ten gronde smijtend, vervolgde hij:
 
 --'t Is uw geld niet, dat ik hebben moet; 't is u, 't is uw liefelijk
 lichaam, uw schoonen boezem, 't is uw hert, mijne welbeminde! O,
-genuchten des hemels, zult gij nooit meer terugkomen? Ik had er mij
+genuchten des hemels, zult gij No.oit meer terugkomen? Ik had er mij
 aan gewend te leven zonder u te zien, te leven zonder liefde, mijn
 hertediefje. En nu verlaat gij mij opnieuw, na mij uw zoete kussen
 te hebben laten smaken. Maar ik zal het besterven! Mijne vrouw! Waar
@@ -18562,7 +18562,7 @@ en smeten met steenen naar hem.
 En Uilenspiegel zeide tot hem:
 
 --Kleed u, Lamme, en wees niet wanhopend, gij zult ze terugzien,
-vermits gij ze heden gezien hebt. Zij mint u nog immer, vermits
+vermits gij ze heden gezien hebt. Zij mint u No.g immer, vermits
 zij bij u is teruggekomen, vermits zij het waarschijnlijk is,
 die het lekkere maal van gisteravond en de heerenkamers betaald,
 en deze volle beurze op het bed gelegd heeft. De assche zegt mij,
@@ -18590,7 +18590,7 @@ moeite kon blazen, toen ik de trap opklom om te slapen. Om mij te
 lichten hield ik, als een groot heer, eene waskeers in mijne hand,
 en om te slapen had ik den kandeleer op eene schapraai gezet; de deur
 was tegenaan en de schapraai stond dicht bij de deur. Terwijl ik mij
-ontkleedde, bezag ik mijn bed met genoegen, want ik had grooten vaak;
+ontkleedde, bezag ik mijn bed met geNo.egen, want ik had grooten vaak;
 de waskeers werd eensklaps uitgeblazen. Ik hoorde als een ademtocht
 lichte stappen in mijne kamer; doch mits ik meer vaak had dan schrik,
 liet ik mij vallen in 't bed. Ik ging slaap vatten, toen eene stem,
@@ -18642,7 +18642,7 @@ en in zijne plaats, samen met den Paus, over Engeland te regeeren. En
 de moordenaar was verbitterd, omdat dit edele land zoo groot en zoo
 machtig was. Gedurig wendde hij zijn bleeke oogen naar hetzelve,
 en zocht hij het middel om het te verpletten, om vervolgens over de
-wereld te regeeren, de hervormden uit te roeien, en liefst nog de
+wereld te regeeren, de hervormden uit te roeien, en liefst No.g de
 rijke, en have en goed te erven van de slachtofferen.
 
 Maar hij lachte niet.
@@ -18694,15 +18694,15 @@ Lamme sprak:
 
 Doch Uilenspiegel antwoordde niet.
 
---Weldra, sprak Lamme nogmaals, zijn wij aan mijn oude woning en wie
+--Weldra, sprak Lamme No.gmaals, zijn wij aan mijn oude woning en wie
 weet of ik daar mijne vrouw niet zie.
 
 Doch Uilenspiegel antwoordde niet.
 
 --Houten man, zeide Lamme, steenen hert, kan niets u dan bewegen,
-noch de nadering van het plekje, waar gij leefdet als kind, noch de
+No.ch de nadering van het plekje, waar gij leefdet als kind, No.ch de
 dierbare schimmen van den armen Klaas en de arme Soetkin, de beide
-martelaren? Hoezoo! gij zijt weemoedig noch blijde van zin; wie dan
+martelaren? Hoezoo! gij zijt weemoedig No.ch blijde van zin; wie dan
 heeft aldus alle gevoel uit uw herte gerukt? Aanschouw mij, zie hoe de
 angst, de aandoening mijn hert in mijnen buik doen schokken; bezie mij.
 
@@ -18711,13 +18711,13 @@ met gebogen hoofd, met trillende lippen, sprakeloos weenen.
 
 En hij zweeg.
 
-Zonder nog een woord te wisselen, reden zij voort naar Damme;
+Zonder No.g een woord te wisselen, reden zij voort naar Damme;
 zij kwamen de stad langs de Reigerstraat binnen, doch zij zagen
 niemand, ter oorzake van de hitte. De honden lagen op hunne zijde,
 met hangende tong, voor de zullen der deuren. Lamme en Uilenspiegel
 gingen dicht tegen het Schepenhuis, rechtover hetwelk Klaas verbrand
 werd; Uilenspiegel's lippen beefden heviger, doch hij weende niet
-meer. Toen hij noesch over het huis kwam van Klaas, dat nu bewoond
+meer. Toen hij No.esch over het huis kwam van Klaas, dat nu bewoond
 was door een meester-koolbrander, ging hij er binnen, zeggende:
 
 --Herkent gij mij? Hier wil ik rusten.
@@ -18735,7 +18735,7 @@ Toen hij terug beneden was, zeide de meester-koolbrander tot hem:
 --Hier is brood, kaas en bier. Eet als gij honger, drink als gij
 dorst hebt.
 
-Uilenspiegel deed teeken met de hand, dat hij honger noch dorst had.
+Uilenspiegel deed teeken met de hand, dat hij honger No.ch dorst had.
 
 Toen ging hij voort met Lamme, die schrijlings op zijnen ezel bleef,
 terwijl Uilenspiegel den zijnen bij den halster geleidde.
@@ -18762,7 +18762,7 @@ met een teederen, liefderijken glimlach.
 
 En zonder een woord tot hem te richten, vloog Nele hem om den hals. Zij
 ook scheen waanzinnig; zij weende, lachte, en zeide enkellijk,
-blozend van zoet en innig genoegen:
+blozend van zoet en innig geNo.egen:
 
 --Thijl! Thijl!
 
@@ -18776,10 +18776,10 @@ zonder verlegenheid zeide zij:
 
 --Thijl! Thijl! mijn geliefde, ge zijt dus terug!
 
-Lamme stond nog steeds nabij de deur; toen Nele's aandoening een
+Lamme stond No.g steeds nabij de deur; toen Nele's aandoening een
 weinig gestild was, bemerkte zij hem en sprak zij:
 
---Waar heb ik dien dikzak nog gezien?
+--Waar heb ik dien dikzak No.g gezien?
 
 --Het is mijn vriend, antwoordde Uilenspiegel. In mijn gezelschap
 zoekt hij zijn wettige vrouw.
@@ -18803,16 +18803,16 @@ sauspan naar de boerenteenen en naar de prinsessen.
 XLIII.
 
 Omtrent dien tijd ging een meideken van vijftien jaar alleen in vollen
-dag van Heist naar Knokke, langs het duin. Niemand koesterde de minste
+dag van Heist naar KNo.kke, langs het duin. Niemand koesterde de minste
 vrees voor heur, want men wist, dat weerwolven en verdoemde zielen
 alleen uitgaan en bijten des nachts. Zij droeg, in eene tassche,
 acht en veertig zilveren stuivers, wat vier karolusgulden uitmaakt,
 die heure moeder Tonia Pietersen, woonachtig te Heist, schuldig was,
 wegens eene verkooping, aan heuren oom Jan Rapen, woonachtig te
-Knokke. Het meideken, Betkin genaamd, had heure beste kleederen aan,
+KNo.kke. Het meideken, Betkin genaamd, had heure beste kleederen aan,
 en was blij te moede vertrokken.
 
-'s Avonds was Betkin nog niet thuis en heure moeder werd ongerust;
+'s Avonds was Betkin No.g niet thuis en heure moeder werd ongerust;
 doch daar zij ten slotte onderstelde, dat ze bij heuren oom was
 gebleven, bedaarde zij.
 
@@ -18824,7 +18824,7 @@ een naakt meideken liggen, dat gansch uitgeschud was, tot zelfs van
 heur hemde ontdaan, en rondom heur lag bloed. Nader gekomen, zagen zij,
 in heuren armen gebroken nek, het merk van lange, scherpe tanden. Het
 slachtoffer lag op den rug, met de oogen wijd open naar den hemel,
-met den mond insgelijks open, alsof het nog om hulp wou roepen.
+met den mond insgelijks open, alsof het No.g om hulp wou roepen.
 
 Zij bedekten het lichaam van het meideken met een opperste kleed en
 droegen het naar Heist, naar het Schepenhuis. Weldra kwamen aldaar
@@ -18834,7 +18834,7 @@ de Natuur die gemaakt heeft, maar wèl die van een boozen, helschen
 weerwolf, en dat men God diende te bidden om Vlaanderenland van dat
 gedrocht te verlossen.
 
-En, heel het graafschap door, en vooral te Damme, Heist en Knokke,
+En, heel het graafschap door, en vooral te Damme, Heist en KNo.kke,
 werden openbare gebeden bevolen.
 
 En men zag het volk jammerend de kerken afloopen.
@@ -18848,7 +18848,7 @@ En de moeder zei in de kerk zelve:
 --Ik wil naar den weerwolf gaan en hem vaneenscheuren met mijne tanden.
 
 En weenend hitsten de vrouwen heur in heur voornemen op. Sommigen
-zeiden nochtans:
+zeiden No.chtans:
 
 --Gij zoudt niet levend terugkomen.
 
@@ -18860,7 +18860,7 @@ heur bed terwijl zij hunne netten herstelden.
 
 Overwegende, dat de weerwolf een beest is dat leeft van bloed, doch
 geenszins de dooden besteelt, meende de baljuw van Damme, dat het
-ondier zekerlijk moest gevolgd zijn door diepers, die, voor hun snood
+ondier zekerlijk moest gevolgd zijn door diepers, die, voor hun sNo.od
 gewin, rondzwierven langs het strand. Dienvolgens liet hij uitbellen,
 dat hij een iegelijk gelastte en beval, goed gewapend met bussen,
 stokken en anderszins, op zoek te gaan, en alle schooiers en diepers
@@ -18908,7 +18908,7 @@ doch na zonsopgang rees zij eensklaps woedend omhoog. Wij zullen niet
 kunnen in zee steken.
 
 Uilenspiegel was er blijde om, want aldus was hij zeker des nachts
-hulp te krijgen, als zulks noodig mocht zijn.
+hulp te krijgen, als zulks No.odig mocht zijn.
 
 Te Heist ging hij naar den pastoor, denwelken hij den brief van den
 baljuw bestelde.
@@ -19133,7 +19133,7 @@ haren uit, zeggende:
 zal ik met mijne nagelen uitrukken!
 
 Intusschen waren al de visschers, boeren en vrouwlieden van Heist
-bijgekomen, als zij vernomen hadden, dat de weerwolf geen duivel,
+bijgekomen, als zij verNo.men hadden, dat de weerwolf geen duivel,
 maar een man was.
 
 Eenigen droegen lanteernen en toortsen. En allen riepen:
@@ -19154,7 +19154,7 @@ uit mijn wonden.
 beul. Hij moet sterven met zacht vuur, zijne hand afgekapt worden,
 met gloeiende tangen genepen! Hij zal betalen, hij zal betalen.
 
-En zij wilde hem slaan; doch zij viel buiten kennis op het zand als
+En zij wilde hem slaan; doch zij viel buiten kenstudent_id op het zand als
 eene doode; en men liet heur daar liggen totdat zij terug tot zich
 zelve kwam.
 
@@ -19211,7 +19211,7 @@ Toen sprak de baljuw:
 --Geef dat aan de slachtofferen, antwoordde Uilenspiegel.
 
 Lamme en Nele kwamen nader; lachend en weenend van geluk, kuste Nele
-heuren vriend Uilenspiegel; Lamme sprong log als een beer omhoog en
+heuren vriend Uilenspiegel; Lamme sprong logs als een beer omhoog en
 klopte op den buik van zijn vriend, zeggende:
 
 --Dat is een brave, koene en trouwe gezel; 't is mijn vriend,
@@ -19289,7 +19289,7 @@ En iedereen, tot zelfs de rechters, dreef den spot met hem. Toen
 veinsde hij te weenen om het volk te vermurwen. Maar de vrouwen
 lachten.
 
-Gezien de genoegzame gronden tot torture, werd hij veroordeeld om op
+Gezien de geNo.egzame gronden tot torture, werd hij veroordeeld om op
 de pijnbank te worden gezet, totdat hij zou bekennen hoe hij doodde,
 van waar hij kwam, waar de kleederen van zijn slachtofferen waren,
 en de plaats, waar hij zijn geld verborg.
@@ -19300,19 +19300,19 @@ beroerd had zulke afgrijselijke misdaden te bedrijven; hij antwoordde:
 
 --Ik zelf ben Satan, want ik gelijk hem in alles. Reeds toen ik zeer
 klein was,--ik was leelijk en schraal en onbehendig in alle spelen
-en lichaamsoefeningen,--aanzag een iegelijk mij voor eenen onnoozele,
-en werd ik dikwijls geslagen. Knapen, noch meidekens hadden medelijden
+en lichaamsoefeningen,--aanzag een iegelijk mij voor eenen onNo.ozele,
+en werd ik dikwijls geslagen. Knapen, No.ch meidekens hadden medelijden
 met mij. Jongeling geworden, wilde geenerlei meideken weten van mij,
 zelfs niet mits betaling. Toen vatte ik wrok en haat op tegen een
 iegelijk wezen, dat komt van de vrouw. Daarom kloeg ik Klaas aan, dien
 een ieder beminde. En ik beminde alleenlijk Munt, die mijn witte of
 goudgele gezelline was; met Klaas te doen sterven, vond ik profijt en
-plezier. Nadien moest ik, meer nog dan vroeger, leven als een wolf,
+plezier. Nadien moest ik, meer No.g dan vroeger, leven als een wolf,
 en ik droomde van te bijten. Op reize door Brabant, zag ik er de
 wafelijzers van dat land en zei ik bij mij zelven, dat een dergelijk
 ijzer mij zou kunnen dienen als een ijzeren muil. Ha! had ik u bij
-den kraag, gij allen, boosaardige tijgers, die genoegen schept in de
-folteringen eens grijsaards! Ik zou u bijten met nog meerder genoegen
+den kraag, gij allen, boosaardige tijgers, die geNo.egen schept in de
+folteringen eens grijsaards! Ik zou u bijten met No.g meerder geNo.egen
 dan den soldaat en het meideken. Want, als ik heur op het zand, in
 de zonne zoo liefelijk zag slapen met het zakje geld in de handen,
 maakten liefde en medelijden zich meester van mij; doch daar ik te
@@ -19321,10 +19321,10 @@ oud ben en het kind niet kon nemen, beet ik het met de ijzeren tanden.
 De baljuw vroeg hem waar hij woonde; de vischverkooper antwoordde:
 
 --Te Ramskapelle; van daar ga ik naar Blankenberge, naar Heist,
-ja zelfs naar Knokke. Op Zon- en kermisdagen bak ik, met dat ijzer,
+ja zelfs naar KNo.kke. Op Zon- en kermisdagen bak ik, met dat ijzer,
 wafelen naar de wijs van die van Brabant. Het was altijd zuiver en goed
 gesmeerd. En in al de dorpen werd die nieuwigheid uit vreemde gewesten
-zeer goed onthaald. En als het u belieft nog meerder te weten, en hoe
+zeer goed onthaald. En als het u belieft No.g meerder te weten, en hoe
 het komt, dat niemand mij kon herkennen, zal ik u zeggen, dat ik mijn
 aangezicht wit en mijne haren ros verfde. Wat de wolfshuid betreft,
 dewelke gij mij toont met uw wreeden, ondervragenden vinger, die komt
@@ -19338,7 +19338,7 @@ een goede gelegenheid.
 
 De beul gehoorzaamde.
 
---Waar is uw goud? vroeg nog de baljuw.
+--Waar is uw goud? vroeg No.g de baljuw.
 
 --De koning zal het niet weten, antwoordde de vischverkooper.
 
@@ -19350,12 +19350,12 @@ De hangman gehoorzaamde en de vischverkooper schreeuwde:
 --Ik zal niets belijden. Ik sprak reeds te veel: gij zult mij
 verbranden. Ik ben geen tooveraar: waarom plaatst gij mij bij het
 vuur? Mijn voeten bloeden ten gevolge van de brandwonden. Ik zal niets
-zeggen. Waarom nu nog dichter? Zij bloeden, zeg ik u, zij bloeden;
+zeggen. Waarom nu No.g dichter? Zij bloeden, zeg ik u, zij bloeden;
 die schoenen zijn van gloeiend ijzer gemaakt! Mijn goud? welnu, mijn
 eenige vriend op deze wereld is ... trek mij weg van het vuur; het
 is in mijnen kelder te Ramskapelle, in eene doos ... laat mij gaan;
 genade, ontferming, heeren rechters; vermaledijde hangman, neem de
-keersen weg.... Hij brandt mij nog meerder ... het ligt in eene doos
+keersen weg.... Hij brandt mij No.g meerder ... het ligt in eene doos
 met dubbelen bodem en is gewikkeld in een wollen deken, opdat het
 niet rammelen zou, als men de doos schudt; nu heb ik alles gezegd,
 breng mij weg van het vuur!
@@ -19364,7 +19364,7 @@ Als hij van vóór het vuur werd geschoven, lachte hij valschelijk.
 
 De baljuw vroeg hem waarom hij lachte.
 
---Van genoegen, omdat ik verlost ben, antwoordde hij.
+--Van geNo.egen, omdat ik verlost ben, antwoordde hij.
 
 De baljuw zeide tot hem:
 
@@ -19376,9 +19376,9 @@ De vischverkooper antwoordde:
 behalve dat er gaten in waren, in dewelke ik's nachts de ijzeren tanden
 vastschroefde; met den dageraad nam ik ze er uit; de boeren verkozen
 mijne wafelen boven die van de andere kooplieden en hieten ze "wafelen
-met Brabantsche knoopen", ter oorzake van de ledige holten,--waarin
+met Brabantsche kNo.open", ter oorzake van de ledige holten,--waarin
 de tanden geschroefd werden,--en dewelke kleine halfronden, die op
-knoopen geleken, op de wafelen maakten.
+kNo.open geleken, op de wafelen maakten.
 
 Maar de baljuw vervolgde.
 
@@ -19408,7 +19408,7 @@ ik ben arm en oud; ik zal sterven van mijne wonden; verbrandt mij
 toch niet!
 
 Toen werd hij terug naar de vierschaar gebracht, onder den lindeboom,
-om er het vonnis te hooren, in bijzijn van het vergaderde volk.
+om er het vonstudent_id te hooren, in bijzijn van het vergaderde volk.
 
 En als schromelijke moordenaar, dief en godslasteraar, werd hij
 veroordeeld om de tong met een gloeienden priem doorstoken te worden,
@@ -19425,7 +19425,7 @@ En het volk riep:
 
 En hij werd terug naar het Steen gebracht, alwaar men hem vleesch en
 wijn brengen kwam. En hij was blijde, zeggende, dat hij er tot dan
-toe nooit had gegeten en gedronken, maar dat de koning, die zijne
+toe No.oit had gegeten en gedronken, maar dat de koning, die zijne
 goederen erfde, wel dien laatsten maaltijd mocht betalen.
 
 En hij grijnslachte.
@@ -19459,10 +19459,10 @@ Uilenspiegel uitte geen woord; Lamme sprak:
 
 Uilenspiegel antwoordde niet.
 
---Neen, neen, riep het gemeen, hij heeft gelogen, de beul!
+--Neen, neen, riep het gemeen, hij heeft gelogsen, de beul!
 
---Neen, ik heb geenszins gelogen, schreeuwde de vischverkooper, hij
-wierp mij er in, terwijl ik hem om vergiffenis smeekte, en ik kon
+--Neen, ik heb geenszins gelogsen, schreeuwde de vischverkooper, hij
+wierp mij er in, terwijl ik hem om vergiffestudent_id smeekte, en ik kon
 er maar uitgeraken door middel van een schuitje, dat aan den oever
 vastgemeerd lag. Doornat en bibberend, kwam ik met veel moeite naar
 mijne armzalige hut, alwaar ik de koorts had, alwaar niemand mij
@@ -19471,9 +19471,9 @@ oppaste, terwijl ik tusschen leven en dood lag.
 --Gij liegt, sprak Lamme, niemand heeft het gezien.
 
 --Neen, niemand, riep Tonia. In 't vuur, met den beul! Alvorens te
-sterven, wil hij nog een onschuldig slachtoffer maken; in 't vuur,
-hij betale! Hij heeft gelogen! Belijd niet, Uilenspiegel, al mocht
-het nog waar zijn. Er zijn geene getuigen. Hij betale met zacht vuur,
+sterven, wil hij No.g een onschuldig slachtoffer maken; in 't vuur,
+hij betale! Hij heeft gelogsen! Belijd niet, Uilenspiegel, al mocht
+het No.g waar zijn. Er zijn geene getuigen. Hij betale met zacht vuur,
 met gloeiende tangen!
 
 --Bedreeft gij den moord? vroeg de baljuw tot Uilenspiegel.
@@ -19521,7 +19521,7 @@ de pui van het Schepenhuis.
 
 Als hij den dood nabij was, riep hij:
 
---De koning zal mijn goud niet hebben; ik heb gelogen ... Boosaardige
+--De koning zal mijn goud niet hebben; ik heb gelogsen ... Boosaardige
 tijgeren, ik zal weerkomen om u te bijten.
 
 En Tonia riep:
@@ -19553,7 +19553,7 @@ VIERDE BOEK.
 I.
 
 Te Heist, op het duin zijnde, zagen Uilenspiegel en Lamme van Oostende,
-Blankenberge, Knokke, menigvuldige visschersschuiten aankomen,
+Blankenberge, KNo.kke, menigvuldige visschersschuiten aankomen,
 vol gewapende mannen, die, in navolging van de Zeeuwsche Geuzen,
 een zilveren halve maan op hun hoed droegen met deze woorden: Liever
 den Turc als den Paus.
@@ -19674,18 +19674,18 @@ Uilenspiegel antwoordde:
 --Hij eet in de kramen, harde eieren, gerookte paling, gezouten visch,
 zuurtjes en alles wat hij tusschen de tanden kan steken; dit alles
 om zijne vrouw op te zoeken. Waarom zijt gij de mijne niet? Wilt gij
-vijftig gulden van mij? Wilt gij een gouden halssnoer?
+vijftig gulden van mij? Wilt gij een gouden halssNo.er?
 
 Maar zij maakte het teeken des kruises.
 
---Ik ben te verkoopen noch te nemen, zeide zij.
+--Ik ben te verkoopen No.ch te nemen, zeide zij.
 
 --Bemint gij niemand? vroeg hij.
 
 --Ik bemin u als mijn evennaaste; maar vóór alles bemin ik Onzen
 Lieven Heer en Zijne Moeder de Heilige Maria, die mij bevelen in
 kuischheid mijn leven te slijten. Hard en zwaar zijn mijne plichten,
-doch de Heer is ons, armen vrouwen, behulpzaam. Nochtans zijn er die
+doch de Heer is ons, armen vrouwen, behulpzaam. No.chtans zijn er die
 bezwijken. Is uw dikke vriend vroolijk van aard?
 
 Uilenspiegel antwoordde:
@@ -19743,7 +19743,7 @@ vroeg Uilenspiegel:
 
 --Luistert gij naar den wind, die huilt in het want?
 
---Neen, sprak zij nogmaals.
+--Neen, sprak zij No.gmaals.
 
 --Of naar het blijde gejuich van onze dappere matrozen in de naburige
 herberg?
@@ -19870,7 +19870,7 @@ bulderen als de donder? Zie hoe groot en breed hij is, zie zijn hooge
 gestalte! Aanschouw zijn groote handen met kromme nagelen. Zie zijn
 ronde koele oogen: 't zijn arendsoogen en zijn langen, puntigen baard,
 denwelken hij gezworen heeft te laten groeien totdat hij alle papen
-en monniken opgeknoopt heeft, om de beide graven te wreken! Zie eens,
+en monniken opgekNo.opt heeft, om de beide graven te wreken! Zie eens,
 hoe wreed en geducht hij is; gewis doet hij u hangen, zoo gij voortgaat
 met zuchten en klagen: Mijne vrouw! Mijne vrouw!
 
@@ -19901,7 +19901,7 @@ dezelfde week tienmaal verkocht werd, ganschelijk aan den koning kwam.
 En alzoo gingen nering en hanteering naar Dood en naar Ondergang.
 
 En de Geuzen namen den Briel, een versterkte plaats aan de zee,
-die de Bakermat der Vrijheid genoemd werd.
+die de Bakermat der Vrijheid geNo.emd werd.
 
 
 
@@ -19935,7 +19935,7 @@ vaartuig dobberde statig op de wateren. Uilenspiegel zong:
 
     Het zwaard is getogen, harten hoog,
     Vuisten vast; het zwaard is getogen.
-    Weg met den Tienden Penning, den nood, den dood!
+    Weg met den Tienden Penning, den No.od, den dood!
     Ter galge de beul, ter galge de roover!
     Meineedig vorst wil het volk in oproer.
     Het zwaard is getogen voor ons rechten,
@@ -19943,11 +19943,11 @@ vaartuig dobberde statig op de wateren. Uilenspiegel zong:
     Het zwaard is getogen. Slaat op de trom.
 
     Harten hoog, vuisten vast.
-    Weg met den Tienden Penning, weg met snood pardoen.
+    Weg met den Tienden Penning, weg met sNo.od pardoen.
     Slaat op de krijgstrom. Slaat op de trom.
 
 
-... Ja, spitsbroeders en vrienden, ja, te Antwerpen, noesch over het
+... Ja, spitsbroeders en vrienden, ja, te Antwerpen, No.esch over het
 Schepenhuis, hebben zij een groot schavot opgericht, dat met rood
 laken bekleed is; de hertog troont er op als een koning te midden van
 staffieren en soldeniers. Hij wil goedgunstig glimlachen, doch trekt
@@ -19969,8 +19969,8 @@ En Uilenspiegel zong:
     Hertog, hoort ge de stem van het volk,
     't Geweldig rumoer? 't Is de zee die zwelt
     In 't zware gezwoeg der stormen.
-    Geld genoeg, bloed genoeg,
-    Nood genoeg. Slaat op de trom.
+    Geld geNo.eg, bloed geNo.eg,
+    No.od geNo.eg. Slaat op de trom.
 
     't Is de klauw in de bloedende wonde,
     De diefstal na den moord. Moet ge ons goud
@@ -20002,7 +20002,7 @@ En Uilenspiegel zong:
     Wachten op 't zwaard van het onrecht.
     Slaat op de krijgstrom.
 
-    Wie hoort nog in de taveernen
+    Wie hoort No.g in de taveernen
     Het lustig klinken der glazen,
     Of de helle stemmen der deernen,
     Bij benden zingend op straat?
@@ -20045,7 +20045,7 @@ knapen vingen, met vogelteer, de musschen, die op de harde sneeuw
 een schamel stuksken brood kwamen zoeken, en brachten dat wild naar
 de hutten hunner ouders. Op den grijzen hemel staken, onbeweeglijk,
 de geraamten der boomen af, welker takken met sneeuwen kussens waren
-versierd, die insgelijks de daken der hutten en de nok van de muren
+versierd, die insgelijks de daken der hutten en de No.k van de muren
 bedekten, en in dewelke men pooten van katten zag, want die dieren
 maakten in de sneeuw insgelijks jacht op de musschen. Heinde en ver
 waren de weiden verborgen onder die wonderbare vacht, die de aarde
@@ -20057,7 +20057,7 @@ En Katelijne en Nele zaten alleen in hare woning; en Katelijne schudde
 het hoofd en sprak:
 
 --Hans, mijn hart trekt naar u. Gij moet de zevenhonderd karolussen
-teruggeven aan Uilenspiegel, den zoon van Soetkin. Zijt gij nooddruftig
+teruggeven aan Uilenspiegel, den zoon van Soetkin. Zijt gij No.oddruftig
 en kunt gij ze thans niet teruggeven, kom dan toch maar, dat ik uw
 glanzend gelaat zie. Doe het vuur weg, mijn hoofd brandt. Laas! waar
 zijn uw sneeuwen kussen? waar is uw ijskoud lichaam, Hans, mijn
@@ -20105,7 +20105,7 @@ en riep zij vol blijdschap:
 --Hans, mijn geliefde, ik wist wel dat gij zoudt terugkomen. Zoo
 zijt gij schoon, ganschelijk in de panne en in het goud, lijk eene
 zon op de sneeuw! Brengt gij de zevenhonderd karolussen? Zult gij
-nog schreeuwen lijk de nachtuil?
+No.g schreeuwen lijk de nachtuil?
 
 De hoogbaljuw deed den troep edellieden stilstaan en de bleeke
 ruiter sprak:
@@ -20187,7 +20187,7 @@ En de baljuw sprak tot Nele:
 Nele zeide, naar den bleeken jonker wijzend:
 
 --Deze hier kwam alle Zaterdagen in de keet om mijne moeder te zien en
-heur geld af te doen: hij heeft eenen vriend van hem, Hilbert genoemd,
+heur geld af te doen: hij heeft eenen vriend van hem, Hilbert geNo.emd,
 gedood in den akker van Servaas Vander Vichte, niet uit jaloerschheid,
 maar om de zevenhonderd karolussen niet te moeten deelen met hem.
 
@@ -20214,8 +20214,8 @@ zoon, eenen wees, tot ellende; gij, die ongetwijfeld een edelman zijt,
 kwaamt bij ons, werklieden, om mijne moeder een enkele maal een weinig
 geld te brengen en er heur al de andere keeren veel te ontnemen.
 
---Hans, sprak Katelijne, zult gij mij nog bestrijken met de zalve,
-zult gij mij nog naar den Sabbat leiden? Luister naar Nele niet:
+--Hans, sprak Katelijne, zult gij mij No.g bestrijken met de zalve,
+zult gij mij No.g naar den Sabbat leiden? Luister naar Nele niet:
 zij is stout; gij ziet het bloed, de ziel heeft een gat gemaakt en
 wil buiten; fluks zal ik sterven en dan ga ik naar 't voorgeborchte
 der helle, alwaar geen vuur is.
@@ -20223,7 +20223,7 @@ der helle, alwaar geen vuur is.
 --Zwijg, krankzinnige tooveres, zeide de edelman, ik weet niet wat
 gij zeggen wilt.
 
---En nochtans, zeide Nele, zijt gij het, die kwaamt met eenen vriend,
+--En No.chtans, zeide Nele, zijt gij het, die kwaamt met eenen vriend,
 dien gij mij tot man wildet geven; gij weet dat ik van hem niet wilde
 weten; wat heeft hij gedaan, uw vriend Hilbert, wat heeft hij gedaan
 voor zijne oogen, nadat ik er in krabde met mijne nagelen?
@@ -20252,7 +20252,7 @@ de baljuw gebood hun te blijven, en sprak tot de heeren en edellieden:
 de doorluchtige orde van den adel in Vlaanderenland beschermen,
 moet ik, op de beschuldigingen en hoofdzakelijk op die van hekserij,
 uitgebracht tegen messire Joost Damman, denzelven apprehendeeren totdat
-hij geoordeeld en gevonnist worde volgens de wetten en ordonnantiën
+hij geoordeeld en gevonstudent_idt worde volgens de wetten en ordonnantiën
 des Rijks. Geef mij uw zweerd af, messire Joost.
 
 --Heer baljuw, zeide Joost Damman, met grooten hoogmoed en
@@ -20271,7 +20271,7 @@ aan denwelke de beslissing van moeilijke gevallen is voorbehouden;
 en ik gelast en beveel u, op peine als rebellen te worden beschouwd,
 uw zweerd terug in de scheede te steken.
 
-De edellieden gehoorzaamden; doch dewijl messire Joost Damman nog
+De edellieden gehoorzaamden; doch dewijl messire Joost Damman No.g
 aarzelde, riep het gemeen:
 
 --Gerechtigheid, heer, gerechtigheid, hij geve zijn zweerd af.
@@ -20326,9 +20326,9 @@ Zij dwaalde toen links af, zette zich in de sneeuw op de knieën en
 schreeuwde driemaal in de lucht, om de geesten aan te roepen.
 
 Nele langde heur toen de spade, op dewelke Katelijne drie kruiskens
-maakte; vervolgens teekende zij op de bevroren sneeuw de beeltenis van
+maakte; vervolgens teekende zij op de bevroren sneeuw de beeltestudent_id van
 eene doodkist, alsmede drie kruisen, één naar het Oosten, één naar het
-Westen en één naar het Noorden, en sprak: Drij, dat is Mars omtrent
+Westen en één naar het No.orden, en sprak: Drij, dat is Mars omtrent
 Saturnus, en drij is ontdekking onder Venus, de heldere sterre. En
 vervolgens trok zij rondom de doodkist een grooten kring, zeggende:
 
@@ -20348,9 +20348,9 @@ zagen de heer baljuw, zijne officieren, Nele en Katelijne het lijk
 van een jongen man te voorschijn komen, dat wit geworden was als kalk,
 ter oorzake van het zand. Hij was gekleed in grijs lakensch wambuis en
 een eender opperste kleed; zijn zweerd lag aan zijne zijde. Aan zijnen
-gordel had hij eene maliënbeurs, en een breede dolk stak nog in zijn
+gordel had hij eene maliënbeurs, en een breede dolk stak No.g in zijn
 lichaam, onder het hert; en er was bloed op het laken van het wambuis,
-en dat bloed was geloopen tot onder den rug. En de man was nog jong.
+en dat bloed was geloopen tot onder den rug. En de man was No.g jong.
 
 Katelijne sneed zijne hand af en stak ze in heure gordeltasch. En de
 baljuw liet heur begaan, beval heur vervolgens het lijk te ontdoen
@@ -20399,7 +20399,7 @@ Joost Damman, ondervraagd, bekende dat hij zijn vriend Hilbert gedood
 had, in tweegevecht, met het zweerd. Als men hem zei, dat hij gedood
 was met een dolk, antwoordde Joos Damman:
 
---Ik heb hem afgemaakt, omdat hij niet gauw genoeg stierf. Dien moord
+--Ik heb hem afgemaakt, omdat hij niet gauw geNo.eg stierf. Dien moord
 beken ik gereedelijk, vermits ik sta onder de bescherming der wetten
 van Vlaanderen, volgens dewelke, na verloop van tien jaar, de moord
 niet meer vervolgd wordt.
@@ -20438,7 +20438,7 @@ zij met hem gehanteerd heeft; hij is pleger van hekserij, en zij
 is zijne baarschuldige. Men mag dus geenerlei ontferming hebben,
 en ik moet het zeggen, want ik zie dat de schepenen en die van 't
 gemeen te goedertieren zijn jegens de vrouw. In der waarheid heeft zij
-gemoord noch gestolen, noch heeft zij personen of hunlieder beestiaal
+gemoord No.ch gestolen, No.ch heeft zij personen of hunlieder beestiaal
 mishand; ook heeft zij geenerlei zieken met buitengemeene middelen
 genezen, maar enkellijk met gekende geneeskruiden; doch zij heeft
 heure dochter willen overleveren aan den duivel, en als deze in heur
@@ -20466,7 +20466,7 @@ geen menschenvleesch kunnen eten, geene kinderen kunnen dooden om er
 pasteien van te maken en die te verkoopen, gelijk een pasteibakker
 van Parijs deed; had zij de braaien der gehangenen niet kunnen
 afsnijden en meedragen om ze rauw op te eten, aldus plegende beide
-een schromelijken diefstal en eene heiligschennis? En ik vraag aan
+een schromelijken diefstal en eene heiligschenstudent_id? En ik vraag aan
 de vierschaar Katelijne en Joost Damman op de pijnbank te leggen,
 ten einde te weten of zij beiden geenerlei andere misdrijven hebben
 gepleegd dan degene, die reeds gekend en onderzocht zijn. Vermits
@@ -20502,7 +20502,7 @@ der torture. En 's morgens brachten de serjanten de beide gevangenen,
 die schreeuwden van dorst, naar de folterkamer.
 
 Daar werden zij rechtover elkander gezet en ieder gebonden op eene
-bank, bekleed met knoopkoorden, die hen schromelijk pijnigden.
+bank, bekleed met kNo.opkoorden, die hen schromelijk pijnigden.
 
 En ieder moest een glas water drinken, met zout en salpeter er in.
 
@@ -20531,7 +20531,7 @@ Toen zei de baljuw:
 --Ik heb niets meer te zeggen, antwoordde Joost Damman: Gij weet alles.
 
 --Daar hij volherdt in zijn loochenen, zeide de baljuw, zal hij tot
-verdere en volledige belijdenis op de koordebank blijven zitten en
+verdere en volledige belijdestudent_id op de koordebank blijven zitten en
 zal hij dorst lijden, en men zal hem beletten te slapen.
 
 --Ik zal blijven, zei Joost Damman, en mij vermaken met die tooveres
@@ -20583,7 +20583,7 @@ Een schepen, vijand des adels, antwoordde op deze rede:
 
 --Heer baljuw, het is strijdig met de rechten en costumen van den
 lande, proppen te steken in den mond van hen, die men ondervraagt, want
-zij zijn hier om de waarheid te zeggen en gevonnist te worden volgens
+zij zijn hier om de waarheid te zeggen en gevonstudent_idt te worden volgens
 hunne rede. Proppen zijn maar toegelaten wanneer de beschuldigde,
 veroordeeld zijnde, van op het schavot tot het volk spreken wil,
 om het te vermurwen of gisting onder het gemeen te verwekken.
@@ -20592,7 +20592,7 @@ om het te vermurwen of gisting onder het gemeen te verwekken.
 liefste.
 
 --Ha! sprak Joost, gij lijdt, vervloekte heks, eenige schuld van al
-mijne tormenten; maar in deze folterkamer zult gij nog andere smerten
+mijne tormenten; maar in deze folterkamer zult gij No.g andere smerten
 verduren: de keersen, de wipgalg, de stokskens tusschen de vingeren en
 tusschen de teenen. Men zal u, ganschelijk naakt, schrijlings zetten
 op den rug eener doodkist, scherp als het lemmer van een mes, en dan
@@ -20624,7 +20624,7 @@ alles voor eene andere! Wees gevloekt!
 Doch plotseling begon zij te weenen, en zij poogde zich om te keeren
 op de folterbank:
 
---Neen, Hans, zeg dat gij uwe arme dienares noch zult liefhebben, en de
+--Neen, Hans, zeg dat gij uwe arme dienares No.ch zult liefhebben, en de
 aarde zal ik met mijne vingeren openkrabben; een schat zal ik u vinden;
 ja, een schat is verborgen; en ik zal zoeken met het hazelaarstakje,
 hetwelk nederbuigt als het boven metaal wordt gehouden; en ik zal
@@ -20635,7 +20635,7 @@ heeren, een dropje slechts, ik brand in het vuur! Hans, ik weet waar
 hazelaars groeien, maar gij moet wachten tot in den voortijd.
 
 --Zwijg, ellendige, zei Joost Damman, ik ken u niet. Hilbert hebt
-gij genomen voor mij: hij is 't die boven bij u kwam. En, met uw
+gij geNo.men voor mij: hij is 't die boven bij u kwam. En, met uw
 helschen geest, hiet gij hem Hans. Weet dat ik niet Hans heet, maar
 Joost: wij waren van dezelfde grootte, Hilbert en ik; 't was Hilbert,
 waarschijnlijk, die de zevenhonderd karolussen nam. Drinken! mijn
@@ -20658,7 +20658,7 @@ zestien jaar jonger was.
 Vervolgens op heur hoofd en heure borst kloppend, sprak zij:
 
 --'t Is het vuur, dat daar is, dat mijn hert en mijn gezicht
-verschroeit: verwijt het mij niet; weet gij nog dat wij veel van
+verschroeit: verwijt het mij niet; weet gij No.g dat wij veel van
 zout eten hielden, om beter te kunnen drinken, naar gij zeidet? Nu is
 al het zout in ons lijf, mijn beminde, en mijnheer de baljuw drinkt
 wijn. Wij vragen geen wijn: geeft ons water. In de beemde kabbelt het
@@ -20667,9 +20667,9 @@ het verbrandt mij! 't Is water uit de helle!
 
 En Katelijne weende en zij sprak:
 
---Nooit deed ik iemand leed, en iedereen smijt mij in 't
+--No.oit deed ik iemand leed, en iedereen smijt mij in 't
 vuur. Drinken! de straathonden krijgen water; ik ben een kerstene
-vrouw, geeft mij te drinken. Nooit deed ik iemand leed! Geeft mij
+vrouw, geeft mij te drinken. No.oit deed ik iemand leed! Geeft mij
 toch te drinken!
 
 Toen sprak een schepen:
@@ -20695,7 +20695,7 @@ bloed uit.
 En de schepenen zeiden tot elkander:
 
 --Dat is een duivel, en hij zal Joost Damman vermoord hebben en
-zijn aanschijn genomen, om des te veiliger de arme lieden te kunnen
+zijn aanschijn geNo.men, om des te veiliger de arme lieden te kunnen
 bedriegen.
 
 En de baljuw en de schepenen schrikten:
@@ -20734,7 +20734,7 @@ zeven duizend jaar vagevuur meer doen: de Moeder Gods wil het, maar
 Satan verzet er zich tegen. Doch Maria drijft door wat zij wil. Zult
 gijlieden u verzetten tegen heuren wil? Als gij hem goed beziet,
 zult gij merken, dat hij niets meer heeft van zijn duivelschen staat,
-uitgenomen zijn ijskoud lichaam, en ook zijn gezicht, dat glanst lijk,
+uitgeNo.men zijn ijskoud lichaam, en ook zijn gezicht, dat glanst lijk,
 in de oogstmaand, de branding der zee, als donder op handen is.
 
 En Joost Damman sprak:
@@ -20788,7 +20788,7 @@ met gezwollen voeten, want de beul had de koorden te hard gespannen.
 
 Men gaf heur versch water, hetwelk zij gretig dronk, met den beker
 tusschen heure tanden, als een hond doet met een been, zonder hem te
-willen loslaten. Vervolgens gaf men heur nog water, en zij wilde er
+willen loslaten. Vervolgens gaf men heur No.g water, en zij wilde er
 van dragen aan Joost Damman, maar de beul rukte heur den beker uit
 de hand. En zij viel slapend ten gronde, als een blok lood.
 
@@ -20806,9 +20806,9 @@ En hij sloot de oogen, maar de beulsknechten sloegen hem in het
 gezicht.
 
 --Geef mij een mes, riep hij, dat ik al dien gemeenen boeren en
-burgers de les spelle: ik ben een edelman en nooit sloeg men mij in het
+burgers de les spelle: ik ben een edelman en No.oit sloeg men mij in het
 gezicht. Water! laat mij slapen, ik ben onschuldig. Ik ben het niet,
-die de zevenhonderd karolussen stal: 't is Hilbert. Drinken! Nooit
+die de zevenhonderd karolussen stal: 't is Hilbert. Drinken! No.oit
 bedreef ik tooverij of bezwering. Ik ben onschuldig, laat mij
 gaan. Drinken!
 
@@ -20822,7 +20822,7 @@ u niet antwoorden. Drinken! Laat mij slapen! Ik zeg u, dat Hilbert
 alles gedaan heeft.
 
 --Maakt hem los, sprak de baljuw. Brengt hem terug naar het Steen. Maar
-hij zal drinken noch slapen, totdat hij zijne tooverij en bezwering
+hij zal drinken No.ch slapen, totdat hij zijne tooverij en bezwering
 bekend heeft.
 
 En voor Damman was dit een schromelijke foltering. In den kerker
@@ -20844,13 +20844,13 @@ VI.
 Toen was men in de Bloeimaand; de boom der justitie was groen,
 insgelijks groen waren de banken van graszoden, op dewelke de rechters
 waren gezeten. Nele werd ter oorkondschap geroepen. Dien dag moest
-het vonnis uitgesproken worden.
+het vonstudent_id uitgesproken worden.
 
 En het volk: mannen, vrouwlieden, poorters en arbeiders stonden rond
 de vierschaar; en de zonne scheen helder.
 
 Katelijne en Joost Damman werden voor de vierschaar gebracht; en
-Damman zag er nog bleeker uit, ter oorzake van de torture, van den
+Damman zag er No.g bleeker uit, ter oorzake van de torture, van den
 dorst en van de slapelooze nachten.
 
 Katelijne, die zich op heure waggelende beenen niet rechthouden kon,
@@ -20912,7 +20912,7 @@ en siddert over heel zijn lichaam.
 
 Daarop sprak Joost Damman:
 
---Ik verbleek noch ik sidder, kleine heks uit 't gemeen, die op den
+--Ik verbleek No.ch ik sidder, kleine heks uit 't gemeen, die op den
 dood van een edelman aast; maar gij zult er niet in slagen: dat papier
 moet gerot zijn na zestien jaar verblijf in den grond.
 
@@ -20951,7 +20951,7 @@ en andere dergelijke kansspelen. Ik zal u zeggen hoe men zeker is
 altijd geld te winnen: Laat ons duivelen worden, schoone duivelen,
 bemind door vrouwen en meidekens. De schoone en rijke vrouwlieden
 zullen wij nemen en de leelijken en armen daar laten; zij hebben heur
-genoegen maar te betalen. Op die wijze maakte ik in Duitschland, in zes
+geNo.egen maar te betalen. Op die wijze maakte ik in Duitschland, in zes
 maanden, vijfduizend rijksdaalders. De vrouwen zouden zich uitkleeden
 voor den man, dien zij liefhebben; vlied de gierige feeksen, die met
 tegenzin heur pleizier betalen. Wat u betreft, om schoon te wezen en
@@ -20966,7 +20966,7 @@ helle. Dood al wie u hindert: 't zij man, 't zij vrouw of 't zij beest.
 loddege; heure dochter, Nele, een kind van mij, als Katelijne mij
 trouw was, is een lief en beminnelijk meideken; zonder moeite zult
 gij ze nemen; ik schenk ze u, want ik geef niet om bastaards: men
-kan ze nooit met zekerheid voor zijn kroost erkennen. Heure moeder
+kan ze No.oit met zekerheid voor zijn kroost erkennen. Heure moeder
 gaf mij reeds meer dan drie en twintig karolussen, gansch heure
 have. Maar zij verbergt eenen schat, die, als ik het goed voorheb,
 het erfdeel van Klaas is, den ketter, die te Damme levend verbrand
@@ -20984,15 +20984,15 @@ daar leven van de liefde, betaald met schoone rijksdaalders, panne,
 zijde, goud, perelen en juweelen; zoo worden wij, buiten weten van
 onze duivelinnetjes, bemind door de schoonsten onder de schoonen,
 en doen wij heur steeds voor onze liefde betalen. Al de vrouwen zijn
-zot en dwaselijk verknocht aan den man, die in haar het liefdevuur
+zot en dwaselijk verkNo.cht aan den man, die in haar het liefdevuur
 doet ontvlammen, hetwelk God onder heuren gordel stak. Katelijne en
-Nele zullen het nog meer wezen dan iemand, en zullen ons in alles
-gehoorzamen: behoud uwen voornaam, maar voer nooit den naam van uwen
-vader Rijnvisch. Neemt de rechter de vrouwen in hechtenis, dadelijk
+Nele zullen het No.g meer wezen dan iemand, en zullen ons in alles
+gehoorzamen: behoud uwen voornaam, maar voer No.oit den naam van uwen
+vader Rijnvisch. Neemt de rechter de vrouwen in hechtestudent_id, dadelijk
 vertrekken wij zonder dat zij ons kennen of kunnen verraden. Help
 mij, mijne getrouwe. De fortuin lacht de jongelieden toe, zeide Zijne
 Heilige Majesteit Keizer Karel zaliger, dewelke een meester was in
-zaken van liefde en van oorlog".
+zaken van liefde en van oorlogs".
 
 En de griffier hield op met lezen en sprak:
 
@@ -21054,13 +21054,13 @@ Een der edellieden, die Vander Zickele hiet, nam het woord en sprak:
 Rijnvisch, schepene van de keure van Gent. Hij verloor, over een
 vijftiental jaren, een zoon van drie en twintig jaar, een losbol,
 een speler, een luierik; maar men vergaf hem zijne gebreken, om den
-wille van zijn jeugdigen leeftijd. Sedert dien tijd kreeg nooit iemand
+wille van zijn jeugdigen leeftijd. Sedert dien tijd kreeg No.oit iemand
 miede van hem. Ik vraag om het zweerd, den dolk en de beugeltassche
 van den verslagene te zien.
 
 Toen hij die voor zich had, sprak hij:
 
---Op den knop van het hecht van het zweerd en den dolk staan de
+--Op den kNo.p van het hecht van het zweerd en den dolk staan de
 wapenen van het geslacht Rijnvisch, hetwelk voert, in blauw, drie
 zilveren visschen. Die zelfde wapenen zie ik op een gouden schild
 tusschen de maliën der beugeltassche. Welke is die andere dolk?
@@ -21080,8 +21080,8 @@ helpen ons God en al zijne santen!
 
 Toen zei de baljuw:
 
---Gehoord en gelezen de voor de Vierschaar gebrachte getuigenissen
-en oorkonden, is naar rechte ten genoege gebleken, dat Joost
+--Gehoord en gelezen de voor de Vierschaar gebrachte getuigestudent_idsen
+en oorkonden, is naar rechte ten geNo.ege gebleken, dat Joost
 Damman, "gecommitteerd hebbende de crimen van tooverije, doodslag,
 zotmaking van vrouwlieden, diefte van 's konings goedingen, wezende
 de abominabelste zonden die men ter wereld kan bedrijven, schuldig
@@ -21089,8 +21089,8 @@ is aan crimen divinae laesae majestatis, geenszins lijdelijk zonder
 exemplaire pugnitie".
 
 --Dat zegt gij, messire baljuw, hernam Joost, doch bij gebreke aan
-genoegzame bewijzen, kunt gij mij niet veroordeelen; tooveraar ben ik
-niet of was ik nooit; enkellijk speelde ik het spel van den duivel. Wat
+geNo.egzame bewijzen, kunt gij mij niet veroordeelen; tooveraar ben ik
+niet of was ik No.oit; enkellijk speelde ik het spel van den duivel. Wat
 mijn helder gezicht betreft, nu weet gij het middel, dat ik daartoe
 gebruikte. De zalve, hoewel zij bilzenkruid, een vergiftige plant,
 bevat, is enkel slaapverwekkend. Als die vrouw, die een ware tooveres
@@ -21142,7 +21142,7 @@ En in het volk weenden de vrouwlieden en riepen de mannen:
 
 --Genade voor Katelijne!
 
-Op belijdenissen, die Joost Damman na nieuwe folteringen deed, brachten
+Op belijdestudent_idsen, die Joost Damman na nieuwe folteringen deed, brachten
 de baljuw en de schepenen hunne sententie te zijnen opzichte uit:
 hij werd veroordeeld om te worden ontadeld en levend verbrand met
 zacht vuur, totdat de dood er op volgde.
@@ -21159,7 +21159,7 @@ En het volk zeide:
 
 --Hoort hoe hij God vloekt en lastert, hij sterft als een hond.
 
-'s Anderen daags brachten de baljuw en de schepenen hun vonnis uit
+'s Anderen daags brachten de baljuw en de schepenen hun vonstudent_id uit
 ten opzichte van Katelijne: zij werd veroordeeld om de waterproef
 te doorstaan, in de Brugsche vaart. Zoo zij boven dreef, zou zij als
 tooveres worden verbrand; zoo zij zonk en stierf, zou zij beschouwd
@@ -21191,7 +21191,7 @@ vastgemeerd; de hangman en zijne knechts namen dezelve in naam Zijner
 Koninklijke Majesteit. Op hun bevel stapte Katelijne er in: de beul
 stond recht in de boot en hield Katelijne vast, en, op een teeken van
 den provoost met de roede der justitie, smeet hij ze in de vaart. Zij
-spartelde, doch niet lang, en zonk nog roepende:
+spartelde, doch niet lang, en zonk No.g roepende:
 
 --Hans! Hans! help mij!
 
@@ -21224,7 +21224,7 @@ De vrije zee draagt de wakkere vliebooten, op dewelke acht, tien,
 tot twintig ijzeren stukken staan: zij braken dood en vernieling naar
 de verraderlijke Spanjolen.
 
-Hij is een ervaren kanonnier, Thijl Uilenspiegel, zoon van Klaas:
+Hij is een ervaren kaNo.nnier, Thijl Uilenspiegel, zoon van Klaas:
 het is een lust te zien hoe juist hij het stuk richt, hoe goed hij
 mikt, en, als in boter, een gat boort in de schepen der beulen.
 
@@ -21234,12 +21234,12 @@ Liever den Turc als den Paus.
 De matrozen, die hem, vlug als eene kat, met een referein op de lippen,
 op hunne boot zagen springen, ondervroegen hem nieuwsgieriglijk:
 
---Hoe komt het, maat, dat gij er nog zoo jeugdig uitziet, want men
+--Hoe komt het, maat, dat gij er No.g zoo jeugdig uitziet, want men
 zegt, dat het reeds lang geleden is dat gij te Damme ter wereld kwaamt?
 
 --Ik ben geen lichaam, maar een geest, zei hij, en Nele, mijne
 vriendinne, gelijkt mij. Geest van Vlaanderen, Liefde van Vlaanderen,
-zullen wij beiden nooit sterven.
+zullen wij beiden No.oit sterven.
 
 --Maar, zeiden zij, als men u snijdt, bloedt gij toch?
 
@@ -21273,7 +21273,7 @@ trotsch en verwaand en teekende met Gaspard Turk, de verdediger van
 Gorkum, eene capitulatie, bij dewelke Turk, de monniken, poorters en
 soldaten, die binnen de vesting waren, vrijelijk zouden mogen uitgaan
 met den kogel in den mond, het musket op den schouder, met alles
-wat zij zouden kunnen dragen, uitgenomen de goedingen van kerken en
+wat zij zouden kunnen dragen, uitgeNo.men de goedingen van kerken en
 kloosters, die aan de belegeraars moesten komen.
 
 Maar, op bevel van messire Lumey, wederhield kapitein Marinus negentien
@@ -21318,11 +21318,11 @@ gehouden, zijn aan de grofste beleedigingen blootgesteld.
 
 --De assche klopt niet meer op uw hert, spraken zij: ten gevolge van
 de edicten, hebben honderdduizend gezinnen de ambachten, de nijverheid
-onzer landen, overgebracht naar het Noordwesten, naar Engeland; betoon
+onzer landen, overgebracht naar het No.ordwesten, naar Engeland; betoon
 maar medelijden voor de bewerkers van onzen ondergang! Sedert Keizer
 Karel V, Beul I, en, onder den huidigen, bloedigen koning, Beul II,
 stierven honderd achttien duizend menschen den marteldood. Wie droeg de
-keersen bij de begrafenissen, in den moorden in de tranen? Monniken en
+keersen bij de begrafestudent_idsen, in den moorden in de tranen? Monniken en
 Spaansche soldeniers! Hoort gij, hoort gij de zielen der slachtoffers
 niet klagen en kermen in het kille graf?
 
@@ -21371,7 +21371,7 @@ gaf hun te eten en te drinken. "Die zal verraden!" zeiden de slechte
 soldaten. De negentien monniken zaten in het midden, schijnheilig
 vroom en bibberend, hoewel men in de Hooimaand was en de zon helder
 en warm scheen, en een zachte zeewind de zeilen der boot deed zwellen,
-die log en zwaar over de groene golven gleed.
+die logs en zwaar over de groene golven gleed.
 
 Pater Nicolaas sprak toen en zeide tot den loods:
 
@@ -21425,7 +21425,7 @@ vetgemeste tijgeren, die dikbuikige jakhalzen.
 De monniken lieten het hoofd zakken en dorsten niet spreken. Weer
 zag Uilenspiegel hen zitten bibberen.
 
---Wij hebben nog honger, medelijdende soldaat, zeiden zij.
+--Wij hebben No.g honger, medelijdende soldaat, zeiden zij.
 
 Maar de schipper sprak:
 
@@ -21437,7 +21437,7 @@ bier koopen.
 --Eet en drinkt, zeide hij; gij zijt onze gevangenen, doch als ik kan,
 zal ik u redden. Soldatenwoord is gulden woord!
 
---Waarom geeft gij hun dat eten en drinken? Nooit zullen zij u betalen,
+--Waarom geeft gij hun dat eten en drinken? No.oit zullen zij u betalen,
 zeiden de schavuiten.
 
 En stille spekend, fluisterden zij elkander in 't oor:
@@ -21451,14 +21451,14 @@ Zoodra deze de miede ontving, sprong hij te peerd en, nauwelijks
 gekleed en vergezelschapt door eenige gewapende ruiters en
 voetknechten, kwam hij aan de boot.
 
-En nog eens kon Uilenspiegel den wreeden admiraal zien, gekleed als
+En No.g eens kon Uilenspiegel den wreeden admiraal zien, gekleed als
 een heer, die in overvloed baadt.
 
 --Goeden dag, heeren monniken, sprak hij. De handen op! Waar is het
 bloed der heeren van Egmond en Hoorn? Gij toont mij uwe pootjes,
 dat is wel van u....
 
-Een monnik, Leonard genoemd, antwoordde:
+Een monnik, Leonard geNo.emd, antwoordde:
 
 --Doe met ons wat gij wilt. Wij zijn monniken, niemand zal ons
 opeischen.
@@ -21466,10 +21466,10 @@ opeischen.
 --Hij heeft goed gesproken, zeide Uilenspiegel; want vermits de
 monnik afgebroken heeft met de wereld, dewelke vader en moeder,
 broeder en zuster, gade en vriendin is, vindt hij op Gods uur
-niemand, die hem opeischt. Nochtans, Excellentie, wil ik het doen:
+niemand, die hem opeischt. No.chtans, Excellentie, wil ik het doen:
 Bij het teekenen van de overgave van Gorkum, bepaalde kapitein
 Marinus dat die monniken vrij zouden wezen, gelijk al degenen,
-die genomen werden in de citadel en die er uitkwamen. Zij werden er
+die geNo.men werden in de citadel en die er uitkwamen. Zij werden er
 echter zonder reden gevangen gehouden; ik hoor zeggen, dat zij zullen
 gehangen worden. Heer, ootmoediglijk richt ik mij tot u, om hen voor
 te spreken, want ik weet, dat soldatenwoord gulden woord is.
@@ -21525,33 +21525,33 @@ eigenhandig, het opschrift der brieven te geven.
 
 Messire Lumey las:
 
---"Mijnheer en meester Marinus Brand last al den ministers, stadhouders
+--"Mijnheer en meester Marinus Brand last al den mistudent_idters, stadhouders
 en officieren der Vereenigde Provinciën, vrijelijk door te laten enz."
 
 Lumey sloeg met de vuisten op de tafel en scheurde den brief aan
 stukken; hij riep woedend uit:
 
 --Verdoemd, waarmede bemoeit hij zich, die Marinus, die schooier,
-die vóór de inneming van den Briel nog geene graat van een haring te
+die vóór de inneming van den Briel No.g geene graat van een haring te
 vreten had? Hij heet zich mijnheer en meester, en zendt bevelen aan
 mij! Hij last en beveelt! Zeg aan uw meester, dat, mits hij zulk een
 mijnheer en zulk een meester is, welk zoo goed lasten en bevelen kan,
-de monniken op staanden voet zullen opgeknoopt worden, en gij daarbij,
+de monniken op staanden voet zullen opgekNo.opt worden, en gij daarbij,
 als gij niet dadelijk opkraamt!
 
 En met een schop onder de broek, smeet hij hem buiten de kamer.
 
 --Drinken! riep hij. Hebt gij de verwatenheid van dien Marinus
-gezien? Ik ben woedend! Dat men de monniken dadelijk opknoope in
+gezien? Ik ben woedend! Dat men de monniken dadelijk opkNo.ope in
 hunne schuur, en dat men dien Vlaming voor mij brenge, nadat hij hun
 halsrecht bijgewoond heeft. We zullen eens zien of hij mij zal durven
-zeggen, dat ik slecht deed. Alle duivels! waarom zijn hier nog potten
+zeggen, dat ik slecht deed. Alle duivels! waarom zijn hier No.g potten
 en glazen van doen?
 
 En met groot gerucht sloeg hij de bekers en het vaatwerk kapot, en
 niemand durfde hem aanspreken. De knechten wilden de stukken oprapen,
 maar hij liet het niet toe; onmatig ledigde hij de eene flesch na de
-andere, en hij werd nog woedender, want hij liep met groote stappen
+andere, en hij werd No.g woedender, want hij liep met groote stappen
 de kamer op en neer, razend de scherven onder de voeten vertrappend.
 
 Uilenspiegel werd vóór hem gebracht.
@@ -21591,13 +21591,13 @@ bedreven.
 
 Lumey veranderde toen van gedachte en sprak:
 
---Dat hij vergiffenis vrage!
+--Dat hij vergiffestudent_id vrage!
 
 Maar Uilenspiegel bleef rechtstaan en sprak:
 
 --Ik zal het niet doen.
 
---Dat hij ten minste zegge, dat ik geen ongelijk had, riep Lumey nog
+--Dat hij ten minste zegge, dat ik geen ongelijk had, riep Lumey No.g
 blakend van woede.
 
 Uilenspiegel antwoordde:
@@ -21646,7 +21646,7 @@ De hangman wilde gehoorzamen, doch een meideken, heel in 't wit
 gekleed, met een kroontje op 't hoofd, beklom als waanzinnig de
 trappen van het schavot, vloog Uilenspiegel om den hals en zeide:
 
---Die man is de mijne, ik neem hem tot echtgenoot!
+--Die man is de mijne, ik neem hem tot echtgeNo.ot!
 
 En het volk juichte toe, en de vrouwlieden riepen:
 
@@ -21658,7 +21658,7 @@ Treslong antwoordde:
 
 --Volgens de costumen en gebruiken van de stede, is het recht en wet,
 dat een jonge dochter, maagd of ongehuwd, een man van de koord redt,
-als zij hem aan den voet van de galge tot echtgenoot neemt.
+als zij hem aan den voet van de galge tot echtgeNo.ot neemt.
 
 --God is met hem, zeide Lumey; maak hem los!
 
@@ -21684,7 +21684,7 @@ En hij toog henen.
 
 Treslong naderde toen en sprak:
 
---Brave Vlaming, wilt gij op onze schepen nog dienen, als gij
+--Brave Vlaming, wilt gij op onze schepen No.g dienen, als gij
 getrouwd zijt?
 
 --Ja, messire, antwoordde Uilenspiegel.
@@ -21702,7 +21702,7 @@ En hij gaf heur twee gulden voor de bruiloft.
 
 En Lamme, die weende en lachte van blijdschap, zei:
 
---Hier zijn nog drie gulden: wij zullen lekker gastreeren; ik
+--Hier zijn No.g drie gulden: wij zullen lekker gastreeren; ik
 trakteer. Komt, we gaan naar den Gouden Kam. Hij is niet dood, mijn
 vriend! Vive le Geus!
 
@@ -21714,9 +21714,9 @@ En Uilenspiegel zeide tot Nele:
 
 --Liefste, nu zijt ge bij mij. Hoezee! zij is hier, in levenden
 lijve, met hart en met ziel, mijn zoete vriendin. Ho! die zachte
-oogen en die schoone roode lippen, over dewelke nooit anders dan
+oogen en die schoone roode lippen, over dewelke No.oit anders dan
 goede woorden kwamen! Zij redde mij 't leven, de welbeminde! Op onze
-schepen zult gij de pijp der verlossing bespelen. Herinnert gij u nog
+schepen zult gij de pijp der verlossing bespelen. Herinnert gij u No.g
 ... doch neen.... Voor ons is thans blijdschap en vreugde, voor mij
 uw gezichtje, dat zoet is als de bloemen in de Zomermaand. Ik ben in
 het hemelrijk! Maar, zeide hij, gij weent....
@@ -21759,16 +21759,16 @@ lekker zijn, 's morgens? Uw mond is veel zoeter!
 IX.
 
 Evenals hunne vrienden en gezellen, hadden Uilenspiegel, Lamme en
-Nele, den kloosters het goed teruggenomen, dat deze vergaard hadden,
-door middel van begankenissen, valsche mirakelen en andere Roomsche
-mommerijen, ten koste van 't onnoozele volk. Dit was in strijd met
+Nele, den kloosters het goed teruggeNo.men, dat deze vergaard hadden,
+door middel van begankestudent_idsen, valsche mirakelen en andere Roomsche
+mommerijen, ten koste van 't onNo.ozele volk. Dit was in strijd met
 de bevelen van den Zwijger, den prins van de vrijheid, maar het
-geld diende voor de kosten des oorlogs. Lamme Goedzak vergenoegde
-zich niet met het geld, doch hij roofde nog in de kloosters hespen,
+geld diende voor de kosten des oorlogss. Lamme Goedzak vergeNo.egde
+zich niet met het geld, doch hij roofde No.g in de kloosters hespen,
 worsten, bottels bier, flesschen wijn; niet zelden kwam hij terug met
 eene weitasch vol gevogelte, kalkoenen, ganzen, kapoenen en kiekens
 op den buik en met eenige monnikenverkens en kloosterkalveren achter
-zich aan een touw. En dit krachtens het oorlogsrecht, naar hij zeide.
+zich aan een touw. En dit krachtens het oorlogssrecht, naar hij zeide.
 
 Vol blijdschap bij elke verovering, bracht hij zijn buit naar het
 vaartuig om er lekker mee te smullen; maar hij deed bitter zijn
@@ -21890,8 +21890,8 @@ gerookt vleesch; ja alles: gedroogde visch, kaas, mosterdzaad, zout,
 boonen, erwten, gort, azijn, olie, vet, hout en kolen. Ons komt men
 verbieden het beestiaal te nemen van wie hoegenaamd, 't zij poorter,
 abt of edelman. Wij eten haring en drinken kort bier. Laas! niets heb
-ik nog: noch liefde der vrouw, noch goeden wijn, noch dobbel bruinbier,
-noch lekkere spijzen. Waar is hier onze vreugde?
+ik No.g: No.ch liefde der vrouw, No.ch goeden wijn, No.ch dobbel bruinbier,
+No.ch lekkere spijzen. Waar is hier onze vreugde?
 
 --Ik ga het u zeggen, Lamme, antwoordde Uilenspiegel. Oog om oog, tand
 om tand: te Parijs hebben ze, in den Bartholomeusnacht, tienduizend
@@ -21906,17 +21906,17 @@ van het bloed, en de raven vielen bij zwermen op de stad neder. Te
 La Charité, te Rouaan, Toulouse, Lyon, Bordeaux, Bourges, Meaux was
 de slachting afgrijselijk. Ziet gij die benden volgekropte honden
 liggen omtrent de lijken? Hunne tanden zijn moede. De vlucht van de
-raven is log, zoodanig is heure maag overlast met het vleesch van de
+raven is logs, zoodanig is heure maag overlast met het vleesch van de
 slachtofferen. Hoort gij, Lamme, de stemme der zielen, die dorsten
 naar wraak? Ontwaak, Vlaming. Gij spreekt van uwe vrouw. Ik geloof
-niet dat ze ontrouw is, maar enkel waanzinnig, en zij bemint u nog
+niet dat ze ontrouw is, maar enkel waanzinnig, en zij bemint u No.g
 steeds, arme vriend: zij bevond zich niet te midden dier hofdamen,
 dier wulpsche vampieren, welke, den nacht zelven der slachting, met
-heur fijne handjes de lijken ontblootten. En zij lachten van genot,
+heur fijne handjes de lijken ontblootten. En zij lachten van geNo.t,
 die adellijke hoeren! Verheug u, mijn vriend, niettegenstaande uwe
-visch en uw kort bier. Is de nasmaak van haring wat flauw, flauwer nog
+visch en uw kort bier. Is de nasmaak van haring wat flauw, flauwer No.g
 is de reuk van die laagheid! Zij, die gemoord hebben, gastreeren nu;
-en met hunne handen, waar nog bloed aan kleeft, ziet men ze vette
+en met hunne handen, waar No.g bloed aan kleeft, ziet men ze vette
 ganzen voorsnijden, om de vleugels, de billen en de stuit te bieden
 aan schoone freules van Parijs. Zoo even tastten die jonkvrouwen naar
 ander vleesch, naar koud vleesch!
@@ -21999,18 +21999,18 @@ vuurroode wangen schrijlings op eene geit; met heur bloote borsten,
 heur halfgeopend kleed, heur wulpsche oogen, strekte zij zich ontuchtig
 uit naast een oude jodin, die roestige nagelen opraapte, en een dikke,
 opgezwollen vrouw, die nederviel telkens dat zij heur rechthielp,
-terwijl een magere man beiden razend sloeg. Noch de dikke vrouw,
-noch hare roodwangige gezellin sloegen weder. Midden onder hen zat
+terwijl een magere man beiden razend sloeg. No.ch de dikke vrouw,
+No.ch hare roodwangige gezellin sloegen weder. Midden onder hen zat
 een monnik worsten te eten. Eene vrouw, die ten gronde lag, kroop als
 eene slang tusschen de anderen. Zij beet de oude jodin ter oorzake
-van hare nagelen, de opgeblazen vrouw omdat zij te veel genoegen had,
+van hare nagelen, de opgeblazen vrouw omdat zij te veel geNo.egen had,
 de roodwangige vrouw ter oorzake van den vochtigen glans heurer oogen,
 den monnik om zijne worsten, en de magere vrouw ter oorzake van haren
 schepter. En allen vochten weldra met elkander.
 
 Toen zij voorbijvoeren, was het gevecht verschrikkelijk op de zee,
 in den hemel en op de aarde. Het regende bloed. De schepen werden
-geslecht met bijlen, met bussen, met kanonnen. De stukken vlogen in
+geslecht met bijlen, met bussen, met kaNo.nnen. De stukken vlogsen in
 de lucht, te midden van den rook van het kruit. Op de aarde stieten
 de heiren tegen elkander als muren van staal. Steden, dorpen, oogsten
 brandden onder kreten en tranen; hooge torens, als kantwerk van steen,
@@ -22020,10 +22020,10 @@ ruiters, dicht bijeengedrongen als benden mieren, met het zweerd in
 de hand, de pistool in de vuist, sloegen de mannen, de vrouwlieden
 en kinderen. Eenigen kapten bijten in 't ijs en smeten de grijsaards
 levend onder de schotsen; anderen sneden de borsten der vrouwen af en
-strooiden peper in de gapende wonden; anderen nog hingen de kinderen
+strooiden peper in de gapende wonden; anderen No.g hingen de kinderen
 in de schoorsteenen op. Zij, die moede van slaan waren, verkrachtten
 een meideken of eene vrouw, dronken, dobbelden, en roerden stapels
-goudstukken--vrucht van de plundering--met hunne handen, waaraan nog
+goudstukken--vrucht van de plundering--met hunne handen, waaraan No.g
 bloed kleefde.
 
 De met sterren gekroonde zeven riepen: "Genade voor de arme wereld!"
@@ -22069,7 +22069,7 @@ En de kreet werd herhaald door geheel de Geuzenvloot.
 En Uilenspiegel zeide tot Nele:
 
 --Een grijze tint kleurt de zee en den hemel. De lanteernen flikkeren
-nog slechts zwak; de ochtendschemering breekt aan, de wind wordt
+No.g slechts zwak; de ochtendschemering breekt aan, de wind wordt
 frisscher, de baren werpen heur schuim over 't dek van de schepen, een
 felle regen valt, doch eindigt weldra, de zon verrijst in volle gloor
 en verguldt de toppen der golven: dat is uw glimlach, Nele, frisch als
@@ -22102,7 +22102,7 @@ met hun enterbijlen in de hand, springen op het dek van de schepen,
 welke weldra vol liggen met afgekapte armen en beenen, die men, na het
 gevecht, bij manden in den vloed werpen moet. De forten schieten naar
 hen; zij lachen er mee, en onder den kreet van: "Vive le Geus", nemen
-zij in de Spaansche bodemen, kruit, kanonnen, kogels en koren. Als
+zij in de Spaansche bodemen, kruit, kaNo.nnen, kogels en koren. Als
 de vaartuigen geledigd zijn, verbranden zij die; dan varen zij naar
 Vlissingen, en laten ze walmen en uitbranden in de reede.
 
@@ -22153,22 +22153,22 @@ met sneeuw bezwangerde lucht, beiaard!
 ... Wij hebben slechts zwakke muren en onze grachten zijn gemaakt naar
 de oude wijs. Veertien donderbussen braken hare zes en veertigponders
 naar de Kruispoort. Stelt mannen daar, waar steenen ontbreken. De
-nacht komt, een ieder werkt, 't is alsof het kanon zich hier nimmer
+nacht komt, een ieder werkt, 't is alsof het kaNo.n zich hier nimmer
 hooren liet. Naar de Kruispoort hebben zij zeshonderd tachtig bommen
 geschoten; naar Sint-Janspoort, zeshonderd vijf en zeventig. Die
 sleutels openen niet, want ziet, daarachter verheft zich een nieuw
 bolwerk. Luidt, klokken; werp, beiaard, uw blijde tonen in de
 bezwangerde lucht!
 
-... Het kanon beschiet, beschiet altoos de muren, steenen springen er
-af, muurvlakken storten neer. De bres is breed genoeg om eene compagnie
+... Het kaNo.n beschiet, beschiet altoos de muren, steenen springen er
+af, muurvlakken storten neer. De bres is breed geNo.eg om eene compagnie
 in front door te laten. Zij schreeuwen: "Bestorming! doodt! doodt!" Zij
 wagen de beklimming, zij zijn met tienduizend; laat ze komen over
-de grachten met hunne bruggen. Onze kanonnen staan gereed. Daar is
-de kudde, die moet sterven. Groet hen, kanonnen der vrijheid! Zij
+de grachten met hunne bruggen. Onze kaNo.nnen staan gereed. Daar is
+de kudde, die moet sterven. Groet hen, kaNo.nnen der vrijheid! Zij
 groeten: de kettingkogels, de stormhoepels, de brandende pikkransen
 vliegen en fluiten, boren en kappen in het gros der belegeraars, die
-nederzijgen of in wanorde vluchten. Vijftienhonderd dooden vervullen
+nederzijgen of in waNo.rde vluchten. Vijftienhonderd dooden vervullen
 de grachten. Luidt, klokken, en gij, beiaard, werp uw blijde tonen
 in de bezwangerde lucht!
 
@@ -22210,7 +22210,7 @@ en de magistraat daarachter, gevolgd door het voetvolk, dat waakt op de
 bres. Een brief, een brief van den zoon van den bloedigen hertog! Is
 't de dood, dien hij ons meldt? neen, 't is het leven aan allen,
 die zijn in de stede. O, onverbeide genade, o leugen wellicht! Zult
-ge nog zingen, blijde beiaard? Zij komen de stede binnen....
+ge No.g zingen, blijde beiaard? Zij komen de stede binnen....
 
 Uilenspiegel, Lamme en Nele hadden den dos van de Duitsche soldaten
 aangetrokken, die met hen, ten getale van zeshonderd, opgesloten
@@ -22251,7 +22251,7 @@ strafplaats zullen tiegen.
 --Driehonderd soldaten werden gehangen op de Markt, zeiden zij. Weldra
 is 't uwe beurt. Geuzen en galgen hooren immer bijeen.
 
-Den volgenden avond, kwamen zij nog met een brood voor zes man.
+Den volgenden avond, kwamen zij No.g met een brood voor zes man.
 
 --Vier hoogpoorters, zeiden zij, werden onthalsd. Tweehonderd acht
 en veertig soldaten werden twee aan twee gebonden en in de zee
@@ -22302,7 +22302,7 @@ stilstaan. Sommige straten waren rood van 't bloed; en zij stapten naar
 
 Hier en daar waren de weiden bemorst met plassen bloed; overal was er
 bloed op de muren gespat. De raven kwamen bij zwermen van alle kanten;
-de zonne verborg zich in een bed van dampen, de hemel was nog helder,
+de zonne verborg zich in een bed van dampen, de hemel was No.g helder,
 en in het diepste deszelven ontwaakten schuchter de sterren. Eensklaps
 hoorden zij een hertverscheurend gehuil.
 
@@ -22326,7 +22326,7 @@ dat door hem werd vergoten; kon ik, na duizenden folteringen, hem het
 hert uit de borst rukken en hem dit rot en giftig ingewand rauw doen
 eten! Dan zou hij voorzeker, van het leven naar den dood tiegend,
 in de solferkolk vallen, alwaar de duivel het hem zonder ophouden
-gelieve te doen eten en nog te doen eten. En aldus tot in de eeuwigheid
+gelieve te doen eten en No.g te doen eten. En aldus tot in de eeuwigheid
 der eeuwigheden!
 
 --Amen! zeiden Uilenspiegel en Nele.
@@ -22427,7 +22427,7 @@ Terwijl zij in de reede kruisten, kwam eene koopvaardijvloot van
 Lissabon, welker gezagvoerder niet wist, dat Vlissingen in de macht
 der Geuzen gevallen was. Men beveelt hem het anker te werpen, de vloot
 wordt omsingeld. Vive le Geus! Pijpen en trommen bevelen de entering;
-de kooplieden hebben kanonnen en pieken, bijlen en bussen.
+de kooplieden hebben kaNo.nnen en pieken, bijlen en bussen.
 
 Bommen en kogelen regenen op de schepen der Geuzen. Hunne busschutters,
 verborgen in de schans rondom den grooten mast, vellen, zonder gevaar
@@ -22435,15 +22435,15 @@ voor zich zelven, bij elk schot eenen man neer. De kooplieden vallen
 als vliegen.
 
 --Helpt mij, vrienden! zeide Uilenspiegel tot Lamme en Nele. Daar
-zijn specerijen, juweelen, kostbaarheden, suiker, muskaatnoten,
+zijn specerijen, juweelen, kostbaarheden, suiker, muskaatNo.ten,
 kruidnagelen, gember, realen, dukaten, schoone, blinkende gouden
 lammeren. Daar zijn meer dan vijfhonderd duizend geldstukken. De
-Spanjool betaalt de kosten des oorlogs. Laat ons drinken! Zingen wij
+Spanjool betaalt de kosten des oorlogss. Laat ons drinken! Zingen wij
 de misse der Geuzen, dat is het gevecht!
 
 En Uilenspiegel en Lamme liepen overal rond lijk leeuwen. Buiten het
 bereik van de kogels, speelde Nele op de pijp, in de schans. Heel de
-vloot werd genomen.
+vloot werd geNo.men.
 
 Als de dooden geteld werden, vond men er duizend langs de zijde der
 Spanjaards, driehonderd langs den kant van de Geuzen; onder hen bevond
@@ -22455,7 +22455,7 @@ Treslong hem geerne toestond. En hij hield hun de volgende rede:
 --Messire kapitein en gij, maats, wij hebben daar vele specerijen
 geërfd, en Lamme, onze dikzak, hier tegenwoordig, vond steeds dat
 de arme doode, die dáár ligt,--God hebbe zijne ziel,--niet ervaren
-genoeg was in de konsten van zieden en braden. Zoo gij hem als
+geNo.eg was in de konsten van zieden en braden. Zoo gij hem als
 kok wildet aanstellen, zou hij u hemelsche stoverije en goddelijke
 soezels bereiden.
 
@@ -22476,7 +22476,7 @@ Treslong en de anderen riepen:
 
 --Leve Lamme! gij hebt recht, wet ende macht!
 
---Doch, zeide hij, nog een nederige bede moet ik u doen: ik ben vet,
+--Doch, zeide hij, No.g een nederige bede moet ik u doen: ik ben vet,
 groot en struisch, diep is mijn buik, diep mijne maag; mijn arme
 vrouw--God geve ze mij weder--placht mij altijd twee portiën te geven,
 in stede van eene: verleent mij dezelfde gunste.
@@ -22506,13 +22506,13 @@ de edele kookkunst nagelaten hebben, zoo goed als mij mogelijk is,
 de vleezen, kiekens, ganzen, mitsgaders kalkoenen te bereiden, die
 Fortuna ons zal zenden; ik zweer te zullen voeden: den gezegden messire
 kapitein Treslong, zijn stuurman, wezende mijn vriend Uilenspiegel,
-en u allen, bootsman, loods, schieman, maats, soldaten, kanonniers,
+en u allen, bootsman, loods, schieman, maats, soldaten, kaNo.nniers,
 keldermeester, scheepsmaker, lijfjonker van den kapitein, chirurgijn,
 hoornblazer, matrozen en wie ook genaamd. Is het gebraad te rauw,
 heeft het gevogelte geen smakelijk uitzicht; verspreidt de soep een
 flauwen geur, wat de voorbode is eener slechte spijsvertering; zet
 de geur van de sausen u niet aan in de keuken te dringen, behoudens
-mijn oorlof nochtans; maak ik u niet allen blijmoedig en wel te pas,
+mijn oorlof No.chtans; maak ik u niet allen blijmoedig en wel te pas,
 dan zal ik mijn edel ambt nederleggen, mij onbekwaam oordeelende
 langer in de keuken te tronen. Zoo helpe mij God en zijne santen in
 deze wereld en ook in de andere!
@@ -22558,7 +22558,7 @@ de golven klotsen er tegen, de baren besproeien ze met schuim.
 
 Zij varen, zij wiegen, zij vliegen op den stroom, de fiere schepen
 der Geuzen, met de zeilen in 't water, snel als de wolken gejaagd
-door den Noordenwind. Hoort gij hoe hun voorsteven klieft door de
+door den No.ordenwind. Hoort gij hoe hun voorsteven klieft door de
 baren? God der vrije mannen, vive le Geus!
 
 Huiken, vliebooten, boeiers, poonen, vlug als de wind, die het orkaan
@@ -22591,15 +22591,15 @@ Heeren, voelde hij geen de minste vreugd in zijn hert.
 
 Maar Uilenspiegel, Lamme en Nele zongen als lijsters, waagden bestendig
 hun leven; God schiep den dag en zij gingen er door, en zij vonden
-meer genoegen in het uitdooven van eenen brandstapel, dan de zwarte
+meer geNo.egen in het uitdooven van eenen brandstapel, dan de zwarte
 koning vreugde smaakte in het verbranden van gansch eene stad.
 
 In dien tijd ook was Willem de Zwijger, Prins van Oranje, gedwongen
 messire Lumey, graaf van der Marck, zijnen graad van admiraal te
 ontnemen, uit oorzake van de ijselijke wreedheden, die hij bedreef. Hij
-benoemde messire Bouwen Ewoutsen Worst in zijne plaats. Hij zag mede
+beNo.emde messire Bouwen Ewoutsen Worst in zijne plaats. Hij zag mede
 naar middelen uit om den boeren het koren te betalen, dat de Geuzen
-hadden genomen; om de gedwongen schattingen terug te geven, die
+hadden geNo.men; om de gedwongen schattingen terug te geven, die
 door dezen gelicht waren; om den Roomschen, gelijk een iegelijk, de
 vrije beoefening van hunnen godsdienst te schenken, zonder vervolging
 of nadeel.
@@ -22615,7 +22615,7 @@ rinkelen de klinkaards, flikkeren de bussen der geweren.
 
 --Nu, sprak Uilenspiegel, slaat op de trom van de zege, slaat de
 trom van de vreugde! Vive le Geus! Spanje is verslagen, de vampier
-is getemd. Aan ons de zee, Brielle is genomen! Aan ons heel de kust
+is getemd. Aan ons de zee, Brielle is geNo.men! Aan ons heel de kust
 van Nieuwpoort tot Helder, met Oostende, Blankenberge, de Zeeuwsche
 eilanden, de monden der Schelde, de monden der Maas, de monden van
 den Rijn! Aan ons Texel, Vlieland, Terschelling, Ameland, Rottum en
@@ -22632,13 +22632,13 @@ Steenwijk vallen in onze handen met Oudewater, Gouda en Leiden.... Vive
 le Geus!
 
 ... Aan ons Buren, Enkhuizen! Ja, Amsterdam, Schoonhoven, Middelburg
-zijn nog in onze macht niet. Doch alles komt op tijd voor geduldige
+zijn No.g in onze macht niet. Doch alles komt op tijd voor geduldige
 klingen.... Vive le Geus!
 
 ... Laat ons Spaanschen wijn drinken! Laat ons drinken uit de
 kelken, uit dewelke zij het bloed van de slachtoffers dronken: Wij
 gaan langs de Zuiderzee, langs stroomen, rivieren en vaarten; wij
-hebben Noord-Holland, Zuid-Holland en Zeeland; wij zullen ook Oost-
+hebben No.ord-Holland, Zuid-Holland en Zeeland; wij zullen ook Oost-
 en West-Friesland nemen; Brielle zal de wijkplaaats wezen voor onze
 vloot, de bakermat der vrijheid.... Vive le Geus!
 
@@ -22651,8 +22651,8 @@ Henegouwen, Brabant, Luxemburg, Limburg, Namen, Luik, de vrije,
 vurige stede, allen! Het bloed kiemt en rijst. De oogst is rijp voor
 de zeis.... Vive le Geus!
 
-... Aan ons de Noordzee, de wijde zee van het Noorden! Aan ons de
-goede kanonnen, de slanke schepen, het stoutmoedige heir van de
+... Aan ons de No.ordzee, de wijde zee van het No.orden! Aan ons de
+goede kaNo.nnen, de slanke schepen, het stoutmoedige heir van de
 dappere zeelieden: edelen, poorters en arbeiders, die de vervolging
 ontvluchten. Aan ons, allen, die vereenigd opstaan voor het werk van
 de vrijheid.... Vive le Geus!
@@ -22679,17 +22679,17 @@ zijn schip de gezagvoerders der hulken en vliebooten, en samen met
 hen ook Uilenspiegel.
 
 --Nu, zei de admiraal, eerst tot dezen sprekend, de Prins wil uw
-goede en trouwe diensten erkennen en benoemt u tot gezagvoerder op
+goede en trouwe diensten erkennen en beNo.emt u tot gezagvoerder op
 het vaartuig den Briel. Hier hebt gij uwe aanstelling op perkament.
 
 --God zegene U, heer admiraal, antwoordde Uilenspiegel; ik zal zoo
 goed gezag voeren als mij mogelijk is, en aldus gezag voerende, hoop
 ik wel, met Gods hulp, Spanje het gezagvoerderschap te ontnemen over
-Vlaanderen en Holland: ik wil zeggen over Zuid- en Noord-Nederland.
+Vlaanderen en Holland: ik wil zeggen over Zuid- en No.ord-Nederland.
 
 --Goed zoo, zei de admiraal. En nu, voegde hij er bij, tot al de
 aanwezigen sprekend: moet ik u zeggen, dat die van het katholieke
-Amsterdam van zins zijn Enkhuizen te belegeren. Zij zijn nog het IJ
+Amsterdam van zins zijn Enkhuizen te belegeren. Zij zijn No.g het IJ
 niet uitgevaren: wij zullen kruisen vóór deze vaart, zoodat wij ze
 sluiten, en elken bodem overvallen, die zijnen romp in de Zuiderzee
 durft vertoonen.
@@ -22717,12 +22717,12 @@ den helderen hemel; die van Amsterdam verroerden zich niet.
 
 Eensklaps zag Uilenspiegel zijn vriend den kok op het dek stormen
 en den scheepsjongen--een jongen snaak, ervaren in de Fransche en
-in de Vlaamsche taal, maar nog meer in het smullen--achternazetten,
+in de Vlaamsche taal, maar No.g meer in het smullen--achternazetten,
 met zijn grooten houten pollepel in de hand.
 
 --Nietdeug, zeide Lamme, duchtig met zijnen stoklepel slaande,
 dacht gij dan, zonder eenige straf, voorbarig mijne stoverije op te
-peuzelen? Klim hoog in den mast en zie of er nog geene beweging komt
+peuzelen? Klim hoog in den mast en zie of er No.g geene beweging komt
 op de schepen van Amsterdam; wilt ge wèldoen?
 
 Maar de jongen antwoordde:
@@ -22733,7 +22733,7 @@ Maar de jongen antwoordde:
 hebt? Dievengebroed, als gij niet omhoog klimt, laat ik u geeselen. En
 uw Fransch zal u niet redden.
 
---'t Is een schoone tale, zeide de knaap, tale van minne en van oorlog.
+--'t Is een schoone tale, zeide de knaap, tale van minne en van oorlogs.
 
 En hij klom in den mast.
 
@@ -22741,7 +22741,7 @@ En hij klom in den mast.
 
 De scheepsjongen antwoordde:
 
---Ik zie niets in de stad noch op de schepen.
+--Ik zie niets in de stad No.ch op de schepen.
 
 En beneden gekomen, sprak hij:
 
@@ -22754,7 +22754,7 @@ De jongen, die weder in den mast was geklommen, riep eensklaps:
 
 --Lamme! Lamme! daar sluipt een dief in uwe keuken!
 
---Daar is geen nood van, antwoordde Lamme, de sleutel steekt in
+--Daar is geen No.od van, antwoordde Lamme, de sleutel steekt in
 mijne tassche.
 
 Toen nam Uilenspiegel zijnen vriend ter zijde en sprak:
@@ -22779,13 +22779,13 @@ keer terug naar uw schip.
 En Uilenspiegel ging henen.
 
 's Nachts woedde een hevige sneeuwstorm; maar weldra blies de wind
-uit Noorwegen, de zee vroor toe, zij was effen als een vloer. De
+uit No.orwegen, de zee vroor toe, zij was effen als een vloer. De
 admiraal zag dit schouwspel.
 
 In de vrees, dat die van Amsterdam de schepen in brand zouden steken,
 beval hij den soldaten hunne schaatsen in gereedheid te houden,
 voor het geval dat zij buiten en rondom de schepen moesten vechten,
-en den kanonniers de kogels bij hoopen naast de affuiten te leggen,
+en den kaNo.nniers de kogels bij hoopen naast de affuiten te leggen,
 de stukken te laden en de lonten gedurig in brand te houden.
 
 Maar die van Amsterdam kwamen niet.
@@ -22794,7 +22794,7 @@ En aldus zeven dagen lang.
 
 Tegen den avond van den zevenden dag beval Uilenspiegel, dat een goed
 festijn gegeven werd aan de matrozen en soldaten, om hen te wapenen
-tegen den scherpen wind, die woei uit het Noorden.
+tegen den scherpen wind, die woei uit het No.orden.
 
 Maar Lamme zeide:
 
@@ -22803,8 +22803,8 @@ Maar Lamme zeide:
 --Vive le Geus! zeiden zij. Dit zal ons een vastenfestijn zijn,
 in afwachting van het uur van 't gevecht.
 
---Dat nog zoo gauw niet zal slaan, zeide Lamme. Die van Amsterdam
-zullen komen om onze schepen te verbranden, maar dezen nacht nog
+--Dat No.g zoo gauw niet zal slaan, zeide Lamme. Die van Amsterdam
+zullen komen om onze schepen te verbranden, maar dezen nacht No.g
 niet. Eerst zullen ze te hoop moeten komen rondom het vuur, en daar
 menigen beker warmen wijn ledigen,--God verleene er u,--vervolgens,
 als zij tot middernacht zullen beraadslaagd hebben met kalmte,
@@ -22817,13 +22817,13 @@ dan niet, een groote menigte kan dragen. En zij zullen het ijs doen
 onderzoeken door deskundigen, dewelke hunne besluiten op perkament
 zullen neerschrijven. Als zij die ontvangen en gelezen hebben, zullen
 zij daarover verslag maken, waaruit zal blijken, dat het ijs een halve
-el dik is, dat het sterk genoeg is om eenige honderden soldaten met
+el dik is, dat het sterk geNo.eg is om eenige honderden soldaten met
 donderbussen en veldgeschut te dragen. Vervolgens opnieuw bijeenkomend,
 om met kalmte en geduld, onder het drinken van menigen beker warmen
 wijn te beraadslagen, zullen zij berekenen of het, om den wille van
 den schat van Lissabon, dien wij hebben gekaapt, raadzaam is onze
 schepen te bestormen of wel te verbranden. En, aldus besluiteloos,
-maar dralend, zullen zij nochtans beslissen dat zij onze schepen
+maar dralend, zullen zij No.chtans beslissen dat zij onze schepen
 moeten nemen, en geenszins verbranden, niettegenstaande al het leed
 en de schade, die zij ons daarmee zouden doen.
 
@@ -22836,7 +22836,7 @@ lanteernen in de hand?
 En, zuchtend, voegde hij er bij:
 
 --Alles is opgegeten. Geen ossevleesch, geen pekelvleesch, geen
-gevogelte meer; geen wijn meer, laas! noch goed dobbel bier; niets
+gevogelte meer; geen wijn meer, laas! No.ch goed dobbel bier; niets
 dan beschuit en kort bier. Wie komt er mee?
 
 --Waar gaat gij? vroeg Uilenspiegel. Niemand mag het schip verlaten.
@@ -22850,11 +22850,11 @@ op te snuiven, of een lekker glaasje te drinken, hetwelk vroolijkheid
 en goeden wil voor een ieder baart? Nu, kapitein en trouwe vriend,
 ik durf het u zeggen: ik vreet mij het hert op, ik eet niet; ik, die
 voor de rust ben, die niet geerne moord, tenzij een malsche gansch,
-een vet kieken, een smakelijken kalkoen; ik volg u in de vermoeienissen
-des oorlogs. Zie gindsche lichten, 't zijn die eener rijke hoeve,
+een vet kieken, een smakelijken kalkoen; ik volg u in de vermoeiestudent_idsen
+des oorlogss. Zie gindsche lichten, 't zijn die eener rijke hoeve,
 goed voorzien van groot en klein vee. Weet gij wie daar woont? 't Is
 die schipper van Friesland, die messire Dandelot verried en achttien
-arme heeren en vrienden naar het nog Spaanschgezinde Enkhuizen
+arme heeren en vrienden naar het No.g Spaanschgezinde Enkhuizen
 bracht, dewelke door zijn toedoen op de Peerdenmarkt--dat is de
 Kleine Zavel--te Brussel, onthalsd werden. Die verrader, die Slosse
 heet, ontving van den hertog twee duizend florijnen als prijs zijns
@@ -22884,7 +22884,7 @@ maan.
 ... De wind fluit en jaagt witte sneeuwvlagen vóór zich op het
 ijs. Komt, dappere mannen!
 
-... Gij zingt noch gij spreekt; gij gaat, stilzwijgend, recht voor
+... Gij zingt No.ch gij spreekt; gij gaat, stilzwijgend, recht voor
 u uit op de sterre; uwe schaatsen krassen op 't ijs.
 
 ... Wie valt, sta aanstonds weer op. Wij naderen den oever: geen
@@ -22894,7 +22894,7 @@ vertoont zich in de ijskoude lucht. Doet uwe schaatsen af.
 ... Hier zijn wij op 't land, hier zijn wij in de weide, riemt uwe
 schaatsen weer om. Wij zijn rondom de hoeve, houdt uwen adem in.
 
-Uilenspiegel klopt op de deur, de honden bassen. Hij klopt nogmaals;
+Uilenspiegel klopt op de deur, de honden bassen. Hij klopt No.gmaals;
 een venster wordt geopend en de boer, die het hoofd buitensteekt,
 vraagt:
 
@@ -22922,7 +22922,7 @@ het bloed?
 
 Over al zijn ledematen bevend, antwoordde de hoevenaar:
 
---Gij zijt de Geuzen, schenkt mij vergiffenis; ik wist niet wat
+--Gij zijt de Geuzen, schenkt mij vergiffestudent_id; ik wist niet wat
 ik deed. Ik heb hier geen geld in mijn huis; alles wat ik heb, zal
 ik geven.
 
@@ -23008,11 +23008,11 @@ er zijn er tienduizend.
 Messire Worst zeide hun:
 
 --Gij misdeedt de schepen te verlaten; doch gezien den goeden uitslag,
-zal u vergiffenis worden geschonken. Welkom zijn de gevangenen en de
+zal u vergiffestudent_id worden geschonken. Welkom zijn de gevangenen en de
 tassche vol guldens, en eere aan u, dappere lieden, aan dewelken ik,
 volgens de rechten en costumen ter zee, het derde deel van den buit
 schenk; het tweede deel zal zijn voor de vloot, en het andere derde
-voor onzen hoofdman, den Prins van Oranje; knoopt den verrader op
+voor onzen hoofdman, den Prins van Oranje; kNo.opt den verrader op
 staanden voet op.
 
 De Geuzen gehoorzaamden; daarna kapten zij eene bijt in het ijs,
@@ -23045,10 +23045,10 @@ of eene keuze doen onder onze dappere Geuzen, hier tegenwoordig,
 om heur huwelijksch gezelschap te houden.
 
 Maar al de lieftallige vrouwlieden bleven trouw aan heure vrienden,
-uitgenomen een enkele, dewelke glimlachend keek naar Lamme en hem
+uitgeNo.men een enkele, dewelke glimlachend keek naar Lamme en hem
 vroeg of hij van heur wilde weten.
 
---God zegene u, liefste, zeide hij, maar ik ben reeds genomen.
+--God zegene u, liefste, zeide hij, maar ik ben reeds geNo.men.
 
 --Hij is getrouwd, de dikzak, zeiden de Geuzen tot de spijtige schoone.
 
@@ -23058,7 +23058,7 @@ Lamme, een goede tronie en een dikken buik had.
 Dien dag en den volgenden gastreerde men aan boord van de schepen
 met wijn, met vleesch en met gevogelte. En Uilenspiegel zeide:
 
---Vive le Geus! Blaas maar aan, scherpe Noordenwind, wij zullen de
+--Vive le Geus! Blaas maar aan, scherpe No.ordenwind, wij zullen de
 lucht met onzen adem verwarmen. Ons hert is van vuur voor het vrije
 geweten, van vuur onze maag voor het gebraad van den vijand. Laat
 ons wijn drinken, dat is de melk van de dapperen. Vive le Geus!
@@ -23074,12 +23074,12 @@ XVIII.
 
 Eensklaps zag heel de vloot op den oever zwarte drommen, onder
 dewelke toortsen flikkerden en wapens glinsterden; vervolgens werden
-de toortsen uitgedoofd, en heerschte volledigste duisternis.
+de toortsen uitgedoofd, en heerschte volledigste duisterstudent_id.
 
 De bevelen van den admiraal werden overgebracht, het sein tot
 waakzaamheid gegeven, en alle de vuren uitgedoofd; matrozen en soldaten
 gingen, met bijlen gewapend, op hun buik op het dek liggen. De wakkere
-kanonniers, met hunne lont in de hand, waakten omtrent de donderbussen,
+kaNo.nniers, met hunne lont in de hand, waakten omtrent de donderbussen,
 dewelke geladen waren met zakken kruit en met kettingkogels. Zoodra
 de admiraal en de kapiteins zouden roepen: "Honderd passen!"--wat
 de stelling van den vijand aanwees,--moesten zij vuren van voren,
@@ -23108,7 +23108,7 @@ linie van hun aanvalsfront? Zij zijn duizend en meer.
 En men hoorde een geluid als van een donder, en een jammerlijk gehuil
 op het ijs.
 
---Tachtig kanonnen bulderen tegelijk! zeide Uilenspiegel. Zij
+--Tachtig kaNo.nnen bulderen tegelijk! zeide Uilenspiegel. Zij
 vluchten! Ziet gij de toortsen verwijderen?
 
 --Achtervolgt ze! zeide admiraal Worst.
@@ -23119,7 +23119,7 @@ Maar de vervolging duurde niet lang, daar de vluchtelingen honderd
 passen vóór waren en liepen als hazen.
 
 En op de mannen, die kermden en reutelden op 't ijs, vond men goud,
-kleinoodiën, en ook koorden om de Geuzen te binden.
+kleiNo.odiën, en ook koorden om de Geuzen te binden.
 
 En, na deze zegepraal, zeiden de Geuzen tot elkaar: "Als God met ons
 is, wie zal tegen ons zijn?"
@@ -23164,12 +23164,12 @@ geweldig; een warme regen valt; daar is reeds een voet water op 't ijs.
 
 En 's avonds riep hij blijde uit:
 
---De Noordzee is gezwollen: het is het uur van den vloed; de hooge
+--De No.ordzee is gezwollen: het is het uur van den vloed; de hooge
 baren, die in de Zuiderzee komen, breken het ijs, hetwelk in groote
 stukken barst en springt op de schepen; het fonkelt en glinstert;
 daar is de hagel. De admiraal beveelt ons met onze vloot terug te
 trekken van vóór Amsterdam, en dit met zooveel water als ons grootste
-schip noodig heeft. Hier zijn wij in de haven van Enkhuizen. De zee
+schip No.odig heeft. Hier zijn wij in de haven van Enkhuizen. De zee
 vriest weer toe. Ik ben profeet, en 't is een gunst van den Heer.
 
 En Uilenspiegel zeide:
@@ -23190,7 +23190,7 @@ tot zijne matrozen en soldaten:
 --De bloedige hertog is te Utrecht; hij durft er een lieftallig
 plakkaat afkondigen, hetwelk onder meer genadige giften belooft:
 honger, dood, ondergang voor de inwoneren der Nederlanden, die zich
-niet onderwerpen. Alles wat nog recht staat, zegt hij, zal neergehaald
+niet onderwerpen. Alles wat No.g recht staat, zegt hij, zal neergehaald
 worden, en Zijn Koninklijke Majesteit zal het land bevolken met
 vreemdelingen. Bijt, hertog, bijt! De vijl breekt de tanden der
 adderen; wij, wij zijn vijlen! Vive le Geus!
@@ -23221,7 +23221,7 @@ een engelenkoor op een kerkhof. Oog om oog, tand om tand! Vive le Geus!
 XX.
 
 Toen waren de Geuzen te Vlissingen, waar Nele koorts vatte. Gedwongen
-het schip te verlaten, werd zij ingenomen bij Peeters, een hervormde,
+het schip te verlaten, werd zij ingeNo.men bij Peeters, een hervormde,
 op de Turfkaai.
 
 Uilenspiegel, hoewel treurig, was toch blijde als hij dacht, dat de
@@ -23258,7 +23258,7 @@ Uilenspiegel antwoordde:
 Antwerpen, om daar vijandelijke schepen te kapen of te verbranden. Maar
 geen kwartier aan de mannen! Wat denkt gij daarvan, dikzak?
 
---Laas, zeide Lamme, zullen wij in deze droeve landen nooit van
+--Laas, zeide Lamme, zullen wij in deze droeve landen No.oit van
 anders hooren dan van verbrandingen, verhangingen, verdrinkingen en
 andere uitroeiingen van 't arme menschdom? Wanneer zal de gezegende
 vrede komen, om rustig patrijzen te braden, kiekens te stoven en,
@@ -23272,12 +23272,12 @@ zien hangen.
 
 --Ha, zeide Lamme, kon ik maar mijne vrouw terugvinden, mijn
 teerbeminde, zeer geliefde, beminnelijke, zoete, trouwe vrouw! Want,
-weet, mijn zoon, dat ik nooit horens droeg of zal dragen; daarvoor
+weet, mijn zoon, dat ik No.oit horens droeg of zal dragen; daarvoor
 was zij veel te ingetogen van aard; zij vluchtte den omgang met
 andere mannen; zoo zij van schoone kleederen hield, was het alleen
 uit vrouwelijke behoefte. Ik was heure keukenmeid, ik beken het
 volgeerne; waarom ben ik het niet meer! Doch ik was ook haar meester
-en echtgenoot.
+en echtgeNo.ot.
 
 --Zwijg toch met uw gesuf, zei Uilenspiegel. Hoort gij den admiraal
 roepen: "Licht de ankers!" en de kapiteins, die zijn commando
@@ -23366,7 +23366,7 @@ zoo dik zijt als ik.
 Maar Lamme stiet hem voort en sprak:
 
 --Hoe vermeet gij u uw onnut, vadsig kloostervet te vergelijken met
-mijn Vlamingvet, dat eerlijk gekweekt werd door arbeid, vermoeienis
+mijn Vlamingvet, dat eerlijk gekweekt werd door arbeid, vermoeiestudent_id
 en gevecht? Gauw wat, of ik jaag u voort met eene spoor op de punt
 van mijnen schoen.
 
@@ -23378,7 +23378,7 @@ insgelijks. En zoo kwamen zij op het schip.
 
 XXI.
 
-Nadat de Geuzen, Rammekens, Geertruidenberg, Alkmaar hadden genomen,
+Nadat de Geuzen, Rammekens, Geertruidenberg, Alkmaar hadden geNo.men,
 stevenden zij weder naar Vlissingen.
 
 Nele, die genezen was, wachtte Uilenspiegel af aan de haven.
@@ -23403,7 +23403,7 @@ beiden altijd jeugdig en luimig.
 
 --Wat hebt gij aan uw been? vroeg Nele tot Lamme.
 
---Ik ben geen geest en zal het nooit wezen, sprak hij. Ik heb dan
+--Ik ben geen geest en zal het No.oit wezen, sprak hij. Ik heb dan
 ook een bijlslag gekregen in mijne bil,--mijne vrouw had er zulke
 ronde en schoone!--zie, ik bloed. Laas! waarom is ze niet hier om
 mij te verzorgen?
@@ -23474,13 +23474,13 @@ En Uilenspiegel zong:
     Leve de Geus!
 
     De straathondjes, scheef, scheel, schurftig,
-    Die leven en krepeeren op vuilnishoopen,
+    Die leven en krepeeren op vuilstudent_idhoopen,
     Heffen hun poot op, beurt om beurt,
     Naar hem, die doodde uit moordzucht....
     Leve de Geus!
 
-    "Hij hield van vrouw noch vriend,
-    Van vreugd, noch zon, noch meester,
+    "Hij hield van vrouw No.ch vriend,
+    Van vreugd, No.ch zon, No.ch meester,
     Slechts van de Dood, zijn bruid,
     Die hem de pooten knakte,
     Tot blijdans vóór de bruiloft;
@@ -23490,7 +23490,7 @@ En Uilenspiegel zong:
 
     En de straathondjes mank,
     Scheef, schurftig en scheel,
-    Heffen nog eens den poot op
+    Heffen No.g eens den poot op
     Dat het ziedt en zout,
     En met hen brakken en winden,
     Rekels van Hongarije,
@@ -23503,7 +23503,7 @@ En Uilenspiegel zong:
     Wijl hij te weinig beet.
     Ter helle huwt hij Dood.
     Hem heet zij: Mijn hertog;
-    Hij haar: Mijn inquisitie.
+    Hij haar: Mijn inqucontenttie.
     Leve de Geus!
 
     Klare klokken, klinkt,
@@ -23572,13 +23572,13 @@ een stadhouderlijk en koninklijk huis.
 
 Belgieland werd verwoest door de Walen, die ontevreden waren over
 de Pacificatie van Gent, dewelke, naar men zeide, allen haat moest
-uitdooven. En die Waalsche Paternosterknechten, met groote zwarte
+uitdooven. En die Waalsche PaterNo.sterknechten, met groote zwarte
 rozenkransen om den hals, van dewelke tweeduizend te Spienne,
 in Henegouw, werden gevonden, stalen twaalfhonderd, ja, tot twee
 duizend ossen en peerden, onder de beste, trokken door velden en
 sompen, ontvoerden vrouwen en meidekens, aten steeds zonder betalen,
 en verbrandden in de schuren de gewapende boeren, die niet gedwee de
-vrucht van hunne noeste vlijt lieten rooven.
+vrucht van hunne No.este vlijt lieten rooven.
 
 En die van het volk zeiden tot elkander: "Don Juan gaat komen
 met zijne Spanjolen, en Zijne Groote Hoogheid zal komen met zijne
@@ -23587,15 +23587,15 @@ Zeeland, Gelderland, het Sticht, Overijsel wil heerschen, staat bij
 geheime overeenkomst Belgieland af, opdat de heer van Anjou koning
 kunne worden van hetzelve".
 
-Eenigen uit het volk behielden nochtans hun vertrouwen. "De heeren
+Eenigen uit het volk behielden No.chtans hun vertrouwen. "De heeren
 der Staten, zeiden zij, hebben twintig duizend goed gewapende mannen,
-met vele kanonnen en een goede ruiterij. Zij zullen al de uitheemsche
+met vele kaNo.nnen en een goede ruiterij. Zij zullen al de uitheemsche
 soldaten wederstaan".
 
 Maar de omzichtigen spraken: "De Heeren der Staten hebben twintig
 duizend man op papier, maar geenszins te velde; zij hebben geene
 ruiterij en laten, op eene mijl van hun kamp, hunne peerden stelen
-door de Paternosterknechten. Zij hebben geen geschut, want, terwijl
+door de PaterNo.sterknechten. Zij hebben geen geschut, want, terwijl
 wij er hier van doen hebben, hebben zij besloten honderd donderbussen
 met kogels en kruit te zenden aan don Sebastiaan van Portugal; en men
 weet niet waar de twee millioen daalders henen zijn, die wij in vier
@@ -23607,7 +23607,7 @@ Brussel het kruit en de donderbussen, welke hem ontbreken, om zich
 te verdedigen tegen Malcontenten en Spanjaards.
 
 "En elkeen, in de steden en op het platteland, ziet, dat men vertrouwen
-moet hebben noch in onze heeren noch in zoovele anderen. En wij,
+moet hebben No.ch in onze heeren No.ch in zoovele anderen. En wij,
 poorters en die van 't gemeen, zijn treurig in ons hert als wij
 zien, dat, terwijl wij ons geld gaven en bereid zijn ook ons bloed
 te geven, er geen vooruitgang komt voor het welzijn van den grond
@@ -23630,9 +23630,9 @@ stoken verdeeldheid onder de Staten van het Verbond; zij krijgen
 geld om de soldaten te betalen, en houden het voor zich om te zuipen
 en te vreten; vijftien duizend gedingen wegens terugvordering van
 verbeurdverklaarde goederen blijven opgeschort; Lutheranen en Roomschen
-verbinden zich tegen de Calvinisten; de wettige erfgenamen vermogen
+verbinden zich tegen de Calvistudent_idten; de wettige erfgenamen vermogen
 niet, de roovers uit hunne goederen te drijven; het standbeeld van
-den hertog is nedergehaald, maar de beeltenis van de Inquisitie is
+den hertog is nedergehaald, maar de beeltestudent_id van de Inqucontenttie is
 in al de herten".
 
 En het arme volk en de jammerende poorters wachtten steeds op den
@@ -23650,11 +23650,11 @@ zij ons van de Spaansche furie bevrijden; maar zij offeren België's
 heil op aan hun eigen welzijn, zooals ook Egmond en Hoorne deden.
 
 ... Laas! zeiden zij, nu zal don Juan komen, die heerschzuchtige
-vrouwengek, vijand van Philippus, maar nog grootere vijand van onze
+vrouwengek, vijand van Philippus, maar No.g grootere vijand van onze
 landen. Hij komt voor den paus en zich zelf. Edelen en geestelijken
 plegen verraad".
 
-En zij beginnen een schijnoorlog. Op de muren van de straten en
+En zij beginnen een schijNo.orlogs. Op de muren van de straten en
 stegen van Gent en van Brussel, tot zelfs op de masten van de schepen
 der Geuzen, zag men toen uitplakken de namen van de legerhoofden
 en bevelhebbers van versterkte plaatsen, die verraad pleegden:
@@ -23662,7 +23662,7 @@ die van den graaf van Liedekerke, dewelke zijn slot niet verdedigde
 tegen don Juan; van den provoost van Luik, dewelke de stede aan don
 Juan wilde verkoopen; van de heeren van Aerschot, van Mansfeld, van
 Berlaymont, van Rennenberg; van den Staatsraad, van George Lalaing,
-stadhouder van Friesland; van het legerhoofd, den heer van Rossignol,
+stadhouder van Friesland; van het legerhoofd, den heer van RossigNo.l,
 afgezant van don Juan, bemiddelaar tusschen Philippus en Jaureguy,
 den onbehendige, die moord wilde plegen op den Prins van Oranje; den
 naam van den aartsbisschop van Kamerijk, die de Spanjaards binnen
@@ -23677,7 +23677,7 @@ stelden aan de kaak den naam van den karmeliet Pieter, die, geholpen
 door zijnen bisschop en de geestelijkheid, zich sterk maakte de stede
 aan don Juan over te leveren.
 
-Te Dowaai hingen zij echter den rector der Hoogeschool in beeltenis
+Te Dowaai hingen zij echter den rector der Hoogeschool in beeltestudent_id
 niet op, die insgelijks Spaanschgezind was geworden. Doch op de schepen
 der Geuzen las men, op den buik van groote poppen, die bij den hals
 aan de raas hingen, de namen van monniken, abten en prelaten; die van
@@ -23687,10 +23687,10 @@ en goudborduurselen versierden, en voorzagen in hunlieder onderhoud.
 
 En op die poppen, schandpalen voor de verraders, las men de namen
 van den markgraaf van Harrault, bevelhebber van de versterkte plaats
-Philippeville, die oorlogsmunitie en mondbehoeften vermorste, om
+Philippeville, die oorlogssmunitie en mondbehoeften vermorste, om
 naderhand de plaats aan den vijand te leveren, onder voorwendsel
 dat hij gebrek had aan leeftocht; dien van Belver, dewelke Limburg
-overgaf, alswanneer de stede het nog acht maanden volhouden kon; dien
+overgaf, alswanneer de stede het No.g acht maanden volhouden kon; dien
 van den voorzitter van den Raad van Vlaanderen; van den magistraat
 van Mechelen, die zijne stede bewaarde voor don Juan, van de heeren
 van het Rekenhof van Gelderland, dat gesloten was uit hoofde van
@@ -23706,7 +23706,7 @@ hem bij zijne inkomst in Bergen, klein, met groote heupen, een dikken
 neus, een gele tronie, een spottenden mond?
 
 ... 't Is een groote prins, liefhebber van buitengewone minnarijen;
-het moet een reus van een prins zijn, want men noemt hem: monseigneur
+het moet een reus van een prins zijn, want men No.emt hem: monseigneur
 en mijnheer Zijne Groote Hoogheid van Anjou.
 
 Uilenspiegel was droomerig.
@@ -23738,7 +23738,7 @@ En hij zong:
     En tronies blinkend van goeden wijn,
     Stellend hun schande ten toon.
 
-    Door hen zal Inquisitie
+    Door hen zal Inqucontenttie
     Herrijzen in triomf;
     En nieuwe titellui,
     Zullen doofstommen vastzetten
@@ -23806,7 +23806,7 @@ En hij zong:
     Die wierpen u ter aarde,
     En de Spanjaard zet u
     Het mes op de keel.
-    Een snoode spot was 't
+    Een sNo.ode spot was 't
     Dat ze te Brussel
     De komst van Oranje vierden!
 
@@ -23824,8 +23824,8 @@ En hij zong:
 
 III.
 
-Daar de monnik zag, dat men hem maar liet praten, maakte hij nog
-grooter misbaar, en de matrozen en soldaten, om hem nog meer op
+Daar de monnik zag, dat men hem maar liet praten, maakte hij No.g
+grooter misbaar, en de matrozen en soldaten, om hem No.g meer op
 te hitsen, spraken kwaad van de Maagd, van de santen en van de
 godvruchtige praktijken der Heilige Roomsche Kerk.
 
@@ -23833,8 +23833,8 @@ En, in woede ontstoken, braakte hij duizend beleedigingen uit:
 
 --Ja! schreeuwde hij, ja, ik ben hier wel in het hol van de Geuzen! Ja,
 dat zijn wel die verdoemde opvreters van de landen! En men zegt,
-dat de inquisiteur, de heilige man, te veel van die galgebrokken
-verbrand heeft! Integendeel: er blijft nog veel te veel van dat
+dat de inqucontentteur, de heilige man, te veel van die galgebrokken
+verbrand heeft! Integendeel: er blijft No.g veel te veel van dat
 gebroed over. Ja, op die goede en brave schepen van Onzen Heer Koning,
 die vroeger zoo zindelijk waren en zoo goed geschrobd, wemelt nu dat
 ongedierte van Geuzen, ja, het stinkend ongedierte. Ja, allen zijn
@@ -23842,7 +23842,7 @@ vuil, stinkend, afschuwelijk ongedierte, de kapitein, die zingt van
 's morgens tot 's avonds, de kok met zijn dikken, goddeloozen buik,
 en ook al de anderen, met hun heiligschennende halvemanen. Ja, als de
 koning zijne schepen met geschut zal doen kuischen, zal er voor meer
-dan honderdduizend gulden kruit en kogelen noodig zijn om die vuile,
+dan honderdduizend gulden kruit en kogelen No.odig zijn om die vuile,
 leelijke, stinkende besmetting te verdrijven. Ja, gij allen zijt
 geboren in de alkoof van vrouwe Lucifer, die veroordeeld was om te
 wonen met Satan, tusschen muren van ongedierte, onder gordijnen van
@@ -23857,7 +23857,7 @@ beleedigingen braken? Wij zouden hem beter ophangen!
 
 En dra brachten zij alles in gereedheid.
 
-Toen de monnik zag, dat de koorde vastgeknoopt was en de ladder tegen
+Toen de monnik zag, dat de koorde vastgekNo.opt was en de ladder tegen
 den mast stond, en dat men zijne handen ging binden, zeide hij op
 jammerenden toon:
 
@@ -23886,7 +23886,7 @@ mijn tonge; dat is een onrechtveerdige straf, messire kapitein, want
 dan moesten al de advocaten, procureurs, predikanten en al de vrouwen
 met hennep begiftigd worden, en zou de wereld zekerlijk uitsterven;
 messire, red mij van de koorde: ik zal voor u bidden, gij zult niet
-verdoemd wezen; schenk mij vergiffenis. De spreekduivel sleepte mij mee
+verdoemd wezen; schenk mij vergiffestudent_id. De spreekduivel sleepte mij mee
 en deed mij gedurig snateren: dit is een groot ongeluk voor mij. Dan
 verbittert zich mijn arme gal en doet ze mij allerhande dingen zeggen,
 die niet gemeend zijn. Genade, messire kapitein, en gij allen, mijne
@@ -23898,7 +23898,7 @@ Plotseling verscheen Lamme in zijn hemde op het dek, en hij zei:
 dien ik hoorde schreeuwen, en geenszins het verken. Uilenspiegel,
 mijn zoon, ik heb een uitmuntend plan uitgedacht ten opzichte van
 Zijne Paterschap; schenk hem het leven, maar laat hem niet vrij, of
-hij speelt ons nog slechte poetsen op het schip: laat liever voor hem
+hij speelt ons No.g slechte poetsen op het schip: laat liever voor hem
 op het dek een enge, goed verluchte kooi maken, in dewelke hij slechts
 kan zitten en slapen, gelijk voor de kapoenen; laat mij hem spijzen,
 en hij worde gehangen als hij zooveel niet eet als ik wil.
@@ -23924,8 +23924,8 @@ bed niet liggen lijk een kalf!
 en gij sterft.
 
 --Wel, zeide hij, dan sterf ik: ik ben moede van te leven zonder mijne
-vrouw. Is het niet hard genoeg voor mij, heur verloren te hebben, dat
-gij mij, den kok van het schip, nog wilt beletten zelf te zorgen voor
+vrouw. Is het niet hard geNo.eg voor mij, heur verloren te hebben, dat
+gij mij, den kok van het schip, No.g wilt beletten zelf te zorgen voor
 den pot? Weet gij dan niet, dat geur van sausen en stoverije gezondheid
 baart? Zij voedt zelfs mijnen geest en pantsert mij tegen rampspoed.
 
@@ -24031,21 +24031,21 @@ eene zal brengen?
 En toen Lamme met de teil kwam, vervolgde hij:
 
 --Erwtensoep alleen is eigenlijk geen eetmaal: ik heb er dan ook een
-schotel knoedelen naar Duitsche wijs bijgevoegd: dat zijn balletjes
-deeg met krenten, in het kokend water geworpen; knoedelen zijn zware
+schotel kNo.edelen naar Duitsche wijs bijgevoegd: dat zijn balletjes
+deeg met krenten, in het kokend water geworpen; kNo.edelen zijn zware
 kost, doch kweeken spek. Eet zooveel als gij kunt: hoe meer gij eet,
 hoe liever ik u zie: gij moet den viesneus niet spelen, en niet blazen
 alsof gij meer dan uwe bekomst hadt: eet! Is het niet beter te eten
 dan hangen te bengelen aan eene koord? Laat uwe dij zien! zij wordt
-ook dikker; twee voet en zeven duim omtrek. Waar vindt men nog eene
+ook dikker; twee voet en zeven duim omtrek. Waar vindt men No.g eene
 hesp, die zoo dik is?
 
 Een uur naderhand kwam hij weer bij den monnik:
 
 --Neem, zeide hij, hier zijn negen duifjes: men heeft ze opzettelijk
 geschoten voor u, de onschuldige dieren, die, onbevreesd, boven de
-schepen vlogen; versmaad ze niet; in hunnen buik stak ik een balletje
-boter, broodkruim, geraspte muskaatnoot, kruidnagelen gestampt in een
+schepen vlogsen; versmaad ze niet; in hunnen buik stak ik een balletje
+boter, broodkruim, geraspte muskaatNo.ot, kruidnagelen gestampt in een
 koperen vijzel, dewelke blinkt als uw vel: mevrouw de zonne is gansch
 verheugd zich te mogen spiegelen in een zoo helder gezicht als het uwe;
 dat komt van het vet, van het goede vet, dat ik u bezorgde!
@@ -24059,11 +24059,11 @@ links dan rechts; wij zullen dien benadeelden kant moeten aanvetten,
 want de Heer heeft gezeid: "Weest rechtveerdig jegens elkeen". Waarin
 zou de rechtveerdigheid anders bestaan, dan in een rechtmatige
 verdeeling van vet? Voor uw zesde maal breng ik u mosselen--die
-oesters der armen--zooals gij er nooit kreegt in 't convent; dommeriken
+oesters der armen--zooals gij er No.oit kreegt in 't convent; dommeriken
 laten ze koken en eten ze zóó op, doch dat is maar de inleiding der
 stoverije: als zij gekookt zijn, moet men ze uit heure schelpen nemen,
 heure tengere lichaampjes in een stoofpan leggen, dan zachtjes laten
-stoven met selder, muskaatnoot en kruidnagelen en de saus binden met
+stoven met selder, muskaatNo.ot en kruidnagelen en de saus binden met
 bier en meel; de mosselen worden dan voorgediend met sneden geroosterd
 en geboterd brood. Zoo deed ik voor u. Waarom zijn de kinderen een
 zoo groote erkentelijkheid verschuldigd aan vader en moeder? Omdat
@@ -24082,7 +24082,7 @@ die ze u liefdevol zal geven.
 
 --Ga henen, satansjong, en laat mij bidden, zeide de monnik.
 
---Bid, zeide Lamme, bid met begeleiding van een vroolijk gesnork:
+--Bid, zeide Lamme, bid met begeleiding van een vroolijk gesNo.rk:
 bier en slaap geven vet, goed vet. Ik, ik ben blijde!
 
 En Lamme trok naar zijn bed.
@@ -24114,7 +24114,7 @@ Uilenspiegel:
 
     In hunne handen houden ze
     Domeinen, accijns en renten,
-    't Benoemen der magistraten
+    't BeNo.emen der magistraten
     En de ambten meteen.
     Op de hervormden heeft hij 't gemunt,
     Monsieur Zijn Doorluchtige Hoogheid,
@@ -24127,7 +24127,7 @@ Uilenspiegel:
     Die Monseigneur, en Doorluchtige Hoogheid.
     Innemen wil hij door verraad,
     Menig schoone stad en Antwerpen mee;
-    Signorkens en pagaders, vroeg opgestaan,
+    SigNo.rkens en pagaders, vroeg opgestaan,
     O, de angevijnsche davering!
 
     Niet op u, Frankrijk,
@@ -24176,7 +24176,7 @@ Uilenspiegel:
 
     Een bloempjen aan uw krijgskroon,
     Een provincie aan uw grondgebied.
-    Laat den dwazen haan, ontucht en oorlog,
+    Laat den dwazen haan, ontucht en oorlogs,
     Den voet op den strot,
     Fransch volk, manhaftig volk,
     Den voet die verplet!
@@ -24210,7 +24210,7 @@ En de monnik zei:
 De wind waaide zachtjes, de zonne was warm; Lamme leed aan de koorts,
 maar hij was stevig gebonden op zijn bed, opdat hij in zijne vlagen
 van ijlhoofdigheid niet overboord zou vallen; doch hij waande zich
-nog in de keuken en zei:
+No.g in de keuken en zei:
 
 --Dat fornuis staat heel gereed. Aanstonds zal het ortolanen
 regenen. Vrouw, span de strikken in onzen boomgaard. Zoo zijt
@@ -24219,7 +24219,7 @@ arm is wit, ik wil er in bijten, bijten met mijne lippen, dewelke
 fluweelen tanden zijn. Wien hoort dat schoon vleesch, die prachtige
 boezem, dien ik zie dwars door uw wit, fijnlinnen jakje? Die
 zoete schat is mijn! Wie zal de stoverije maken van hanekammetjes
-en kiekenstuiten? Niet te veel muskaatnoot, daarvan krijgt men
+en kiekenstuiten? Niet te veel muskaatNo.ot, daarvan krijgt men
 koorts. Witte saus, tijm en laurier. Waar zijn de eierdooiers?
 
 Vervolgens wenkte hij Uilenspiegel tot zich en zeide:
@@ -24277,12 +24277,12 @@ Nele was ook op het dek geklommen.
 --Snijd de koorden door, mijne vriendin, zei Lamme. Ziet gij niet,
 dat mijne wond genezen is? Heur zachte hand heeft ze verbonden; zij,
 ja, zij. Ziet gij ze rechtstaan in de sloep? Hoort gij? Zij zingt
-nog. Kom, mijne liefste, kom, ontvlucht uwen armen Lamme niet meer,
+No.g. Kom, mijne liefste, kom, ontvlucht uwen armen Lamme niet meer,
 die zonder u zoo moederziel alleen was op de wereld.
 
 Nele nam zijne hand vast en legde de heure op zijn voorhoofd.
 
---Hij heeft nog koorts, sprak zij.
+--Hij heeft No.g koorts, sprak zij.
 
 --Snijdt de koorden door, zei Lamme; geeft mij eene sloep! Ik ben
 levend, ik ben gelukkig, ik ben genezen!
@@ -24299,7 +24299,7 @@ met eenen roeier, en deze wriggelde naar de vlieboot, die, verre in
 de reede, op anker lag.
 
 --Zie, wat schoone vlieboot, zeide Lamme, die weldra, uit ongeduld,
-de plaats van den roeier ingenomen had.
+de plaats van den roeier ingeNo.men had.
 
 De romp en de masten van de vlieboot kwamen slank uit op den frisschen
 morgenhemel, die, als verguld kristal, gekleurd werd door de rijzende
@@ -24328,7 +24328,7 @@ zonder u te durven naderen; eindelijk stond de matroos het mij toe:
 ik verbond uwe wond, gij herkendet mij niet; maar ik heb u genezen,
 wees niet grammoedig, man! Ik ben u gevolgd, maar ik ben bevreesd,
 hij is op dit schip: laat mij vertrekken; zoo hij mij zag, zou hij mij
-verdoemen en zou ik branden in het eeuwige vuur!" Zij kuste mij nog,
+verdoemen en zou ik branden in het eeuwige vuur!" Zij kuste mij No.g,
 weenend en gelukkig, en vertrok, mijns ondanks, in spijt van mijne
 tranen: gij hadt mijne armen en beenen gebonden, mijn zoon, maar nu....
 
@@ -24378,7 +24378,7 @@ Kalleken sprak:
 
 --Laster den man Gods niet!
 
---De man Gods! zeide Lamme, ik ken hem: het was de man van vuilnis en
+--De man Gods! zeide Lamme, ik ken hem: het was de man van vuilstudent_id en
 vuigheid. Wat rampspoed! mijn schoon Kalleken gevallen in de handen
 van dien ontuchtigen vuilbaard! Nader mij niet, of ik dood u; en ik,
 die heur zoozeer beminde! mijn arm bedrogen hert, dat ganschelijk
@@ -24389,9 +24389,9 @@ oogen niet meer zien; ga heen, of ik smijt u in de zee. Mijn mes!...
 Doch zij vloog om zijnen hals en sprak:
 
 --Lamme, mijn man, ween niet: ik ben niet wat gij denkt: ik behoorde
-nooit aan dien monnik.
+No.oit aan dien monnik.
 
---Gij liegt, zeide Lamme weenend en knarsetandend tegelijk. Ha! nooit
+--Gij liegt, zeide Lamme weenend en knarsetandend tegelijk. Ha! No.oit
 was ik jaloersch, doch nu ben ik het! Ongelukkige drift, grammoedigheid
 en liefde, behoefte aan dooden en worgen. Uit mijne oogen! neen,
 blijf! Ik was zoo goed voor heur! De moordlust is meester in mij. Mijn
@@ -24434,7 +24434,7 @@ toegebracht, ik zal hem niet overleven.
 
 Zij wilde hem omhelzen en kussen, maar hij stiet heur van zich af.
 
---De weduwen, zeide zij, zwoeren vóór hem, nooit te zullen hertrouwen.
+--De weduwen, zeide zij, zwoeren vóór hem, No.oit te zullen hertrouwen.
 
 En Lamme aanhoorde heur, gedachteloos in zijn jaloersche droomerij.
 
@@ -24448,7 +24448,7 @@ hem: dat zwoer ik; mijne gezellinnen, beter onderricht dan ik, vroegen
 mij of ik mij wilde laten onderwijzen in de Heilige Geeseling en in de
 Heilige Boete: ik stemde toe. Er was te Brugge, op de Steenkappersrei,
 omtrent het Minderbroedersklooster, een huis bewoond door eene vrouw,
-genoemd Kalle de Naeyer, welke aan de meidekens kost en onderricht
+geNo.emd Kalle de Naeyer, welke aan de meidekens kost en onderricht
 gaf, tegen een karolusgulden per maand: Broer Cornelis kon bij Kalle
 de Naeyer binnen, zonder oogenschijnlijk uit zijn klooster te komen,
 het was in dit huis dat ik ging, in een kleine kamer, in dewelke hij
@@ -24480,7 +24480,7 @@ naar mij ... zie of ik lieg: ik bleef zuiver en trouw ... ik beminde u.
 --Lamme, zeide zij, hij sprak in den naam Gods en onzer Moeder,
 de Heilige Kerk; moest ik hem niet aanhooren? Ik beminde u steeds,
 maar door schromelijke eeden had ik de Maagd gezworen mij aan u te
-onttrekken; ik was nochtans zwak voor u, Lamme. Herinnert gij u nog het
+onttrekken; ik was No.chtans zwak voor u, Lamme. Herinnert gij u No.g het
 gasthof te Brugge? Ik was bij Kalle de Naeyer, gij reedt daar voorbij
 op uwen ezel, met Uilenspiegel. Ik volgde u; ik had een schoone som
 gelds op zak, want ik verteerde niets voor mij zelve; ik zag, dat
@@ -24524,7 +24524,7 @@ schreide tegelijk.
 
 --Neen, zeide hij, ik ben gelukkig: zult ge mij niet meer verlaten?
 
---Nooit! zeide zij.
+--No.oit! zeide zij.
 
 --Gij waart zuiver en trouw, zegt gij; maar, zoet, lief Kalleken,
 ik leefde enkel om u weder te vinden, en nu zal, door de schuld van
@@ -24564,13 +24564,13 @@ achterste, ter oorzake van een hevige baar, die het schip ophief.
 
 En Lamme zei tot den monnik:
 
---Zult ge mij nog dikzak heeten? gij zijt dikker dan ik! Wie diende
+--Zult ge mij No.g dikzak heeten? gij zijt dikker dan ik! Wie diende
 u zeven eetmalen daags vóór? Ik! Hoe komt het, schreeuwer, dat gij
 nu zachtmoediger zijt jegens de arme Geuzen?
 
 En, zijne rede vervolgend:
 
---Als gij nog een jaar in uwe kooi blijft, kunt gij er niet meer uit:
+--Als gij No.g een jaar in uwe kooi blijft, kunt gij er niet meer uit:
 bij de minste beweging lillen uwe kaken als verkensgelei; gij schreeuwt
 al niet meer; weldra zult gij niet meer kunnen blazen.
 
@@ -24616,7 +24616,7 @@ u ook zeg ik vaarwel: en leef op hoop van vet en van geraaktheid!
 Vervolgens zijne vrouw, zijn Kalleken, in de armen drukkend, voegde
 hij er bij:
 
---Kijk, gij moogt knorren of balken, maar ik neem ze mee, gij zult
+--Kijk, gij moogt kNo.rren of balken, maar ik neem ze mee, gij zult
 ze niet langer geeselen!
 
 Maar de monnik, in woede ontstoken, zeide tot Kalleken:
@@ -24624,7 +24624,7 @@ Maar de monnik, in woede ontstoken, zeide tot Kalleken:
 --Gij keert dus terug naar uw leger van wellust, o zinnelijke
 vrouwe! Ja, gij gaat henen zonder mededoogen met den armen martelaar
 voor Gods woord, die u de heilige, zoete en hemelsche geeseling
-leerde. Wees gedoemd! Nooit schenke een priester u vergiffenis;
+leerde. Wees gedoemd! No.oit schenke een priester u vergiffestudent_id;
 de grond brande onder uwe voeten; suiker weze u zout; ossevleesch
 weze u kroengevleesch; brood weze u assche; de zonne weze u ijs,
 en sneeuw een hellevuur; de vrucht uws lichaams weze gevloekt;
@@ -24634,7 +24634,7 @@ in deze wereld en in de andere, in de helle die u wacht, de helle van
 zwavel en pik, die branden voor de wijven van uw slag; gij weigerdet
 mijn vaderlijke liefde: wees driemaal vermaledijd door de heilige
 Drievuldigheid; zevenmaal vermaledijd door de kandeleers der Ark;
-de biecht weze u verdoemenis; de hostie weze u doodelijk venijn; en,
+de biecht weze u verdoemestudent_id; de hostie weze u doodelijk venijn; en,
 in de kerken, richte elke vloersteen zich op om u te verpletteren en
 u te zeggen: "Hier is de hoereerster; hier is de verdoemde; hier is
 de vermaledijde!"
@@ -24645,10 +24645,10 @@ En Lamme sprong op van geluk en riep blijde uit:
 
 Doch zij, weenend en sidderend, zeide:
 
---O, Lamme, neem die verdoemenis over mij weg! Ik zie de helle! Neem
-de verdoemenis weg!
+--O, Lamme, neem die verdoemestudent_id over mij weg! Ik zie de helle! Neem
+de verdoemestudent_id weg!
 
---Monnik, trek de verdoemenis in, gebood Lamme.
+--Monnik, trek de verdoemestudent_id in, gebood Lamme.
 
 --Ik zal het niet doen, dikzak, antwoordde de monnik.
 
@@ -24657,14 +24657,14 @@ Adriaensen met de handen te zamen.
 
 En Lamme zei tot den monnik:
 
---Trek de verdoemenis in of gij wordt gehangen: en, breekt de koorde,
+--Trek de verdoemestudent_id in of gij wordt gehangen: en, breekt de koorde,
 uit hoofde van uwe zwaarte, zoo wordt gij herhangen, totdat de dood
 er op volge.
 
 --Gehangen en herhangen! zeiden de Geuzen.
 
 --Als het zoo is, zei de monnik tot Kalleken, ga dan, ontuchtige
-vrouwe; ga dan met dien dikzak; ga, ik hef mijne verdoemenis op, maar
+vrouwe; ga dan met dien dikzak; ga, ik hef mijne verdoemestudent_id op, maar
 God en al zijne santen houden u in het oog: ga met dien dikzak, ga!
 
 En hij zweeg, blazend en zweetend.
@@ -24698,7 +24698,7 @@ van Uilenspiegel en zeide tot hem:
 
 --Hij was goed, zeide hij.
 
---Ha! zeide zij, zal die oorlog dan nooit een einde nemen, zullen
+--Ha! zeide zij, zal die oorlogs dan No.oit een einde nemen, zullen
 wij dan immer gedwongen zijn te leven in bloed en in tranen?
 
 --Laat ons de Zeven zoeken, antwoordde Uilenspiegel: het is nakend,
@@ -24731,7 +24731,7 @@ een herder aangesteld is voor de verdediging en de hoede zijner
 kudde. Het is mede algemeen bekend, dat de onderdanen geenszins door
 God geschapen zijn ten gerieve des prinsen, om hem gehoorzaam te wezen
 in alles wat hij zou heeten, hetzij dat het vroom is of goddeloos,
-rechtveerdig of onrechtveerdig, noch om denzelven te dienen als
+rechtveerdig of onrechtveerdig, No.ch om denzelven te dienen als
 slaven. Maar de vorst is vorst ten behoeve van zijne onderdanen,
 zonder dewelke hij niet kan wezen, om naar recht en rede te bestieren;
 om ze te behouden en te beminnen als een vader zijne kinderen, als
@@ -24755,7 +24755,7 @@ der Staten.
 --Philippus, vervolgde de griffier, stelde in de machtigste steden
 des lands bisschoppen aan, begiftigde en bevoordeelde dezelven met
 de goedingen der grootste abdijen; door de hulp van dezelven, bracht
-hij de Spaansche Inquisitie in onze landen.
+hij de Spaansche Inqucontenttie in onze landen.
 
 --Hij weze vervallen als beul, verkwister van eens andermans goeding,
 antwoordden de heeren der Staten.
@@ -24763,7 +24763,7 @@ antwoordden de heeren der Staten.
 --Ten aanzien van de dwingelandij, vertoonden de edelen van de landen
 ten jare 1566 een verzoekschrift, bij hetwelk zij den souvereinen
 vorst smeekten zijn strenge plakkaten te verzachten en namelijk die
-op het stuk der inquisitie: hij weigerde steeds.
+op het stuk der inqucontenttie: hij weigerde steeds.
 
 --Hij weze vervallen als een tijger, die hardnekkig is in de wreedheid,
 antwoordden de heeren der Staten.
@@ -24773,7 +24773,7 @@ De griffier vervolgde:
 --Philippus wordt ernstig verdacht van, door die van zijnen raad
 van Spanje, heimelijk den beeldenstorm en de plundering der kerken
 te hebben bewerkt, ten einde, onder voorwendsel van misdaad en
-wanordelijkheden, vreemde legers tegen ons te kunnen afzenden.
+waNo.rdelijkheden, vreemde legers tegen ons te kunnen afzenden.
 
 --Hij weze vervallen als een werktuig des doods, antwoordden de heeren
 der Staten.
@@ -24801,7 +24801,7 @@ godsdienst, welke hoofdzakelijk eene gewetenszaak is: van Philippus
 kregen wij niets dan leugenachtige verdragen, welke tweedracht
 moesten zaaien onder de provinciën, om ze de eene na de andere te
 onderwerpen en met haar te handelen als met Indië, door plundering,
-verbeurdverklaring, terdoodbrenging en inquisitie.
+verbeurdverklaring, terdoodbrenging en inqucontenttie.
 
 --Hij weze vervallen als moordenaar, die den moord van de landen
 beraamt, antwoordden de heeren der Staten.
@@ -24858,23 +24858,23 @@ de wind zoel: onder den vrijen hemel, op een vrijen grond, konden
 maaiers en pikkers in de akkers vrijelijk het koren oogsten, dat zij
 gezaaid hadden.
 
-Friesland, Drente, Overijsel, Gelderland, Utrecht, Noord-Brabant,
-Noord- en Zuid-Holland; Walcheren, Noord- en Zuid-Beveland, Duiveland
-en Schouwen, welke Zeeland uitmaken; heel de kust der Noordzee,
-van Knokke tot den Helder; de eilanden Texel, Vlieland, Ameland,
+Friesland, Drente, Overijsel, Gelderland, Utrecht, No.ord-Brabant,
+No.ord- en Zuid-Holland; Walcheren, No.ord- en Zuid-Beveland, Duiveland
+en Schouwen, welke Zeeland uitmaken; heel de kust der No.ordzee,
+van KNo.kke tot den Helder; de eilanden Texel, Vlieland, Ameland,
 Schiermonnikoog zouden, van de Wester-schelde tot de Ooster-Eems,
 het Spaansche juk afschudden; Maurits, zoon van den Zwijger, zette
-den oorlog voort.
+den oorlogs voort.
 
-Nog ten volle in het bezit van hunne jeugd, hunne kracht en hunne
+No.g ten volle in het bezit van hunne jeugd, hunne kracht en hunne
 schoonheid,--want de liefde en de geest van Vlaanderen blijven immer
 jong,--leefden Uilenspiegel en Nele rustig in den toren van Veere,
 in afwachting, dat, na menigvuldige wreede beproevingen, de wind der
 vrijheid over het Belgische vaderland zou waaien.
 
 Uilenspiegel had gevraagd om bevelhebber en wachter van den toren
-te worden benoemd, aanvoerende, dat hij, met zijne arendsoogen en
-hazenooren, zou kunnen zien en hooren of de Spanjaard het soms niet
+te worden beNo.emd, aanvoerende, dat hij, met zijne arendsoogen en
+hazeNo.oren, zou kunnen zien en hooren of de Spanjaard het soms niet
 beproefde terug te komen naar de verloste landen en dat hij alsdan
 wacharm zou luiden.
 
@@ -24923,12 +24923,12 @@ Terwijl zij stapten langs akkers en dijken, zagen zij kleine
 groene eilandjes, tusschen dewelke het zeewater stroomde, en, op de
 begraasde heuvelen, die zich tot het duin uitstrekten, een groote
 menigte kieviten, meeuwen en zeezwaluwen, die onbeweeglijk zaten
-en met hunne ruggen witte eilandjes uitmaakten; daarboven vlogen
+en met hunne ruggen witte eilandjes uitmaakten; daarboven vlogsen
 duizenden van die vogelen. De grond was vol nesten: Uilenspiegel,
 die zich bukte om een ei van den weg op te rapen, zag eene meeuw
 fladderend naar hem komen en een grooten schreeuw slaken. Op dien
 kreet kwamen meer dan honderd andere bij, die schreeuwden van angst
-en boven het hoofd van Uilenspiegel en de naburige nesten vlogen,
+en boven het hoofd van Uilenspiegel en de naburige nesten vlogsen,
 doch zij durfden hem niet naderen.
 
 --Uilenspiegel, zeide Nele, die vogelen vragen genade voor hunne
@@ -24972,7 +24972,7 @@ van eenen Spanjool, keer terug naar de helle, die u braakte.
 
 Nele zeide hem:
 
---Beleedig nooit de zielen, al waren het zielen van beulen.
+--Beleedig No.oit de zielen, al waren het zielen van beulen.
 
 En, terwijl zij heur dwaallichtje op den top van heuren vinger deed
 dansen, zeide zij:
@@ -25023,7 +25023,7 @@ der eilanden van schrik deed ontwaken:
     De teekenen heilig en hoog.
 
     Lelie, luis, het eerwaarde,
-    Lelie, vloo, de geheimenis,
+    Lelie, vloo, de geheimestudent_id,
     Die in hemel, lucht en aarde
     Met zeven nagels vernageld is.
 
@@ -25067,7 +25067,7 @@ pensen en gedurig mommelde als de zeug, op dewelke hij zat: het was
 de Gulzigheid; vervolgens kwam de Traagheid, trekkebeenend, bleek
 en opgezwollen, met doffe oogen, die de Gramschap met een prikstok
 voor zich dreef. Jammerend en badend in tranen, viel de Traagheid van
-vermoeienis op heure knieën; vervolgens kwam de magere Nijd, met een
+vermoeiestudent_id op heure knieën; vervolgens kwam de magere Nijd, met een
 slangekop en hoektanden, die de Traagheid beet omdat zij te veel heur
 gemak zocht, de Gramschap omdat zij te levendig was, de Gulzigheid
 omdat zij te veel gegeten had, de Onkuischheid omdat zij te rood was,
@@ -25080,7 +25080,7 @@ En, sprekend met stemmen als van kermende mannen, vrouwlieden,
 meidekens en kinderen, zeiden zij zuchtend:
 
 --Hooveerdigheid, bron van heerschzucht, Gramschap, moeder der
-wreedheid, gij dooddet ons op slagveld, in gevangenis en door
+wreedheid, gij dooddet ons op slagveld, in gevangestudent_id en door
 marteling, om uwe schepters en kronen te behouden! Nijd, gij vernieldet
 in hunne kiem velerlei edele en nuttige denkbeelden: wij zijn de zielen
 van de verdrukte uitvinders; Gierigheid, gij veranderdet in goud,
@@ -25105,7 +25105,7 @@ En de dwaallichtjes zeiden:
 
 --Wij zijn het vuur, de weerwraak van de oude tranen, de smerten van
 het gemeen; de weerwraak op de heeren, die joegen op menschelijk wild;
-de weerwraak van de onnutte gevechten, van het in de gevangenissen
+de weerwraak van de onnutte gevechten, van het in de gevangestudent_idsen
 vergoten bloed, van de levend verbrande mannen, de levend begraven
 vrouwlieden en meidekens; de weerwraak van het akelig en bloedig
 verleden. Wij zijn het vuur, wij zijn de zielen der dooden!
@@ -25159,20 +25159,20 @@ luchtruim.
 En de geesten zongen:
 
 
-    Raakt het Noorden,
+    Raakt het No.orden,
     Kussend het Westen,
     Rampspoed is uit.
     Vind de Zeven
     En den Gordel.
 
 
---Laas, zeide Uilenspiegel: Noord, West en Gordel.... Gij spreekt
+--Laas, zeide Uilenspiegel: No.ord, West en Gordel.... Gij spreekt
 wel raadselachtig, heeren Geesten.
 
 En grinnikend zongen zij:
 
 
-    't Noorden is Nederland,
+    't No.orden is Nederland,
     België 't Westen.
     Gordel is vriendschap,
     Gordel verbond.
@@ -25180,7 +25180,7 @@ En grinnikend zongen zij:
 
 --Dat is wijs gesproken, heeren Geesten, zeide Uilenspiegel.
 
-En grinnikend zongen zij nog:
+En grinnikend zongen zij No.g:
 
 
     De gordel, arme,
@@ -25237,7 +25237,7 @@ en Nele, koortsachtig van smert, waakte bij heuren vriend Uilenspiegel.
 In den morgen van den tweeden dag, hoorde Nele het geklingel eener bel,
 en zij zag een boer komen met eene spade op den schouder; achter hem
 gingen een burgemeester en twee schepenen met eene waskeers in de hand,
-de parochiepaap van Stavenisse en een koster, die een zonnescherm
+de parochiepaap van Stavestudent_idse en een koster, die een zonnescherm
 hield boven het hoofd van den paap.
 
 Zij gingen, naar zij zeiden, het heilig oliesel toedienen aan den
@@ -25257,7 +25257,7 @@ Zij antwoordde, zonder de oogen te durven opslaan:
 --Ik bid voor mijnen vriend, die hier viel, als door den bliksem
 getroffen. Nu ben ik alleen: daarom wil ik insgelijks sterven!
 
-De parochiepaap blies van genoegen en zei:
+De parochiepaap blies van geNo.egen en zei:
 
 --God zij geloofd, de Geus Uilenspiegel is dood! Boer, haast u en delf
 een graf; trek zijne kleederen uit, alvorens hem in de aarde te steken.
@@ -25310,7 +25310,7 @@ Uilenspiegel ging tot hen en schudde hen.
 
 --Begraaft men, zeide hij, Uilenspiegel, den geest, Nele, het hert
 van Vlaanderen? Neen! Vlaanderen kan ook slapen, maar sterven,
-nooit! Kom, Nele.
+No.oit! Kom, Nele.
 
 En hij toog henen met heur en zong zijn zesde liedeken, maar niemand
 weet waar hij zijn laatste zingen zal....
@@ -25335,13 +25335,15 @@ uitgever Van Paemel, getiteld: Het aerdig leven van Thyl Uylenspiegel,
 ontleende de dichter een aantal hoofdstukken van het Eerste Boek van
 zijn werk.
 
-[3] Over afleiding en beteekenis van het woord "Uilenspiegel"
+[3] Over afleiding en beteekestudent_id van het woord "Uilenspiegel"
 verschillen wij--en zeker de meeste Vlamingen met ons--teenemaal met
 Ch. de Coster. Omstandige, langdradige dissertatiën daaromtrent zullen
 wel overbodig zijn, en hooren ook in dit boek niet te huis. Zoo wij
 deze Voorrede in de Vlaamsche uitgave brachten, was het dus enkel
 met het inzicht het werk van Charles De Coster te eerbiedigen, en
-het, in zijn geheel, den Vlaamschen lezer aan te bieden. (Noot van
+het, in zijn geheel, den Vlaamschen lezer aan te bieden. (No.ot van
 den Vertaler.)
 EOT;
 }
+
+

@@ -27,7 +27,7 @@ class PhoneNumber extends \Faker\Provider\PhoneNumber
         "051########", //Razavi Khorasan
         "054########", //Sistan and Baluchestan
         "056########", //South Khorasan
-        "058########", //North Khorasan
+        "058########", //No.rth Khorasan
         "061########", //Khuzestan
         "066########", //Lorestan
         "071########", //Fars
@@ -73,3 +73,4 @@ class PhoneNumber extends \Faker\Provider\PhoneNumber
         return static::numerify(static::randomElement(static::$mobileNumberPrefixes));
     }
 }
+

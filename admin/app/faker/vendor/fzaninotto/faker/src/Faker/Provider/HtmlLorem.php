@@ -55,7 +55,7 @@ class HtmlLorem extends Base
         $this->addRandomTitle($head);
 
         $body = $document->createElement("body");
-        $this->addLoginForm($body);
+        $this->addlogsinForm($body);
         $this->addRandomSubTree($body, $maxDepth, $maxWidth);
 
         $html = $document->createElement("html");
@@ -87,49 +87,49 @@ class HtmlLorem extends Base
         return $root;
     }
 
-    private function addRandomLeaf(\DOMElement $node)
+    private function addRandomLeaf(\DOMElement $No.de)
     {
         $rand = mt_rand(1, 10);
         switch ($rand) {
             case 1:
-                $this->addRandomP($node);
+                $this->addRandomP($No.de);
                 break;
             case 2:
-                $this->addRandomA($node);
+                $this->addRandomA($No.de);
                 break;
             case 3:
-                $this->addRandomSpan($node);
+                $this->addRandomSpan($No.de);
                 break;
             case 4:
-                $this->addRandomUL($node);
+                $this->addRandomUL($No.de);
                 break;
             case 5:
-                $this->addRandomH($node);
+                $this->addRandomH($No.de);
                 break;
             case 6:
-                $this->addRandomB($node);
+                $this->addRandomB($No.de);
                 break;
             case 7:
-                $this->addRandomI($node);
+                $this->addRandomI($No.de);
                 break;
             case 8:
-                $this->addRandomTable($node);
+                $this->addRandomTable($No.de);
                 break;
             default:
-                $this->addRandomText($node);
+                $this->addRandomText($No.de);
                 break;
         }
     }
 
-    private function addRandomAttribute(\DOMElement $node)
+    private function addRandomAttribute(\DOMElement $No.de)
     {
         $rand = mt_rand(1, 2);
         switch ($rand) {
             case 1:
-                $node->setAttribute("class", $this->generator->word);
+                $No.de->setAttribute("class", $this->generator->word);
                 break;
             case 2:
-                $node->setAttribute("id", (string)$this->idGenerator->randomNumber(5));
+                $No.de->setAttribute("id", (string)$this->idGenerator->randomNumber(5));
                 break;
         }
     }
@@ -137,68 +137,68 @@ class HtmlLorem extends Base
     private function addRandomP(\DOMElement $element, $maxLength = 10)
     {
 
-        $node = $element->ownerDocument->createElement(static::P_TAG);
-        $node->textContent = $this->generator->sentence(mt_rand(1, $maxLength));
-        $element->appendChild($node);
+        $No.de = $element->ownerDocument->createElement(static::P_TAG);
+        $No.de->textContent = $this->generator->sentence(mt_rand(1, $maxLength));
+        $element->appendChild($No.de);
     }
 
     private function addRandomText(\DOMElement $element, $maxLength = 10)
     {
-        $text = $element->ownerDocument->createTextNode($this->generator->sentence(mt_rand(1, $maxLength)));
+        $text = $element->ownerDocument->createTextNo.de($this->generator->sentence(mt_rand(1, $maxLength)));
         $element->appendChild($text);
     }
 
     private function addRandomA(\DOMElement $element, $maxLength = 10)
     {
-        $text = $element->ownerDocument->createTextNode($this->generator->sentence(mt_rand(1, $maxLength)));
-        $node = $element->ownerDocument->createElement(static::A_TAG);
-        $node->setAttribute("href", $this->generator->safeEmailDomain);
-        $node->appendChild($text);
-        $element->appendChild($node);
+        $text = $element->ownerDocument->createTextNo.de($this->generator->sentence(mt_rand(1, $maxLength)));
+        $No.de = $element->ownerDocument->createElement(static::A_TAG);
+        $No.de->setAttribute("href", $this->generator->safeEmailDomain);
+        $No.de->appendChild($text);
+        $element->appendChild($No.de);
     }
 
     private function addRandomTitle(\DOMElement $element, $maxLength = 10)
     {
-        $text = $element->ownerDocument->createTextNode($this->generator->sentence(mt_rand(1, $maxLength)));
-        $node = $element->ownerDocument->createElement(static::TITLE_TAG);
-        $node->appendChild($text);
-        $element->appendChild($node);
+        $text = $element->ownerDocument->createTextNo.de($this->generator->sentence(mt_rand(1, $maxLength)));
+        $No.de = $element->ownerDocument->createElement(static::TITLE_TAG);
+        $No.de->appendChild($text);
+        $element->appendChild($No.de);
     }
 
     private function addRandomH(\DOMElement $element, $maxLength = 10)
     {
         $h = static::H_TAG . (string)mt_rand(1, 3);
-        $text = $element->ownerDocument->createTextNode($this->generator->sentence(mt_rand(1, $maxLength)));
-        $node = $element->ownerDocument->createElement($h);
-        $node->appendChild($text);
-        $element->appendChild($node);
+        $text = $element->ownerDocument->createTextNo.de($this->generator->sentence(mt_rand(1, $maxLength)));
+        $No.de = $element->ownerDocument->createElement($h);
+        $No.de->appendChild($text);
+        $element->appendChild($No.de);
     }
 
     private function addRandomB(\DOMElement $element, $maxLength = 10)
     {
-        $text = $element->ownerDocument->createTextNode($this->generator->sentence(mt_rand(1, $maxLength)));
-        $node = $element->ownerDocument->createElement(static::B_TAG);
-        $node->appendChild($text);
-        $element->appendChild($node);
+        $text = $element->ownerDocument->createTextNo.de($this->generator->sentence(mt_rand(1, $maxLength)));
+        $No.de = $element->ownerDocument->createElement(static::B_TAG);
+        $No.de->appendChild($text);
+        $element->appendChild($No.de);
     }
 
     private function addRandomI(\DOMElement $element, $maxLength = 10)
     {
-        $text = $element->ownerDocument->createTextNode($this->generator->sentence(mt_rand(1, $maxLength)));
-        $node = $element->ownerDocument->createElement(static::I_TAG);
-        $node->appendChild($text);
-        $element->appendChild($node);
+        $text = $element->ownerDocument->createTextNo.de($this->generator->sentence(mt_rand(1, $maxLength)));
+        $No.de = $element->ownerDocument->createElement(static::I_TAG);
+        $No.de->appendChild($text);
+        $element->appendChild($No.de);
     }
 
     private function addRandomSpan(\DOMElement $element, $maxLength = 10)
     {
-        $text = $element->ownerDocument->createTextNode($this->generator->sentence(mt_rand(1, $maxLength)));
-        $node = $element->ownerDocument->createElement(static::SPAN_TAG);
-        $node->appendChild($text);
-        $element->appendChild($node);
+        $text = $element->ownerDocument->createTextNo.de($this->generator->sentence(mt_rand(1, $maxLength)));
+        $No.de = $element->ownerDocument->createElement(static::SPAN_TAG);
+        $No.de->appendChild($text);
+        $element->appendChild($No.de);
     }
 
-    private function addLoginForm(\DOMElement $element)
+    private function addlogsinForm(\DOMElement $element)
     {
 
         $textInput = $element->ownerDocument->createElement(static::INPUT_TAG);
@@ -274,3 +274,5 @@ class HtmlLorem extends Base
         $element->appendChild($ul);
     }
 }
+
+

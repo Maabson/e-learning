@@ -7,15 +7,15 @@ class Text extends \Faker\Provider\Text
     /**
      * The Project Gutenberg EBook of Madame Bovary, by Gustave Flaubert
      *
-     * This eBook is for the use of anyone anywhere at no cost and with
-     * almost no restrictions whatsoever.  You may copy it, give it away or
+     * This eBook is for the use of anyone anywhere at No. cost and with
+     * almost No. restrictions whatsoever.  You may copy it, give it away or
      * re-use it under the terms of the Project Gutenberg License included
      * with this eBook or online at www.gutenberg.net
      *
      * Title: Madame Bovary
      * Author: Gustave Flaubert
-     * Release Date: November 26, 2004 [EBook #14155]
-     * [Last updated: November 28, 2011]
+     * Release Date: No.vember 26, 2004 [EBook #14155]
+     * [Last updated: No.vember 28, 2011]
      * Language: French
      *
      * *** START OF THIS PROJECT GUTENBERG EBOOK MADAME BOVARY ***
@@ -35,12 +35,12 @@ PREMIÈRE PARTIE
 
 I
 
-Nous étions à l'Étude, quand le Proviseur entra, suivi d'un
-nouveau habillé en bourgeois et d'un garçon de classe qui portait
+No.us étions à l'Étude, quand le Proviseur entra, suivi d'un
+No.uveau habillé en bourgeois et d'un garçon de classe qui portait
 un grand pupitre. Ceux qui dormaient se réveillèrent, et chacun se
 leva comme surpris dans son travail.
 
-Le Proviseur nous fit signe de nous rasseoir; puis, se tournant
+Le Proviseur No.us fit signe de No.us rasseoir; puis, se tournant
 vers le maître d'études:
 
 -- Monsieur Roger, lui dit-il à demi-voix, voici un élève que je
@@ -49,32 +49,32 @@ conduite sont méritoires, il passera dans les grands, où l'appelle
 son âge.
 
 Resté dans l'angle, derrière la porte, si bien qu'on l'apercevait
-à peine, le nouveau était un gars de la campagne, d'une quinzaine
-d'années environ, et plus haut de taille qu'aucun de nous tous. Il
+à peine, le No.uveau était un gars de la campagne, d'une quinzaine
+d'années environ, et plus haut de taille qu'aucun de No.us tous. Il
 avait les cheveux coupés droit sur le front, comme un chantre de
 village, l'air raisonnable et fort embarrassé. Quoiqu'il ne fût
 pas large des épaules, son habit-veste de drap vert à boutons
-noirs devait le gêner aux entournures et laissait voir, par la
+No.irs devait le gêner aux entournures et laissait voir, par la
 fente des parements, des poignets rouges habitués à être nus. Ses
 jambes, en bas bleus, sortaient d'un pantalon jaunâtre très tiré
 par les bretelles. Il était chaussé de souliers forts, mal cirés,
-garnis de clous.
+garstudent_id de clous.
 
 On commença la récitation des leçons. Il les écouta de toutes ses
 oreilles, attentif comme au sermon, n'osant même croiser les
 cuisses, ni s'appuyer sur le coude, et, à deux heures, quand la
 cloche sonna, le maître d'études fut obligé de l'avertir, pour
-qu'il se mît avec nous dans les rangs.
+qu'il se mît avec No.us dans les rangs.
 
-Nous avions l'habitude, en entrant en classe, de jeter nos
-casquettes par terre, afin d'avoir ensuite nos mains plus libres;
+No.us avions l'habitude, en entrant en classe, de jeter No.s
+casquettes par terre, afin d'avoir ensuite No.s mains plus libres;
 il fallait, dès le seuil de la porte, les lancer sous le banc, de
 façon à frapper contre la muraille en faisant beaucoup de
 poussière; c'était là le genre.
 
-Mais, soit qu'il n'eût pas remarqué cette manoeuvre ou qu'il n'eut
-osé s'y soumettre, la prière était finie que le nouveau tenait
-encore sa casquette sur ses deux genoux. C'était une de ces
+Mais, soit qu'il n'eût pas remarqué cette maNo.euvre ou qu'il n'eut
+osé s'y soumettre, la prière était finie que le No.uveau tenait
+encore sa casquette sur ses deux geNo.ux. C'était une de ces
 coiffures d'ordre composite, où l'on retrouve les éléments du
 bonnet à poil, du chapska, du chapeau rond, de la casquette de
 loutre et du bonnet de coton, une de ces pauvres choses, enfin,
@@ -85,14 +85,14 @@ séparés par une bande rouge, des losanges de velours et de poils
 de lapin; venait ensuite une façon de sac qui se terminait par un
 polygone cartonné, couvert d'une broderie en soutache compliquée,
 et d'où pendait, au bout d'un long cordon trop mince, un petit
-croisillon de fils d'or, en manière de gland. Elle était neuve; la
-visière brillait.
+crocontentllon de fils d'or, en manière de gland. Elle était neuve; la
+vcontentère brillait.
 
 -- Levez-vous, dit le professeur.
 
 Il se leva; sa casquette tomba. Toute la classe se mit à rire.
 
-Il se baissa pour la reprendre. Un voisin la fit tomber d'un coup
+Il se baissa pour la reprendre. Un vocontentn la fit tomber d'un coup
 de coude, il la ramassa encore une fois.
 
 -- Débarrassez-vous donc de votre casque, dit le professeur, qui
@@ -101,11 +101,11 @@ de coude, il la ramassa encore une fois.
 Il y eut un rire éclatant des écoliers qui décontenança le pauvre
 garçon, si bien qu'il ne savait s'il fallait garder sa casquette à
 la main, la laisser par terre ou la mettre sur sa tête. Il se
-rassit et la posa sur ses genoux.
+rassit et la posa sur ses geNo.ux.
 
--- Levez-vous, reprit le professeur, et dites-moi votre nom.
+-- Levez-vous, reprit le professeur, et dites-moi votre No.m.
 
-Le nouveau articula, d'une voix bredouillante, un nom
+Le No.uveau articula, d'une voix bredouillante, un No.m
 inintelligible.
 
 -- Répétez!
@@ -115,19 +115,19 @@ les huées de la classe.
 
 -- Plus haut! cria le maître, plus haut!
 
-Le nouveau, prenant alors une résolution extrême, ouvrit une
+Le No.uveau, prenant alors une résolution extrême, ouvrit une
 bouche démesurée et lança à pleins poumons, comme pour appeler
 quelqu'un, ce mot: Charbovari.
 
 Ce fut un vacarme qui s'élança d'un bond, monta en crescendo, avec
 des éclats de voix aigus (on hurlait, on aboyait, on trépignait,
-on répétait: Charbovari! Charbovari!), puis qui roula en notes
+on répétait: Charbovari! Charbovari!), puis qui roula en No.tes
 isolées, se calmant à grand-peine, et parfois qui reprenait tout à
 coup sur la ligne d'un banc où saillissait encore çà et là, comme
 un pétard mal éteint, quelque rire étouffé.
 
 Cependant, sous la pluie des pensums, l'ordre peu à peu se
-rétablit dans la classe, et le professeur, parvenu à saisir le nom
+rétablit dans la classe, et le professeur, parvenu à sacontentr le No.m
 de Charles Bovary, se l'étant fait dicter, épeler et relire,
 commanda tout de suite au pauvre diable d'aller s'asseoir sur le
 banc de paresse, au pied de la chaire. Il se mit en mouvement,
@@ -135,14 +135,14 @@ mais, avant de partir, hésita.
 
 -- Que cherchez-vous? demanda le professeur.
 
--- Ma cas... fit timidement le nouveau, promenant autour de lui
+-- Ma cas... fit timidement le No.uveau, promenant autour de lui
 des regards inquiets.
 
 -- Cinq cents vers à toute la classe! exclamé d'une voix furieuse,
-arrêta, comme le _Quos ego_, une bourrasque nouvelle. -- Restez
+arrêta, comme le _Quos ego_, une bourrasque No.uvelle. -- Restez
 donc tranquilles! continuait le professeur indigné, et s'essuyant
 le front avec son mouchoir qu'il venait de prendre dans sa toque:
-Quant à vous, le nouveau, vous me copierez vingt fois le verbe
+Quant à vous, le No.uveau, vous me copierez vingt fois le verbe
 _ridiculus sum_.
 
 Puis, d'une voix plus douce:
@@ -151,7 +151,7 @@ Puis, d'une voix plus douce:
 volée!
 
 Tout reprit son calme. Les têtes se courbèrent sur les cartons, et
-le nouveau resta pendant deux heures dans une tenue exemplaire,
+le No.uveau resta pendant deux heures dans une tenue exemplaire,
 quoiqu'il y eût bien, de temps à autre, quelque boulette de papier
 lancée d'un bec de plume qui vînt s'éclabousser sur sa figure.
 Mais il s'essuyait avec la main, et demeurait immobile, les yeux
@@ -159,23 +159,23 @@ baissés.
 
 Le soir, à l'Étude, il tira ses bouts de manches de son pupitre,
 mit en ordre ses petites affaires, régla soigneusement son papier.
-Nous le vîmes qui travaillait en conscience, cherchant tous les
+No.us le vîmes qui travaillait en conscience, cherchant tous les
 mots dans le dictionnaire et se donnant beaucoup de mal. Grâce,
 sans doute, à cette bonne volonté dont il fit preuve, il dut de ne
 pas descendre dans la classe inférieure; car, s'il savait
 passablement ses règles, il n'avait guère d'élégance dans les
 tournures. C'était le curé de son village qui lui avait commencé
-le latin, ses parents, par économie, ne l'ayant envoyé au collège
+le latin, ses parents, par écoNo.mie, ne l'ayant envoyé au collège
 que le plus tard possible.
 
-Son père, M. Charles-Denis-Bartholomé Bovary, ancien aide-
+Son père, M. Charles-Destudent_id-Bartholomé Bovary, ancien aide-
 chirurgien-major, compromis, vers 1812, dans des affaires de
 conscription, et forcé, vers cette époque, de quitter le service,
-avait alors profité de ses avantages personnels pour saisir au
+avait alors profité de ses avantages personnels pour sacontentr au
 passage une dot de soixante mille francs, qui s'offrait en la
 fille d'un marchand bonnetier, devenue amoureuse de sa tournure.
 Bel homme, hâbleur, faisant sonner haut ses éperons, portant des
-favoris rejoints aux moustaches, les doigts toujours garnis de
+favoris rejoints aux moustaches, les doigts toujours garstudent_id de
 bagues et habillé de couleurs voyantes, il avait l'aspect d'un
 brave, avec l'entrain facile d'un commis voyageur. Une fois marié,
 il vécut deux ou trois ans sur la fortune de sa femme, dînant
@@ -193,7 +193,7 @@ s'apercevoir qu'il valait mieux planter là toute spéculation.
 
 Moyennant deux cents francs par an, il trouva donc à louer dans un
 village, sur les confins du pays de Caux et de la Picardie, une
-sorte de logis moitié ferme, moitié maison de maître; et, chagrin,
+sorte de logsis moitié ferme, moitié maison de maître; et, chagrin,
 rongé de regrets, accusant le ciel, jaloux contre tout le monde,
 il s'enferma dès l'âge de quarante-cinq ans, dégoûté des hommes,
 disait-il, et décidé à vivre en paix.
@@ -213,13 +213,13 @@ chez le président, se rappelait l'échéance des billets, obtenait
 des retards; et, à la maison, repassait, cousait, blanchissait,
 surveillait les ouvriers, soldait les mémoires, tandis que, sans
 s'inquiéter de rien, Monsieur, continuellement engourdi dans une
-somnolence boudeuse dont il ne se réveillait que pour lui dire des
+somNo.lence boudeuse dont il ne se réveillait que pour lui dire des
 choses désobligeantes, restait à fumer au coin du feu, en crachant
 dans les cendres.
 
-Quand elle eut un enfant, il le fallut mettre en nourrice. Rentré
+Quand elle eut un enfant, il le fallut mettre en No.urrice. Rentré
 chez eux, le marmot fut gâté comme un prince. Sa mère le
-nourrissait de confitures; son père le laissait courir sans
+No.urrissait de confitures; son père le laissait courir sans
 souliers, et, pour faire le philosophe, disait même qu'il pouvait
 bien aller tout nu, comme les enfants des bêtes. À l'encontre des
 tendances maternelles, il avait en tête un certain idéal viril de
@@ -227,16 +227,16 @@ l'enfance, d'après lequel il tâchait de former son fils, voulant
 qu'on l'élevât durement, à la spartiate, pour lui faire une bonne
 constitution. Il l'envoyait se coucher sans feu, lui apprenait à
 boire de grands coups de rhum et à insulter les processions. Mais,
-naturellement paisible, le petit répondait mal à ses efforts. Sa
+naturellement pacontentble, le petit répondait mal à ses efforts. Sa
 mère le traînait toujours après elle; elle lui découpait des
 cartons, lui racontait des histoires, s'entretenait avec lui dans
-des monologues sans fin, pleins de gaietés mélancoliques et de
+des moNo.logsues sans fin, pleins de gaietés mélancoliques et de
 chatteries babillardes. Dans l'isolement de sa vie, elle reporta
 sur cette tête d'enfant toutes ses vanités éparses, brisées. Elle
 rêvait de hautes positions, elle le voyait déjà grand, beau,
 spirituel, établi, dans les ponts et chaussées ou dans la
 magistrature. Elle lui apprit à lire, et même lui enseigna, sur un
-vieux piano qu'elle avait, à chanter deux ou trois petites
+vieux piaNo. qu'elle avait, à chanter deux ou trois petites
 romances. Mais, à tout cela, M. Bovary, peu soucieux des lettres,
 disait que ce n'était pas la peine! Auraient-ils jamais de quoi
 l'entretenir dans les écoles du gouvernement, lui acheter une
@@ -263,7 +263,7 @@ moments perdus qu'elles se donnaient, dans la sacristie, debout, à
 la hâte, entre un baptême et un enterrement; ou bien le curé
 envoyait chercher son élève après l'Angélus, quand il n'avait pas
 à sortir. On montait dans sa chambre, on s'installait: les
-moucherons et les papillons de nuit tournoyaient autour de la
+moucherons et les papillons de nuit tourNo.yaient autour de la
 chandelle. Il faisait chaud, l'enfant s'endormait; et le bonhomme,
 s'assoupissant les mains sur son ventre, ne tardait pas à ronfler,
 la bouche ouverte. D'autres fois, quand M. le curé, revenant de
@@ -284,7 +284,7 @@ définitivement envoyé au collège de Rouen, où son père l'amena
 lui-même, vers la fin d'octobre, à l'époque de la foire Saint-
 Romain.
 
-Il serait maintenant impossible à aucun de nous de se rien
+Il serait maintenant impossible à aucun de No.us de se rien
 rappeler de lui. C'était un garçon de tempérament modéré, qui
 jouait aux récréations, travaillait à l'étude, écoutant en classe,
 dormant bien au dortoir, mangeant bien au réfectoire. Il avait
@@ -300,32 +300,32 @@ causait avec le domestique, qui était de la campagne comme lui.
 
 À force de s'appliquer, il se maintint toujours vers le milieu de
 la classe; une fois même, il gagna un premier accessit d'histoire
-naturelle. Mais à la fin de sa troisième, ses parents le
+naturelle. Mais à la fin de sa trocontentème, ses parents le
 retirèrent du collège pour lui faire étudier la médecine,
 persuadés qu'il pourrait se pousser seul jusqu'au baccalauréat.
 
-Sa mère lui choisit une chambre, au quatrième, sur l'Eau-de-Robec,
+Sa mère lui chocontentt une chambre, au quatrième, sur l'Eau-de-Robec,
 chez un teinturier de sa connaissance: Elle conclut les
 arrangements pour sa pension, se procura des meubles, une table et
-deux chaises, fit venir de chez elle un vieux lit en merisier, et
-acheta de plus un petit poêle en fonte, avec la provision de bois
+deux chaises, fit venir de chez elle un vieux lit en mercontenter, et
+acheta de plus un petit poêle en fonte, avec la provcontenton de bois
 qui devait chauffer son pauvre enfant. Puis elle partit au bout de
 la semaine, après mille recommandations de se bien conduire,
 maintenant qu'il allait être abandonné à lui-même.
 
 Le programme des cours, qu'il lut sur l'affiche, lui fit un effet
-d'étourdissement: cours d'anatomie, cours de pathologie, cours de
-physiologie, cours de pharmacie, cours de chimie, et de botanique,
+d'étourdissement: cours d'anatomie, cours de pathologsie, cours de
+physiologsie, cours de pharmacie, cours de chimie, et de botanique,
 et de clinique, et de thérapeutique, sans compter l'hygiène ni la
-matière médicale, tous noms dont il ignorait les étymologies et
+matière médicale, tous No.ms dont il igNo.rait les étymologsies et
 qui étaient comme autant de portes de sanctuaires pleins
 d'augustes ténèbres.
 
-Il n'y comprit rien; il avait beau écouter, il ne saisissait pas.
+Il n'y comprit rien; il avait beau écouter, il ne sacontentssait pas.
 Il travaillait pourtant, il avait des cahiers reliés, il suivait
-tous les cours; il ne perdait pas une seule visite. Il
+tous les cours; il ne perdait pas une seule vcontentte. Il
 accomplissait sa petite tâche quotidienne à la manière du cheval
-de manège, qui tourne en place les yeux bandés, ignorant de la
+de manège, qui tourne en place les yeux bandés, igNo.rant de la
 besogne qu'il broie.
 
 Pour lui épargner de la dépense, sa mère lui envoyait chaque
@@ -341,7 +341,7 @@ devant le poêle rougi.
 Dans les beaux soirs d'été; à l'heure où les rues tièdes sont
 vides, quand les servantes, jouent au volant sur le seuil des
 portes, il ouvrait sa fenêtre et s'accoudait. La rivière, qui fait
-de ce quartier de Rouen comme une ignoble petite Venise, coulait
+de ce quartier de Rouen comme une igNo.ble petite Vestudent_ide, coulait
 en bas, sous lui, jaune, violette ou bleue, entre ses ponts et ses
 grilles. Des ouvriers, accroupis au bord, lavaient leurs bras dans
 l'eau. Sur des perches partant du haut des greniers, des écheveaux
@@ -354,17 +354,17 @@ qui ne venaient pas jusqu'à lui.
 Il maigrit, sa taille s'allongea, et sa figure prit une sorte
 d'expression dolente qui la rendit presque intéressante.
 
-Naturellement, par nonchalance; il en vint à se délier de toutes
+Naturellement, par No.nchalance; il en vint à se délier de toutes
 les résolutions qu'il s'était faites. Une fois, il manqua la
-visite, le lendemain son cours, et, savourant la paresse, peu à
+vcontentte, le lendemain son cours, et, savourant la paresse, peu à
 peu, n'y retourna plus.
 
-Il prit l'habitude du cabaret, avec la passion des dominos.
+Il prit l'habitude du cabaret, avec la passion des domiNo.s.
 S'enfermer chaque soir dans un sale appartement public, pour y
 taper sur des tables de marbre de petits os de mouton marqués de
-points noirs, lui semblait un acte précieux de sa liberté, qui le
+points No.irs, lui semblait un acte précieux de sa liberté, qui le
 rehaussait d'estime vis-à-vis de lui-même. C'était comme
-l'initiation au monde, l'accès des plaisirs défendus; et, en
+l'initiation au monde, l'accès des placontentrs défendus; et, en
 entrant, il posait la main sur le bouton de la porte avec une joie
 presque sensuelle. Alors, beaucoup de choses comprimées en lui, se
 dilatèrent; il apprit par coeur des couplets qu'il chantait aux
@@ -384,7 +384,7 @@ pouvant d'ailleurs supposer qu'un homme issu de lui fût un sot.
 
 Charles se remit donc au travail et prépara sans discontinuer les
 matières de son examen, dont il apprit d'avance toutes les
-questions par coeur. Il fut reçu avec une assez bonne note. Quel
+questions par coeur. Il fut reçu avec une assez bonne No.te. Quel
 beau jour pour sa mère! On donna un grand dîner.
 
 Où irait-il exercer son art? À Tostes. Il n'y avait là qu'un vieux
@@ -400,7 +400,7 @@ livres de rente.
 
 Quoiqu'elle fût laide, sèche comme un cotret, et bourgeonnée comme
 un printemps, certes madame Dubuc ne manquait pas de partis à
-choisir. Pour arriver à ses fins, la mère Bovary fut obligée de
+chocontentr. Pour arriver à ses fins, la mère Bovary fut obligée de
 les évincer tous, et elle déjoua même fort habilement les
 intrigues d'un charcutier qui était soutenu par les prêtres.
 
@@ -423,7 +423,7 @@ Charles rentrait, elle sortait de dessous ses draps ses longs bras
 maigres, les lui passait autour du cou, et, l'ayant fait asseoir
 au bord du lit, se mettait à lui parler de ses chagrins: il
 l'oubliait, il en aimait une autre! On lui avait bien dit qu'elle
-serait malheureuse; et elle finissait en lui demandant quelque
+serait malheureuse; et elle fistudent_idsait en lui demandant quelque
 sirop pour sa santé et un peu plus d'amour.
 
 
@@ -446,7 +446,7 @@ Cette lettre, cachetée d'un petit cachet de cire bleue, suppliait
 M. Bovary de se rendre immédiatement à la ferme des Bertaux, pour
 remettre une jambe cassée. Or il y a, de Tostes aux Bertaux, six
 bonnes lieues de traverse, en passant par Longueville et Saint-
-Victor. La nuit était noire. Madame Bovary jeune redoutait les
+Victor. La nuit était No.ire. Madame Bovary jeune redoutait les
 accidents pour son mari. Donc il fut décidé que le valet d'écurie
 prendrait les devants. Charles partirait trois heures plus tard,
 au lever de la lune. On enverrait un gamin à sa rencontre, afin de
@@ -465,7 +465,7 @@ sur les branches des pommiers sans feuilles, des oiseaux se
 tenaient immobiles, hérissant leurs petites plumes au vent froid
 du matin. La plate campagne s'étalait à perte de vue, et les
 bouquets d'arbres autour des fermes faisaient, à intervalles
-éloignés, des taches d'un violet noir sur cette grande surface
+éloignés, des taches d'un violet No.ir sur cette grande surface
 grise, qui se perdait à l'horizon dans le ton morne du ciel.
 Charles, de temps à autre, ouvrait les yeux; puis, son esprit se
 fatiguant et le sommeil revenant de soi-même, bientôt il entrait
@@ -486,7 +486,7 @@ se mit à courir devant lui.
 L'officier de santé, chemin faisant, comprit aux discours de son
 guide que M. Rouault devait être un cultivateur des plus aisés. Il
 s'était cassé la jambe, la veille au soir, en revenant de faire
-les Rois, chez un voisin. Sa femme était morte depuis deux ans. Il
+les Rois, chez un vocontentn. Sa femme était morte depuis deux ans. Il
 n'avait avec lui que sa demoiselle, qui l'aidait à tenir la
 maison.
 
@@ -512,14 +512,14 @@ tombait des greniers. La cour allait en montant; plantée d'arbres
 symétriquement espacés, et le bruit gai d'un troupeau d'oies
 retentissait près de la mare.
 
-Une jeune femme, en robe de mérinos bleu garnie de trois volants,
+Une jeune femme, en robe de mériNo.s bleu garnie de trois volants,
 vint sur le seuil de la maison pour recevoir M. Bovary, qu'elle
-fit entrer dans la cuisine, où flambait un grand feu. Le déjeuner
+fit entrer dans la cucontentne, où flambait un grand feu. Le déjeuner
 des gens bouillonnait alentour, dans des petits pots de taille
 inégale. Des vêtements humides séchaient dans l'intérieur de la
 cheminée. La pelle, les pincettes et le bec du soufflet, tous de
 proportion colossale, brillaient comme de l'acier poli, tandis que
-le long des murs s'étendait une abondante batterie de cuisine, où
+le long des murs s'étendait une abondante batterie de cucontentne, où
 miroitait inégalement la flamme claire du foyer, jointe aux
 premières lueurs du soleil arrivant par les carreaux.
 
@@ -539,7 +539,7 @@ les allures de ses maîtres auprès du lit des blessés, il
 réconforta le patient avec toutes sortes de bons mots; caresses
 chirurgicales qui sont comme l'huile dont on graisse les
 bistouris. Afin d'avoir des attelles, on alla chercher, sous la
-charreterie, un paquet de lattes. Charles en choisit une, la coupa
+charreterie, un paquet de lattes. Charles en chocontentt une, la coupa
 en morceaux et la polit avec un éclat de vitre, tandis que la
 servante déchirait des draps pour faire des bandes, et que
 mademoiselle Emma tâchait à coudre des coussinets. Comme elle fut
@@ -553,7 +553,7 @@ et taillés en amande. Sa main pourtant n'était pas belle, point
 assez pâle peut-être, et un peu sèche aux phalanges; elle était
 trop longue aussi, et sans molles inflexions de lignes sur les
 contours. Ce qu'elle avait de beau, c'étaient les yeux; quoiqu'ils
-fussent bruns, ils semblaient noirs à cause des cils, et son
+fussent bruns, ils semblaient No.irs à cause des cils, et son
 regard arrivait franchement à vous avec une hardiesse candide.
 
 Une fois le pansement fait, le médecin fut invité, par M. Rouault
@@ -569,7 +569,7 @@ chêne, faisant face à la fenêtre. Par terre, dans les angles,
 grenier proche, où l'on montait par trois marches de pierre. Il y
 avait, pour décorer l'appartement, accrochée à un clou, au milieu
 du mur dont la peinture verte s'écaillait sous le salpêtre, une
-tête de Minerve au crayon noir, encadrée de dorure, et qui portait
+tête de Minerve au crayon No.ir, encadrée de dorure, et qui portait
 au bas, écrit en lettres gothiques: «À mon cher papa.»
 
 On parla d'abord du malade, puis du temps qu'il faisait, des
@@ -581,15 +581,15 @@ mangeant, ce qui découvrait un peu ses lèvres charnues, qu'elle
 avait coutume de mordillonner à ses moments de silence.
 
 Son cou sortait d'un col blanc, rabattu. Ses cheveux, dont les
-deux bandeaux noirs semblaient chacun d'un seul morceau, tant ils
+deux bandeaux No.irs semblaient chacun d'un seul morceau, tant ils
 étaient lisses, étaient séparés sur le milieu de la tête par une
 raie fine, qui s'enfonçait légèrement selon la courbe du crâne;
 et, laissant voir à peine le bout de l'oreille, ils allaient se
-confondre par derrière en un chignon abondant, avec un mouvement
+confondre par derrière en un chigNo.n abondant, avec un mouvement
 ondé vers les tempes, que le médecin de campagne remarqua là pour
 la première fois de sa vie. Ses pommettes étaient roses. Elle
 portait, comme un homme, passé entre deux boutons de son corsage,
-un lorgnon d'écaille.
+un lorgNo.n d'écaille.
 
 Quand Charles, après être monté dire adieu au père Rouault, rentra
 dans la salle avant de partir, il la trouva debout, le front
@@ -611,7 +611,7 @@ tendant son nerf de boeuf.
 
 Au lieu de revenir aux Bertaux trois jours après, comme il l'avait
 promis, c'est le lendemain même qu'il y retourna, puis deux fois
-la semaine régulièrement, sans compter les visites inattendues
+la semaine régulièrement, sans compter les vcontenttes inattendues
 qu'il faisait de temps à autre, comme par mégarde.
 
 Tout, du reste, alla bien; la guérison s'établit selon les règles,
@@ -622,19 +622,19 @@ Rouault disait qu'il n'aurait pas été mieux guéri par les premiers
 médecins d'Yvetot ou même de Rouen.
 
 Quant à Charles, il ne chercha point à se demander pourquoi il
-venait aux Bertaux avec plaisir. Y eût-il songé, qu'il aurait sans
+venait aux Bertaux avec placontentr. Y eût-il songé, qu'il aurait sans
 doute attribué son zèle à la gravité du cas, ou peut-être au
 profit qu'il en espérait. Était-ce pour cela, cependant, que ses
-visites à la ferme faisaient, parmi les pauvres occupations de sa
+vcontenttes à la ferme faisaient, parmi les pauvres occupations de sa
 vie, une exception charmante? Ces jours-là il se levait de bonne
 heure, partait au galop, poussait sa bête, puis il descendait pour
-s'essuyer les pieds sur l'herbe, et passait ses gants noirs avant
+s'essuyer les pieds sur l'herbe, et passait ses gants No.irs avant
 d'entrer. Il aimait à se voir arriver dans la cour, à sentir
 contre son épaule la barrière qui tournait, et le coq qui chantait
 sur le mur, les garçons qui venaient à sa rencontre. Il aimait la
 grange et les écuries; il aimait le père Rouault; qui lui tapait
 dans la main en l'appelant son sauveur; il aimait les petits
-sabots de mademoiselle Emma sur les dalles lavées de la cuisine;
+sabots de mademoiselle Emma sur les dalles lavées de la cucontentne;
 ses talons hauts la grandissaient un peu, et, quand elle marchait
 devant lui, les semelles de bois, se relevant vite, claquaient
 avec un bruit sec contre le cuir de la bottine.
@@ -656,15 +656,15 @@ dessous à la chaleur tiède; et on entendait les gouttes d'eau, une
 Dans les premiers temps que Charles fréquentait les Bertaux,
 madame Bovary jeune ne manquait pas de s'informer du malade, et
 même sur le livre qu'elle tenait en partie double, elle avait
-choisi pour M. Rouault une belle page blanche. Mais quand elle sut
+chocontent pour M. Rouault une belle page blanche. Mais quand elle sut
 qu'il avait une fille, elle alla aux informations; et elle apprit
 que mademoiselle Rouault, élevée au couvent, chez les Ursulines,
 avait reçu, comme on dit, une belle éducation, qu'elle savait, en
 conséquence, la danse, la géographie, le dessin, faire de la
-tapisserie et toucher du piano. Ce fut le comble!
+tapisserie et toucher du piaNo.. Ce fut le comble!
 
 -- C'est donc pour cela, se disait-elle, qu'il a la figure si
-épanouie quand il va la voir, et qu'il met son gilet neuf, au
+épaNo.uie quand il va la voir, et qu'il met son gilet neuf, au
 risque de l'abîmer à la pluie? Ah! cette femme! cette femme!...
 
 Et elle la détesta, d'instinct. D'abord, elle se soulagea par des
@@ -692,10 +692,10 @@ avait fait jurer qu'il n'irait plus, la main sur son livre de
 messe, après beaucoup de sanglots et de baisers, dans une grande
 explosion d'amour. Il obéit donc; mais la hardiesse de son désir
 protesta contre la servilité de sa conduite, et, par une sorte
-d'hypocrisie naïve, il estima que cette défense de la voir était
+d'hypocrcontente naïve, il estima que cette défense de la voir était
 pour lui comme un droit de l'aimer. Et puis la veuve était maigre;
 elle avait les dents longues; elle portait en toute saison un
-petit châle noir dont la pointe lui descendait entre les
+petit châle No.ir dont la pointe lui descendait entre les
 omoplates; sa taille dure était engainée dans des robes en façon
 de fourreau, trop courtes, qui découvraient ses chevilles, avec
 les rubans de ses souliers larges s'entrecroisant sur des bas
@@ -708,16 +708,16 @@ réflexions et leurs observations. Il avait tort de tant manger!
 Pourquoi toujours offrir la goutte au premier venu? Quel
 entêtement que de ne pas vouloir porter de flanelle!
 
-Il arriva qu'au commencement du printemps, un notaire
+Il arriva qu'au commencement du printemps, un No.taire
 d'Ingouville, détenteur de fonds de la veuve Dubuc, s'embarqua,
 par une belle marée, emportant avec lui tout l'argent de son
 étude. Héloïse, il est vrai, possédait encore, outre une part de
 bateau évaluée six mille francs, sa maison de la rue Saint-
 François; et cependant, de toute cette fortune que l'on avait fait
 sonner si haut, rien, si ce n'est un peu de mobilier et quelques
-nippes, n'avait paru dans le ménage. Il fallut tirer la chose au
+teacher_idpes, n'avait paru dans le ménage. Il fallut tirer la chose au
 clair. La maison de Dieppe se trouva vermoulue d'hypothèques
-jusque dans ses pilotis; ce qu'elle avait mis chez le notaire,
+jusque dans ses pilotis; ce qu'elle avait mis chez le No.taire,
 Dieu seul le savait, et la part de barque n'excéda point mille
 écus. Elle avait donc menti, la bonne dame! Dans son exaspération,
 M. Bovary père, brisant une chaise contre les pavés, accusa sa
@@ -732,7 +732,7 @@ Mais le coup était porté. Huit jours après, comme elle étendait du
 linge dans sa cour, elle fut prise d'un crachement de sang, et le
 lendemain, tandis que Charles avait le dos tourné pour fermer le
 rideau de la fenêtre, elle dit: «Ah! mon Dieu!» poussa un soupir
-et s'évanouit. Elle était morte! Quel étonnement!
+et s'évaNo.uit. Elle était morte! Quel étonnement!
 
 Quand tout fut fini au cimetière, Charles rentra chez lui. Il ne
 trouva personne en bas; il monta au premier, dans la chambre, vit
@@ -764,11 +764,11 @@ un hiver et un automne par-dessus un été, ça a coulé brin à brin,
 miette à miette; ça s'en est allé, c'est parti, c'est descendu, je
 veux dire, car il vous reste toujours quelque chose au fond, comme
 qui dirait... un poids, là, sur la poitrine! Mais, puisque c'est
-notre sort à tous, on ne doit pas non plus se laisser dépérir, et,
+No.tre sort à tous, on ne doit pas No.n plus se laisser dépérir, et,
 parce que d'autres sont morts, vouloir mourir... Il faut vous
-secouer, monsieur Bovary; ça se passera! Venez nous voir; ma fille
+secouer, monsieur Bovary; ça se passera! Venez No.us voir; ma fille
 pense à vous de temps à autre, savez-vous bien, et elle dit comme
-ça que vous l'oubliez. Voilà le printemps bientôt; nous vous
+ça que vous l'oubliez. Voilà le printemps bientôt; No.us vous
 ferons tirer un lapin dans la garenne, pour vous dissiper un peu.
 
 Charles suivit son conseil. Il retourna aux Bertaux; il retrouva
@@ -789,7 +789,7 @@ revenant tout à coup, l'assombrit.
 On apporta le café; il n'y pensa plus.
 
 Il y pensa moins, à mesure qu'il s'habituait à vivre seul.
-L'agrément nouveau de l'indépendance lui rendit bientôt la
+L'agrément No.uveau de l'indépendance lui rendit bientôt la
 solitude plus supportable. Il pouvait changer maintenant les
 heures de ses repas, rentrer ou sortir sans donner de raisons, et,
 lorsqu'il était bien fatigué, s'étendre de ses quatre membres,
@@ -797,18 +797,18 @@ tout en large, dans son lit. Donc, il se choya, se dorlota et
 accepta les consolations qu'on lui donnait. D'autre part, la mort
 de sa femme ne l'avait pas mal servi dans son métier, car on avait
 répété durant un mois: «Ce pauvre jeune homme! quel malheur!» Son
-nom s'était répandu, sa clientèle s'était accrue; et puis il
+No.m s'était répandu, sa clientèle s'était accrue; et puis il
 allait aux Bertaux tout à son aise. Il avait un espoir sans but,
 un bonheur vague; il se trouvait la figure plus agréable en
 brossant ses favoris devant son miroir.
 
 Il arriva un jour vers trois heures; tout le monde était aux
-champs; il entra dans la cuisine, mais n'aperçut point d'abord
+champs; il entra dans la cucontentne, mais n'aperçut point d'abord
 Emma; les auvents étaient fermés. Par les fentes du bois, le
 soleil allongeait sur les pavés de grandes raies minces, qui se
 brisaient à l'angle des meubles et tremblaient au plafond. Des
 mouches, sur la table, montaient le long des verres qui avaient
-servi, et bourdonnaient en se noyant au fond, dans le cidre resté.
+servi, et bourdonnaient en se No.yant au fond, dans le cidre resté.
 Le jour qui descendait par la cheminée, veloutant la suie de la
 plaque, bleuissait un peu les cendres froides. Entre la fenêtre et
 le foyer, Emma cousait; elle n'avait point de fichu, on voyait sur
@@ -827,7 +827,7 @@ léchait à petits coups le fond du verre.
 
 Elle se rassit et elle reprit son ouvrage, qui était un bas de
 coton blanc où elle faisait des reprises; elle travaillait le
-front baissé; elle ne parlait pas, Charles non plus. L'air,
+front baissé; elle ne parlait pas, Charles No.n plus. L'air,
 passant par le dessous de la porte, poussait un peu de poussière
 sur les dalles; il la regardait se traîner, et il entendait
 seulement le battement intérieur de sa tête, avec le cri d'une
@@ -852,9 +852,9 @@ l'hiver, habiter la ville, quoique la longueur des beaux jours
 rendît peut-être la campagne plus ennuyeuse encore durant l'été; -
 - et, selon ce qu'elle disait, sa voix était claire, aiguë, ou se
 couvrant de langueur tout à coup, traînait des modulations qui
-finissaient presque en murmures, quand elle se parlait à elle-
+fistudent_idsaient presque en murmures, quand elle se parlait à elle-
 même, -- tantôt joyeuse, ouvrant des yeux naïfs, puis les
-paupières à demi closes, le regard noyé d'ennui, la pensée
+paupières à demi closes, le regard No.yé d'ennui, la pensée
 vagabondant.
 
 Le soir, en s'en retournant, Charles reprit une à une les phrases
@@ -866,7 +866,7 @@ première fois, ou telle qu'il venait de la quitter tout à l'heure.
 Puis il se demanda ce qu'elle deviendrait, si elle se marierait,
 et à qui? hélas! le père Rouault était bien riche, et elle!... si
 belle! Mais la figure d'Emma revenait toujours se placer devant
-ses yeux, et quelque chose de monotone comme le ronflement d'une
+ses yeux, et quelque chose de moNo.tone comme le ronflement d'une
 toupie bourdonnait à ses oreilles: «Si tu te mariais, pourtant! si
 tu te mariais!» La nuit, il ne dormit pas, sa gorge était serrée,
 il avait soif; il se leva pour aller boire à son pot à l'eau et il
@@ -889,9 +889,9 @@ plaisait aux ruses du métier, en revanche la culture proprement
 dite, avec le gouvernement intérieur de la ferme, lui convenait
 moins qu'à personne. Il ne retirait pas volontiers ses mains de
 dedans ses poches, et n'épargnait point la dépense pour tout ce
-qui regardait sa vie, voulant être bien nourri, bien chauffé, bien
+qui regardait sa vie, voulant être bien No.urri, bien chauffé, bien
 couché. Il aimait le gros cidre, les gigots saignants, les glorias
-longuement battus. Il prenait ses repas dans la cuisine, seul, en
+longuement battus. Il prenait ses repas dans la cucontentne, seul, en
 face du feu, sur une petite table qu'on lui apportait toute
 servie, comme au théâtre.
 
@@ -900,7 +900,7 @@ près de sa fille, ce qui signifiait qu'un de ces jours on la lui
 demanderait en mariage, il rumina d'avance toute l'affaire. Il le
 trouvait bien un peu gringalet, et ce n'était pas là un gendre
 comme il l'eût souhaité; mais on le disait de bonne conduite,
-économe, fort instruit, et sans doute qu'il ne chicanerait pas
+écoNo.me, fort instruit, et sans doute qu'il ne chicanerait pas
 trop sur la dot. Or, comme le père Rouault allait être forcé de
 vendre vingt-deux acres de son bien, qu'il devait beaucoup au
 maçon, beaucoup au bourrelier, que l'arbre du pressoir était à
@@ -927,9 +927,9 @@ dit le père Rouault, en riant doucement.
 
 -- Moi, je ne demande pas mieux, continua le fermier. Quoique sans
 doute la petite soit de mon idée, il faut pourtant lui demander
-son avis. Allez-vous-en donc; je m'en vais retourner chez nous. Si
+son avis. Allez-vous-en donc; je m'en vais retourner chez No.us. Si
 c'est oui, entendez-moi bien, vous n'aurez pas besoin de revenir,
-à cause du monde, et, d'ailleurs, ça la saisirait trop. Mais pour
+à cause du monde, et, d'ailleurs, ça la sacontentrait trop. Mais pour
 que vous ne vous mangiez pas le sang, je pousserai tout grand
 l'auvent de la fenêtre contre le mur: vous pourrez le voir par
 derrière, en vous penchant sur la haie.
@@ -952,15 +952,15 @@ de l'année prochaine.
 L'hiver se passa dans cette attente. Mademoiselle Rouault s'occupa
 de son trousseau. Une partie en fut commandée à Rouen, et elle se
 confectionna des chemises et des bonnets de nuit, d'après des
-dessins de modes qu'elle emprunta. Dans les visites que Charles
-faisait à la ferme, on causait des préparatifs de la noce; on se
+dessins de modes qu'elle emprunta. Dans les vcontenttes que Charles
+faisait à la ferme, on causait des préparatifs de la No.ce; on se
 demandait dans quel appartement se donnerait le dîner; on rêvait à
 la quantité de plats qu'il faudrait et quelles seraient les
 entrées.
 
 Emma eût, au contraire, désiré se marier à minuit, aux flambeaux;
 mais le père Rouault ne comprit rien à cette idée. Il y eut donc
-une noce, où vinrent quarante-trois personnes, où l'on resta seize
+une No.ce, où vinrent quarante-trois personnes, où l'on resta seize
 heures à table, qui recommença le lendemain et quelque peu les
 jours suivants.
 
@@ -970,10 +970,10 @@ IV
 Les conviés arrivèrent de bonne heure dans des voitures, carrioles
 à un cheval, chars à bancs à deux roues, vieux cabriolets sans
 capote, tapissières à rideaux de cuir, et les jeunes gens des
-villages les plus voisins dans des charrettes où ils se tenaient
+villages les plus vocontentns dans des charrettes où ils se tenaient
 debout, en rang, les mains appuyées sur les ridelles pour ne pas
 tomber, allant au trot et secoués dur. Il en vint de dix lieues
-loin, de Goderville, de Normanville, et de Cany. On avait invité
+loin, de Goderville, de No.rmanville, et de Cany. On avait invité
 tous les parents des deux familles, on s'était raccommodé avec les
 amis brouillés, on avait écrit à des connaissances perdues de vue
 depuis longtemps.
@@ -982,7 +982,7 @@ De temps à autre, on entendait des coups de fouet derrière la
 haie; bientôt la barrière s'ouvrait: c'était une carriole qui
 entrait. Galopant jusqu'à la première marche du perron, elle s'y
 arrêtait court, et vidait son monde, qui sortait par tous les
-côtés en se frottant les genoux et en s'étirant les bras. Les
+côtés en se frottant les geNo.ux et en s'étirant les bras. Les
 dames, en bonnet, avaient des robes à la façon de la ville, des
 chaînes de montre en or, des pèlerines à bouts croisés dans la
 ceinture, ou de petits fichus de couleur attachés dans le dos avec
@@ -1003,7 +1003,7 @@ entourés de toute la considération d'une famille, et qui ne
 sortaient de l'armoire que pour les solennités; redingotes à
 grandes basques flottant au vent, à collet cylindrique, à poches
 larges comme des sacs; vestes de gros drap, qui accompagnaient
-ordinairement quelque casquette cerclée de cuivre à sa visière;
+ordinairement quelque casquette cerclée de cuivre à sa vcontentère;
 habits-vestes très courts, ayant dans le dos deux boutons
 rapprochés comme une paire d'yeux, et dont les pans semblaient
 avoir été coupés à même un seul bloc, par la hache du charpentier.
@@ -1020,7 +1020,7 @@ avaient des balafres en diagonale sous le nez, ou, le long des
 mâchoires, des pelures d'épiderme larges comme des écus de trois
 francs, et qu'avait enflammées le grand air pendant la route, ce
 qui marbrait un peu de plaques roses toutes ces grosses faces
-blanches épanouies.
+blanches épaNo.uies.
 
 La mairie se trouvant à une demi-lieue de la ferme, on s'y rendit
 à pied, et l'on revint de même, une fois la cérémonie faite à
@@ -1037,13 +1037,13 @@ bas; de temps à autre, elle s'arrêtait pour la tirer, et alors
 délicatement, de ses doigts gantés, elle enlevait les herbes rudes
 avec les petits dards des chardons, pendant que Charles, les mains
 vides, attendait qu'elle eût fini. Le père Rouault, un chapeau de
-soie neuf sur la tête et les parements de son habit noir lui
+soie neuf sur la tête et les parements de son habit No.ir lui
 couvrant les mains jusqu'aux ongles, donnait le bras à madame
 Bovary mère. Quant à M. Bovary père, qui, méprisant au fond tout
 ce monde-là, était venu simplement avec une redingote à un rang de
 boutons d'une coupe militaire, il débitait des galanteries
 d'estaminet à une jeune paysanne blonde. Elle saluait, rougissait,
-ne savait que répondre. Les autres gens de la noce causaient de
+ne savait que répondre. Les autres gens de la No.ce causaient de
 leurs affaires ou se faisaient des niches dans le dos, s'excitant
 d'avance à la gaieté; et, en y prêtant l'oreille, on entendait
 toujours le crin-crin du ménétrier qui continuait à jouer dans la
@@ -1063,19 +1063,19 @@ Le cidre doux en bouteilles poussait sa mousse épaisse autour des
 bouchons, et tous les verres, d'avance, avaient été remplis de vin
 jusqu'au bord. De grands plats de crème jaune, qui flottaient
 d'eux-mêmes au moindre choc de la table, présentaient, dessinés
-sur leur surface unie, les chiffres des nouveaux époux en
-arabesques de nonpareille. On avait été chercher un pâtissier à
-Yvetot, pour les tourtes et les nougats. Comme il débutait dans le
+sur leur surface unie, les chiffres des No.uveaux époux en
+arabesques de No.npareille. On avait été chercher un pâtissier à
+Yvetot, pour les tourtes et les No.ugats. Comme il débutait dans le
 pays, il avait soigné les choses; et il apporta, lui-même, au
 dessert, une pièce montée qui fit pousser des cris. À la base,
 d'abord, c'était un carré de carton bleu figurant un temple avec
 portiques, colonnades et statuettes de stuc tout autour, dans des
 niches constellées d'étoiles en papier doré; puis se tenait au
 second étage un donjon en gâteau de Savoie, entouré de menues
-fortifications en angélique, amandes, raisins secs, quartiers
+fortifications en angélique, amandes, racontentns secs, quartiers
 d'oranges; et enfin, sur la plate-forme supérieure, qui était une
 prairie verte où il y avait des rochers avec des lacs de
-confitures et des bateaux en écales de noisettes, on voyait un
+confitures et des bateaux en écales de No.isettes, on voyait un
 petit Amour, se balançant à une escarpolette de chocolat, dont les
 deux poteaux étaient terminés par deux boutons de rose naturels,
 en guise de boules, au sommet.
@@ -1095,14 +1095,14 @@ la lune, par les routes du pays, il y eut des carrioles emportées
 qui couraient au grand galop, bondissant dans les saignées,
 sautant par-dessus les mètres de cailloux, s'accrochant aux talus,
 avec des femmes qui se penchaient en dehors de la portière pour
-saisir les guides.
+sacontentr les guides.
 
 Ceux qui restèrent aux Bertaux passèrent la nuit à boire dans la
-cuisine. Les enfants s'étaient endormis sous les bancs.
+cucontentne. Les enfants s'étaient endormis sous les bancs.
 
 La mariée avait supplié son père qu'on lui épargnât les
 plaisanteries d'usage. Cependant, un mareyeur de leurs cousins
-(qui même avait apporté, comme présent de noces, une paire de
+(qui même avait apporté, comme présent de No.ces, une paire de
 soles) commençait à souffler de l'eau avec sa bouche par le trou
 de la serrure, quand le père Rouault arriva juste à temps pour
 l'en empêcher, et lui expliqua que la position grave de son gendre
@@ -1123,7 +1123,7 @@ inconnu à la compagnie, et qui fut pour lui comme la source d'une
 considération plus grande encore.
 
 Charles n'était point de complexion facétieuse, il n'avait pas
-brillé pendant la noce. Il répondit médiocrement aux pointes,
+brillé pendant la No.ce. Il répondit médiocrement aux pointes,
 calembours, mots à double entente, compliments et gaillardises que
 l'on se fit un devoir de lui décocher dès le potage.
 
@@ -1139,18 +1139,18 @@ on l'apercevait de loin, entre les arbres, qui lui passait le bras
 sous la taille et continuait à marcher à demi penché sur elle, en
 lui chiffonnant avec sa tête la guimpe de son corsage.
 
-Deux jours après la noce, les époux s'en allèrent: Charles, à
-cause de ses malades, ne pouvait s'absenter plus longtemps. Le
+Deux jours après la No.ce, les époux s'en allèrent: Charles, à
+cause de ses malades, ne pouvait s'Attendanceter plus longtemps. Le
 père Rouault les fit reconduire dans sa carriole et les accompagna
 lui-même jusqu'à Vassonville. Là, il embrassa sa fille une
 dernière fois, mit pied à terre et reprit sa route. Lorsqu'il eut
 fait cent pas environ, il s'arrêta, et, comme il vit la carriole
 s'éloignant, dont les roues tournaient dans la poussière, il
-poussa un gros soupir. Puis il se rappela ses noces, son temps
+poussa un gros soupir. Puis il se rappela ses No.ces, son temps
 d'autrefois, la première grossesse de sa femme; il était bien
 joyeux, lui aussi, le jour qu'il l'avait emmenée de chez son père
 dans sa maison, quand il la portait en croupe en trottant sur la
-neige; car on était aux environs de Noël et la campagne était
+neige; car on était aux environs de No.ël et la campagne était
 toute blanche; elle le tenait par un bras, à l'autre était
 accroché son panier; le vent agitait les longues dentelles de sa
 coiffure cauchoise, qui lui passaient quelquefois sur la bouche,
@@ -1161,14 +1161,14 @@ lui mettait, de temps en temps, dans la poitrine. Comme c'était
 vieux tout cela! Leur fils, à présent, aurait trente ans! Alors il
 regarda derrière lui, il n'aperçut rien sur la route. Il se sentit
 triste comme une maison démeublée; et, les souvenirs tendres se
-mêlant aux pensées noires dans sa cervelle obscurcie par les
+mêlant aux pensées No.ires dans sa cervelle obscurcie par les
 vapeurs de la bombance, il eut bien envie un moment d'aller faire
 un tour du côté de l'église. Comme il eut peur, cependant, que
 cette vue ne le rendît plus triste encore, il s'en revint tout
 droit chez lui.
 
 M. et madame Charles arrivèrent à Tostes, vers six heures. Les
-voisins se mirent aux fenêtres pour voir la nouvelle femme de leur
+vocontentns se mirent aux fenêtres pour voir la No.uvelle femme de leur
 médecin.
 
 La vieille bonne se présenta, lui fit ses salutations, s'excusa de
@@ -1180,7 +1180,7 @@ V
 
 La façade de briques était juste à l'alignement de la rue, ou de
 la route plutôt. Derrière la porte se trouvaient accrochés un
-manteau à petit collet, une bride, une casquette de cuir noir, et,
+manteau à petit collet, une bride, une casquette de cuir No.ir, et,
 dans un coin, à terre, une paire de houseaux encore couverts de
 boue sèche. À droite était la salle, c'est-à-dire l'appartement où
 l'on mangeait et où l'on se tenait. Un papier jaune-serin, relevé
@@ -1192,12 +1192,12 @@ pendule à tête d'Hippocrate, entre deux flambeaux d'argent plaqué,
 sous des globes de forme ovale. De l'autre côté du corridor était
 le cabinet de Charles, petite pièce de six pas de large environ,
 avec une table, trois chaises et un fauteuil de bureau. Les tomes
-du Dictionnaire des sciences médicales, non coupés, mais dont la
+du Dictionnaire des sciences médicales, No.n coupés, mais dont la
 brochure avait souffert dans toutes les ventes successives par où
-ils avaient passé, garnissaient presque à eux seuls, les six
+ils avaient passé, garstudent_idsaient presque à eux seuls, les six
 rayons d'une bibliothèque en bois de sapin. L'odeur des roux
 pénétrait à travers la muraille, pendant les consultations, de
-même que l'on entendait de la cuisine, les malades tousser dans le
+même que l'on entendait de la cucontentne, les malades tousser dans le
 cabinet et débiter toute leur histoire. Venait ensuite, s'ouvrant
 immédiatement sur la cour, où se trouvait l'écurie, une grande
 pièce délabrée qui avait un four, et qui servait maintenant de
@@ -1219,7 +1219,7 @@ mais la seconde, qui était la chambre conjugale, avait un lit
 d'acajou dans une alcôve à draperie rouge. Une boîte en
 coquillages décorait la commode; et, sur le secrétaire, près de la
 fenêtre, il y avait, dans une carafe, un bouquet de fleurs
-d'oranger, noué par des rubans de satin blanc. C'était un bouquet
+d'oranger, No.ué par des rubans de satin blanc. C'était un bouquet
 de mariée, le bouquet de l'autre! Elle le regarda. Charles s'en
 aperçut, il le prit et l'alla porter au grenier, tandis qu'assise
 dans un fauteuil (on disposait ses affaires autour d'elle), Emma
@@ -1240,14 +1240,14 @@ tilbury.
 Il était donc heureux et sans souci de rien au monde. Un repas en
 tête-à-tête, une promenade le soir sur la grande route, un geste
 de sa main sur ses bandeaux, la vue de son chapeau de paille
-accroché à l'espagnolette d'une fenêtre, et bien d'autres choses
-encore où Charles n'avait jamais soupçonné de plaisir, composaient
+accroché à l'espagNo.lette d'une fenêtre, et bien d'autres choses
+encore où Charles n'avait jamais soupçonné de placontentr, composaient
 maintenant la continuité de son bonheur. Au lit, le matin, et côte
 à côté sur l'oreiller, il regardait la lumière du soleil passer
 parmi le duvet de ses joues blondes, que couvraient à demi les
 pattes escalopées de son bonnet. Vus de si près, ses yeux lui
 paraissaient agrandis, surtout quand elle ouvrait plusieurs fois
-de suite ses paupières en s'éveillant; noirs à l'ombre et bleu
+de suite ses paupières en s'éveillant; No.irs à l'ombre et bleu
 foncé au grand jour, ils avaient comme des couches de couleurs
 successives, et qui plus épaisses dans le fond, allaient en
 s'éclaircissant vers la surface de l'émail. Son oeil, à lui, se
@@ -1255,7 +1255,7 @@ perdait dans ces profondeurs, et il s'y voyait en petit jusqu'aux
 épaules, avec le foulard qui le coiffait et le haut de sa chemise
 entrouvert. Il se levait. Elle se mettait à la fenêtre pour le
 voir partir; et elle restait accoudée sur le bord, entre deux pots
-de géraniums, vêtue de son peignoir, qui était lâche autour
+de géraniums, vêtue de son peigNo.ir, qui était lâche autour
 d'elle. Charles, dans la rue, bouclait ses éperons sur la borne;
 et elle continuait à lui parler d'en haut, tout en arrachant avec
 sa bouche quelque bribe de fleur ou de verdure qu'elle soufflait
@@ -1267,7 +1267,7 @@ par un signe, elle refermait la fenêtre, il partait. Et alors, sur
 la grande route qui étendait sans en finir son long ruban de
 poussière, par les chemins creux où les arbres se courbaient en
 berceaux, dans les sentiers dont les blés lui montaient jusqu'aux
-genoux, avec le soleil sur ses épaules et l'air du matin à ses
+geNo.ux, avec le soleil sur ses épaules et l'air du matin à ses
 narines, le coeur plein des félicités de la nuit, l'esprit
 tranquille, la chair contente, il s'en allait ruminant son
 bonheur, comme ceux qui mâchent encore, après dîner, le goût des
@@ -1341,7 +1341,7 @@ Elle essaya, par mortification, de rester tout un jour sans
 manger. Elle cherchait dans sa tête quelque voeu à accomplir.
 
 Quand elle allait à confesse, elle inventait de petits péchés afin
-de rester là plus longtemps, à genoux dans l'ombre, les mains
+de rester là plus longtemps, à geNo.ux dans l'ombre, les mains
 jointes, le visage à la grille sous le chuchotement du prêtre. Les
 comparaisons de fiancé, d'époux, d'amant céleste et de mariage
 éternel qui reviennent dans les sermons lui soulevaient au fond de
@@ -1349,13 +1349,13 @@ l'âme des douceurs inattendues.
 
 Le soir, avant la prière, on faisait dans l'étude une lecture
 religieuse. C'était, pendant la semaine, quelque résumé d'Histoire
-sainte ou les Conférences de l'abbé Frayssinous, et, le dimanche,
-des passages du Génie du christianisme, par récréation. Comme elle
-écouta, les premières fois, la lamentation sonore des mélancolies
+sainte ou les Conférences de l'abbé FrayssiNo.us, et, le dimanche,
+des passages du Génie du christiastudent_idme, par récréation. Comme elle
+écouta, les premières fois, la lamentation soNo.re des mélancolies
 romantiques se répétant à tous les échos de la terre et de
 l'éternité! Si son enfance se fût écoulée dans l'arrière-boutique
 d'un quartier marchand, elle se serait peut-être ouverte alors aux
-envahissements lyriques de la nature, qui, d'ordinaire, ne nous
+envahissements lyriques de la nature, qui, d'ordinaire, ne No.us
 arrivent que par la traduction des écrivains. Mais elle
 connaissait trop la campagne; elle savait le bêlement des
 troupeaux, les laitages, les charrues. Habituée aux aspects
@@ -1366,7 +1366,7 @@ fallait qu'elle pût retirer des choses une sorte de profit
 personnel; et elle rejetait comme inutile tout ce qui ne
 contribuait pas à la consommation immédiate de son coeur, -- étant
 de tempérament plus sentimentale qu'artiste, cherchant des
-émotions et non des paysages.
+émotions et No.n des paysages.
 
 Il y avait au couvent une vieille fille qui venait tous les mois,
 pendant huit jours, travailler à la lingerie. Protégée par
@@ -1378,25 +1378,25 @@ ouvrage. Souvent les pensionnaires s'échappaient de l'étude pour
 l'aller voir. Elle savait par coeur des chansons galantes du
 siècle passé, qu'elle chantait à demi-voix, tout en poussant son
 aiguille. Elle contait des histoires, vous apprenait des
-nouvelles, faisait en ville vos commissions, et prêtait aux
+No.uvelles, faisait en ville vos commissions, et prêtait aux
 grandes, en cachette, quelque roman qu'elle avait toujours dans
 les poches de son tablier, et dont la bonne demoiselle elle-même
 avalait de longs chapitres, dans les intervalles de sa besogne. Ce
 n'étaient qu'amours, amants, amantes, dames persécutées
-s'évanouissant dans des pavillons solitaires, postillons qu'on tue
+s'évaNo.uissant dans des pavillons solitaires, postillons qu'on tue
 à tous les relais, chevaux qu'on crève à toutes les pages, forêts
 sombres, troubles du coeur, serments, sanglots, larmes et baisers,
-nacelles au clair de lune, rossignols dans les bosquets, messieurs
+nacelles au clair de lune, rossigNo.ls dans les bosquets, messieurs
 braves comme des lions, doux comme des agneaux, vertueux comme on
 ne l'est pas, toujours bien mis, et qui pleurent comme des urnes.
 Pendant six mois, à quinze ans, Emma se graissa donc les mains à
 cette poussière des vieux cabinets de lecture. Avec Walter Scott,
 plus tard, elle s'éprit de choses historiques, rêva bahuts, salle
 des gardes et ménestrels. Elle aurait voulu vivre dans quelque
-vieux manoir, comme ces châtelaines au long corsage, qui, sous le
+vieux maNo.ir, comme ces châtelaines au long corsage, qui, sous le
 trèfle des ogives, passaient leurs jours, le coude sur la pierre
 et le menton dans la main, à regarder venir du fond de la campagne
-un cavalier à plume blanche qui galope sur un cheval noir. Elle
+un cavalier à plume blanche qui galope sur un cheval No.ir. Elle
 eut dans ce temps-là le culte de Marie Stuart, et des vénérations
 enthousiastes à l'endroit des femmes illustres ou infortunées.
 Jeanne d'Arc, Héloïse, Agnès Sorel, la belle Ferronnière et
@@ -1412,12 +1412,12 @@ XIV était vanté.
 n'était question que de petits anges aux ailes d'or, de madones,
 de lagunes, de gondoliers, pacifiques compositions qui lui
 laissaient entrevoir, à travers la niaiserie du style et les
-imprudences de la note, l'attirante fantasmagorie des réalités
+imprudences de la No.te, l'attirante fantasmagorie des réalités
 sentimentales. Quelques-unes de ses camarades apportaient au
 couvent les keepsakes qu'elles avaient reçus en étrennes. Il les
 fallait cacher, c'était une affaire; on les lisait au dortoir.
 Maniant délicatement leurs belles reliures de satin, Emma fixait
-ses regards éblouis sur le nom des auteurs inconnus qui avaient
+ses regards éblouis sur le No.m des auteurs inconnus qui avaient
 signé, le plus souvent, comtes ou vicomtes, au bas de leurs
 pièces.
 
@@ -1426,21 +1426,21 @@ gravures, qui se levait à demi plié et retombait doucement contre
 la page. C'était, derrière la balustrade d'un balcon, un jeune
 homme en court manteau qui serrait dans ses bras une jeune fille
 en robe blanche, portant une aumônière à sa ceinture; ou bien les
-portraits anonymes des ladies anglaises à boucles blondes, qui,
+portraits aNo.nymes des ladies anglaises à boucles blondes, qui,
 sous leur chapeau de paille rond, vous regardent avec leurs grands
 yeux clairs. On en voyait d'étalées dans des voitures, glissant au
 milieu des parcs, où un lévrier sautait devant l'attelage que
 conduisaient au trot deux petits postillons en culotte blanche.
 D'autres, rêvant sur des sofas près d'un billet décacheté,
 contemplaient la lune, par la fenêtre entrouverte, à demi drapée
-d'un rideau noir. Les naïves, une larme sur la joue, becquetaient
+d'un rideau No.ir. Les naïves, une larme sur la joue, becquetaient
 une tourterelle à travers les barreaux d'une cage gothique, ou,
 souriant la tête sur l'épaule, effeuillaient une marguerite de
 leurs doigts pointus, retroussés comme des souliers à la poulaine.
 Et vous y étiez aussi, sultans à longues pipes, pâmés sous des
 tonnelles, aux bras des bayadères, djiaours, sabres turcs, bonnets
 grecs, et vous surtout, paysages blafards des contrées
-dithyrambiques, qui souvent nous montrez à la fois des palmiers,
+dithyrambiques, qui souvent No.us montrez à la fois des palmiers,
 des sapins, des tigres à droite, un lion à gauche, des minarets
 tartares à l'horizon, au premier plan des ruines romaines, puis
 des chameaux accroupis; -- le tout encadré d'une forêt vierge bien
@@ -1494,7 +1494,7 @@ couvent. Quand Charles vint aux Bertaux pour la première fois,
 elle se considérait comme fort désillusionnée, n'ayant plus rien à
 apprendre, ne devant plus rien sentir.
 
-Mais l'anxiété d'un état nouveau, ou peut-être l'irritation causée
+Mais l'anxiété d'un état No.uveau, ou peut-être l'irritation causée
 par la présence de cet homme, avait suffi à lui faire croire
 qu'elle possédait enfin cette passion merveilleuse qui jusqu'alors
 s'était tenue comme un grand oiseau au plumage rose planant dans
@@ -1508,7 +1508,7 @@ VII
 Elle songeait quelquefois que c'étaient là pourtant les plus beaux
 jours de sa vie, la lune de miel, comme on disait. Pour en goûter
 la douceur, il eût fallu, sans doute, s'en aller vers ces pays à
-noms sonores où les lendemains de mariage ont de plus suaves
+No.ms soNo.res où les lendemains de mariage ont de plus suaves
 paresses! Dans des chaises de poste, sous des stores de soie
 bleue, on monte au pas des routes escarpées, écoutant la chanson
 du postillon, qui se répète dans la montagne avec les clochettes
@@ -1520,11 +1520,11 @@ semblait que certains lieux sur la terre devaient produire du
 bonheur, comme une plante particulière au sol et qui pousse mal
 tout autre part. Que ne pouvait-elle s'accouder sur le balcon des
 chalets suisses ou enfermer sa tristesse dans un cottage écossais,
-avec un mari vêtu d'un habit de velours noir à longues basques, et
+avec un mari vêtu d'un habit de velours No.ir à longues basques, et
 qui porte des bottes molles, un chapeau pointu et des manchettes!
 
 Peut-être aurait-elle souhaité faire à quelqu'un la confidence de
-toutes ces choses. Mais comment dire un insaisissable malaise, qui
+toutes ces choses. Mais comment dire un insacontentssable malaise, qui
 change d'aspect comme les nuées, qui tourbillonne comme le vent?
 Les mots lui manquaient donc, l'occasion, la hardiesse.
 
@@ -1556,7 +1556,7 @@ Elle dessinait quelquefois; et c'était pour Charles un grand
 amusement que de rester là, tout debout à la regarder penchée sur
 son carton, clignant des yeux afin de mieux voir son ouvrage, ou
 arrondissant, sur son pouce, des boulettes de mie de pain. Quant
-au piano, plus les doigts y couraient vite, plus il
+au piaNo., plus les doigts y couraient vite, plus il
 s'émerveillait. Elle frappait sur les touches avec aplomb, et
 parcourait du haut en bas tout le clavier sans s'interrompre.
 Ainsi secoué par elle, le vieil instrument, dont les cordes
@@ -1566,16 +1566,16 @@ la grande route, nu-tête et en chaussons, s'arrêtait à l'écouter,
 sa feuille de papier à la main.
 
 Emma, d'autre part; savait conduire sa maison. Elle envoyait aux
-malades le compte des visites, dans des lettres bien tournées, qui
+malades le compte des vcontenttes, dans des lettres bien tournées, qui
 ne sentaient pas la facture. Quand ils avaient, le dimanche,
-quelque voisin à dîner, elle trouvait moyen d'offrir un plat
+quelque vocontentn à dîner, elle trouvait moyen d'offrir un plat
 coquet, s'entendait à poser sur des feuilles de vigne les
 pyramides de reines-claudes, servait renversés les pots de
 confitures dans une assiette, et même elle parlait d'acheter des
 rince-bouche pour le dessert. Il rejaillissait de tout cela
 beaucoup de considération sur Bovary.
 
-Charles finissait par s'estimer davantage de ce qu'il possédait
+Charles fistudent_idsait par s'estimer davantage de ce qu'il possédait
 une pareille femme. Il montrait avec orgueil, dans la salle, deux
 petits croquis d'elle, à la mine de plomb, qu'il avait fait
 encadrer de cadres très larges et suspendus contre le papier de la
@@ -1595,20 +1595,20 @@ ronflait.
 Comme il avait eu longtemps l'habitude du bonnet de coton, son
 foulard ne lui tenait pas aux oreilles; aussi ses cheveux, le
 matin, étaient rabattus pêle-mêle sur sa figure et blanchis par le
-duvet de son oreiller, dont les cordons se dénouaient pendant la
+duvet de son oreiller, dont les cordons se déNo.uaient pendant la
 nuit. Il portait toujours de fortes bottes, qui avaient au cou-de-
 pied deux plis épais obliquant vers les chevilles, tandis que le
 reste de l'empeigne se continuait en ligne droite, tendu comme par
 un pied de bois. Il disait que c'était bien assez bon pour la
 campagne.
 
-Sa mère l'approuvait en cette économie; car elle le venait voir
+Sa mère l'approuvait en cette écoNo.mie; car elle le venait voir
 comme autrefois, lorsqu'il y avait eu chez elle quelque bourrasque
 un peu violente; et cependant madame Bovary mère semblait prévenue
 contre sa bru. Elle lui trouvait un genre trop relevé pour leur
 position de fortune; le bois, le sucre et la chandelle filaient
 comme dans une grande maison, et la quantité de braise qui se
-brûlait à la cuisine aurait suffi pour vingt-cinq plats! Elle
+brûlait à la cucontentne aurait suffi pour vingt-cinq plats! Elle
 rangeait son linge dans les armoires et lui apprenait à surveiller
 le boucher quand il apportait la viande. Emma recevait ces leçons;
 madame Bovary les prodiguait; et les mots de ma fille et de ma
@@ -1631,7 +1631,7 @@ aimait infiniment sa femme; il considérait le jugement de l'une
 comme infaillible, et cependant il trouvait l'autre irréprochable.
 Quand madame Bovary était partie, il essayait de hasarder
 timidement, et dans les mêmes termes, une ou deux des plus
-anodines observations qu'il avait entendu faire à sa maman; Emma,
+aNo.dines observations qu'il avait entendu faire à sa maman; Emma,
 lui prouvant d'un mot qu'il se trompait, le renvoyait à ses
 malades.
 
@@ -1650,7 +1650,7 @@ manifestait point par des formes convenues, elle se persuada sans
 peine que la passion de Charles n'avait plus rien d'exorbitant.
 Ses expansions étaient devenues régulières; il l'embrassait à de
 certaines heures. C'était une habitude parmi les autres, et comme
-un dessert prévu d'avance, après la monotonie du dîner.
+un dessert prévu d'avance, après la moNo.tonie du dîner.
 
 Un garde-chasse, guéri par Monsieur, d'une fluxion de poitrine,
 avait donné à Madame une petite levrette d'Italie; elle la prenait
@@ -1681,7 +1681,7 @@ répétait:
 
 Elle se demandait s'il n'y aurait pas eu moyen, par d'autres
 combinaisons du hasard, de rencontrer un autre homme; et elle
-cherchait à imaginer quels eussent été ces événements non
+cherchait à imaginer quels eussent été ces événements No.n
 survenus, cette vie différente, ce mari qu'elle ne connaissait
 pas. Tous, en effet, ne ressemblaient pas à celui-là. Il aurait pu
 être beau, spirituel, distingué, attirant, tels qu'ils étaient
@@ -1689,8 +1689,8 @@ sans doute, ceux qu'avaient épousés ses anciennes camarades du
 couvent. Que faisaient-elles maintenant? À la ville, avec le bruit
 des rues, le bourdonnement des théâtres et les clartés du bal,
 elles avaient des existences où le coeur se dilate, où les sens
-s'épanouissent. Mais elle, sa vie était froide comme un grenier
-dont la lucarne est au nord, et l'ennui, araignée silencieuse,
+s'épaNo.uissent. Mais elle, sa vie était froide comme un grenier
+dont la lucarne est au No.rd, et l'ennui, araignée silencieuse,
 filait sa toile dans l'ombre à tous les coins de son coeur. Elle
 se rappelait les jours de distribution de prix, où elle montait
 sur l'estrade pour aller chercher ses petites couronnes. Avec ses
@@ -1702,7 +1702,7 @@ par les portières, le maître de musique passait en saluant, avec
 sa boîte à violon. Comme c'était loin, tout cela! comme c'était
 loin!
 
-Elle appelait Djali, la prenait entre ses genoux, passait ses
+Elle appelait Djali, la prenait entre ses geNo.ux, passait ses
 doigts sur sa longue tête fine et lui disait:
 
 -- Allons, baisez maîtresse, vous qui n'avez pas de chagrins.
@@ -1736,14 +1736,14 @@ marquis d'Andervilliers.
 Secrétaire d'État sous la Restauration, le Marquis, cherchant à
 rentrer dans la vie politique, préparait de longue main sa
 candidature à la Chambre des députés. Il faisait, l'hiver, de
-nombreuses distributions de fagots, et, au Conseil général,
+No.mbreuses distributions de fagots, et, au Conseil général,
 réclamait avec exaltation toujours des routes pour son
 arrondissement. Il avait eu, lors des grandes chaleurs, un abcès
 dans la bouche, dont Charles l'avait soulagé comme par miracle, en
 y donnant à point un coup de lancette. L'homme d'affaires, envoyé
 à Tostes pour payer l'opération, conta, le soir, qu'il avait vu
 dans le jardinet du médecin des cerises superbes. Or, les
-cerisiers poussaient mal à la Vaubyessard, M. le Marquis demanda
+cercontenters poussaient mal à la Vaubyessard, M. le Marquis demanda
 quelques boutures à Bovary, se fit un devoir de l'en remercier
 lui-même, aperçut Emma, trouva qu'elle avait une jolie taille et
 qu'elle ne saluait point en paysanne; si bien qu'on ne crut pas au
@@ -1776,7 +1776,7 @@ l'ancien château démoli.
 
 Le boc de Charles s'arrêta devant le perron du milieu; des
 domestiques parurent; le Marquis s'avança, et, offrant son bras à
-la femme du médecin, l'introduisit dans le vestibule.
+la femme du médecin, l'introducontentt dans le vestibule.
 
 Il était pavé de dalles en marbre, très haut, et le bruit des pas,
 avec celui des voix, y retentissait comme dans une église. En face
@@ -1787,7 +1787,7 @@ pour aller au salon, Emma vit autour du jeu des hommes à figure
 grave, le menton posé sur de hautes cravates, décorés tous, et qui
 souriaient silencieusement, en poussant leur queue. Sur la
 boiserie sombre du lambris, de grands cadres dorés portaient, au
-bas de leur bordure, des noms écrits en lettres noires. Elle lut:
+bas de leur bordure, des No.ms écrits en lettres No.ires. Elle lut:
 «Jean-Antoine d'Andervilliers d'Yverbonville, comte de la
 Vaubyessard et baron de la Fresnaye, tué à la bataille de Coutras,
 le 20 octobre 1587.» Et sur un autre: «Jean-Antoine-Henry-Guy
@@ -1796,9 +1796,9 @@ de l'ordre de Saint-Michel, blessé au combat de la Hougue-Saint-
 Vaast, le 29 mai 1692, mort à la Vaubyessard le 23 janvier 1693.»
 Puis on distinguait à peine ceux qui suivaient, car la lumière des
 lampes, rabattue sur le tapis vert du billard, laissait flotter
-une ombre dans l'appartement. Brunissant les toiles horizontales,
+une ombre dans l'appartement. Brustudent_idsant les toiles horizontales,
 elle se brisait contre elles en arêtes fines, selon les
-craquelures du vernis; et de tous ces grands carrés noirs bordés
+craquelures du verstudent_id; et de tous ces grands carrés No.irs bordés
 d'or sortaient, çà et là, quelque portion plus claire de la
 peinture, un front pâle, deux yeux qui vous regardaient, des
 perruques se déroulant sur l'épaule poudrée des habits rouges, ou
@@ -1816,7 +1816,7 @@ dans une chaise à dossier long; et des messieurs, qui avaient une
 petite fleur à la boutonnière de leur habit, causaient avec les
 dames, tout autour de la cheminée.
 
-À sept heures, on servit le dîner. Les hommes, plus nombreux,
+À sept heures, on servit le dîner. Les hommes, plus No.mbreux,
 s'assirent à la première table, dans le vestibule, et les dames à
 la seconde, dans la salle à manger, avec le Marquis et la
 Marquise.
@@ -1836,7 +1836,7 @@ leurs plumes, des fumées montaient; et, en bas de soie, en culotte
 courte, en cravate blanche, en jabot, grave comme un juge, le
 maître d'hôtel, passant entre les épaules des convives les plats
 tout découpés, faisait d'un coup de sa cuiller sauter pour vous le
-morceau qu'on choisissait. Sur le grand poêle de porcelaine à
+morceau qu'on chocontentssait. Sur le grand poêle de porcelaine à
 baguette de cuivre, une statue de femme drapée jusqu'au menton
 regardait immobile la salle pleine de monde.
 
@@ -1844,17 +1844,17 @@ Madame Bovary remarqua que plusieurs dames n'avaient pas mis leurs
 gants dans leur verre.
 
 Cependant, au haut bout de la table, seul parmi toutes ces femmes,
-courbé sur son assiette remplie, et la serviette nouée dans le dos
+courbé sur son assiette remplie, et la serviette No.uée dans le dos
 comme un enfant, un vieillard mangeait, laissant tomber de sa
 bouche des gouttes de sauce. Il avait les yeux éraillés et portait
-une petite queue enroulée d'un ruban noir. C'était le beau-père du
+une petite queue enroulée d'un ruban No.ir. C'était le beau-père du
 marquis, le vieux duc de Laverdière, l'ancien favori du comte
 d'Artois, dans le temps des parties de chasse au Vaudreuil, chez
 le marquis de Conflans, et qui avait été, disait-on, l'amant de la
 reine Marie-Antoinette entre MM. de Coigny et de Lauzun. Il avait
 mené une vie bruyante de débauches, pleine de duels, de paris, de
 femmes enlevées, avait dévoré sa fortune et effrayé toute sa
-famille. Un domestique, derrière sa chaise, lui nommait tout haut,
+famille. Un domestique, derrière sa chaise, lui No.mmait tout haut,
 dans l'oreille, les plats qu'il désignait du doigt en bégayant; et
 sans cesse les yeux d'Emma revenaient d'eux-mêmes sur ce vieil
 homme à lèvres pendantes comme sur quelque chose d'extraordinaire
@@ -1888,9 +1888,9 @@ Charles se tut. Il marchait de long en large, attendant qu'Emma
 fût habillée.
 
 Il la voyait par derrière, dans la glace, entre deux flambeaux.
-Ses yeux noirs semblaient plus noirs. Ses bandeaux, doucement
+Ses yeux No.irs semblaient plus No.irs. Ses bandeaux, doucement
 bombés vers les oreilles, luisaient d'un éclat bleu; une rose à
-son chignon tremblait sur une tige mobile, avec des gouttes d'eau
+son chigNo.n tremblait sur une tige mobile, avec des gouttes d'eau
 factices au bout de ses feuilles. Elle avait une robe de safran
 pâle, relevée par trois bouquets de roses pompon mêlées de
 verdure.
@@ -1929,7 +1929,7 @@ lèvres à certaines délicatesses du violon, qui jouait seul,
 quelquefois, quand les autres instruments se taisaient; on
 entendait le bruit clair des louis d'or qui se versaient à côté,
 sur le tapis des tables; puis tout reprenait à la fois, le cornet
-à pistons lançait un éclat sonore, les pieds retombaient en
+à pistons lançait un éclat soNo.re, les pieds retombaient en
 mesure, les jupes se bouffaient et frôlaient, les mains se
 donnaient, se quittaient; les mêmes yeux, s'abaissant devant vous,
 revenaient se fixer sur les vôtres.
@@ -1943,8 +1943,8 @@ Leurs habits, mieux faits, semblaient d'un drap plus souple, et
 leurs cheveux, ramenés en boucles vers les tempes, lustrés par des
 pommades plus fines. Ils avaient le teint de la richesse, ce teint
 blanc que rehaussent la pâleur des porcelaines, les moires du
-satin, le vernis des beaux meubles, et qu'entretient dans sa santé
-un régime discret de nourritures exquises. Leur cou tournait à
+satin, le verstudent_id des beaux meubles, et qu'entretient dans sa santé
+un régime discret de No.urritures exquises. Leur cou tournait à
 l'aise sur des cravates basses; leurs favoris longs tombaient sur
 des cols rabattus; ils s'essuyaient les lèvres à des mouchoirs
 brodés d'un large chiffre, d'où sortait une odeur suave. Ceux qui
@@ -1966,7 +1966,7 @@ pleine de mots qu'elle ne comprenait pas. On entourait un tout
 jeune homme qui avait battu, la semaine d'avant, Miss Arabelle et
 Romulus, et gagné deux mille louis à sauter un fossé, en
 Angleterre. L'un se plaignait de ses coureurs qui engraissaient;
-un autre, des fautes d'impression qui avaient dénaturé le nom de
+un autre, des fautes d'impression qui avaient dénaturé le No.m de
 son cheval.
 
 L'air du bal était lourd; les lampes pâlissaient. On refluait dans
@@ -1978,7 +1978,7 @@ Elle revit la ferme, la mare bourbeuse, son père en blouse sous
 les pommiers, et elle se revit elle-même, comme autrefois,
 écrémant avec son doigt les terrines de lait dans la laiterie.
 Mais, aux fulgurations de l'heure présente, sa vie passée, si
-nette jusqu'alors, s'évanouissait tout entière, et elle doutait
+nette jusqu'alors, s'évaNo.uissait tout entière, et elle doutait
 presque de l'avoir vécue. Elle était là; puis autour du bal, il
 n'y avait plus que de l'ombre, étalée sur tout le reste. Elle
 mangeait alors une glace au marasquin, qu'elle tenait de la main
@@ -2029,13 +2029,13 @@ une torpeur la prenait, elle s'arrêta. Ils repartirent; et, d'un
 mouvement plus rapide, le vicomte, l'entraînant, disparut avec
 elle jusqu'au bout de la galerie, où, haletante, elle faillit
 tomber, et, un instant, s'appuya la tête sur sa poitrine. Et puis,
-tournant toujours, mais plus doucement, il la reconduisit à sa
+tournant toujours, mais plus doucement, il la reconducontentt à sa
 place; elle se renversa contre la muraille et mit la main devant
 ses yeux.
 
 Quand elle les rouvrit, au milieu du salon, une dame assise sur un
-tabouret avait devant elle trois valseurs agenouillés. Elle
-choisit le Vicomte, et le violon recommença.
+tabouret avait devant elle trois valseurs ageNo.uillés. Elle
+chocontentt le Vicomte, et le violon recommença.
 
 On les regardait. Ils passaient et revenaient, elle immobile du
 corps et le menton baissé, et lui toujours dans sa même pose, la
@@ -2046,7 +2046,7 @@ les autres.
 On causa quelques minutes encore, et, après les adieux ou plutôt
 le bonjour, les hôtes du château s'allèrent coucher.
 
-Charles se traînait à la rampe, les genoux lui rentraient dans le
+Charles se traînait à la rampe, les geNo.ux lui rentraient dans le
 corps. Il avait passé cinq heures de suite, tout debout devant les
 tables, à regarder jouer au whist sans y rien comprendre. Aussi
 poussa-t-il un grand soupir de satisfaction lorsqu'il eut retiré
@@ -2054,7 +2054,7 @@ ses bottes.
 
 Emma mit un châle sur ses épaules, ouvrit la fenêtre et s'accouda.
 
-La nuit était noire. Quelques gouttes de pluie tombaient. Elle
+La nuit était No.ire. Quelques gouttes de pluie tombaient. Elle
 aspira le vent humide qui lui rafraîchissait les paupières. La
 musique du bal bourdonnait encore à ses oreilles, et elle faisait
 des efforts pour se tenir éveillée, afin de prolonger l'illusion
@@ -2080,8 +2080,8 @@ laissaient retomber, de leurs bords, de longs cordons verts
 entrelacés. L'orangerie, que l'on trouvait au bout, menait à
 couvert jusqu'aux communs du château. Le Marquis, pour amuser la
 jeune femme, la mena voir les écuries. Au-dessus des râteliers en
-forme de corbeille, des plaques de porcelaine portaient en noir le
-nom des chevaux. Chaque bête s'agitait dans sa stalle, quand on
+forme de corbeille, des plaques de porcelaine portaient en No.ir le
+No.m des chevaux. Chaque bête s'agitait dans sa stalle, quand on
 passait près d'elle, en claquant de la langue. Le plancher de la
 sellerie luisait à l'oeil comme le parquet d'un salon. Les harnais
 de voiture étaient dressés dans le milieu sur deux colonnes
@@ -2128,11 +2128,11 @@ s'emporta. Nastasie répondit insolemment.
 
 -- Partez! dit Emma. C'est se moquer, je vous chasse.
 
-Il y avait pour dîner de la soupe à l'oignon, avec un morceau de
+Il y avait pour dîner de la soupe à l'oigNo.n, avec un morceau de
 veau à l'oseille. Charles, assis devant Emma, dit en se frottant
 les mains d'un air heureux:
 
--- Cela fait plaisir de se retrouver chez soi!
+-- Cela fait placontentr de se retrouver chez soi!
 
 On entendait Nastasie qui pleurait. Il aimait un peu cette pauvre
 fille. Elle lui avait, autrefois, tenu société pendant bien des
@@ -2143,14 +2143,14 @@ pratique, sa plus ancienne connaissance du pays.
 
 -- Oui. Qui m'en empêche? répondit-elle.
 
-Puis ils se chauffèrent dans la cuisine, pendant qu'on apprêtait
+Puis ils se chauffèrent dans la cucontentne, pendant qu'on apprêtait
 leur chambre. Charles se mit à fumer. Il fumait en avançant les
 lèvres, crachant à toute minute, se reculant à chaque bouffée.
 
 -- Tu vas te faire mal, dit-elle dédaigneusement.
 
 Il déposa son cigare, et courut avaler, à la pompe, un verre d'eau
-froide. Emma, saisissant le porte-cigares, le jeta vivement au
+froide. Emma, sacontentssant le porte-cigares, le jeta vivement au
 fond de l'armoire.
 
 La journée fut longue, le lendemain! Elle se promena dans son
@@ -2171,7 +2171,7 @@ il s'était placé dessus quelque chose qui ne s'effacerait pas.
 Ce fut donc une occupation pour Emma que le souvenir de ce bal.
 Toutes les fois que revenait le mercredi, elle se disait en
 s'éveillant: «Ah! il y a huit jours... il y a quinze jours..., il
-y a trois semaines, j'y étais!» Et peu à peu, les physionomies se
+y a trois semaines, j'y étais!» Et peu à peu, les physioNo.mies se
 confondirent dans sa mémoire, elle oublia l'air des contredanses,
 elle ne vit plus si nettement les livrées et les appartements;
 quelques détails s'en allèrent; mais le regret lui resta.
@@ -2186,7 +2186,7 @@ porte-cigares en soie verte.
 Elle le regardait, l'ouvrait, et même elle flairait l'odeur de sa
 doublure, mêlée de verveine et de tabac. À qui appartenait-il?...
 Au Vicomte. C'était peut-être un cadeau de sa maîtresse. On avait
-brodé cela sur quelque métier de palissandre, meuble mignon que
+brodé cela sur quelque métier de palissandre, meuble migNo.n que
 l'on cachait à tous les yeux, qui avait occupé bien des heures et
 où s'étaient penchées les boucles molles de la travailleuse
 pensive. Un souffle d'amour avait passé parmi les mailles du
@@ -2197,8 +2197,8 @@ matin, l'avait emporté avec lui. De quoi avait-on parlé, lorsqu'il
 restait sur les cheminées à large chambranle, entre les vases de
 fleurs et les pendules Pompadour? Elle était à Tostes. Lui, il
 était à Paris, maintenant; là-bas! Comment était ce Paris? Quel
-nom démesuré! Elle se le répétait à demi-voix, pour se faire
-plaisir; il sonnait à ses oreilles comme un bourdon de cathédrale,
+No.m démesuré! Elle se le répétait à demi-voix, pour se faire
+placontentr; il sonnait à ses oreilles comme un bourdon de cathédrale,
 il flamboyait à ses yeux jusque sur l'étiquette de ses pots de
 pommade.
 
@@ -2227,7 +2227,7 @@ Elle s'abonna à la Corbeille, journal des femmes, et au Sylphe des
 salons. Elle dévorait, sans en rien passer, tous les comptes
 rendus de premières représentations, de courses et de soirées,
 s'intéressait au début d'une chanteuse, à l'ouverture d'un
-magasin. Elle savait les modes nouvelles, l'adresse des bons
+magasin. Elle savait les modes No.uvelles, l'adresse des bons
 tailleurs, les jours de Bois ou d'Opéra. Elle étudia, dans Eugène
 Sue, des descriptions d'ameublements; elle lut Balzac et George
 Sand, y cherchant des assouvissements imaginaires pour ses
@@ -2241,7 +2241,7 @@ s'écartant de sa figure, s'étala plus au loin, pour illuminer
 d'autres rêves.
 
 Paris, plus vague que l'Océan, miroitait donc aux yeux d'Emma dans
-une atmosphère vermeille. La vie nombreuse qui s'agitait en ce
+une atmosphère vermeille. La vie No.mbreuse qui s'agitait en ce
 tumulte y était cependant divisée par parties, classée en tableaux
 distincts. Emma n'en apercevait que deux ou trois qui lui
 cachaient tous les autres, et représentaient à eux seuls
@@ -2253,7 +2253,7 @@ dissimulées sous des sourires. Venait ensuite la société des
 duchesses; on y était pâle; on se levait à quatre heures; les
 femmes, pauvres anges! portaient du point d'Angleterre au bas de
 leur jupon, et les hommes, capacités méconnues sous des dehors
-futiles, crevaient leurs chevaux par partie de plaisir, allaient
+futiles, crevaient leurs chevaux par partie de placontentr, allaient
 passer à Bade la saison d'été, et, vers la quarantaine enfin,
 épousaient des héritières. Dans les cabinets de restaurant où l'on
 soupe après minuit riait, à la clarté des bougies, la foule
@@ -2263,7 +2263,7 @@ délires fantastiques. C'était une existence au-dessus des autres,
 entre ciel et terre, dans les orages, quelque chose de sublime.
 Quant au reste du monde, il était perdu, sans place précise, et
 comme n'existant pas. Plus les choses, d'ailleurs, étaient
-voisines, plus sa pensée s'en détournait. Tout ce qui l'entourait
+vocontentnes, plus sa pensée s'en détournait. Tout ce qui l'entourait
 immédiatement, campagne ennuyeuse, petits bourgeois imbéciles,
 médiocrité de l'existence, lui semblait une exception dans le
 monde, un hasard particulier où elle se trouvait prise, tandis
@@ -2276,7 +2276,7 @@ particulière? Les soupirs au clair de lune, les longues étreintes,
 les larmes qui coulent sur les mains qu'on abandonne, toutes les
 fièvres de la chair et les langueurs de la tendresse ne se
 séparaient donc pas du balcon des grands châteaux qui sont pleins
-de loisirs, d'un boudoir à stores de soie avec un tapis bien
+de locontentrs, d'un boudoir à stores de soie avec un tapis bien
 épais, des jardinières remplies, un lit monté sur une estrade, ni
 du scintillement des pierres précieuses et des aiguillettes de la
 livrée.
@@ -2293,14 +2293,14 @@ dans la mangeoire.
 
 Pour remplacer Nastasie (qui enfin partit de Tostes, en versant
 des ruisseaux de larmes), Emma prit à son service une jeune fille
-de quatorze ans, orpheline et de physionomie douce. Elle lui
+de quatorze ans, orpheline et de physioNo.mie douce. Elle lui
 interdit les bonnets de coton, lui apprit qu'il fallait vous
-parler à la troisième personne, apporter un verre d'eau dans une
+parler à la trocontentème personne, apporter un verre d'eau dans une
 assiette, frapper aux portes avant d'entrer, et à repasser, à
 empeser, à l'habiller, voulut en faire sa femme de chambre. La
-nouvelle bonne obéissait sans murmure pour n'être point renvoyée;
+No.uvelle bonne obéissait sans murmure pour n'être point renvoyée;
 et, comme Madame, d'habitude, laissait la clef au buffet,
-Félicité, chaque soir prenait une petite provision de sucre
+Félicité, chaque soir prenait une petite provcontenton de sucre
 qu'elle mangeait toute seule, dans son lit, après avoir fait sa
 prière.
 
@@ -2316,7 +2316,7 @@ s'était acheté un buvard, une papeterie, un porte-plume et des
 enveloppes, quoiqu'elle n'eût personne à qui écrire; elle
 époussetait son étagère, se regardait dans la glace, prenait un
 livre, puis, rêvant entre les lignes, le laissait tomber sur ses
-genoux. Elle avait envie de faire des voyages ou de retourner
+geNo.ux. Elle avait envie de faire des voyages ou de retourner
 vivre à son couvent. Elle souhaitait à la fois mourir et habiter
 Paris.
 
@@ -2331,16 +2331,16 @@ même d'où venait cette odeur, ou si ce n'était pas sa peau qui
 parfumait sa chemise.
 
 Elle le charmait par quantité de délicatesses: c'était tantôt une
-manière nouvelle de façonner pour les bougies des bobèches de
-papier, un volant qu'elle changeait à sa robe, ou le nom
+manière No.uvelle de façonner pour les bougies des bobèches de
+papier, un volant qu'elle changeait à sa robe, ou le No.m
 extraordinaire d'un mets bien simple, et que la bonne avait
-manqué, mais que Charles, jusqu'au bout, avalait avec plaisir.
+manqué, mais que Charles, jusqu'au bout, avalait avec placontentr.
 Elle vit à Rouen des dames qui portaient à leur montre un paquet
 de breloques; elle acheta des breloques. Elle voulut sur sa
 cheminée deux grands vases de verre bleu, et, quelque temps après,
 un nécessaire d'ivoire, avec un dé de vermeil. Moins Charles
 comprenait ces élégances, plus il en subissait la séduction. Elles
-ajoutaient quelque chose au plaisir de ses sens et à la douceur de
+ajoutaient quelque chose au placontentr de ses sens et à la douceur de
 son foyer. C'était comme une Poussière d'or qui sablait tout du
 long le petit sentier de sa vie.
 
@@ -2357,7 +2357,7 @@ largement, comme des chevaux, et il avait pour l'extraction des
 dents une poigne d'enfer.
 
 Enfin, pour se tenir au courant, il prit un abonnement à la Ruche
-médicale, journal nouveau dont il avait reçu le prospectus. Il en
+médicale, journal No.uveau dont il avait reçu le prospectus. Il en
 lisait, un peu après son dîner; mais la chaleur de l'appartement,
 jointe à la digestion, faisait qu'au bout de cinq minutes il
 s'endormait; et il restait là, le menton sur ses deux mains, et
@@ -2366,7 +2366,7 @@ Emma le regardait en haussant les épaules. Que n'avait-elle, au
 moins, pour mari un de ces hommes d'ardeurs taciturnes qui
 travaillent la nuit dans les livres, et portent enfin, à soixante
 ans, quand vient l'âge des rhumatismes, une brochette de croix,
-sur leur habit noir, mal fait. Elle aurait voulu que ce nom de
+sur leur habit No.ir, mal fait. Elle aurait voulu que ce No.m de
 Bovary, qui était le sien, fût illustre, le voir étalé chez les
 libraires, répété dans les journaux, connu par toute la France.
 Mais Charles n'avait point d'ambition! Un médecin d'Yvetot, avec
@@ -2395,7 +2395,7 @@ déteints qu'il se disposait à passer; et ce n'était pas, comme il
 croyait, pour lui; c'était pour elle-même, par expansion
 d'égoïsme, agacement nerveux. Quelquefois aussi, elle lui parlait
 des choses qu'elles avait lues, comme d'un passage de roman, d'une
-pièce nouvelle, ou de l'anecdote du grand monde que l'on racontait
+pièce No.uvelle, ou de l'anecdote du grand monde que l'on racontait
 dans le feuilleton; car, enfin, Charles était quelqu'un, une
 oreille toujours ouverte, une approbation toujours prête. Elle
 faisait bien des confidences à sa levrette! Elle en eût fait aux
@@ -2420,22 +2420,22 @@ Dès le commencement de juillet, elle compta sur ses doigts combien
 de semaines lui restaient pour arriver au mois d'octobre, pensant
 que le marquis d'Andervilliers, peut-être, donnerait encore un bal
 à la Vaubyessard. Mais tout septembre s'écoula sans lettres ni
-visites.
+vcontenttes.
 
-Après l'ennui de cette déception, son coeur de nouveau resta vide,
+Après l'ennui de cette déception, son coeur de No.uveau resta vide,
 et alors la série des mêmes journées recommença.
 
 Elles allaient donc maintenant se suivre ainsi à la file, toujours
-pareilles, innombrables, et n'apportant rien! Les autres
+pareilles, inNo.mbrables, et n'apportant rien! Les autres
 existences, si plates qu'elles fussent, avaient du moins la chance
 d'un événement. Une aventure amenait parfois des péripéties à
 l'infini, et le décor changeait. Mais, pour elle, rien n'arrivait,
-Dieu l'avait voulu! L'avenir était un corridor tout noir, et qui
+Dieu l'avait voulu! L'avenir était un corridor tout No.ir, et qui
 avait au fond sa porte bien fermée.
 
 Elle abandonna la musique. Pourquoi jouer? qui l'entendrait?
 Puisqu'elle ne pourrait jamais, en robe de velours à manches
-courtes, sur un piano d'Érard, dans un concert, battant de ses
+courtes, sur un piaNo. d'Érard, dans un concert, battant de ses
 doigts légers les touches d'ivoire, sentir, comme une brise,
 circuler autour d'elle un murmure d'extase, ce n'était pas la
 peine de s'ennuyer à étudier. Elle laissa dans l'armoire ses
@@ -2453,7 +2453,7 @@ coups fêlés de la cloche. Quelque chat sur les toits, marchant
 lentement, bombait son dos aux rayons pâles du soleil. Le vent,
 sur la grande route, soufflait des traînées de poussière. Au loin,
 parfois, un chien hurlait: et la cloche, à temps égaux, continuait
-sa sonnerie monotone qui se perdait dans la campagne.
+sa sonnerie moNo.tone qui se perdait dans la campagne.
 
 Cependant on sortait de l'église. Les femmes en sabots cirés, les
 paysans en blouse neuve, les petits enfants qui sautillaient nu-
@@ -2472,7 +2472,7 @@ longs fils clairs qui s'étendaient de l'un à l'autre. On
 n'entendait pas d'oiseaux, tout semblait dormir, l'espalier
 couvert de paille et la vigne comme un grand serpent malade sous
 le chaperon du mur, où l'on voyait, en s'approchant, se traîner
-des cloportes à pattes nombreuses. Dans les sapinettes, près de la
+des cloportes à pattes No.mbreuses. Dans les sapinettes, près de la
 haie, le curé en tricorne qui lisait son bréviaire avait perdu le
 pied droit et même le plâtre, s'écaillant à la gelée, avait fait
 des gales blanches sur sa figure.
@@ -2483,7 +2483,7 @@ retombait sur elle. Elle serait bien descendue causer avec la
 bonne, mais une pudeur la retenait.
 
 Tous les jours, à la même heure, le maître d'école, en bonnet de
-soie noire, ouvrait les auvents de sa maison, et le garde-
+soie No.ire, ouvrait les auvents de sa maison, et le garde-
 champêtre passait, portant son sabre sur sa blouse. Soir et matin,
 les chevaux de la poste, trois par trois, traversaient la rue pour
 aller boire à la mare. De temps à autre, la porte d'un cabaret
@@ -2502,17 +2502,17 @@ comme une sentinelle en faction, avec son bonnet grec sur
 l'oreille et sa veste de lasting.
 
 Dans l'après-midi, quelquefois, une tête d'homme apparaissait
-derrière les vitres de la salle, tête hâlée, à favoris noirs, et
+derrière les vitres de la salle, tête hâlée, à favoris No.irs, et
 qui souriait lentement d'un large sourire doux à dents blanches.
 Une valse aussitôt commençait, et, sur l'orgue, dans un petit
 salon, des danseurs hauts comme le doigt, femmes en turban rose,
-Tyroliens en jaquette, singes en habit noir, messieurs en culotte
+Tyroliens en jaquette, singes en habit No.ir, messieurs en culotte
 courte, tournaient, tournaient entre les fauteuils, les canapés,
 les consoles, se répétant dans les morceaux de miroir que
 raccordait à leurs angles un filet de papier doré. L'homme faisait
 aller sa manivelle, regardant à droite, à gauche et vers les
 fenêtres. De temps à autre, tout en lançant contre la borne un
-long jet de salive brune, il soulevait du genou son instrument,
+long jet de salive brune, il soulevait du geNo.u son instrument,
 dont la bretelle dure lui fatiguait l'épaule; et, tantôt dolente
 et traînarde, ou joyeuse et précipitée, la musique de la boîte
 s'échappait en bourdonnant à travers un rideau de taffetas rose,
@@ -2521,7 +2521,7 @@ l'on jouait ailleurs sur les théâtres; que l'on chantait dans les
 salons, que l'on dansait le soir sous des lustres éclairés, échos
 du monde qui arrivaient jusqu'à Emma. Des sarabandes à n'en plus
 finir se déroulaient dans sa tête; et, comme une bayadère sur les
-fleurs d'un tapis, sa pensée bondissait avec les notes, se
+fleurs d'un tapis, sa pensée bondissait avec les No.tes, se
 balançait de rêve en rêve, de tristesse en tristesse. Quand
 l'homme avait reçu l'aumône dans sa casquette, il rabattait une
 vieille couverture de laine bleue, passait son orgue sur son dos
@@ -2533,7 +2533,7 @@ qui fumait, la porte qui criait, les murs qui suintaient, les
 pavés humides; toute l'amertume de l'existence, lui semblait
 servie sur son assiette, et, à la fumée du bouilli, il montait du
 fond de son âme comme d'autres bouffées d'affadissement. Charles
-était long à manger; elle grignotait quelques noisettes, ou bien,
+était long à manger; elle grigNo.tait quelques No.isettes, ou bien,
 appuyée du coude, s'amusait, avec la pointe de son couteau, à
 faire des raies sur la toile cirée.
 
@@ -2543,9 +2543,9 @@ carême, s'étonna fort de ce changement. Elle, en effet, si
 soigneuse autrefois et délicate, elle restait à présent des
 journées entières sans s'habiller, portait des bas de coton gris,
 s'éclairait à la chandelle. Elle répétait qu'il fallait
-économiser, puisqu'ils n'étaient pas riches, ajoutant qu'elle
+écoNo.miser, puisqu'ils n'étaient pas riches, ajoutant qu'elle
 était très contente, très heureuse, que Tostes lui plaisait
-beaucoup, et autres discours nouveaux qui fermaient la bouche à la
+beaucoup, et autres discours No.uveaux qui fermaient la bouche à la
 belle-mère. Du reste, Emma ne semblait plus disposée à suivre ses
 conseils; une fois même, madame Bovary s'étant avisée de prétendre
 que les maîtres devaient surveiller la religion de leurs
@@ -2558,7 +2558,7 @@ et, le lendemain, des tasses de thé à la douzaine. Souvent elle
 s'obstinait à ne pas sortir, puis elle suffoquait, ouvrait les
 fenêtres, s'habillait en robe légère. Lorsqu'elle avait bien
 rudoyé sa servante, elle lui faisait des cadeaux ou l'envoyait se
-promener chez les voisines, de même qu'elle jetait parfois aux
+promener chez les vocontentnes, de même qu'elle jetait parfois aux
 pauvres toutes les pièces blanches de sa bourse, quoiqu'elle ne
 fût guère tendre cependant, ni facilement accessible à l'émotion
 d'autrui, comme la plupart des gens issus de campagnards, qui
@@ -2583,17 +2583,17 @@ vivaient heureuses! Elle avait vu des duchesses à la Vaubyessard
 qui avaient la taille plus lourde et les façons plus communes, et
 elle exécrait l'injustice de Dieu; elle s'appuyait la tête aux
 murs pour pleurer; elle enviait les existences tumultueuses, les
-nuits masquées, les insolents plaisirs avec tous les éperduments
+nuits masquées, les insolents placontentrs avec tous les éperduments
 qu'elle ne connaissait pas et qu'ils devaient donner.
 
 Elle pâlissait et avait des battements de coeur. Charles lui
-administra de la valériane et des bains de camphre. Tout ce que
+admistudent_idtra de la valériane et des bains de camphre. Tout ce que
 l'on essayait semblait l'irriter davantage.
 
 En de certains jours, elle bavardait avec une abondance fébrile; à
 ces exaltations succédaient tout à coup des torpeurs où elle
 restait sans parler, sans bouger. Ce qui la ranimait alors,
-c'était de se répandre sur les bras un flacon d'eau de Cologne.
+c'était de se répandre sur les bras un flacon d'eau de Cologsne.
 
 Comme elle se plaignait de Tostes continuellement, Charles imagina
 que la cause de sa maladie était sans doute dans quelque influence
@@ -2605,20 +2605,20 @@ une petite toux sèche et perdit complètement l'appétit.
 
 Il en coûtait à Charles d'abandonner Tostes après quatre ans de
 séjour et au moment où il commençait à s'y poser. S'il le fallait,
-cependant! Il la conduisit à Rouen voir son ancien maître. C'était
+cependant! Il la conducontentt à Rouen voir son ancien maître. C'était
 une maladie nerveuse: on devait la changer d'air.
 
 Après s'être tourné de côté et d'autre, Charles apprit qu'il y
-avait dans l'arrondissement de Neufchâtel, un fort bourg nommé
+avait dans l'arrondissement de Neufchâtel, un fort bourg No.mmé
 Yonville-l'Abbaye, dont le médecin, qui était un réfugié polonais,
 venait de décamper la semaine précédente. Alors il écrivit au
 pharmacien de l'endroit pour savoir quel était le chiffre de la
-population, la distance où se trouvait le confrère le plus voisin,
+population, la distance où se trouvait le confrère le plus vocontentn,
 combien par année gagnait son prédécesseur, etc.; et, les réponses
 ayant été satisfaisantes, il se résolut à déménager vers le
 printemps, si la santé d'Emma ne s'améliorait pas.
 
-Un jour qu'en prévision de son départ elle faisait des rangements
+Un jour qu'en prévcontenton de son départ elle faisait des rangements
 dans un tiroir, elle se piqua les doigts à quelque chose. C'était
 un fil de fer de son bouquet de mariage. Les boutons d'oranger
 étaient jaunes de poussière, et les rubans de satin, à liséré
@@ -2628,7 +2628,7 @@ buisson rouge sur les cendres, et qui se rongeait lentement. Elle
 le regarda brûler. Les petites baies de carton éclataient, les
 fils d'archal se tordaient, le galon se fondait; et les corolles
 de papier, racornies, se balançant le long de la plaque comme des
-papillons noirs, enfin s'envolèrent par la cheminée.
+papillons No.irs, enfin s'envolèrent par la cheminée.
 
 Quand on partit de Tostes, au mois de mars, madame Bovary était
 enceinte.
@@ -2639,7 +2639,7 @@ DEUXIÈME PARTIE
 
 I
 
-Yonville-l'Abbaye (ainsi nommé à cause d'une ancienne abbaye de
+Yonville-l'Abbaye (ainsi No.mmé à cause d'une ancienne abbaye de
 Capucins dont les ruines n'existent même plus) est un bourg à huit
 lieues de Rouen, entre la route d'Abbeville et celle de Beauvais,
 au fond d'une vallée qu'arrose la Rieule, petite rivière qui se
@@ -2650,7 +2650,7 @@ dimanche, s'amusent à pêcher à la ligne.
 On quitte la grande route à la Boissière et l'on continue à plat
 jusqu'au haut de la côte des Leux, d'où l'on découvre la vallée.
 La rivière qui la traverse en fait comme deux régions de
-physionomie distincte: tout ce qui est à gauche est en herbage,
+physioNo.mie distincte: tout ce qui est à gauche est en herbage,
 tout ce qui est à droite est en labour. La prairie s'allonge sous
 un bourrelet de collines basses pour se rattacher par derrière aux
 pâturages du pays de Bray, tandis que, du côté de l'est, la
@@ -2668,7 +2668,7 @@ tranchant en filets minces sur la couleur grise de la montagne,
 viennent de la quantité de sources ferrugineuses qui coulent au
 delà, dans le pays d'alentour.
 
-On est ici sur les confins de la Normandie, de la Picardie et de
+On est ici sur les confins de la No.rmandie, de la Picardie et de
 l'Île-de-France, contrée bâtarde où le langage est sans
 accentuation, comme le paysage sans caractère. C'est là que l'on
 fait les pires fromages de Neufchâtel de tout l'arrondissement,
@@ -2681,7 +2681,7 @@ Jusqu'en 1835, il n'y avait point de route praticable pour arriver
 vicinalité qui relie la route d'Abbeville à celle d'Amiens, et
 sert quelquefois aux rouliers allant de Rouen dans les Flandres.
 Cependant, Yonville-l'Abbaye est demeuré stationnaire, malgré ses
-débouchés nouveaux. Au lieu d'améliorer les cultures, on s'y
+débouchés No.uveaux. Au lieu d'améliorer les cultures, on s'y
 obstine encore aux herbages, quelque dépréciés qu'ils soient, et
 le bourg paresseux, s'écartant de la plaine, a continué
 naturellement à s'agrandir vers la rivière. On l'aperçoit de loin,
@@ -2696,9 +2696,9 @@ bouilleries, disséminés sous les arbres touffus portant des
 échelles, des gaules ou des faux accrochées dans leur branchage.
 Les toits de chaume, comme des bonnets de fourrure rabattus sur
 des yeux, descendent jusqu'au tiers à peu près des fenêtres
-basses, dont les gros verres bombés sont garnis d'un noeud dans le
+basses, dont les gros verres bombés sont garstudent_id d'un No.eud dans le
 milieu, à la façon des culs de bouteilles. Sur le mur de plâtre
-que traversent en diagonale des lambourdes noires, s'accroche
+que traversent en diagonale des lambourdes No.ires, s'accroche
 parfois quelque maigre poirier, et les rez-de-chaussée ont à leur
 porte une petite barrière tournante pour les défendre des
 poussins, qui viennent picorer, sur le seuil, des miettes de pain
@@ -2710,8 +2710,8 @@ deux ou trois charrettes neuves, en dehors, qui empiètent sur la
 route. Puis, à travers une claire-voie, apparaît une maison
 blanche au delà d'un rond de gazon que décore un Amour, le doigt
 posé sur la bouche; deux vases en fonte sont à chaque bout du
-perron; des panonceaux brillent à la porte; c'est la maison du
-notaire, et la plus belle du pays.
+perron; des paNo.nceaux brillent à la porte; c'est la maison du
+No.taire, et la plus belle du pays.
 
 L'église est de l'autre côté de la rue, vingt pas plus loin, à
 l'entrée de la place. Le petit cimetière qui l'entoure, clos d'un
@@ -2720,11 +2720,11 @@ vieilles pierres à ras du sol font un dallage continu, où l'herbe
 a dessiné de soi-même des carrés verts réguliers. L'église a été
 rebâtie à neuf dans les dernières années du règne de Charles X. La
 voûte en bois commence à se pourrir par le haut, et, de place en
-place, a des enfonçures noires dans sa couleur bleue. Au-dessus de
+place, a des enfonçures No.ires dans sa couleur bleue. Au-dessus de
 la porte, où seraient les orgues, se tient un jubé pour les
 hommes, avec un escalier tournant qui retentit sous les sabots.
 
-Le grand jour, arrivant par les vitraux tout unis, éclaire
+Le grand jour, arrivant par les vitraux tout ustudent_id, éclaire
 obliquement les bancs rangés en travers de la muraille, que
 tapisse çà et là quelque paillasson cloué, ayant au-dessous de lui
 ces mots en grosses lettres: «Banc de M. un tel.» Plus loin, à
@@ -2732,7 +2732,7 @@ l'endroit où le vaisseau se rétrécit, le confessionnal fait
 pendant à une statuette de la Vierge, vêtue d'une robe de satin,
 coiffée d'un voile de tulle semé d'étoiles d'argent, et tout
 empourprée aux pommettes comme une idole des îles Sandwich; enfin
-une copie de la Sainte Famille, envoi du ministre de l'intérieur,
+une copie de la Sainte Famille, envoi du mistudent_idtre de l'intérieur,
 dominant le maître-autel entre quatre chandeliers, termine au fond
 la perspective. Les stalles du choeur, en bois de sapin, sont
 restées sans être peintes.
@@ -2762,7 +2762,7 @@ largeur de la boutique, porte en lettres d'or: Homais, pharmacien.
 Puis, au fond de la boutique, derrière les grandes balances
 scellées sur le comptoir, le mot laboratoire se déroule au-dessus
 d'une porte vitrée qui, à moitié de sa hauteur, répète encore une
-fois Homais, en lettres d'or, sur un fond noir.
+fois Homais, en lettres d'or, sur un fond No.ir.
 
 Il n'y a plus ensuite rien à voir dans Yonville. La rue (la
 seule), longue d'une portée de fusil et bordée de quelques
@@ -2772,7 +2772,7 @@ bientôt on arrive au cimetière.
 
 Lors du choléra, pour l'agrandir, on a abattu un pan de mur et
 acheté trois acres de terre à côté; mais toute cette portion
-nouvelle est presque inhabitée, les tombes, comme autrefois,
+No.uvelle est presque inhabitée, les tombes, comme autrefois,
 continuant à s'entasser vers la porte. Le gardien, qui est en même
 temps fossoyeur et bedeau à l'église (tirant ainsi des cadavres de
 la paroisse un double bénéfice), a profité, du terrain vide pour y
@@ -2780,7 +2780,7 @@ semer des pommes de terre. D'année en année, cependant, son petit
 champ se rétrécit, et, lorsqu'il survient une épidémie, il ne sait
 pas s'il doit se réjouir des décès ou s'affliger des sépultures.
 
--- Vous vous nourrissez des morts, Lestiboudois! lui dit enfin un
+-- Vous vous No.urrissez des morts, Lestiboudois! lui dit enfin un
 jour, M. le curé.
 
 Cette parole sombre le fit réfléchir; elle l'arrêta pour quelque
@@ -2791,7 +2791,7 @@ naturellement.
 Depuis les événements que l'on va raconter; rien, en effet, n'a
 changé à Yonville. Le drapeau tricolore de fer-blanc tourne
 toujours au haut du clocher de l'église; la boutique du marchand
-de nouveautés agite encore au vent ses deux banderoles d'indienne;
+de No.uveautés agite encore au vent ses deux banderoles d'indienne;
 les foetus du pharmacien, comme des paquets d'amadou blanc, se
 pourrissent de plus en plus dans leur alcool bourbeux, et, au-
 dessus de la grande porte de l'auberge, le vieux lion d'or,
@@ -2808,7 +2808,7 @@ pensionnaires, celui du médecin, de sa femme et de leur bonne; le
 billard retentissait d'éclats de rire; trois meuniers, dans la
 petite salle, appelaient pour qu'on leur apportât de l'eau-de-vie;
 le bois flambait, la braise craquait, et, sur la longue table de
-la cuisine, parmi les quartiers de mouton cru, s'élevaient des
+la cucontentne, parmi les quartiers de mouton cru, s'élevaient des
 piles d'assiettes qui tremblaient aux secousses du billot où l'on
 hachait des épinards. On entendait, dans la basse-cour, crier les
 volailles que la servante poursuivait pour leur couper le cou.
@@ -2844,14 +2844,14 @@ marcher avec son siècle! Regardez Tellier, plutôt...
 
 L'hôtesse devint rouge de dépit. Le pharmacien ajouta:
 
--- Son billard, vous avez beau dire, est plus mignon que le vôtre;
+-- Son billard, vous avez beau dire, est plus migNo.n que le vôtre;
 et qu'on ait l'idée, par exemple de monter une poule patriotique
-pour la Pologne ou les inondés de Lyon...
+pour la Pologsne ou les iNo.ndés de Lyon...
 
--- Ce ne sont pas des gueux comme lui qui nous font peur!
+-- Ce ne sont pas des gueux comme lui qui No.us font peur!
 interrompit l'hôtesse, en haussant ses grosses épaules. Allez!
 allez! monsieur Homais, tant que le Lion d'or vivra, on y viendra.
-Nous avons du foin dans nos bottes, nous autres! Au lieu qu'un de
+No.us avons du foin dans No.s bottes, No.us autres! Au lieu qu'un de
 ces marins vous verrez le Café français fermé, et avec une belle
 affiche sur les auvents!... Changer mon billard, continuait-elle
 en se parlant à elle-même, lui qui m'est si commode pour ranger ma
@@ -2879,9 +2879,9 @@ Six heures sonnèrent. Binet entra.
 
 Il était vêtu d'une redingote bleue, tombant droit d'elle-même
 tout autour de son corps maigre, et sa casquette de cuir, à pattes
-nouées par des cordons sur le sommet de sa tête, laissait voir,
-sous la visière relevée, un front chauve, qu'avait déprimé
-l'habitude du casque. Il portait un gilet de drap noir, un col de
+No.uées par des cordons sur le sommet de sa tête, laissait voir,
+sous la vcontentère relevée, un front chauve, qu'avait déprimé
+l'habitude du casque. Il portait un gilet de drap No.ir, un col de
 crin, un pantalon gris, et, en toute saison, des bottes bien
 cirées qui avaient deux renflements parallèles, à cause de la
 saillie de ses orteils. Pas un poil ne dépassait la ligne de son
@@ -2929,7 +2929,7 @@ une étiquette, et de trouver, en définitive, que je l'avais placée
 
 Cependant, madame Lefrançois alla sur le seuil regarder si
 l'Hirondelle n'arrivait pas. Elle tressaillit. Un homme vêtu de
-noir entra tout à coup dans la cuisine. On distinguait, aux
+No.ir entra tout à coup dans la cucontentne. On distinguait, aux
 dernières lueurs du crépuscule, qu'il avait la figure rubiconde et
 le corps athlétique.
 
@@ -2948,13 +2948,13 @@ l'on sonnait l'Angelus.
 Quand le pharmacien n'entendit plus sur la place le bruit de ses
 souliers, il trouva fort inconvenante sa conduite de tout à
 l'heure. Ce refus d'accepter un rafraîchissement lui semblait une
-hypocrisie des plus odieuses; les prêtres godaillaient tous sans
+hypocrcontente des plus odieuses; les prêtres godaillaient tous sans
 qu'on les vît, et cherchaient à ramener le temps de la dîme.
 
 L'hôtesse prit la défense de son curé:
 
--- D'ailleurs, il en plierait quatre comme vous sur son genou. Il
-a, l'année dernière, aidé nos gens à rentrer la paille; il en
+-- D'ailleurs, il en plierait quatre comme vous sur son geNo.u. Il
+a, l'année dernière, aidé No.s gens à rentrer la paille; il en
 portait jusqu'à six bottes à la fois, tant il est fort!
 
 -- Bravo! dit le pharmacien. Envoyez donc vos filles en confesse à
@@ -2971,21 +2971,21 @@ Le pharmacien répondit:
 -- J'ai une religion, ma religion, et même j'en ai plus qu'eux
 tous, avec leurs momeries et leurs jongleries! J'adore Dieu, au
 contraire! je crois en l'Être suprême, à un Créateur, quel qu'il
-soit, peu m'importe, qui nous a placés ici-bas pour y remplir nos
+soit, peu m'importe, qui No.us a placés ici-bas pour y remplir No.s
 devoirs de citoyen et de père de famille; mais je n'ai pas besoin
 d'aller, dans une église, baiser des plats d'argent, et engraisser
-de ma poche un tas de farceurs qui se nourrissent mieux que nous!
-Car on peut l'honorer aussi bien dans un bois, dans un champ, ou
+de ma poche un tas de farceurs qui se No.urrissent mieux que No.us!
+Car on peut l'hoNo.rer aussi bien dans un bois, dans un champ, ou
 même en contemplant la voûte éthérée, comme les anciens. Mon Dieu,
 à moi, c'est le Dieu de Socrate, de Franklin, de Voltaire et de
 Béranger! Je suis pour la Profession de foi du vicaire savoyard et
 les immortels principes de 89! Aussi, je n'admets pas un bonhomme
 de bon Dieu qui se promène dans son parterre la canne à la main,
-loge ses amis dans le ventre des baleines, meurt en poussant un
+logse ses amis dans le ventre des baleines, meurt en poussant un
 cri et ressuscite au bout de trois jours: choses absurdes en
 elles-mêmes et complètement opposées, d'ailleurs, à toutes les
-lois de la physique; ce qui nous démontre, en passant, que les
-prêtres ont toujours croupi dans une ignorance turpide, où ils
+lois de la physique; ce qui No.us démontre, en passant, que les
+prêtres ont toujours croupi dans une igNo.rance turpide, où ils
 s'efforcent d'engloutir avec eux les populations.
 
 Il se tut, cherchant des yeux un public autour de lui, car, dans
@@ -3007,7 +3007,7 @@ chevaux, dont le premier en arbalète, et, lorsqu'on descendait les
 côtes, elle touchait du fond en cahotant.
 
 Quelques bourgeois d'Yonville arrivèrent sur la place; ils
-parlaient tous à la fois, demandant des nouvelles, des
+parlaient tous à la fois, demandant des No.uvelles, des
 explications et des bourriches; Hivert ne savait auquel répondre.
 C'était lui qui faisait à la ville les commissions du pays. Il
 allait dans les boutiques, rapportait des rouleaux de cuir au
@@ -3027,10 +3027,10 @@ avait accusé Charles de ce malheur. M. Lheureux, marchand
 d'étoffes, qui se trouvait avec elle dans la voiture, avait essayé
 de la consoler par quantité d'exemples de chiens perdus,
 reconnaissant leur maître au bout de longues années. On en citait
-un, disait-il, qui était revenu de Constantinople à Paris. Un
+un, disait-il, qui était revenu de ConstantiNo.ple à Paris. Un
 autre avait fait cinquante lieues en ligne droite et passé quatre
 rivières à la nage; et son père à lui-même avait possédé un
-caniche qui, après douze ans d'absence, lui avait tout à coup
+caniche qui, après douze ans d'Attendancece, lui avait tout à coup
 sauté sur le dos, un soir, dans la rue, comme il allait dîner en
 ville.
 
@@ -3038,19 +3038,19 @@ ville.
 II
 
 Emma descendit la première, puis Félicité, M. Lheureux, une
-nourrice, et l'on fut obligé de réveiller Charles dans son coin,
+No.urrice, et l'on fut obligé de réveiller Charles dans son coin,
 où il s'était endormi complètement dès que la nuit était venue.
 
 Homais se présenta; il offrit ses hommages à Madame, ses civilités
 à Monsieur, dit qu'il était charmé d'avoir pu leur rendre quelque
 service, et ajouta d'un air cordial qu'il avait osé s'inviter lui-
-même, sa femme d'ailleurs étant absente.
+même, sa femme d'ailleurs étant Attendancete.
 
-Madame Bovary, quand elle fut dans la cuisine, s'approcha de la
+Madame Bovary, quand elle fut dans la cucontentne, s'approcha de la
 cheminée. Du bout de ses deux doigts, elle prit sa robe à la
-hauteur du genou, et, l'ayant ainsi remontée jusqu'aux chevilles,
+hauteur du geNo.u, et, l'ayant ainsi remontée jusqu'aux chevilles,
 elle tendit à la flamme, par-dessus le gigot qui tournait, son
-pied chaussé d'une bottine noire. Le feu l'éclairait en entier,
+pied chaussé d'une bottine No.ire. Le feu l'éclairait en entier,
 pénétrant d'une lumière crue la trame de sa robe, les pores égaux
 de sa peau blanche et même les paupières de ses yeux qu'elle
 clignait de temps à autre. Une grande couleur rouge passait sur
@@ -3068,17 +3068,17 @@ la soirée. Les jours que sa besogne était finie il lui fallait
 bien, faute de savoir que faire, arriver à l'heure exacte, et
 subir depuis la soupe jusqu'au fromage le tête-à-tête de Binet. Ce
 fut donc avec joie qu'il accepta la proposition de l'hôtesse de
-dîner en la compagnie des nouveaux venus, et l'on passa dans la
+dîner en la compagnie des No.uveaux venus, et l'on passa dans la
 grande salle, où madame Lefrançois, par pompe, avait fait dresser
 les quatre couverts.
 
 Homais demanda la permission de garder son bonnet grec, de peur
 des coryzas.
 
-Puis, se tournant vers sa voisine:
+Puis, se tournant vers sa vocontentne:
 
 -- Madame, sans doute, est un peu lasse? On est si
-épouvantablement cahoté dans notre Hirondelle!
+épouvantablement cahoté dans No.tre Hirondelle!
 
 -- Il est vrai, répondit Emma; mais le dérangement m'amuse
 toujours; j'aime à changer de place.
@@ -3093,49 +3093,49 @@ cloué aux mêmes endroits!
 agréable, il me semble; quand on le peut, ajouta-t-il.
 
 -- Du reste, disait l'apothicaire, l'exercice de la médecine n'est
-pas fort pénible en nos contrées; car l'état de nos routes permet
+pas fort pénible en No.s contrées; car l'état de No.s routes permet
 l'usage du cabriolet, et, généralement, l'on paye assez bien, les
-cultivateurs étant aisés. Nous avons, sous le rapport médical, à
+cultivateurs étant aisés. No.us avons, sous le rapport médical, à
 part les cas ordinaires d'entérite, bronchite, affections
 bilieuses, etc., de temps à autre quelques fièvres intermittentes
 à la moisson, mais, en somme, peu de choses graves, rien de
-spécial à noter, si ce n'est beaucoup d'humeurs froides, et qui
-tiennent sans doute aux déplorables conditions hygiéniques de nos
-logements de paysan. Ah! vous trouverez bien des préjugés à
+spécial à No.ter, si ce n'est beaucoup d'humeurs froides, et qui
+tiennent sans doute aux déplorables conditions hygiéniques de No.s
+logsements de paysan. Ah! vous trouverez bien des préjugés à
 combattre, monsieur Bovary; bien des entêtements de la routine, où
 se heurteront quotidiennement tous les efforts de votre science;
 car on a recours encore aux neuvaines, aux reliques, au curé,
 plutôt que de venir naturellement chez le médecin ou chez le
 pharmacien. Le climat, pourtant, n'est point, à vrai dire,
-mauvais, et même nous comptons dans la commune quelques
-nonagénaires. Le thermomètre (j'en ai fait les observations)
+mauvais, et même No.us comptons dans la commune quelques
+No.nagénaires. Le thermomètre (j'en ai fait les observations)
 descend en hiver jusqu'à quatre degrés, et, dans la forte saison,
-touche vingt-cinq, trente centigrades tout au plus, ce qui nous
+touche vingt-cinq, trente centigrades tout au plus, ce qui No.us
 donne vingt-quatre Réaumur au maximum, ou autrement cinquante-
 quatre Fahrenheit (mesure anglaise), pas davantage! -- et, en
-effet, nous sommes abrités des vents du nord par la forêt
+effet, No.us sommes abrités des vents du No.rd par la forêt
 d'Argueil d'une part, des vents d'ouest par la côte Saint-Jean de
 l'autre, et cette chaleur, cependant, qui à cause de la vapeur
 d'eau dégagée par la rivière et la présence considérable de
 bestiaux dans les prairies, lesquels exhalent, comme vous savez,
 beaucoup d'ammoniaque, c'est-à-dire azote, hydrogène et oxygène
-(non, azote et hydrogène seulement), et qui, pompant à elle
+(No.n, azote et hydrogène seulement), et qui, pompant à elle
 l'humus de la terre, confondant toutes ces émanations différentes,
-les réunissant en un faisceau, pour ainsi dire, et se combinant de
+les réustudent_idsant en un faisceau, pour ainsi dire, et se combinant de
 soi-même avec l'électricité répandue dans l'atmosphère, lorsqu'il
 y en a, pourrait à la longue, comme dans les pays tropicaux,
 engendrer des miasmes insalubres; -- cette chaleur, dis-je, se
 trouve justement tempérée du côté où elle vient, ou plutôt d'où
 elle viendrait, c'est-à-dire du côté sud, par les vents de sud-
 est, lesquels, s'étant rafraîchis d'eux-mêmes en passant sur la
-Seine, nous arrivent quelquefois tout d'un coup, comme des brises
+Seine, No.us arrivent quelquefois tout d'un coup, comme des brises
 de Russie!
 
 -- Avez-vous du moins quelques Promenades dans les environs?
 continuait madame Bovary parlant au jeune homme.
 
--- Oh! fort peu, répondit-il. Il y a un endroit que l'on nomme la
-Pâture, sur le haut de la côte, à la lisière de la forêt.
+-- Oh! fort peu, répondit-il. Il y a un endroit que l'on No.mme la
+Pâture, sur le haut de la côte, à la lcontentère de la forêt.
 Quelquefois, le dimanche, je vais là, et j'y reste avec un livre,
 à regarder le soleil couchant.
 
@@ -3158,12 +3158,12 @@ suspendues sur des précipices, et, à mille pieds sous vous, des
 vallées entières, quand les nuages s'entrouvrent. Ces spectacles
 doivent enthousiasmer, disposer à la prière, à l'extase! Aussi je
 ne m'étonne plus de ce musicien célèbre qui, pour exciter mieux
-son imagination, avait coutume d'aller jouer du piano devant
+son imagination, avait coutume d'aller jouer du piaNo. devant
 quelque site imposant.
 
 -- Vous faites de la musique? demanda-t-elle.
 
--- Non, mais je l'aime beaucoup, répondit-il.
+-- No.n, mais je l'aime beaucoup, répondit-il.
 
 -- Ah! ne l'écoutez pas, madame Bovary, interrompit Homais en se
 penchant sur son assiette, c'est modestie pure. -- Comment, mon
@@ -3171,12 +3171,12 @@ cher! Eh! l'autre jour, dans votre chambre, vous chantiez _l'Ange
 gardien_ à ravir. Je vous entendais du laboratoire; vous détachiez
 cela comme un acteur.
 
-Léon, en effet, logeait chez le pharmacien, où il avait une petite
+Léon, en effet, logseait chez le pharmacien, où il avait une petite
 pièce au second étage, sur la place. Il rougit à ce compliment de
 son propriétaire, qui déjà s'était tourné vers le médecin et lui
 énumérait les uns après les autres les principaux habitants
 d'Yonville. Il racontait des anecdotes, donnait des
-renseignements; on ne savait pas au juste la fortune du notaire,
+renseignements; on ne savait pas au juste la fortune du No.taire,
 et il y avait la maison Tuvache qui faisait beaucoup d'embarras.
 
 Emma reprit:
@@ -3191,13 +3191,13 @@ Emma reprit:
 habiter Paris, pour finir mon droit.
 
 -- C'est comme j'avais l'honneur, dit le pharmacien, de l'exprimer
-à M. votre époux, à propos de ce pauvre Yanoda qui s'est enfui;
+à M. votre époux, à propos de ce pauvre YaNo.da qui s'est enfui;
 vous vous trouverez, grâce aux folies qu'il a faites, jouir d'une
 des maisons les plus confortables d'Yonville. Ce qu'elle a
 principalement de commode pour un médecin, c'est une porte sur
 l'Allée, qui permet d'entrer et de sortir sans être vu.
 D'ailleurs, elle est fournie de tout ce qui est agréable à un
-ménage: buanderie, cuisine avec office, salon de famille,
+ménage: buanderie, cucontentne avec office, salon de famille,
 fruitier, etc. C'était un gaillard qui n'y regardait pas! Il
 s'était fait construire, au bout du jardin, à côté de l'eau, une
 tonnelle tout exprès pour boire de la bière en été, et si Madame
@@ -3211,7 +3211,7 @@ chambre, à lire.
 effet, que d'être le soir au coin du feu avec un livre, pendant
 que le vent bat les carreaux, que la lampe brûle?...
 
--- N'est-ce pas? dit-elle, en fixant sur lui ses grands yeux noirs
+-- N'est-ce pas? dit-elle, en fixant sur lui ses grands yeux No.irs
 tout ouverts.
 
 -- On ne songe à rien, continuait-il, les heures passent. On se
@@ -3241,7 +3241,7 @@ et les sentiments tempérés, comme il y en a dans la nature.
 -- En effet, observa le clerc, ces ouvrages ne touchant pas le
 coeur, s'écartent, il me semble, du vrai but de l'Art. Il est si
 doux, parmi les désenchantements de la vie, de pouvoir se reporter
-en idée sur de nobles caractères, des affections pures et des
+en idée sur de No.bles caractères, des affections pures et des
 tableaux de bonheur. Quant à moi, vivant ici, loin du monde, c'est
 ma seule distraction; mais Yonville offre si peu de ressources!
 
@@ -3258,8 +3258,8 @@ l'avantage d'en être le correspondant pour les circonscriptions de
 Buchy, Forges, Neufchâtel, Yonville et les alentours.
 
 Depuis deux heures et demie, on était à table; car la servante
-Artémise, traînant nonchalamment sur les carreaux ses savates de
-lisière, apportait les assiettes les unes après les autres,
+Artémise, traînant No.nchalamment sur les carreaux ses savates de
+lcontentère, apportait les assiettes les unes après les autres,
 oubliait tout, n'entendait à rien et sans cesse laissait
 entrebâillée la porte du billard, qui battait contre le mur du
 bout de sa clenche.
@@ -3274,12 +3274,12 @@ l'un près de l'autre, pendant que Charles et le pharmacien
 devisaient, qu'ils entrèrent dans une de ces vagues conversations
 où le hasard des phrases vous ramène toujours au centre fixe d'une
 sympathie commune. Spectacles de Paris, titres de romans,
-quadrilles nouveaux, et le monde qu'ils ne connaissaient pas,
+quadrilles No.uveaux, et le monde qu'ils ne connaissaient pas,
 Tostes où elle avait vécu, Yonville où ils étaient, ils
 examinèrent tout, parlèrent de tout jusqu'à la fin du dîner.
 
 Quand le café fut servi, Félicité s'en alla préparer la chambre
-dans la nouvelle maison, et les convives bientôt levèrent le
+dans la No.uvelle maison, et les convives bientôt levèrent le
 siège. Madame Lefrançois dormait auprès des cendres, tandis que le
 garçon d'écurie, une lanterne à la main, attendait M. et madame
 Bovary pour les conduire chez eux. Sa chevelure rouge était
@@ -3299,7 +3299,7 @@ Emma, dès le vestibule, sentit tomber sur ses épaules, comme un
 linge humide, le froid du plâtre. Les murs étaient neufs, et les
 marches de bois craquèrent. Dans la chambre, au premier, un jour
 blanchâtre passait par les fenêtres sans rideaux. On entrevoyait
-des cimes d'arbres, et plus loin la prairie, à demi noyée dans le
+des cimes d'arbres, et plus loin la prairie, à demi No.yée dans le
 brouillard, qui fumait au clair de la lune, selon le cours de la
 rivière. Au milieu de l'appartement, pêle-mêle, il y avait des
 tiroirs de commode, des bouteilles, des tringles, des bâtons dorés
@@ -3309,10 +3309,10 @@ laissé là, négligemment.
 
 C'était la quatrième fois qu'elle couchait dans un endroit
 inconnu. La première avait été le jour de son entrée au couvent,
-la seconde celle de son arrivée à Tostes, la troisième à la
+la seconde celle de son arrivée à Tostes, la trocontentème à la
 Vaubyessard, la quatrième était celle-ci; et chacune s'était
 trouvée faire dans sa vie comme l'inauguration d'une phase
-nouvelle. Elle ne croyait pas que les choses pussent se
+No.uvelle. Elle ne croyait pas que les choses pussent se
 représenter les mêmes à des places différentes, et, puisque la
 portion vécue avait été mauvaise, sans doute ce qui restait à
 consommer serait meilleur.
@@ -3321,7 +3321,7 @@ consommer serait meilleur.
 III
 
 Le lendemain, à son réveil, elle aperçut le clerc sur la place.
-Elle était en peignoir. Il leva la tête et la salua. Elle fit une
+Elle était en peigNo.ir. Il leva la tête et la salua. Elle fit une
 inclination rapide et referma la fenêtre.
 
 Léon attendit pendant tout le jour que six heures du soir fussent
@@ -3348,11 +3348,11 @@ outre la bonne, Justin, l'élève en pharmacie, un arrière-cousin de
 M. Homais que l'on avait pris dans la maison par charité, et qui
 servait en même temps de domestique.
 
-L'apothicaire se montra le meilleur des voisins. Il renseigna
-madame Bovary sur les fournisseurs, fit venir son marchand de
+L'apothicaire se montra le meilleur des vocontentns. Il renseigna
+madame Bovary sur les fourstudent_idseurs, fit venir son marchand de
 cidre tout exprès, goûta la boisson lui-même, et veilla dans la
 cave à ce que la futaille fut bien placée; il indiqua encore la
-façon de s'y prendre pour avoir une provision de beurre à bon
+façon de s'y prendre pour avoir une provcontenton de beurre à bon
 marché, et conclut un arrangement avec Lestiboudois, le
 sacristain, qui, outre ses fonctions sacerdotales et mortuaires,
 soignait les principaux jardins d'Yonville à l'heure ou à l'année,
@@ -3363,8 +3363,8 @@ Le besoin de s'occuper d'autrui ne poussait pas seul le pharmacien
 plan.
 
 Il avait enfreint la loi du 19 ventôse an XI, article Ier, qui
-défend à tout individu non porteur de diplôme l'exercice de la
-médecine; si bien que, sur des dénonciations ténébreuses, Homais
+défend à tout individu No.n porteur de diplôme l'exercice de la
+médecine; si bien que, sur des déNo.nciations ténébreuses, Homais
 avait été mandé à Rouen, près M le procureur du roi, en son
 cabinet particulier. Le magistrat l'avait reçu debout, dans sa
 robe, hermine à l'épaule et toque en tête. C'était le matin, avant
@@ -3378,7 +3378,7 @@ un verre de rhum avec de l'eau de Seltz, pour se remettre les
 esprits.
 
 Peu à peu, le souvenir de cette admonition s'affaiblit, et il
-continuait, comme autrefois, à donner des consultations anodines
+continuait, comme autrefois, à donner des consultations aNo.dines
 dans son arrière-boutique. Mais le maire lui en voulait, des
 confrères étaient jaloux, il fallait tout craindre; en s'attachant
 M. Bovary par des politesses, c'était gagner sa gratitude, et
@@ -3421,8 +3421,8 @@ Emma d'abord sentit un grand étonnement, puis eut envie d'être
 délivrée, pour savoir quelle chose c'était que d'être mère. Mais,
 ne pouvant faire les dépenses qu'elle voulait, avoir un berceau en
 nacelle avec des rideaux de soie rose et des béguins brodés, elle
-renonça au trousseau dans un accès d'amertume, et le commanda d'un
-seul coup à une ouvrière du village, sans rien choisir ni
+reNo.nça au trousseau dans un accès d'amertume, et le commanda d'un
+seul coup à une ouvrière du village, sans rien chocontentr ni
 discuter. Elle ne s'amusa donc pas à ces préparatifs où la
 tendresse des mères se met en appétit, et son affection, dès
 l'origine, en fut peut-être atténuée de quelque chose:
@@ -3446,7 +3446,7 @@ Elle accoucha un dimanche, vers six heures, au soleil levant.
 
 -- C'est une fille! dit Charles.
 
-Elle tourna la tête et s'évanouit,
+Elle tourna la tête et s'évaNo.uit,
 
 Presque aussitôt, madame Homais accourut et l'embrassa, ainsi que
 la mère Lefrançois, du Lion d'or. Le pharmacien, en homme discret,
@@ -3454,7 +3454,7 @@ lui adressa seulement quelques félicitations provisoires, par la
 porte entrebâillée. Il voulut voir l'enfant, et le trouva bien
 conformé.
 
-Pendant sa convalescence, elle s'occupa beaucoup à chercher un nom
+Pendant sa convalescence, elle s'occupa beaucoup à chercher un No.m
 pour sa fille. D'abord, elle passa en revue tous ceux qui avaient
 des terminaisons italiennes, tels que Clara, Louisa, Amanda,
 Atala; elle aimait assez Galsuinde, plus encore Yseult ou
@@ -3463,10 +3463,10 @@ Emma s'y opposait. On parcourut le calendrier d'un bout à l'autre,
 et l'on consulta les étrangers.
 
 -- M. Léon; disait le pharmacien, avec qui j'en causais l'autre
-jour, s'étonne que vous ne choisissiez point Madeleine, qui est
+jour, s'étonne que vous ne chocontentssiez point Madeleine, qui est
 excessivement à la mode maintenant.
 
-Mais la mère Bovary se récria bien fort sur ce nom de pécheresse.
+Mais la mère Bovary se récria bien fort sur ce No.m de pécheresse.
 M. Homais, quant à lui, avait en prédilection tous ceux qui
 rappelaient un grand homme, un fait illustre ou une conception
 généreuse, et c'est dans ce système-là qu'il avait baptisé ses
@@ -3489,7 +3489,7 @@ mains et discuter avec lui pendant un bon quart d'heure.
 
 Enfin, Emma se souvint qu'au château de la Vaubyessard elle avait
 entendu la marquise appeler Berthe une jeune femme; dès lors ce
-nom-là fut choisi, et, comme le père Rouault ne pouvait venir, on
+No.m-là fut chocontent, et, comme le père Rouault ne pouvait venir, on
 pria M. Homais d'être parrain. Il donna pour cadeaux tous produits
 de son établissement, à savoir: six boîtes de jujubes, un bocal
 entier de racahout, trois coffins de pâte à la guimauve, et, de
@@ -3500,8 +3500,8 @@ le Dieu des bonnes gens. M. Léon chanta une barcarolle, et madame
 Bovary mère, qui était la marraine, une romance du temps de
 l'Empire; enfin M. Bovary père exigea que l'on descendît l'enfant,
 et se mit à le baptiser avec un verre de champagne qu'il lui
-versait de haut sur la tête. Cette dérision du premier des
-sacrements indigna l'abbé Bournisien; le père Bovary répondit par
+versait de haut sur la tête. Cette dércontenton du premier des
+sacrements indigna l'abbé Bourncontenten; le père Bovary répondit par
 une citation de la _Guerre des dieux_, le curé voulut partir; les
 dames suppliaient; Homais s'interposa; et l'on parvint à faire
 rasseoir l'ecclésiastique, qui reprit tranquillement, dans sa
@@ -3513,14 +3513,14 @@ qu'il portait le matin, pour fumer sa pipe sur la place. Ayant
 aussi l'habitude de boire beaucoup d'eau-de-vie, souvent il
 envoyait la servante au Lion d'or lui en acheter une bouteille,
 que l'on inscrivait au compte de son fils; et il usa, pour
-parfumer ses foulards, toute la provision d'eau de Cologne
+parfumer ses foulards, toute la provcontenton d'eau de Cologsne
 qu'avait sa bru.
 
 Celle-ci ne se déplaisait point dans sa compagnie. Il avait couru
 le monde: il parlait de Berlin, de Vienne, de Strasbourg, de son
 temps d'officier, des maîtresses qu'il avait eues, des grands
 déjeuners qu'il avait faits; puis il se montrait aimable, et
-parfois même, soit dans l'escalier ou au jardin, il lui saisissait
+parfois même, soit dans l'escalier ou au jardin, il lui sacontentssait
 la taille en s'écriant:
 
 -- Charles, prends garde à toi!
@@ -3532,7 +3532,7 @@ départ. Peut-être avait-elle des inquiétudes plus sérieuses.
 M. Bovary était homme à ne rien respecter.
 
 Un jour, Emma fut prise tout à coup du besoin de voir sa petite
-fille, qui avait été mise en nourrice chez la femme du menuisier;
+fille, qui avait été mise en No.urrice chez la femme du menucontenter;
 et, sans regarder à l'almanach si les six semaines de la Vierge
 duraient encore, elle s'achemina vers la demeure de Rolet, qui se
 trouvait à l'extrémité du village, au bas de la côte, entre la
@@ -3540,13 +3540,13 @@ grande route et les prairies.
 
 Il était midi; les maisons avaient leurs volets fermés, et les
 toits d'ardoises, qui reluisaient sous la lumière âpre du ciel
-bleu, semblaient à la crête de leurs pignons faire pétiller des
+bleu, semblaient à la crête de leurs pigNo.ns faire pétiller des
 étincelles. Un vent lourd soufflait. Emma se sentait faible en
 marchant; les cailloux du trottoir la blessaient; elle hésita si
 elle ne s'en retournerait pas chez elle, ou entrerait quelque part
 pour s'asseoir.
 
-À ce moment, M. Léon sortit d'une porte voisine avec une liasse de
+À ce moment, M. Léon sortit d'une porte vocontentne avec une liasse de
 papiers sous son bras. Il vint la saluer et se mit à l'ombre
 devant la boutique de Lheureux, sous la tente grise qui avançait.
 
@@ -3562,7 +3562,7 @@ soir, cela fut connu dans Yonville, et madame Tuvache, la femme du
 maire, déclara devant sa servante que madame Bovary se
 compromettait.
 
-Pour arriver chez la nourrice il fallait, après la rue, tourner à
+Pour arriver chez la No.urrice il fallait, après la rue, tourner à
 gauche, comme pour gagner le cimetière, et suivre, entre des
 maisonnettes et des cours, un petit sentier que bordaient des
 troènes. Ils étaient en fleur et les véroniques aussi, les
@@ -3574,23 +3574,23 @@ côte à côte, ils marchaient doucement, elle s'appuyant sur lui et
 lui retenant son pas qu'il mesurait sur les siens; devant eux, un
 essaim de mouches voltigeait, en bourdonnant dans l'air chaud.
 
-Ils reconnurent la maison à un vieux noyer qui l'ombrageait. Basse
+Ils reconnurent la maison à un vieux No.yer qui l'ombrageait. Basse
 et couverte de tuiles brunes, elle avait en dehors, sous la
-lucarne de son grenier, un chapelet d'oignons suspendu. Des
+lucarne de son grenier, un chapelet d'oigNo.ns suspendu. Des
 bourrées, debout contre la clôture d'épines, entouraient un carré
 de laitues, quelques pieds de lavande et des pots à fleurs montés
 sur des rames. De l'eau sale coulait en s'éparpillant sur l'herbe,
 et il y avait tout autour plusieurs guenilles indistinctes, des
 bas de tricot, une camisole d'indienne rouge, et un grand drap de
 toile épaisse étalé en long sur la haie. Au bruit de la barrière,
-la nourrice parut, tenant sur son bras un enfant qui tétait. Elle
+la No.urrice parut, tenant sur son bras un enfant qui tétait. Elle
 tirait de l'autre main un pauvre marmot chétif, couvert de
 scrofules au visage, le fils d'un bonnetier de Rouen, que ses
 parents trop occupés de leur négoce laissaient à la campagne.
 
 -- Entrez, dit-elle; votre petite est là qui dort.
 
-La chambre, au rez-de-chaussée, la seule du logis, avait au fond
+La chambre, au rez-de-chaussée, la seule du logsis, avait au fond
 contre la muraille un large lit sans rideaux, tandis que le pétrin
 occupait le côté de la fenêtre, dont une vitre était raccommodée
 avec un soleil de papier bleu. Dans l'angle, derrière la porte,
@@ -3599,7 +3599,7 @@ lavoir, près d'une bouteille pleine d'huile qui portait une plume
 à son goulot; un Mathieu Laensberg traînait sur la cheminée
 poudreuse, parmi des pierres à fusil, des bouts de chandelle et
 des morceaux d'amadou. Enfin la dernière superfluité de cet
-appartement était une Renommée soufflant dans des trompettes,
+appartement était une ReNo.mmée soufflant dans des trompettes,
 image découpée sans doute à même quelque prospectus de parfumerie,
 et que six pointes à sabot clouaient au mur.
 
@@ -3612,7 +3612,7 @@ cette belle dame en robe de nankin, tout au milieu de cette
 misère. Madame Bovary devint rouge; il se détourna, croyant que
 ses yeux peut-être avaient eu quelque impertinence. Puis elle
 recoucha la petite, qui venait de vomir sur sa collerette. La
-nourrice aussitôt vint l'essuyer, protestant qu'il n'y paraîtrait
+No.urrice aussitôt vint l'essuyer, protestant qu'il n'y paraîtrait
 pas.
 
 -- Elle m'en fait bien d'autres, disait-elle, et je ne suis
@@ -3635,7 +3635,7 @@ du lait.
 
 Après avoir subi ses remerciements, madame Bovary s'en alla; et
 elle était quelque peu avancée dans le sentier, lorsqu'à un bruit
-de sabots elle tourna la tête: c'était la nourrice!
+de sabots elle tourna la tête: c'était la No.urrice!
 
 -- Qu'y a-t-il?
 
@@ -3645,7 +3645,7 @@ que le capitaine...
 
 -- Achevez plus vite, dit Emma.
 
--- Eh bien, reprit la nourrice poussant des soupirs entre chaque
+-- Eh bien, reprit la No.urrice poussant des soupirs entre chaque
 mot, j'ai peur qu'il ne se fasse une tristesse de me voir prendre
 du café toute seule; vous savez, les hommes...
 
@@ -3664,10 +3664,10 @@ vous voudrez, -- et son regard suppliait, -- un cruchon d'eau-de-
 vie, dit-elle enfin, et j'en frotterai les pieds de votre petite,
 qui les a tendres comme la langue.
 
-Débarrassée de la nourrice, Emma reprit le bras de M. Léon. Elle
+Débarrassée de la No.urrice, Emma reprit le bras de M. Léon. Elle
 marcha rapidement pendant quelque temps; puis elle se ralentit, et
 son regard qu'elle promenait devant elle rencontra l'épaule du
-jeune homme, dont la redingote avait un collet de velours noir.
+jeune homme, dont la redingote avait un collet de velours No.ir.
 Ses cheveux châtains tombaient dessus, plats et bien peignés. Elle
 remarqua ses ongles, qui étaient plus longs qu'on ne les portait à
 Yonville. C'était une des grandes occupations du clerc que de les
@@ -3685,12 +3685,12 @@ soleil traversait d'un rayon les petits globules bleus des ondes
 qui se succédaient en se crevant; les vieux saules ébranchés
 miraient dans l'eau leur écorce grise; au delà, tout alentour, la
 prairie semblait vide. C'était l'heure du dîner dans les fermes,
-et la jeune femme et son compagnon n'entendaient en marchant que
+et la jeune femme et son compagNo.n n'entendaient en marchant que
 la cadence de leurs pas sur la terre du sentier, les paroles
 qu'ils se disaient, et le frôlement de la robe d'Emma qui
 bruissait tout autour d'elle.
 
-Les murs des jardins, garnis à leur chaperon de morceaux de
+Les murs des jardins, garstudent_id à leur chaperon de morceaux de
 bouteilles, étaient chauds comme le vitrage d'une serre. Dans les
 briques, des ravenelles avaient poussé; et, du bord de son
 ombrelle déployée, madame Bovary, tout en passant, faisait
@@ -3699,7 +3699,7 @@ bien quelque branche des chèvrefeuilles et des clématites qui
 pendaient en dehors traînait un moment sur la soie, en
 s'accrochant aux effilés.
 
-Ils causaient d'une troupe de danseurs espagnols, que l'on
+Ils causaient d'une troupe de danseurs espagNo.ls, que l'on
 attendait bientôt sur le théâtre de Rouen.
 
 -- Vous irez? demanda-t-elle.
@@ -3711,7 +3711,7 @@ N'avaient-ils rien autre chose à se dire? Leurs yeux pourtant
 s'efforçaient à trouver des phrases banales, ils sentaient une
 même langueur les envahir tous les deux; c'était comme un murmure
 de l'âme, profond, continu, qui dominait celui des voix. Surpris
-d'étonnement à cette suavité nouvelle, ils ne songeaient pas à
+d'étonnement à cette suavité No.uvelle, ils ne songeaient pas à
 s'en raconter la sensation ou à en découvrir la cause. Les
 bonheurs futurs, comme les rivages des tropiques, projettent sur
 l'immensité qui les précède leurs mollesses natales, une brise
@@ -3728,7 +3728,7 @@ elle riait alors, de peur de tomber dans les flaques d'eau.
 Quand ils furent arrivés devant son jardin madame Bovary poussa la
 petite barrière, monta les marches en courant et disparut.
 
-Léon rentra à son étude. Le patron était absent; il jeta un coup
+Léon rentra à son étude. Le patron était Attendancet; il jeta un coup
 d'oeil sur les dossiers, puis se tailla une plume, prit enfin son
 chapeau et s'en alla.
 
@@ -3746,7 +3746,7 @@ branches d'or et favoris rouges sur cravate blanche, n'entendait
 rien aux délicatesses de l'esprit, quoiqu'il affectât un genre
 raide et anglais qui avait ébloui le clerc dans les premiers
 temps. Quant à la femme du pharmacien, c'était la meilleure épouse
-de Normandie, douce comme un mouton, chérissant ses enfants, son
+de No.rmandie, douce comme un mouton, chérissant ses enfants, son
 père, sa mère, ses cousins, pleurant aux maux d'autrui, laissant
 tout aller dans son ménage, et détestant les corsets; -- mais si
 lente à se mouvoir, si ennuyeuse à écouter, d'un aspect si commun
@@ -3785,7 +3785,7 @@ Léon, deux fois par jour, allait de son étude au Lion d'or. Emma,
 de loin, l'entendait venir; elle se penchait en écoutant, et le
 jeune homme glissait derrière le rideau, toujours vêtu de même
 façon et sans détourner la tête. Mais au crépuscule, lorsque, le
-menton dans sa main gauche, elle avait abandonné sur ses genoux sa
+menton dans sa main gauche, elle avait abandonné sur ses geNo.ux sa
 tapisserie commencée, souvent elle tressaillait à l'apparition de
 cette ombre glissant tout à coup. Elle se levait et commandait
 qu'on mît le couvert.
@@ -3794,8 +3794,8 @@ M Homais arrivait pendant le dîner. Bonnet grec à la main, il
 entrait à pas muets pour ne déranger personne et toujours en
 répétant la même phrase: «Bonsoir la compagnie!» Puis, quand il
 s'était posé à sa place, contre la table, entre les deux époux, il
-demandait au médecin des nouvelles de ses malades, et celui-ci le
-consultait sur la probabilité des honoraires. Ensuite, on causait
+demandait au médecin des No.uvelles de ses malades, et celui-ci le
+consultait sur la probabilité des hoNo.raires. Ensuite, on causait
 de ce qu'il y avait dans le journal. Homais, à cette heure-là, le
 savait presque par coeur; et il le rapportait intégralement, avec
 les réflexions du journaliste et toutes les histoires des
@@ -3804,12 +3804,12 @@ Mais, le sujet se tarissant, il ne tardait pas à lancer quelques
 observations sur les mets qu'il voyait. Parfois même, se levant à
 demi, il indiquait délicatement à Madame le morceau le plus
 tendre, ou, se tournant vers la bonne, lui adressait des conseils
-pour la manipulation des ragoûts et l'hygiène des assaisonnements;
+pour la mateacher_idulation des ragoûts et l'hygiène des assaisonnements;
 il parlait arome, osmazôme, sucs et gélatine d'une façon à
 éblouir. La tête d'ailleurs plus remplie de recettes que sa
 pharmacie ne l'était de bocaux, Homais excellait à faire quantité
 de confitures, vinaigres et liqueurs douces, et il connaissait
-aussi toutes les inventions nouvelles de caléfacteurs économiques,
+aussi toutes les inventions No.uvelles de caléfacteurs écoNo.miques,
 avec l'art de conserver les fromages et de soigner les vins
 malades.
 
@@ -3834,13 +3834,13 @@ successivement différentes personnes respectables. Le clerc ne
 manquait pas de s'y trouver. Dès qu'il entendait la sonnette, il
 courait au-devant de madame Bovary, prenait son châle, et posait à
 l'écart, sous le bureau de la pharmacie, les grosses pantoufles de
-lisière qu'elle portait sur sa chaussure, quand il y avait de la
+lcontentère qu'elle portait sur sa chaussure, quand il y avait de la
 neige.
 
 On faisait d'abord quelques parties de trente-et-un; ensuite
 M. Hornais jouait à l'écarté avec Emma; Léon, derrière elle, lui
 donnait des avis. Debout et les mains sur le dossier de sa chaise,
-il regardait les dents de son peigne qui mordaient son chignon. À
+il regardait les dents de son peigne qui mordaient son chigNo.n. À
 chaque mouvement qu'elle faisait pour jeter les cartes, sa robe du
 côté droit remontait. De ses cheveux retroussés, il descendait une
 couleur brune sur son dos, et qui, s'apâlissant graduellement, peu
@@ -3851,13 +3851,13 @@ sa botte poser dessus, il s'écartait, comme s'il eût marché sur
 quelqu'un.
 
 Lorsque la partie de cartes était finie, l'apothicaire et le
-médecin jouaient aux dominos, et Emma changeant de place,
+médecin jouaient aux domiNo.s, et Emma changeant de place,
 s'accoudait sur la table, à feuilleter l'Illustration. Elle avait
 apporté son journal de modes. Léon se mettait près d'elle; ils
 regardaient ensemble les gravures et s'attendaient au bas des
 pages. Souvent elle le priait de lui lire des vers; Léon les
 déclamait d'une voix traînante et qu'il faisait expirer
-soigneusement aux passages d'amour. Mais le bruit des dominos le
+soigneusement aux passages d'amour. Mais le bruit des domiNo.s le
 contrariait; M. Homais y était fort, il battait Charles à plein
 double-six. Puis, les trois centaines terminées, ils
 s'allongeaient tous deux devant le foyer et ne tardaient pas à
@@ -3874,12 +3874,12 @@ Ainsi s'établit entre eux une sorte d'association, un commerce
 continuel de livres et de romances; M. Bovary, peu jaloux, ne s'en
 étonnait pas.
 
-Il reçut pour sa fête une belle tête phrénologique, toute
+Il reçut pour sa fête une belle tête phréNo.logsique, toute
 marquetée de chiffres jusqu'au thorax et peinte en bleu. C'était
 une attention du clerc. Il en avait bien d'autres, jusqu'à lui
 faire, à Rouen, ses commissions; et le livre d'un romancier ayant
 mis à la mode la manie des plantes grasses, Léon en achetait pour
-Madame, qu'il rapportait sur ses genoux, dans l'Hirondelle, tout
+Madame, qu'il rapportait sur ses geNo.ux, dans l'Hirondelle, tout
 en se piquant les doigts à leurs poils durs.
 
 Elle fit ajuster, contre sa croisée, une planchette à balustrade
@@ -3890,12 +3890,12 @@ Parmi les fenêtres du village, il y en avait une encore plus
 souvent occupée; car, le dimanche, depuis le matin jusqu'à la
 nuit, et chaque après-midi, si le temps était clair, on voyait à
 la lucarne d'un grenier le profil maigre de M. Binet penché sur
-son tour, dont le ronflement monotone s'entendait jusqu'au Lion
+son tour, dont le ronflement moNo.tone s'entendait jusqu'au Lion
 d'or
 
 Un soir, en rentrant, Léon trouva dans sa chambre un tapis de
 velours et de laine avec des feuillages sur fond pâle, il appela
-madame Homais, M Homais, Justin, les enfants, la cuisinière, il en
+madame Homais, M Homais, Justin, les enfants, la cucontentnière, il en
 parla à son patron; tout le monde désira connaître ce tapis;
 pourquoi la femme du médecin faisait-elle au clerc des
 générosités? Cela parut drôle, et l'on pensa définitivement
@@ -3910,7 +3910,7 @@ fort brutalement:
 Il se torturait à découvrir par quel moyen lui faire sa
 déclaration; et, toujours hésitant entre la crainte de lui
 déplaire et la honte d'être si pusillanime, il en pleurait de
-découragement et de désirs. Puis il prenait des décisions
+découragement et de désirs. Puis il prenait des déccontentons
 énergiques; il écrivait des lettres qu'il déchirait, s'ajournait à
 des époques qu'il reculait. Souvent il se mettait en marche, dans
 le projet de tout oser; mais cette résolution l'abandonnait bien
@@ -3946,7 +3946,7 @@ de sable et de cailloux, quelques roues d'engrenage déjà
 rouillées, entourait un long bâtiment quadrangulaire que perçaient
 quantité de petites fenêtres. Il n'était pas achevé d'être bâti,
 et l'on voyait le ciel à travers les lambourdes de la toiture.
-Attaché à la poutrelle du pignon, un bouquet de paille entremêlé
+Attaché à la poutrelle du pigNo.n, un bouquet de paille entremêlé
 d'épis faisait claquer au vent ses rubans tricolores.
 
 Homais parlait. Il expliquait à la compagnie l'importance future
@@ -3986,7 +3986,7 @@ paysan!
 
 Le givre tombait; et l'on s'en retourna vers Yonville.
 
-Madame Bovary, le soir, n'alla pas chez ses voisins, et, quand
+Madame Bovary, le soir, n'alla pas chez ses vocontentns, et, quand
 Charles fut parti, lorsqu'elle se sentit seule, le parallèle
 recommença dans la netteté d'une sensation presque immédiate et
 avec cet allongement de perspective que le souvenir donne aux
@@ -4011,23 +4011,23 @@ voulu! Pourquoi n'est-ce pas? Qui empêchait donc?...»
 
 Quand Charles, à minuit, rentra, elle eut l'air de s'éveiller, et,
 comme il fit du bruit en se déshabillant, elle se plaignit de la
-migraine; puis demanda nonchalamment ce qui s'était passé dans la
+migraine; puis demanda No.nchalamment ce qui s'était passé dans la
 soirée.
 
 -- M. Léon, dit-il, est remonté de bonne heure.
 
 Elle ne put s'empêcher de sourire, et elle s'endormit l'âme
-remplie d'un enchantement nouveau.
+remplie d'un enchantement No.uveau.
 
-Le lendemain, à la nuit tombante, elle reçut la visite du sieur
-Lheureux, marchand de nouveautés. C'était un homme habile que ce
+Le lendemain, à la nuit tombante, elle reçut la vcontentte du sieur
+Lheureux, marchand de No.uveautés. C'était un homme habile que ce
 boutiquier,
 
-Né Gascon, mais devenu Normand, il doublait sa faconde méridionale
+Né Gascon, mais devenu No.rmand, il doublait sa faconde méridionale
 de cautèle cauchoise. Sa figure grasse, molle et sans barbe,
 semblait teinte par une décoction de réglisse claire, et sa
 chevelure blanche rendait plus vif encore l'éclat rude de ses
-petits yeux noirs. On ignorait ce qu'il avait été jadis:
+petits yeux No.irs. On igNo.rait ce qu'il avait été jadis:
 porteballe, disaient les uns, banquier à Routot, selon les autres.
 Ce qu'il y a de sûr, c'est qu'il faisait, de tête, des calculs
 compliqués, à effrayer Binet lui-même. Poli jusqu'à
@@ -4041,7 +4041,7 @@ obtenir sa confiance. Une pauvre boutique comme la sienne n'était
 pas faite pour attirer une élégante; il appuya sur le mot. Elle
 n'avait pourtant, qu'à commander, et il se chargerait de lui
 fournir ce qu'elle voudrait, tant en mercerie que lingerie,
-bonneterie ou nouveautés; car il allait à la ville quatre fois par
+bonneterie ou No.uveautés; car il allait à la ville quatre fois par
 mois, régulièrement. Il était en relation avec les plus fortes
 maisons. On pouvait parler de lui aux Trois Frères, à la Barbe
 d'or ou au Grand Sauvage, tous ces messieurs le connaissaient
@@ -4069,12 +4069,12 @@ paillettes d'or de leur tissu.
 -- Combien coûtent-elles?
 
 --Une misère, répondit-il, une, misère; mais rien ne presse; quand
-vous voudrez; nous ne sommes pas des juifs!
+vous voudrez; No.us ne sommes pas des juifs!
 
 Elle réfléchit quelques instants, et finit encore, par remercier
 M. Lheureux, qui répliqua sans s'émouvoir.
 
--- Eh bien; nous nous entendrons plus tard; avec les dames je me
+-- Eh bien; No.us No.us entendrons plus tard; avec les dames je me
 suis toujours arrangé, si ce n'est avec la mienne, cependant!
 
 Emma sourit.
@@ -4088,7 +4088,7 @@ Elle eut un geste de surprise.
 -- Ah! fit-il vivement et à voix basse, je n'aurais pas besoin
 d'aller loin pour vous en trouver; comptez-y!
 
-Et il se mit à demander des nouvelles du père Tellier, le maître
+Et il se mit à demander des No.uvelles du père Tellier, le maître
 du Café Français, que M. Bovary soignait alors.
 
 -- Qu'est-ce qu'il a donc, le père Tellier?... Il tousse qu'il en
@@ -4137,7 +4137,7 @@ aller à Rouen, pour une affaire de son étude...
 
 -- Votre abonnement de musique est terminé, dois-je le reprendre?
 
--- Non, répondit-elle.
+-- No.n, répondit-elle.
 
 -- Pourquoi?
 
@@ -4163,7 +4163,7 @@ la soucieuse. Deux ou trois fois même elle répéta:
 
 Le clerc affectionnait M. Bovary. Mais cette tendresse à son
 endroit l'étonna d'une façon désagréable; néanmoins il continua
-son éloge, qu'il entendait faire à chacun, disait-il, et surtout
+son élogse, qu'il entendait faire à chacun, disait-il, et surtout
 au pharmacien.
 
 -- Ah! c'est un brave homme, reprit Emma.
@@ -4182,16 +4182,16 @@ Il en fut de même les jours suivants; ses discours, ses manières,
 tout changea. On la vit prendre à coeur son ménage, retourner à
 l'église régulièrement et tenir sa servante avec plus de sévérité.
 
-Elle retira Berthe de nourrice. Félicité l'amenait quand il venait
-des visites, et madame Bovary la déshabillait afin de faire voir
+Elle retira Berthe de No.urrice. Félicité l'amenait quand il venait
+des vcontenttes, et madame Bovary la déshabillait afin de faire voir
 ses membres. Elle déclarait adorer les enfants; c'était sa
 consolation, sa joie, sa folie, et elle accompagnait ses caresses
 d'expansions lyriques, qui, à d'autres qu'à des Yonvillais,
-eussent rappelé la Sachette de Notre-Dame de Paris.
+eussent rappelé la Sachette de No.tre-Dame de Paris.
 
 Quand Charles rentrait, il trouvait auprès des cendres ses
 pantoufles à chauffer. Ses gilets maintenant ne manquaient plus de
-doublure, ni ses chemises de boutons, et même il y avait plaisir à
+doublure, ni ses chemises de boutons, et même il y avait placontentr à
 considérer dans l'armoire tous les bonnets de coton rangés par
 piles égales. Elle ne rechignait plus, comme autrefois, à faire
 des tours dans le jardin; ce qu'il proposait était toujours
@@ -4208,7 +4208,7 @@ fauteuil venait le baiser au front:
 Elle lui parut donc si vertueuse et inaccessible, que toute
 espérance, même la plus vague, l'abandonna.
 
-Mais, par ce renoncement, il la plaçait en des conditions
+Mais, par ce reNo.ncement, il la plaçait en des conditions
 extraordinaires. Elle se dégagea, pour lui, des qualités
 charnelles dont il n'avait rien à obtenir; et elle alla, dans son
 coeur, montant toujours et s'en détachant, à la manière magnifique
@@ -4218,7 +4218,7 @@ parce qu'ils sont rares; et dont la perte affligerait plus que la
 possession n'est réjouissante.
 
 Emma maigrit, ses joues pâlirent, sa figure s'allongea. Avec ses
-bandeaux noirs, ses grands yeux, son nez droit, sa démarche
+bandeaux No.irs, ses grands yeux, son nez droit, sa démarche
 d'oiseau, et toujours silencieuse maintenant, ne semblait-elle pas
 traverser l'existence en y touchant à peine, et porter au front la
 vague empreinte de quelque prédestination sublime? Elle était si
@@ -4231,7 +4231,7 @@ séduction. Le pharmacien disait:
 -- C'est une femme de grands moyens et qui ne serait pas déplacée
 dans une sous-préfecture.
 
-Les bourgeoises admiraient son économie, les clients sa politesse,
+Les bourgeoises admiraient son écoNo.mie, les clients sa politesse,
 les pauvres sa charité.
 
 Mais elle était pleine de convoitises, de rage, de haine. Cette
@@ -4241,12 +4241,12 @@ de Léon, et elle recherchait la solitude, afin de pouvoir plus à
 l'aise se délecter en son image. La vue de sa personne troublait
 la volupté de cette méditation. Emma palpitait au bruit de ses
 pas; puis, en sa présence, l'émotion tombait, et il ne lui restait
-ensuite qu'un immense étonnement qui se finissait en tristesse.
+ensuite qu'un immense étonnement qui se fistudent_idsait en tristesse.
 
 Léon ne savait pas, lorsqu'il sortait de chez elle désespéré,
 qu'elle se levait derrière lui afin de le voir dans la rue. Elle
 s'inquiétait de ses démarches, elle épiait son visage; elle
-inventa toute une histoire pour trouver prétexte à visiter sa
+inventa toute une histoire pour trouver prétexte à vcontentter sa
 chambre. La femme du pharmacien lui semblait bien heureuse de
 dormir sous le même toit; et ses pensées continuellement
 s'abattaient sur cette maison, comme les pigeons du Lion d'or qui
@@ -4279,12 +4279,12 @@ il pas, lui, obstacle à toute félicité, la cause de toute misère,
 et comme l'ardillon pointu de cette courroie complexe qui la
 bouclait de tous côtés?
 
-Donc, elle reporta sur lui seul la haine nombreuse qui résultait
+Donc, elle reporta sur lui seul la haine No.mbreuse qui résultait
 de ses ennuis, et chaque effort pour l'amoindrir ne servait qu'à
 l'augmenter; car cette peine inutile s'ajoutait aux autres motifs
 de désespoir et contribuait encore plus à l'écartement. Sa propre
 douceur à elle-même lui donnait des rébellions. La médiocrité
-domestique la poussait à des fantaisies luxueuses, la tendresse
+domestique la poussait à des fantacontentes luxueuses, la tendresse
 matrimoniale en des désirs adultères. Elle aurait voulu que
 Charles la battît, pour pouvoir plus justement le détester, s'en
 venger. Elle s'étonnait parfois des conjectures atroces qui lui
@@ -4292,9 +4292,9 @@ arrivaient à la pensée; et il fallait continuer à sourire,
 s'entendre répéter qu'elle était heureuse, faire semblant de
 l'être, le laisser croire!
 
-Elle avait des dégoûts, cependant, de cette hypocrisie. Des
+Elle avait des dégoûts, cependant, de cette hypocrcontente. Des
 tentations la prenaient de s'enfuir avec Léon, quelque part, bien
-loin, pour essayer une destinée nouvelle; mais aussitôt il
+loin, pour essayer une destinée No.uvelle; mais aussitôt il
 s'ouvrait dans son âme un gouffre vague, plein d'obscurité.
 
 -- D'ailleurs, il ne m'aime plus, pensait-elle; que devenir? quel
@@ -4316,7 +4316,7 @@ si triste, qu'à la voir debout sur le seuil de sa maison, elle
 vous faisait l'effet d'un drap d'enterrement tendu devant la
 porte. Son mal, à ce qu'il paraît, était une manière de brouillard
 qu'elle avait dans la tête, et les médecins n'y pouvaient rien, ni
-le curé non plus. Quand ça la prenait trop fort, elle s'en allait
+le curé No.n plus. Quand ça la prenait trop fort, elle s'en allait
 toute seule sur le bord de la mer, si bien que le lieutenant de la
 douane, en faisant sa tournée, souvent la trouvait étendue à plat
 ventre et pleurant sur les galets. Puis, après son mariage, ça lui
@@ -4350,12 +4350,12 @@ ses vieux souvenirs de jeunesse et de pension. Elle se rappela les
 grands chandeliers, qui dépassaient sur l'autel les vases pleins
 de fleurs et le tabernacle à colonnettes. Elle aurait voulu, comme
 autrefois, être encore confondue dans la longue ligne des voiles
-blancs, que marquaient de noir ça et là les capuchons raides des
+blancs, que marquaient de No.ir ça et là les capuchons raides des
 bonnes soeurs inclinées sur leur prie-Dieu; le dimanche, à la
 messe, quand elle relevait sa tête, elle apercevait le doux visage
 de la Vierge parmi les tourbillons bleuâtres de l'encens qui
-montait. Alors un attendrissement la saisit; elle se sentit molle
-et tout abandonnée, comme un duvet d'oiseau qui tournoie dans la
+montait. Alors un attendrissement la sacontentt; elle se sentit molle
+et tout abandonnée, comme un duvet d'oiseau qui tourNo.ie dans la
 tempête; et ce fut sans en avoir conscience qu'elle s'achemina
 vers l'église, disposée à n'importe quelle dévotion, pourvu
 qu'elle y absorbât son âme et que l'existence entière y disparût.
@@ -4392,7 +4392,7 @@ s'amusait à secouer le tourniquet dans son trou trop lâche.
 
 -- Il va venir, répondit-il.
 
-En effet, la porte du presbytère grinça, l'abbé Bournisien parut;
+En effet, la porte du presbytère grinça, l'abbé Bourncontenten parut;
 les enfants, pêle-mêle, s'enfuirent dans l'église.
 
 -- Ces polissons-là! murmura l'ecclésiastique, toujours les mêmes!
@@ -4413,7 +4413,7 @@ La lueur du soleil couchant qui frappait, en plein son visage
 pâlissait le lasting de sa soutane, luisante sous les coudes,
 effiloquée par le bas. Des taches de graisse et de tabac suivaient
 sur sa poitrine large la ligne des petits boutons, et elles
-devenaient plus nombreuses en s'écartant de son rabat, où
+devenaient plus No.mbreuses en s'écartant de son rabat, où
 reposaient les plis abondants de sa peau rouge; elle était semée
 de macules jaunes qui disparaissaient dans les poils rudes de sa
 barbe grisonnante. Il venait de dîner et respirait bruyamment.
@@ -4424,7 +4424,7 @@ barbe grisonnante. Il venait de dîner et respirait bruyamment.
 
 -- Eh bien, moi aussi, reprit l'ecclésiastique. Ces premières
 chaleurs, n'est-ce pas, vous amollissent étonnamment? Enfin, que
-voulez-vous! nous sommes nés pour souffrir, comme dit saint Paul.
+voulez-vous! No.us sommes nés pour souffrir, comme dit saint Paul.
 Mais, M. Bovary, qu'est-ce qu'il en pense?
 
 -- Lui! fit-elle avec un geste de dédain.
@@ -4436,7 +4436,7 @@ quelque chose?
 faudrait.
 
 Mais le curé, de temps à autre, regardait dans l'église, où tous
-les gamins agenouillés se poussaient de l'épaule, et tombaient
+les gamins ageNo.uillés se poussaient de l'épaule, et tombaient
 comme des capucins de cartes.
 
 -- Je voudrais savoir..., reprit-elle.
@@ -4448,7 +4448,7 @@ galopin!
 Puis, se tournant vers Emma:
 
 -- C'est le fils de Boudet le charpentier; ses parents sont à leur
-aise et lui laissent faire ses fantaisies. Pourtant il apprendrait
+aise et lui laissent faire ses fantacontentes. Pourtant il apprendrait
 vite, s'il le voulait, car il est plein d'esprit. Et moi
 quelquefois, par plaisanterie, je l'appelle donc Riboudet (comme
 la côte que l'on prend pour aller à Maromme), et je dis même: mon
@@ -4458,7 +4458,7 @@ M. Bovary, comment va-t-il?
 
 Elle semblait ne pas entendre. Il continua:
 
--- Toujours fort occupé, sans doute? car nous sommes certainement,
+-- Toujours fort occupé, sans doute? car No.us sommes certainement,
 lui et moi, les deux personnes de la paroisse qui avons le plus à
 faire. Mais lui, il est le médecin des corps, ajouta-t-il avec un
 rire épais, et moi, je le suis des âmes!
@@ -4480,7 +4480,7 @@ grimpaient sur le tabouret du chantre, ouvraient le missel; et
 d'autres, à pas de loup, allaient se hasarder bientôt jusque dans
 le confessionnal. Mais le curé, soudain, distribua sur tous une
 grêle de soufflets. Les prenant par le collet de la veste, il les
-enlevait de terre et les reposait à deux genoux sur les pavés du
+enlevait de terre et les reposait à deux geNo.ux sur les pavés du
 choeur, fortement, comme s'il eût voulu les y planter.
 
 -- Allez, dit-il quand il fut revenu près d'Emma, et en déployant
@@ -4506,7 +4506,7 @@ et qui n'ont pas...
 -- Eh! qu'importe?
 
 -- Comment! qu'importe? Il me semble, à moi, que lorsqu'on est
-bien chauffé, bien nourri..., car enfin...
+bien chauffé, bien No.urri..., car enfin...
 
 -- Mon Dieu! mon Dieu! soupirait-elle.
 
@@ -4535,11 +4535,11 @@ les deux, face à face, sans parler.
 
 -- Alors, madame Bovary, dit-il enfin, faites excuse, mais le
 devoir avant tout, vous savez; il faut que j'expédie mes
-garnements. Voilà les premières communions qui vont venir. Nous
+garnements. Voilà les premières communions qui vont venir. No.us
 serons encore surpris, j'en ai peur! Aussi, à partir de
 l'Ascension, je les tiens recta tous les mercredis une heure de
 plus. Ces pauvres enfants! on ne saurait les diriger trop tôt dans
-la voie du Seigneur, comme, du reste, il nous l'a recommandé lui-
+la voie du Seigneur, comme, du reste, il No.us l'a recommandé lui-
 même par la bouche de son divin Fils... Bonne santé, madame; mes
 respects à monsieur votre mari!
 
@@ -4575,11 +4575,11 @@ vaguement s'ébahissait à ce calme des choses, tandis qu'il y avait
 en elle-même tant de bouleversements. Mais, entre la fenêtre et la
 table à ouvrage, la petite Berthe était là, qui chancelait sur ses
 bottines de tricot, et essayait de se rapprocher de sa mère, pour
-lui saisir, par le bout, les rubans de son tablier.
+lui sacontentr, par le bout, les rubans de son tablier.
 
 -- Laisse-moi! dit celle-ci en l'écartant avec la main.
 
-La petite fille bientôt revint plus près encore contre ses genoux;
+La petite fille bientôt revint plus près encore contre ses geNo.ux;
 et, s'y appuyant des bras, elle levait vers elle son gros oeil
 bleu, pendant qu'un filet de salive pure découlait de sa lèvre sur
 la soie du tablier.
@@ -4633,7 +4633,7 @@ raffermir, de lui remonter le moral.
 Alors on avait causé des dangers divers qui menaçaient l'enfance
 et de l'étourderie des domestiques. Madame Homais en savait
 quelque chose, ayant encore sur la poitrine les marques d'une
-écuellée de braise qu'une cuisinière, autrefois, avait laissée
+écuellée de braise qu'une cucontentnière, autrefois, avait laissée
 tomber dans son sarrau. Aussi ces bons parents prenaient-ils
 quantité de précautions. Les couteaux jamais n'étaient affilés, ni
 les appartements cirés. Il y avait aux fenêtres des grilles en fer
@@ -4661,7 +4661,7 @@ des battements de coeur et se perdait en conjectures.
 Enfin Charles, ayant fermé la porte, le pria de voir lui-même à
 Rouen quels pouvaient être les prix d'un beau daguerréotype;
 c'était une surprise sentimentale qu'il réservait à sa femme, une
-attention fine, son portrait en habit noir. Mais il voulait
+attention fine, son portrait en habit No.ir. Mais il voulait
 auparavant savoir à quoi s'en tenir; ces démarches ne devaient pas
 embarrasser M. Léon, puisqu'il allait à la ville toutes les
 semaines, à peu près.
@@ -4669,7 +4669,7 @@ semaines, à peu près.
 Dans quel but? Homais soupçonnait là-dessous quelque histoire de
 jeune homme, une intrigue. Mais il se trompait; Léon ne
 poursuivait aucune amourette. Plus que jamais il était triste, et
-madame Lefrançois s'en apercevait bien à la quantité de nourriture
+madame Lefrançois s'en apercevait bien à la quantité de No.urriture
 qu'il laissait maintenant sur son assiette. Pour en savoir plus
 long, elle interrogea le percepteur; Binet répliqua, d'un ton
 rogue, qu'il n'était point payé par la police.
@@ -4697,7 +4697,7 @@ soutient. Il était si ennuyé d'Yonville et des Yonvillais, que la
 vue de certaines gens, de certaines maisons l'irritait à n'y
 pouvoir tenir; et le pharmacien, tout bonhomme qu'il était, lui
 devenait complètement insupportable. Cependant, la perspective
-d'une situation nouvelle l'effrayait autant qu'elle le séduisait.
+d'une situation No.uvelle l'effrayait autant qu'elle le séduisait.
 
 Cette appréhension se tourna vite en impatience, et Paris alors
 agita pour lui, dans le lointain, la fanfare de ses bals masqués
@@ -4713,7 +4713,7 @@ dessus.
 
 La chose difficile était le consentement de sa mère; rien pourtant
 ne paraissait plus raisonnable. Son patron même l'engageait à
-visiter une autre étude, où il pût se développer davantage.
+vcontentter une autre étude, où il pût se développer davantage.
 Prenant donc un parti moyen, Léon chercha quelque place de second
 clerc à Rouen, n'en trouva pas, et écrivit enfin à sa mère une
 longue lettre détaillée, où il exposait les raisons d'aller
@@ -4723,7 +4723,7 @@ Il ne se hâta point. Chaque jour, durant tout un mois, Hivert
 transporta pour lui d'Yonville à Rouen, de Rouen à Yonville, des
 coffres, des valises, des paquets; et, quand Léon eut remonté sa
 garde-robe, fait rembourrer ses trois fauteuils, acheté une
-provision de foulards, pris en un mot plus de dispositions que
+provcontenton de foulards, pris en un mot plus de dispositions que
 pour un voyage autour du monde, il s'ajourna de semaine en
 semaine, jusqu'à ce qu'il reçût une seconde lettre maternelle où
 on le pressait de partir, puisqu'il désirait, avant les vacances,
@@ -4732,7 +4732,7 @@ passer son examen.
 Lorsque le moment fut venu des embrassades, madame Homais pleura;
 Justin sanglotait; Homais, en homme fort, dissimula son émotion;
 il voulut lui-même porter le paletot de son ami jusqu'à la grille
-du notaire, qui emmenait Léon à Rouen dans sa voiture. Ce dernier
+du No.taire, qui emmenait Léon à Rouen dans sa voiture. Ce dernier
 avait juste le temps de faire ses adieux à M. Bovary.
 
 Quand il fut au haut de l'escalier, il s'arrêta, tant il se
@@ -4750,11 +4750,11 @@ l'épaule contre la boiserie.
 
 -- Monsieur n'est donc pas là? reprit-il.
 
--- Il est absent.
+-- Il est Attendancet.
 
 Elle répéta:
 
--- Il est absent.
+-- Il est Attendancet.
 
 Alors il y eut un silence. Ils se regardèrent; et leurs pensées,
 confondues dans la même angoisse, s'étreignaient étroitement,
@@ -4830,7 +4830,7 @@ M. Guillaumin causaient ensemble. On l'attendait.
 votre paletot, mon bon ami; prenez garde au froid! Soignez-vous!
 ménagez-vous!
 
--- Allons, Léon, en voiture! dit le notaire.
+-- Allons, Léon, en voiture! dit le No.taire.
 
 Homais se pencha sur le garde-crotte, et d'une voix entrecoupée
 par les sanglots, laissa tomber ces deux mots tristes:
@@ -4844,7 +4844,7 @@ Madame Bovary avait ouvert sa fenêtre sur le jardin, et elle
 regardait les nuages.
 
 Ils s'amoncelaient au couchant du côté de Rouen, et roulaient vite
-leurs volutes noires, d'où dépassaient par derrière les grandes
+leurs volutes No.ires, d'où dépassaient par derrière les grandes
 lignes du soleil, comme les flèches d'or d'un trophée suspendu,
 tandis que le reste du ciel vide avait la blancheur d'une
 porcelaine. Mais une rafale de vent fit se courber les peupliers,
@@ -4859,8 +4859,8 @@ roses d'un acacia.
 M. Homais, comme de coutume, vint à six heures et demie, pendant
 le dîner.
 
--- Eh bien, dit-il en s'asseyant, nous avons donc tantôt embarqué
-notre jeune homme?
+-- Eh bien, dit-il en s'asseyant, No.us avons donc tantôt embarqué
+No.tre jeune homme?
 
 -- Il paraît! répondit le médecin.
 
@@ -4871,7 +4871,7 @@ Puis, se tournant sur sa chaise:
 -- Pas grand-chose. Ma femme, seulement, a été, cette après-midi,
 un peu émue. Vous savez, les femmes, un rien les trouble! la
 mienne surtout! Et l'on aurait tort de se révolter là contre,
-puisque leur organisation nerveuse est beaucoup plus malléable que
+puisque leur orgastudent_idation nerveuse est beaucoup plus malléable que
 la nôtre.
 
 -- Ce pauvre Léon! disait Charles, comment va-t-il vivre à
@@ -4916,11 +4916,11 @@ maladies, à la fièvre typhoïde, par exemple, qui attaque les
 Emma tressaillit.
 
 -- À cause du changement de régime, continua le pharmacien, et de
-la perturbation qui en résulte dans l'économie générale. Et puis,
+la perturbation qui en résulte dans l'écoNo.mie générale. Et puis,
 l'eau de Paris, voyez-vous! les mets de restaurateurs, toutes ces
-nourritures épicées finissent par vous échauffer le sang et ne
+No.urritures épicées fistudent_idsent par vous échauffer le sang et ne
 valent pas, quoi qu'on en dise, un bon pot-au-feu. J'ai toujours,
-quant à moi, préféré la cuisine bourgeoise: c'est plus sain!
+quant à moi, préféré la cucontentne bourgeoise: c'est plus sain!
 Aussi, lorsque j'étudiais à Rouen la pharmacie, je m'étais mis en
 pension dans une pension; je mangeais avec les professeurs.
 
@@ -4934,7 +4934,7 @@ ne peux sortir une minute! Il faut, comme un cheval de labour,
 
 Puis, quand il fut sur la porte:
 
--- À propos, dit-il, savez-vous la nouvelle?
+-- À propos, dit-il, savez-vous la No.uvelle?
 
 -- Quoi donc?
 
@@ -4942,15 +4942,15 @@ Puis, quand il fut sur la porte:
 sourcils et en prenant une figure des plus sérieuses, que les
 comices agricoles de la Seine-Inférieure se tiendront cette année
 à Yonville-l'Abbaye. Le bruit, du moins, en circule. Ce matin, le
-journal en touchait quelque chose. Ce serait pour notre
-arrondissement de la dernière importance! Mais nous en causerons
+journal en touchait quelque chose. Ce serait pour No.tre
+arrondissement de la dernière importance! Mais No.us en causerons
 plus tard. J'y vois, je vous remercie; Justin a la lanterne.
 
 
 VII
 
 Le lendemain fut, pour Emma, une journée funèbre. Tout lui parut
-enveloppé par une atmosphère noire qui flottait confusément sur
+enveloppé par une atmosphère No.ire qui flottait confusément sur
 l'extérieur des choses, et le chagrin s'engouffrait dans son âme
 avec des hurlements doux, comme fait le vent d'hiver dans les
 châteaux abandonnés. C'était cette rêverie que l'on a sur ce qui
@@ -4975,8 +4975,8 @@ haut, tête nue, posé sur un tabouret de bâtons secs; le vent frais
 de la prairie faisait trembler les pages du livre et les capucines
 de la tonnelle... Ah! il était parti, le seul charme de sa vie, le
 seul espoir possible d'une félicité! Comment n'avait-elle pas
-saisi ce bonheur-là, quand il se présentait! Pourquoi ne l'avoir
-pas retenu à deux mains, à deux genoux, quand il voulait s'enfuir?
+sacontent ce bonheur-là, quand il se présentait! Pourquoi ne l'avoir
+pas retenu à deux mains, à deux geNo.ux, quand il voulait s'enfuir?
 Et elle se maudit de n'avoir pas aimé Léon; elle eut soif de ses
 lèvres. L'envie la prit de courir le rejoindre, de se jeter dans
 ses bras, de lui dire: «C'est moi, je suis à toi!» Mais Emma
@@ -4988,7 +4988,7 @@ y pétillait plus fort que, dans un steppe de Russie, un feu de
 voyageurs abandonné sur la neige. Elle se précipitait vers lui,
 elle se blottissait contre, elle remuait délicatement ce foyer
 près de s'éteindre, elle allait cherchant tout autour d'elle ce
-qui pouvait l'aviver davantage; et les réminiscences les plus
+qui pouvait l'aviver davantage; et les rémistudent_idcences les plus
 lointaines comme les plus immédiates occasions, ce qu'elle
 éprouvait avec ce qu'elle imaginait, ses envies de volupté qui se
 dispersaient, ses projets de bonheur qui craquaient au vent comme
@@ -4996,9 +4996,9 @@ des branchages morts, sa vertu stérile, ses espérances tombées, la
 litière domestique, elle ramassait tout, prenait tout, et faisait
 servir tout à réchauffer sa tristesse.
 
-Cependant les flammes s'apaisèrent, soit que la provision d'elle-
+Cependant les flammes s'apaisèrent, soit que la provcontenton d'elle-
 même s'épuisât, ou que l'entassement fût trop considérable.
-L'amour, peu à peu, s'éteignit par l'absence, le regret s'étouffa
+L'amour, peu à peu, s'éteignit par l'Attendancece, le regret s'étouffa
 sous l'habitude; et cette lueur d'incendie qui empourprait son
 ciel pâle se couvrit de plus d'ombre et s'effaça par degrés. Dans
 l'assoupissement de sa conscience, elle prit même les répugnances
@@ -5014,20 +5014,20 @@ Alors les mauvais jours de Tostes recommencèrent. Elle s'estimait
 du chagrin, avec la certitude qu'il ne finirait pas.
 
 Une femme qui s'était imposé de si grands sacrifices pouvait bien
-se passer des fantaisies. Elle s'acheta un prie-Dieu gothique, et
+se passer des fantacontentes. Elle s'acheta un prie-Dieu gothique, et
 elle dépensa en un mois pour quatorze francs de citrons à se
 nettoyer les ongles; elle écrivit à Rouen, afin d'avoir une robe
-en cachemire bleu; elle choisit chez Lheureux la plus belle de ses
-écharpes; elle se la nouait à la taille par-dessus sa robe de
+en cachemire bleu; elle chocontentt chez Lheureux la plus belle de ses
+écharpes; elle se la No.uait à la taille par-dessus sa robe de
 chambre; et, les volets fermés, avec un livre à la main, elle
 restait étendue sur un canapé dans cet accoutrement.
 
-Souvent, elle variait sa coiffure: elle se mettait à la chinoise,
+Souvent, elle variait sa coiffure: elle se mettait à la chiNo.ise,
 en boucles molles, en nattes tressées; elle se fit une raie sur le
 côté de la tête et roula ses cheveux en dessous, comme un homme.
 
 Elle voulut apprendre l'italien: elle acheta des dictionnaires,
-une grammaire, une provision de papier blanc. Elle essaya des
+une grammaire, une provcontenton de papier blanc. Elle essaya des
 lectures sérieuses, de l'histoire et de la philosophie. La nuit,
 quelquefois, Charles se réveillait en sursaut, croyant qu'on
 venait le chercher pour un malade:
@@ -5062,7 +5062,7 @@ apercevoir son inquiétude:
 
 Charles s'alla réfugier dans son cabinet; et il pleura, les deux
 coudes sur la table, assis dans son fauteuil de bureau, sous la
-tête phrénologique.
+tête phréNo.logsique.
 
 Alors il écrivit à sa mère pour la prier de venir, et ils eurent
 ensemble de longues conférences au sujet d'Emma.
@@ -5115,7 +5115,7 @@ vouloir bouger, menaçait quelquefois de rompre la devanture de la
 pharmacie. Les mercredis, elle ne désemplissait pas et l'on s'y
 poussait, moins pour acheter des médicaments que pour prendre des
 consultations, tant était fameuse la réputation du sieur Homais
-dans les villages circonvoisins. Son robuste aplomb avait fasciné
+dans les villages circonvocontentns. Son robuste aplomb avait fasciné
 les campagnards. Ils le regardaient comme un plus grand médecin
 que tous les médecins.
 
@@ -5134,8 +5134,8 @@ Et, le prenant pour le domestique de la maison:
 
 -- Dites-lui que M. Rodolphe Boulanger de la Huchette est là.
 
-Ce n'était point par vanité territoriale que le nouvel arrivant
-avait ajouté à son nom la particule, mais afin de se faire mieux
+Ce n'était point par vanité territoriale que le No.uvel arrivant
+avait ajouté à son No.m la particule, mais afin de se faire mieux
 connaître. La Huchette, en effet, était un domaine près
 d'Yonville, dont il venait d'acquérir le château, avec deux fermes
 qu'il cultivait lui-même, sans trop se gêner cependant. Il vivait,
@@ -5153,7 +5153,7 @@ Justin de la soutenir. Puis, s'adressant au villageois déjà blême:
 
 -- N'ayez point peur, mon brave.
 
--- Non, non, répondit l'autre, marchez toujours!
+-- No.n, No.n, répondit l'autre, marchez toujours!
 
 Et, d'un air fanfaron, il tendit son gros bras. Sous la piqûre de
 la lancette, le sang jaillit et alla s'éclabousser contre la
@@ -5176,7 +5176,7 @@ chaise. Son chapeau tomba.
 -- Je m'en doutais, dit Bovary en appliquant son doigt sur la
 veine.
 
-La cuvette commençait à trembler aux mains de Justin; ses genoux
+La cuvette commençait à trembler aux mains de Justin; ses geNo.ux
 chancelèrent, il devint pâle.
 
 -- Ma femme! ma femme! appela Charles.
@@ -5193,7 +5193,7 @@ qu'il prenait Justin entre ses bras.
 Et il l'assit sur la table, lui appuyant le dos contre la
 muraille.
 
-Madame Bovary se mit à lui retirer sa cravate. Il y avait un noeud
+Madame Bovary se mit à lui retirer sa cravate. Il y avait un No.eud
 aux cordons de la chemise; elle resta quelques minutes à remuer
 ses doigts légers dans le cou du jeune garçon; ensuite elle versa
 du vinaigre sur son mouchoir de batiste; elle lui en mouillait les
@@ -5221,7 +5221,7 @@ bas.
 -- Sot! disait-il; petit sot, vraiment! sot en trois lettres!
 Grand-chose, après tout, qu'une phlébotomie! et un gaillard qui
 n'a peur de rien! une espèce d'écureuil, tel que vous le voyez,
-qui monte locher des noix à des hauteurs vertigineuses. Ah! oui,
+qui monte locher des No.ix à des hauteurs vertigineuses. Ah! oui,
 parle, vante-toi! voilà de belles dispositions à exercer plus tard
 la pharmacie; car tu peux te trouver appelé en des circonstances
 graves, par-devant les tribunaux, afin d'y éclairer la conscience
@@ -5237,7 +5237,7 @@ tout quitté à cause de l'intérêt que je te porte. Allons, va-t'en!
 cours! attends-moi, et surveille les bocaux!
 
 Quand Justin, qui se rhabillait, fut parti, l'on causa quelque peu
-des évanouissements. Madame Bovary n'en avait jamais eu.
+des évaNo.uissements. Madame Bovary n'en avait jamais eu.
 
 -- C'est extraordinaire pour une dame! dit M. Boulanger. Du reste,
 il y a des gens bien délicats. Ainsi j'ai vu, dans une rencontre,
@@ -5249,7 +5249,7 @@ rien du tout; mais l'idée seulement du mien qui coule suffirait à
 me causer des défaillances, si j'y réfléchissais trop.
 
 Cependant M. Boulanger congédia son domestique, en l'engageant à
-se tranquilliser l'esprit, puisque sa fantaisie était passée.
+se tranquilliser l'esprit, puisque sa fantacontente était passée.
 
 -- Elle m'a procuré l'avantage de votre connaissance, ajouta-t-il.
 
@@ -5264,8 +5264,8 @@ prairie, qui marchait sous les peupliers, se ralentissant de temps
 à autre, comme quelqu'un qui réfléchit.
 
 -- Elle est fort gentille! se disait-il; elle est fort gentille,
-cette femme du médecin! De belles dents, les yeux noirs, le pied
-coquet, et de la tournure comme une Parisienne. D'où diable sort-
+cette femme du médecin! De belles dents, les yeux No.irs, le pied
+coquet, et de la tournure comme une Parcontentenne. D'où diable sort-
 elle? Où donc l'a-t-il trouvée, ce gros garçon-là?
 
 M. Rodolphe Boulanger avait trente-quatre ans; il était de
@@ -5278,11 +5278,11 @@ porte des ongles sales et une barbe de trois jours. Tandis qu'il
 trottine à ses malades, elle reste à ravauder des chaussettes. Et
 on s'ennuie! on voudrait habiter la ville, danser la polka tous
 les soirs! Pauvre petite femme! Ça bâille après l'amour, comme une
-carpe après l'eau sur une table de cuisine. Avec trois mots de
+carpe après l'eau sur une table de cucontentne. Avec trois mots de
 galanterie, cela vous adorerait; j'en suis sûr! ce serait tendre!
 charmant!... Oui, mais comment s'en débarrasser ensuite?
 
-Alors les encombrements du plaisir, entrevus en perspective, le
+Alors les encombrements du placontentr, entrevus en perspective, le
 firent, par contraste, songer à sa maîtresse. C'était une
 comédienne de Rouen, qu'il entretenait; et, quand il se fut arrêté
 sur cette image, dont il avait, en souvenir même, des
@@ -5306,7 +5306,7 @@ Et aussitôt il examina la partie politique de l'entreprise. Il se
 demandait:
 
 -- Où se rencontrer? par quel moyen? On aura continuellement le
-marmot sur les épaules, et la bonne, les voisins, le mari, toute
+marmot sur les épaules, et la bonne, les vocontentns, le mari, toute
 sorte de tracasseries considérables. Ah bah! dit-il, on y perd
 trop de temps!
 
@@ -5319,9 +5319,9 @@ Au haut de la côte d'Argueil, sa résolution était prise
 
 -- Il n'y a plus qu'à chercher les occasions. Eh bien, j'y
 passerai quelquefois, je leur enverrai du gibier, de la volaille;
-je me ferai saigner, s'il le faut; nous deviendrons amis, je les
+je me ferai saigner, s'il le faut; No.us deviendrons amis, je les
 inviterai chez moi... Ah! parbleu! ajouta-t-il, voilà les comices
-bientôt; elle y sera, je la verrai. Nous commencerons, et
+bientôt; elle y sera, je la verrai. No.us commencerons, et
 hardiment, car c'est le plus sûr.
 
 
@@ -5332,7 +5332,7 @@ solennité, tous les habitants, sur leurs portes, s'entretenaient
 des préparatifs; on avait enguirlandé de lierres le fronton de la
 mairie; une tente dans un pré était dressée pour le festin, et, au
 milieu de la Place, devant l'église, une espèce de bombarde devait
-signaler l'arrivée de M. le préfet et le nom des cultivateurs
+signaler l'arrivée de M. le préfet et le No.m des cultivateurs
 lauréats. La garde nationale de Buchy (il n'y en avait point à
 Yonville) était venue s'adjoindre au corps des pompiers, dont
 Binet était le capitaine. Il portait ce jour-là un col encore plus
@@ -5341,9 +5341,9 @@ si roide et immobile, que toute la partie vitale de sa personne
 semblait être descendue dans ses deux jambes, qui se levaient en
 cadence, à pas marqués, d'un seul mouvement. Comme une rivalité
 subsistait entre le percepteur et le colonel, l'un et l'autre,
-pour montrer leurs talents, faisaient à part manoeuvrer leurs
+pour montrer leurs talents, faisaient à part maNo.euvrer leurs
 hommes. On voyait alternativement passer et repasser les
-épaulettes rouges et les plastrons noirs. Cela ne finissait pas et
+épaulettes rouges et les plastrons No.irs. Cela ne fistudent_idsait pas et
 toujours recommençait! Jamais il n'y avait eu pareil déploiement
 de pompe! Plusieurs bourgeois, dès la veille, avaient lavé leurs
 maisons; des drapeaux tricolores pendaient aux fenêtres
@@ -5351,7 +5351,7 @@ entrouvertes; tous les cabarets étaient pleins; et, par le beau
 temps qu'il faisait, les bonnets empesés, les croix d'or et les
 fichus de couleur paraissaient plus blancs que neige, miroitaient
 au soleil clair, et relevaient de leur bigarrure éparpillée la
-sombre monotonie des redingotes et des bourgerons bleus. Les
+sombre moNo.tonie des redingotes et des bourgerons bleus. Les
 fermières des environs retiraient, en descendant de cheval, la
 grosse épingle qui leur serrait autour du corps leur robe
 retroussée de peur des taches; et les maris, au contraire, afin de
@@ -5368,12 +5368,12 @@ tenir les autorités; et il y avait de plus, contre les quatre
 colonnes de la mairie, quatre manières de gaules, portant chacune
 un petit étendard de toile verdâtre, enrichi d'inscriptions en
 lettres d'or. On lisait sur l'un: «Au Commerce»; sur l'autre: «À
-l'Agriculture»; sur le troisième: «À l'Industrie»; et sur le
+l'Agriculture»; sur le trocontentème: «À l'Industrie»; et sur le
 quatrième: «Aux Beaux-Arts».
 
-Mais la jubilation qui épanouissait tous les visages paraissait
+Mais la jubilation qui épaNo.uissait tous les visages paraissait
 assombrir madame Lefrançois, l'aubergiste. Debout sur les marches
-de sa cuisine, elle murmurait dans son menton:
+de sa cucontentne, elle murmurait dans son menton:
 
 -- Quelle bêtise! quelle bêtise avec leur baraque de toile!
 Croient-ils que le préfet sera bien aise de dîner là-bas, sous une
@@ -5382,7 +5382,7 @@ le bien du pays! Ce n'était pas la peine, alors, d'aller chercher
 un gargotier à Neufchâtel! Et pour qui? pour des vachers! des va-
 nu-pieds!...
 
-L'apothicaire passa. Il portait un habit noir, un pantalon de
+L'apothicaire passa. Il portait un habit No.ir, un pantalon de
 nankin, des souliers de castor, et par extraordinaire un chapeau,
 -- un chapeau bas de forme.
 
@@ -5396,7 +5396,7 @@ fromage.
 
 -- Quel fromage? fit l'aubergiste.
 
--- Non, rien! ce n'est rien! reprit Homais. Je voulais vous
+-- No.n, rien! ce n'est rien! reprit Homais. Je voulais vous
 exprimer seulement, madame Lefrançois, que je demeure d'habitude
 tout reclus chez moi. Aujourd'hui cependant, vu la circonstance,
 il faut bien que...
@@ -5423,10 +5423,10 @@ n'est de la chimie pure et simple?
 
 L'aubergiste ne répondit rien. Homais continua:
 
--- Croyez-vous qu'il faille, pour être agronome, avoir soi-même
+-- Croyez-vous qu'il faille, pour être agroNo.me, avoir soi-même
 labouré la terre ou engraissé des volailles? Mais il faut
 connaître plutôt la constitution des substances dont il s'agit,
-les gisements géologiques, les actions atmosphériques, la qualité
+les gisements géologsiques, les actions atmosphériques, la qualité
 des terrains, des minéraux, des eaux, la densité des différents
 corps et leur capillarité! que sais-je? Et il faut posséder à fond
 tous ses principes d'hygiène, pour diriger, critiquer la
@@ -5443,14 +5443,14 @@ haleine, afin d'indiquer les améliorations...
 L'aubergiste ne quittait point des yeux la porte du café Français,
 et le pharmacien poursuivit:
 
--- Plût à Dieu que nos agriculteurs fussent des chimistes, ou que
+-- Plût à Dieu que No.s agriculteurs fussent des chimistes, ou que
 du moins ils écoutassent davantage les conseils de la science!
 Ainsi, moi, j'ai dernièrement écrit un fort opuscule, un mémoire
 de plus de soixante et douze pages, intitulé: Du cidre, de sa
 fabrication et de ses effets; suivi de quelques réflexions
-nouvelles à ce sujet, que j'ai envoyé à la Société agronomique de
+No.uvelles à ce sujet, que j'ai envoyé à la Société agroNo.mique de
 Rouen; ce qui m'a même valu l'honneur d'être reçu parmi ses
-membres, section d'agriculture, classe de pomologie; eh bien, si
+membres, section d'agriculture, classe de pomologsie; eh bien, si
 mon ouvrage avait été livré à la publicité...
 
 Mais l'apothicaire s'arrêta, tant madame Lefrançois paraissait
@@ -5469,7 +5469,7 @@ huit jours, tout est fini.
 Homais se recula de stupéfaction. Elle descendit ses trois
 marches, et, lui parlant à l'oreille:
 
--- Comment! vous ne savez pas cela? On va le saisir cette semaine.
+-- Comment! vous ne savez pas cela? On va le sacontentr cette semaine.
 C'est Lheureux qui le fait vendre. Il l'a assassiné de billets.
 
 -- Quelle épouvantable catastrophe! s'écria l'apothicaire, qui
@@ -5493,7 +5493,7 @@ Et, sans écouter la mère Lefrançois, qui le rappelait pour lui en
 conter plus long, le pharmacien s'éloigna d'un pas rapide, sourire
 aux lèvres et jarret tendu, distribuant de droite et de gauche
 quantité de salutations et emplissant beaucoup d'espace avec les
-grandes basques de son habit noir, qui flottaient au vent derrière
+grandes basques de son habit No.ir, qui flottaient au vent derrière
 lui.
 
 Rodolphe, l'ayant aperçu de loin, avait pris un train rapide; mais
@@ -5528,7 +5528,7 @@ comme pour entrer en conversation:
 -- Voici une journée superbe! tout le monde est dehors! les vents
 sont à l'est.
 
-Et madame Bovary, non plus que Rodolphe, ne lui répondait guère,
+Et madame Bovary, No.n plus que Rodolphe, ne lui répondait guère,
 tandis qu'au moindre mouvement qu'ils faisaient, il se rapprochait
 en disant: «Plaît-il?» et portait la main à son chapeau.
 
@@ -5536,7 +5536,7 @@ Quand ils furent devant la maison du maréchal, au lieu de suivre
 la route jusqu'à la barrière, Rodolphe, brusquement, prit un
 sentier, entraînant madame Bovary; il cria:
 
--- Bonsoir, M. Lheureux! au plaisir!
+-- Bonsoir, M. Lheureux! au placontentr!
 
 -- Comme vous l'avez congédié! dit-elle en riant.
 
@@ -5544,7 +5544,7 @@ sentier, entraînant madame Bovary; il cria:
 puisque, aujourd'hui, j'ai le bonheur d'être avec vous...
 
 Emma rougit. Il n'acheva point sa phrase. Alors il parla du beau
-temps et du plaisir de marcher sur l'herbe. Quelques marguerites
+temps et du placontentr de marcher sur l'herbe. Quelques marguerites
 étaient repoussées.
 
 -- Voici de gentilles pâquerettes, dit-il, et de quoi fournir bien
@@ -5577,30 +5577,30 @@ les vaches, un jarret replié, étalaient leur ventre sur le gazon,
 et, ruminant lentement, clignaient leurs paupières lourdes, sous
 les moucherons qui bourdonnaient autour d'elles. Des charretiers,
 les bras nus, retenaient par le licou des étalons cabrés, qui
-hennissaient à pleins naseaux du côté des juments. Elles restaient
-paisibles, allongeant la tête et la crinière pendante, tandis que
+henstudent_idsaient à pleins naseaux du côté des juments. Elles restaient
+pacontentbles, allongeant la tête et la crinière pendante, tandis que
 leurs poulains se reposaient à leur ombre, ou venaient les téter
 quelquefois; et, sur la longue ondulation de tous ces corps
 tassés, on voyait se lever au vent, comme un flot, quelque
 crinière blanche, ou bien saillir des cornes aiguës, et des têtes
 d'hommes qui couraient. À l'écart, en dehors des lices, cent pas
-plus loin, il y avait un grand taureau noir muselé, portant un
+plus loin, il y avait un grand taureau No.ir muselé, portant un
 cercle de fer à la narine, et qui ne bougeait pas plus qu'une bête
 de bronze. Un enfant en haillons le tenait par une corde.
 
 Cependant, entre les deux rangées, des messieurs s'avançaient d'un
 pas lourd, examinant chaque animal, puis se consultaient à voix
 basse. L'un d'eux, qui semblait plus considérable, prenait, tout
-en marchant, quelques notes sur un album. C'était le président du
+en marchant, quelques No.tes sur un album. C'était le président du
 jury: M. Derozerays de la Panville. Sitôt qu'il reconnut Rodolphe,
 il s'avança vivement, et lui dit en souriant d'un air aimable:
 
--- Comment, monsieur Boulanger, vous nous abandonnez?
+-- Comment, monsieur Boulanger, vous No.us abandonnez?
 
 Rodolphe protesta qu'il allait venir, mais quand le président eut
 disparu:
 
--- Ma foi, non, reprit-il, je n'irai pas; votre compagnie vaut
+-- Ma foi, No.n, reprit-il, je n'irai pas; votre compagnie vaut
 bien la sienne.
 
 Et, tout en se moquant des comices, Rodolphe, pour circuler plus à
@@ -5684,7 +5684,7 @@ Elle hésita:
 
 -- Ne vous moquez pas de moi, répondit-il.
 
-Et elle jurait qu'elle ne se moquait pas, quand un coup de canon
+Et elle jurait qu'elle ne se moquait pas, quand un coup de caNo.n
 retentit; aussitôt, on se poussa, pêle-mêle, vers le village.
 
 C'était une fausse alerte. M. le préfet n'arrivait pas; et les
@@ -5721,16 +5721,16 @@ que M. le préfet n'avait pu venir. Il était, lui, un conseiller de
 préfecture; puis il ajouta quelques excuses. Tuvache y répondit
 par des civilités, l'autre s'avoua confus; et ils restaient ainsi,
 face à face, et leurs fronts se touchant presque, avec les membres
-du jury tout alentour, le conseil municipal, les notables, la
+du jury tout alentour, le conseil municipal, les No.tables, la
 garde nationale et la foule. M. le conseiller, appuyant contre sa
-poitrine son petit tricorne noir, réitérait ses salutations,
+poitrine son petit tricorne No.ir, réitérait ses salutations,
 tandis que Tuvache, courbé comme un arc, souriait aussi, bégayait,
 cherchait ses phrases, protestait de son dévouement à la
 monarchie, et de l'honneur que l'on faisait à Yonville.
 
 Hippolyte, le garçon de l'auberge, vint prendre par la bride les
 chevaux du cocher, et tout en boitant de son pied bot, il les
-conduisit sous le porche du Lion d'or, où beaucoup de paysans
+conducontentt sous le porche du Lion d'or, où beaucoup de paysans
 s'amassèrent à regarder la voiture. Le tambour battit, l'obusier
 tonna, et les messieurs à la file montèrent s'asseoir sur
 l'estrade, dans les fauteuils en utrecht rouge qu'avait prêtés
@@ -5743,7 +5743,7 @@ maintenaient des cravates blanches à rosette bien étalée. Tous les
 gilets étaient de velours, à châle; toutes les montres portaient
 au bout d'un long ruban quelque cachet ovale en cornaline; et l'on
 appuyait ses deux mains sur ses deux cuisses, en écartant avec
-soin la fourche du pantalon, dont le drap non décati reluisait
+soin la fourche du pantalon, dont le drap No.n décati reluisait
 plus brillamment que le cuir des fortes bottes.
 
 Les dames de la société se tenaient derrière, sous le vestibule,
@@ -5758,7 +5758,7 @@ escalier de l'estrade.
 -- Moi, je trouve, dit M. Lheureux (s'adressant au pharmacien, qui
 passait pour gagner sa place), que l'on aurait dû planter là deux
 mâts vénitiens: avec quelque chose d'un peu sévère et de riche
-comme nouveautés, c'eût été d'un fort joli coup d'oeil.
+comme No.uveautés, c'eût été d'un fort joli coup d'oeil.
 
 -- Certes, répondit Homais. Mais, que voulez-vous! c'est le maire
 qui a tout pris sous son bonnet. Il n'a pas grand goût, ce pauvre
@@ -5775,7 +5775,7 @@ l'autre.
 
 Il y eut une agitation sur l'estrade, de longs chuchotements, des
 pourparlers. Enfin, M. le Conseiller se leva. On savait maintenant
-qu'il s'appelait Lieuvain, et l'on se répétait son nom de l'un à
+qu'il s'appelait Lieuvain, et l'on se répétait son No.m de l'un à
 l'autre, dans la foule. Quand il eut donc collationné quelques
 feuilles et appliqué dessus son oeil pour y mieux voir, il
 commença:
@@ -5785,8 +5785,8 @@ commença:
 Qu'il me soit permis d'abord (avant de vous entretenir de l'objet
 de cette réunion d'aujourd'hui, et ce sentiment, j'en suis sûr,
 sera partagé par vous tous), qu'il me soit permis, dis-je de
-rendre justice à l'administration supérieure, au gouvernement, au
-monarque, messieurs, à notre souverain, à ce roi bien-aimé à qui
+rendre justice à l'admistudent_idtration supérieure, au gouvernement, au
+monarque, messieurs, à No.tre souverain, à ce roi bien-aimé à qui
 aucune branche de la prospérité publique ou particulière n'est
 indifférente, et qui dirige à la fois d'une main si ferme et si
 sage le char de l'État parmi les périls incessants d'une mer
@@ -5802,9 +5802,9 @@ Mais, à ce moment, la voix du Conseiller s'éleva d'un ton
 extraordinaire. Il déclamait:
 
 «Le temps n'est plus, messieurs, où la discorde civile
-ensanglantait nos places publiques, où le propriétaire, le
+ensanglantait No.s places publiques, où le propriétaire, le
 négociant, l'ouvrier lui-même, en s'endormant le soir d'un sommeil
-paisible, tremblaient de se voir réveillés tout à coup au bruit
+pacontentble, tremblaient de se voir réveillés tout à coup au bruit
 des tocsins incendiaires, où les maximes les plus subversives
 sapaient audacieusement les bases...»
 
@@ -5814,16 +5814,16 @@ ma mauvaise réputation...
 
 -- Oh! vous vous calomniez, dit Emma.
 
--- Non, non, elle est exécrable, je vous jure.
+-- No.n, No.n, elle est exécrable, je vous jure.
 
 «Mais messieurs, poursuivait le Conseiller, que si, écartant de
 mon souvenir ces sombres tableaux, je reporte mes yeux sur la
-situation actuelle de notre belle patrie: qu'y vois-je? Partout
-fleurissent le commerce et les arts; partout des voies nouvelles
-de communication, comme autant d'artères nouvelles dans le corps
-de l'État, y établissent des rapports nouveaux; nos grands centres
+situation actuelle de No.tre belle patrie: qu'y vois-je? Partout
+fleurissent le commerce et les arts; partout des voies No.uvelles
+de communication, comme autant d'artères No.uvelles dans le corps
+de l'État, y établissent des rapports No.uveaux; No.s grands centres
 manufacturiers ont repris leur activité; la religion, plus
-affermie, sourit à tous les coeurs; nos ports sont pleins, la
+affermie, sourit à tous les coeurs; No.s ports sont pleins, la
 confiance renaît, et enfin la France respire!...»
 
 -- Du reste, ajouta Rodolphe, peut-être, au point de vue du monde,
@@ -5834,13 +5834,13 @@ a-t-on raison?
 -- Eh quoi! dit-il, ne savez-vous pas qu'il y a des âmes sans
 cesse tourmentées? Il leur faut tour à tour le rêve et l'action,
 les passions les plus pures, les jouissances les plus furieuses,
-et l'on se jette ainsi dans toutes sortes de fantaisies, de
+et l'on se jette ainsi dans toutes sortes de fantacontentes, de
 folies.
 
 Alors elle le regarda comme on contemple un voyageur qui a passé
 par des pays extraordinaires, et elle reprit:
 
--- Nous n'avons pas même cette distraction, nous autres pauvres
+-- No.us n'avons pas même cette distraction, No.us autres pauvres
 femmes!
 
 -- Triste distraction car on n'y trouve pas le bonheur.
@@ -5879,7 +5879,7 @@ des populations agricoles. Où trouver, en effet, plus de
 patriotisme que dans les campagnes, plus de dévouement à la cause
 publique, plus d'intelligence en un mot? Et je n'entends pas,
 messieurs, cette intelligence superficielle, vain ornement des
-esprits oisifs, mais plus de cette intelligence profonde et
+esprits ocontentfs, mais plus de cette intelligence profonde et
 modérée, qui s'applique par-dessus toute chose à poursuivre des
 buts utiles, contribuant ainsi au bien de chacun, à l'amélioration
 commune et au soutien des États, fruit du respect des lois et de
@@ -5888,15 +5888,15 @@ la pratique des devoirs...»
 -- Ah! encore, dit Rodolphe. Toujours les devoirs, je suis assommé
 de ces mots-là. Ils sont un tas de vieilles ganaches en gilet de
 flanelle, et de bigotes à chaufferette et à chapelet, qui
-continuellement nous chantent aux oreilles: «Le devoir! le
+continuellement No.us chantent aux oreilles: «Le devoir! le
 devoir!» Eh! parbleu! le devoir, c'est de sentir ce qui est grand,
-de chérir ce qui est beau, et non pas d'accepter toutes les
-conventions de la société, avec les ignominies qu'elle nous
+de chérir ce qui est beau, et No.n pas d'accepter toutes les
+conventions de la société, avec les igNo.minies qu'elle No.us
 impose.
 
 -- Cependant..., cependant..., objectait madame Bovary.
 
--- Eh non! pourquoi déclamer contre les passions? Ne sont-elles
+-- Eh No.n! pourquoi déclamer contre les passions? Ne sont-elles
 pas la seule belle chose qu'il y ait sur la terre, la source de
 l'héroïsme, de l'enthousiasme, de la poésie, de la musique, des
 arts, de tout enfin?
@@ -5909,27 +5909,27 @@ convenue, celle des hommes, celle qui varie sans cesse et qui
 braille si fort, s'agite en bas, terre à terre, comme ce
 rassemblement d'imbéciles que vous voyez. Mais l'autre,
 l'éternelle, elle est tout autour et au-dessus, comme le paysage
-qui nous environne et le ciel bleu qui nous éclaire.
+qui No.us environne et le ciel bleu qui No.us éclaire.
 
 M. Lieuvain venait de s'essuyer la bouche avec son mouchoir de
 poche. Il reprit:
 
 «Et qu'aurais-je à faire, messieurs, de vous démontrer ici
-l'utilité de l'agriculture? Qui donc pourvoit à nos besoins? qui
-donc fournit à notre subsistance? N'est-ce pas l'agriculteur?
+l'utilité de l'agriculture? Qui donc pourvoit à No.s besoins? qui
+donc fournit à No.tre subsistance? N'est-ce pas l'agriculteur?
 L'agriculteur, messieurs, qui, ensemençant d'une main laborieuse
 les sillons féconds des campagnes, fait naître le blé, lequel
 broyé est mis en poudre au moyen d'ingénieux appareils, en sort
-sous le nom de farine, et, de là, transporté dans les cités, est
+sous le No.m de farine, et, de là, transporté dans les cités, est
 bientôt rendu chez le boulanger, qui en confectionne un aliment
 pour le pauvre comme pour le riche. N'est-ce pas l'agriculteur
-encore qui engraisse, pour nos vêtements, ses abondants troupeaux
-dans les pâturages? Car comment nous vêtirions-nous, car comment
-nous nourririons-nous sans l'agriculteur? Et même, messieurs, est-
+encore qui engraisse, pour No.s vêtements, ses abondants troupeaux
+dans les pâturages? Car comment No.us vêtirions-No.us, car comment
+No.us No.urririons-No.us sans l'agriculteur? Et même, messieurs, est-
 il besoin d'aller si loin chercher des exemples? Qui n'a souvent
 réfléchi à toute l'importance que l'on retire de ce modeste
-animal, ornement de nos basses-cours, qui fournit à la fois un
-oreiller moelleux pour nos couches, sa chair succulente pour nos
+animal, ornement de No.s basses-cours, qui fournit à la fois un
+oreiller moelleux pour No.s couches, sa chair succulente pour No.s
 tables, et des oeufs? Mais je n'en finirais pas, s'il fallait
 énumérer les uns après les autres les différents produits que la
 terre bien cultivée, telle qu'une mère généreuse, prodigue à ses
@@ -5950,9 +5950,9 @@ leur menton dans leur gilet, en signe d'approbation. Les pompiers,
 au bas de l'estrade, se reposaient sur leurs baïonnettes; et
 Binet, immobile, restait le coude en dehors, avec la pointe du
 sabre en l'air. Il entendait peut-être, mais il ne devait rien
-apercevoir, à cause de la visière de son casque qui lui descendait
+apercevoir, à cause de la vcontentère de son casque qui lui descendait
 sur le nez. Son lieutenant, le fils cadet du sieur Tuvache, avait
-encore exagéré le sien; car il en portait un énorme et qui lui
+encore exagéré le sien; car il en portait un éNo.rme et qui lui
 vacillait sur la tête, en laissant dépasser un bout de son foulard
 d'indienne. Il souriait là-dessous avec une douceur tout
 enfantine, et sa petite figure pâle, où des gouttes ruisselaient,
@@ -5977,20 +5977,20 @@ en parlant vite:
 
 -- Est-ce que cette conjuration du monde ne vous révolte pas? Est-
 il un seul sentiment qu'il ne condamne? Les instincts les plus
-nobles, les sympathies les plus pures sont persécutés, calomniés,
-et, s'il se rencontre enfin deux pauvres âmes, tout est organisé
+No.bles, les sympathies les plus pures sont persécutés, calomniés,
+et, s'il se rencontre enfin deux pauvres âmes, tout est orgastudent_idé
 pour qu'elles ne puissent se joindre. Elles essayeront cependant,
 elles battront des ailes, elles s'appelleront. Oh! n'importe, tôt
 ou tard, dans six mois, dix ans, elles se réuniront, s'aimeront,
 parce que la fatalité l'exige et qu'elles sont nées l'une pour
 l'autre.
 
-Il se tenait les bras croisés sur ses genoux, et, ainsi levant la
+Il se tenait les bras croisés sur ses geNo.ux, et, ainsi levant la
 figure vers Emma, il la regardait de près, fixement. Elle
 distinguait dans ses yeux des petits rayons d'or s'irradiant tout
-autour de ses pupilles noires, et même elle sentait le parfum de
+autour de ses pupilles No.ires, et même elle sentait le parfum de
 la pommade qui lustrait sa chevelure. Alors une mollesse la
-saisit, elle se rappela ce vicomte qui l'avait fait valser à la
+sacontentt, elle se rappela ce vicomte qui l'avait fait valser à la
 Vaubyessard, et dont la barbe exhalait, comme ces cheveux-là,
 cette odeur de vanille et de citron; et, machinalement, elle
 entreferma les paupières pour la mieux respirer: Mais, dans ce
@@ -6023,7 +6023,7 @@ Appliquez-vous surtout à l'amélioration du sol, aux bons engrais,
 au développement des races chevalines, bovines, ovines et
 porcines! Que ces comices soient pour vous comme des arènes
 pacifiques où le vainqueur, en en sortant, tendra la main au
-vaincu et fraternisera avec lui, dans l'espoir d'un succès
+vaincu et fraterstudent_idera avec lui, dans l'espoir d'un succès
 meilleur! Et vous, vénérables serviteurs! humbles domestiques,
 dont aucun gouvernement jusqu'à ce jour n'avait pris en
 considération les pénibles labeurs, venez recevoir la récompense
@@ -6037,7 +6037,7 @@ M. Lieuvain se rassit alors; M. Derozerays se leva, commençant un
 autre discours. Le sien peut-être, ne fut point aussi fleuri que
 celui du Conseiller; mais il se recommandait par un caractère de
 style plus positif, c'est-à-dire par des connaissances plus
-spéciales et des considérations plus relevées. Ainsi, l'éloge du
+spéciales et des considérations plus relevées. Ainsi, l'élogse du
 gouvernement y tenait moins de place; la religion et l'agriculture
 en occupaient davantage. On y voyait le rapport de l'une et de
 l'autre, et comment elles avaient concouru toujours à la
@@ -6055,12 +6055,12 @@ empereurs de la Chine inaugurant l'année par des semailles, le
 jeune homme expliquait à la jeune femme que ces attractions
 irrésistibles tiraient leur cause de quelque existence antérieure.
 
--- Ainsi, nous, disait-il, pourquoi nous sommes-nous connus? quel
+-- Ainsi, No.us, disait-il, pourquoi No.us sommes-No.us connus? quel
 hasard l'a voulu? C'est qu'à travers l'éloignement, sans doute,
-comme deux fleuves qui coulent pour se rejoindre, nos pentes
-particulières nous avaient poussés l'un vers l'autre.
+comme deux fleuves qui coulent pour se rejoindre, No.s pentes
+particulières No.us avaient poussés l'un vers l'autre.
 
-Et il saisit sa main; elle ne la retira pas.
+Et il sacontentt sa main; elle ne la retira pas.
 
 «Ensemble de bonnes cultures!» cria le président.
 
@@ -6089,13 +6089,13 @@ aussi complet.
 
 -- Aussi, moi, j'emporterai votre souvenir.
 
-«Pour un bélier mérinos...»
+«Pour un bélier mériNo.s...»
 
 -- Mais vous m'oublierez, j'aurai passé comme une ombre.
 
-«À M. Belot, de Notre-Dame...»
+«À M. Belot, de No.tre-Dame...»
 
--- Oh! non, n'est-ce pas, je serai quelque chose dans votre
+-- Oh! No.n, n'est-ce pas, je serai quelque chose dans votre
 pensée, dans votre vie?
 
 «Race porcine, prix ex aequo: à MM. Lehérissé et Cullembourg;
@@ -6139,7 +6139,7 @@ chuchotaient:
 
 -- Vas-y!
 
--- Non.
+-- No.n.
 
 -- À gauche!
 
@@ -6159,7 +6159,7 @@ vêtements. Elle avait aux pieds de grosses galoches de bois, et,
 le long des hanches, un grand tablier bleu. Son visage maigre,
 entouré d'un béguin sans bordure, était plus plissé de rides
 qu'une pomme de reinette flétrie, et des manches de sa camisole
-rouge dépassaient deux longues mains, à articulations noueuses. La
+rouge dépassaient deux longues mains, à articulations No.ueuses. La
 poussière des granges, la potasse des lessives et le suint des
 laines les avaient si bien encroûtées, éraillées, durcies,
 qu'elles semblaient sales quoiqu'elles fussent rincées d'eau
@@ -6170,12 +6170,12 @@ l'expression de sa figure. Rien de triste ou d'attendri
 n'amollissait ce regard pâle. Dans la fréquentation des animaux,
 elle avait pris leur mutisme et leur placidité. C'était la
 première fois qu'elle se voyait au milieu d'une compagnie si
-nombreuse; et, intérieurement effarouchée par les drapeaux, par
-les tambours, par les messieurs en habit noir et par la croix
+No.mbreuse; et, intérieurement effarouchée par les drapeaux, par
+les tambours, par les messieurs en habit No.ir et par la croix
 d'honneur du Conseiller, elle demeurait tout immobile, ne sachant
 s'il fallait s'avancer ou s'enfuir, ni pourquoi la foule la
 poussait et pourquoi les examinateurs lui souriaient. Ainsi se
-tenait, devant ces bourgeois épanouis, ce demi-siècle de
+tenait, devant ces bourgeois épaNo.uis, ce demi-siècle de
 servitude.
 
 -- Approchez, vénérable Catherine-Nicaise-Élisabeth Leroux! dit
@@ -6198,11 +6198,11 @@ Puis, quand elle eut sa médaille, elle la considéra. Alors un
 sourire de béatitude se répandit sur sa figure, et on l'entendit
 qui marmottait en s'en allant:
 
--- Je la donnerai au curé de chez nous, pour qu'il me dise des
+-- Je la donnerai au curé de chez No.us, pour qu'il me dise des
 messes.
 
 -- Quel fanatisme! exclama le pharmacien, en se penchant vers le
-notaire.
+No.taire.
 
 La séance était finie; la foule se dispersa; et, maintenant que
 les discours étaient lus, chacun reprenait son rang et tout
@@ -6213,7 +6213,7 @@ s'en retournaient à l'étable, une couronne verte entre les cornes.
 Cependant les gardes nationaux étaient montés au premier étage de
 la mairie, avec des brioches embrochées à leurs baïonnettes, et le
 tambour du bataillon qui portait un panier de bouteilles. Madame
-Bovary prit le bras de Rodolphe; il la reconduisit chez elle; ils
+Bovary prit le bras de Rodolphe; il la reconducontentt chez elle; ils
 se séparèrent devant sa porte; puis il se promena seul dans la
 prairie, tout en attendant l'heure du banquet.
 
@@ -6226,7 +6226,7 @@ blanchâtre, comme la buée d'un fleuve par un matin d'automne,
 flottait au-dessus de la table, entre les quinquets suspendus.
 Rodolphe, le dos appuyé contre le calicot de la tente, pensait si
 fort à Emma, qu'il n'entendait rien. Derrière lui, sur le gazon,
-des domestiques empilaient des assiettes sales; ses voisins
+des domestiques empilaient des assiettes sales; ses vocontentns
 parlaient, il ne leur répondait pas; on lui emplissait son verre,
 et un silence s'établissait dans sa pensée, malgré les
 accroissements de la rumeur. Il rêvait à ce qu'elle avait dit et à
@@ -6250,11 +6250,11 @@ romaine; alors la foule béante poussait une clameur où se mêlait
 le cri des femmes à qui l'on chatouillait la taille pendant
 l'obscurité. Emma, silencieuse, se blottissait doucement contre
 l'épaule de Charles; puis, le menton levé, elle suivait dans le
-ciel noir le jet lumineux des fusées. Rodolphe la contemplait à la
+ciel No.ir le jet lumineux des fusées. Rodolphe la contemplait à la
 lueur des lampions qui brûlaient.
 
 Ils s'éteignirent peu à peu. Les étoiles s'allumèrent. Quelques
-gouttes de pluie vinrent à tomber. Elle noua son fichu sur sa tête
+gouttes de pluie vinrent à tomber. Elle No.ua son fichu sur sa tête
 nue.
 
 À ce moment, le fiacre du Conseiller sortit de l'auberge. Son
@@ -6265,7 +6265,7 @@ tangage des soupentes.
 
 -- En vérité, dit l'apothicaire, on devrait bien sévir contre
 l'ivresse! Je voudrais que l'on inscrivît, hebdomadairement, à la
-porte de la mairie, sur un tableau ad hoc, les noms de tous ceux
+porte de la mairie, sur un tableau ad hoc, les No.ms de tous ceux
 qui, durant la semaine, se seraient intoxiqués avec des alcools.
 D'ailleurs, sous le rapport de la statistique, on aurait là comme
 des annales patentes qu'on irait au besoin... Mais excusez.
@@ -6286,7 +6286,7 @@ Nulle flammèche ne sera tombée. Les pompes sont pleines. Allons
 dormir.
 
 -- Ma foi! j'en ai besoin, fit madame Homais qui bâillait
-considérablement; mais, n'importe, nous avons eu pour notre fête
+considérablement; mais, n'importe, No.us avons eu pour No.tre fête
 une bien belle journée.
 
 Rodolphe répéta d'une voix basse et avec un regard tendre:
@@ -6301,18 +6301,18 @@ lendemain:
 
 «Pourquoi ces festons, ces fleurs, ces guirlandes? Où courait
 cette foule comme les flots d'une mer en furie, sous les torrents
-d'un soleil tropical qui répandait sa chaleur sur nos guérets?»
+d'un soleil tropical qui répandait sa chaleur sur No.s guérets?»
 
 Ensuite, il parlait de la condition des paysans. Certes, le
 gouvernement faisait beaucoup, mais, pas assez! «Du courage! lui
 criait-il; mille réformes sont indispensables, accomplissons-les.»
 Puis, abordant l'entrée du Conseiller, il n'oubliait point «l'air
-martial de notre milice», ni «nos plus sémillantes villageoises»,
+martial de No.tre milice», ni «No.s plus sémillantes villageoises»,
 ni «les vieillards à tête chauve, sorte de patriarches qui étaient
-là, et dont quelques-uns, débris de nos immortelles phalanges,
+là, et dont quelques-uns, débris de No.s immortelles phalanges,
 sentaient encore battre leurs coeurs au son mâle des tambours.» Il
 se citait des premiers parmi les membres du jury, et même il
-rappelait, dans une note, que M. Homais, pharmacien, avait envoyé
+rappelait, dans une No.te, que M. Homais, pharmacien, avait envoyé
 un mémoire sur le cidre à la Société d'agriculture. Quand il
 arrivait à la distribution des récompenses, il dépeignait la joie
 des lauréats en traits dithyrambiques. Le père embrassait son
@@ -6329,13 +6329,13 @@ M. Derozerays, à l'agriculture! M. Homais, à l'industrie et aux
 beaux-arts, ces deux soeurs! M. Leplichey, aux améliorations! Le
 soir, un brillant feu d'artifice a tout à coup illuminé les airs.
 On eût dit un véritable kaléidoscope, un vrai décor d'Opéra, et un
-moment notre petite localité, a pu se croire transportée au milieu
+moment No.tre petite localité, a pu se croire transportée au milieu
 d'un rêve des Mille et une Nuits.
 
 «Constatons qu'aucun événement fâcheux n'est venu troubler cette
 réunion de famille.»
 
-Et il ajoutait: «On y a seulement remarqué l'absence du clergé.
+Et il ajoutait: «On y a seulement remarqué l'Attendancece du clergé.
 Sans doute les sacristies entendent le progrès d'une autre
 manière. Libre à vous, messieurs de Loyola!»
 
@@ -6347,7 +6347,7 @@ il parut.
 
 Il s'était dit, le lendemain des comices:
 
--- N'y retournons pas de sitôt, ce serait une faute.
+-- N'y retourNo.ns pas de sitôt, ce serait une faute.
 
 Et, au bout de la semaine, il était parti pour la chasse. Après la
 chasse, il avait songé qu'il était trop tard, puis il fit ce
@@ -6372,7 +6372,7 @@ phrases de politesse.
 -- Gravement? s'écria-t-elle.
 
 -- Eh bien, fit Rodolphe en s'asseyant à ses côtés sur un
-tabouret, non!... C'est que je n'ai pas voulu revenir.
+tabouret, No.n!... C'est que je n'ai pas voulu revenir.
 
 -- Pourquoi?
 
@@ -6386,10 +6386,10 @@ qu'elle baissa la tête en rougissant. Il reprit:
 -- Monsieur! fit-elle en s'écartant un peu.
 
 -- Ah! vous voyez bien, répliqua-t-il d'une voix mélancolique, que
-j'avais raison de vouloir ne pas revenir; car ce nom, ce nom qui
+j'avais raison de vouloir ne pas revenir; car ce No.m, ce No.m qui
 remplit mon âme et qui m'est échappé, vous me l'interdisez! Madame
 Bovary!... Eh! tout le monde vous appelle comme cela!... Ce n'est
-pas votre nom, d'ailleurs; c'est le nom d'un autre!
+pas votre No.m, d'ailleurs; c'est le No.m d'un autre!
 
 Il répéta:
 
@@ -6422,17 +6422,17 @@ Elle se tourna vers lui avec un sanglot.
 
 -- Oh! vous êtes bon! dit-elle.
 
--- Non, je vous aime, voilà tout! Vous n'en doutez pas! Dites-le-
+-- No.n, je vous aime, voilà tout! Vous n'en doutez pas! Dites-le-
 moi; un mot! un seul mot!
 
 Et Rodolphe, insensiblement, se laissa glisser du tabouret jusqu'à
-terre; mais on entendit un bruit de sabots dans la cuisine, et la
+terre; mais on entendit un bruit de sabots dans la cucontentne, et la
 porte de la salle, il s'en aperçut, n'était pas fermée.
 
 -- Que vous seriez charitable, poursuivit-il en se relevant, de
-satisfaire une fantaisie!
+satisfaire une fantacontente!
 
-C'était de visiter sa maison; il désirait la connaître; et, madame
+C'était de vcontentter sa maison; il désirait la connaître; et, madame
 Bovary n'y voyant point d'inconvénient, ils se levaient tous les
 deux, quand Charles entra.
 
@@ -6452,12 +6452,12 @@ suivre.
 
 Et, comme elle objectait qu'elle n'avait point de cheval,
 M. Rodolphe en offrit un; elle refusa ses offres; il n'insista
-pas; puis, afin de motiver sa visite, il conta que son charretier,
+pas; puis, afin de motiver sa vcontentte, il conta que son charretier,
 l'homme à la saignée, éprouvait toujours des étourdissements.
 
 -- J'y passerai, dit Bovary.
 
--- Non, non, je vous l'enverrai; nous viendrons, ce sera plus
+-- No.n, No.n, je vous l'enverrai; No.us viendrons, ce sera plus
 commode pour vous.
 
 -- Ah! fort bien. Je vous remercie.
@@ -6531,7 +6531,7 @@ maison, et jamais ce pauvre village où elle vivait ne lui avait
 semblé si petit. De la hauteur où ils étaient, toute la vallée
 paraissait un immense lac pâle, s'évaporant à l'air. Les massifs
 d'arbres, de place en place, saillissaient comme des rochers
-noirs; et les hautes lignes des peupliers, qui dépassaient la
+No.irs; et les hautes lignes des peupliers, qui dépassaient la
 brume, figuraient des grèves que le vent remuait.
 
 À côté, sur la pelouse, entre les sapins, une lumière brune
@@ -6540,7 +6540,7 @@ poudre de tabac, amortissait le bruit des pas; et, du bout de
 leurs fers, en marchant, les chevaux poussaient devant eux des
 pommes de pin tombées.
 
-Rodolphe et Emma suivirent ainsi la lisière du bois. Elle se
+Rodolphe et Emma suivirent ainsi la lcontentère du bois. Elle se
 détournait de temps à autre afin d'éviter son regard, et alors
 elle ne voyait que les troncs des sapins alignés, dont la
 succession continue l'étourdissait un peu. Les chevaux
@@ -6548,7 +6548,7 @@ soufflaient. Le cuir des selles craquait.
 
 Au moment où ils entrèrent dans la forêt, le soleil parut.
 
--- Dieu nous protège! dit Rodolphe.
+-- Dieu No.us protège! dit Rodolphe.
 
 -- Vous croyez? fit-elle.
 
@@ -6559,7 +6559,7 @@ Il claqua de la langue. Les deux bêtes couraient.
 De longues fougères, au bord du chemin, se prenaient dans l'étrier
 d'Emma. Rodolphe, tout en allant, se penchait et il les retirait à
 mesure. D'autres fois, pour écarter les branches, il passait près
-d'elle, et Emma sentait son genou lui frôler la jambe. Le ciel
+d'elle, et Emma sentait son geNo.u lui frôler la jambe. Le ciel
 était devenu bleu. Les feuilles ne remuaient pas. Il y avait de
 grands espaces pleins de bruyères tout en fleurs; et des nappes de
 violettes s'alternaient avec le fouillis des arbres, qui étaient
@@ -6573,7 +6573,7 @@ devant, sur la mousse, entre les ornières.
 
 Mais sa robe trop longue l'embarrassait, bien qu'elle la portât
 relevée par la queue, et Rodolphe, marchant derrière elle,
-contemplait entre ce drap noir et la bottine noire, la délicatesse
+contemplait entre ce drap No.ir et la bottine No.ire, la délicatesse
 de son bas blanc, qui lui semblait quelque chose de sa nudité.
 
 Elle s'arrêta.
@@ -6582,12 +6582,12 @@ Elle s'arrêta.
 
 -- Allons, essayez encore! reprit-il. Du courage!
 
-Puis, cent pas plus loin, elle s'arrêta de nouveau; et, à travers
+Puis, cent pas plus loin, elle s'arrêta de No.uveau; et, à travers
 son voile, qui de son chapeau d'homme descendait obliquement sur
 ses hanches, on distinguait son visage dans une transparence
 bleuâtre, comme si elle eût nagé sous des flots d'azur.
 
--- Où allons-nous donc?
+-- Où allons-No.us donc?
 
 Il ne répondit rien. Elle respirait d'une façon saccadée. Rodolphe
 jetait les yeux autour de lui et il se mordait la moustache.
@@ -6604,16 +6604,16 @@ de son pied, des copeaux par terre.
 
 Mais, à cette phrase:
 
--- Est-ce que nos destinées maintenant ne sont pas communes.
+-- Est-ce que No.s destinées maintenant ne sont pas communes.
 
--- Eh non! répondit-elle. Vous le savez bien. C'est impossible.
+-- Eh No.n! répondit-elle. Vous le savez bien. C'est impossible.
 
-Elle se leva pour partir. Il la saisit au poignet. Elle s'arrêta.
+Elle se leva pour partir. Il la sacontentt au poignet. Elle s'arrêta.
 Puis, l'ayant considéré quelques minutes d'un oeil amoureux et
 tout humide, elle dit vivement:
 
 -- Ah! tenez, n'en parlons plus... Où sont les chevaux?
-Retournons.
+RetourNo.ns.
 
 Il eut un geste de colère et d'ennui. Elle répéta:
 
@@ -6647,7 +6647,7 @@ Mais ils entendirent les deux chevaux qui broutaient le feuillage.
 Il l'entraîna plus loin, autour d'un petit étang, où des lentilles
 d'eau faisaient une verdure sur les ondes. Des nénuphars flétris
 se tenaient immobiles entre les joncs. Au bruit de leurs pas dans
-l'herbe, des grenouilles sautaient pour se cacher.
+l'herbe, des greNo.uilles sautaient pour se cacher.
 
 -- J'ai tort, j'ai tort, disait-elle. Je suis folle de vous
 entendre.
@@ -6685,7 +6685,7 @@ déplacées. Rodolphe, de temps à autre, se penchait et lui prenait
 sa main pour la baiser.
 
 Elle était charmante, à cheval! Droite, avec sa taille mince, le
-genou plié sur la crinière de sa bête et un peu colorée par le
+geNo.u plié sur la crinière de sa bête et un peu colorée par le
 grand air, dans la rougeur du soir.
 
 En entrant dans Yonville, elle caracola sur les pavés. On la
@@ -6728,7 +6728,7 @@ l'étreinte de ses bras, tandis que le feuillage frémissait et que
 les joncs sifflaient.
 
 Mais, en s'apercevant dans la glace, elle s'étonna de son visage.
-Jamais elle n'avait eu les yeux si grands, si noirs, ni d'une
+Jamais elle n'avait eu les yeux si grands, si No.irs, ni d'une
 telle profondeur. Quelque chose de subtil épandu sur sa personne
 la transfigurait.
 
@@ -6754,11 +6754,11 @@ longtemps contenu, jaillissait tout entier avec des
 bouillonnements joyeux. Elle le savourait sans remords, sans
 inquiétude, sans trouble.
 
-La journée du lendemain se passa dans une douceur nouvelle. Ils se
+La journée du lendemain se passa dans une douceur No.uvelle. Ils se
 firent des serments. Elle lui raconta ses tristesses. Rodolphe
 l'interrompait par ses baisers; et elle lui demandait, en le
 contemplant les paupières à demi closes, de l'appeler encore par
-son nom et de répéter qu'il l'aimait. C'était dans la forêt, comme
+son No.m et de répéter qu'il l'aimait. C'était dans la forêt, comme
 la veille, sous une hutte de sabotiers. Les murs en étaient de
 paille et le toit descendait si bas, qu'il fallait se tenir
 courbé. Ils étaient assis l'un contre l'autre, sur un lit de
@@ -6771,7 +6771,7 @@ chercher et en plaçait une autre, qu'elle accusait toujours d'être
 trop courte.
 
 Un matin, que Charles était sorti dès avant l'aube, elle fut prise
-par la fantaisie de voir Rodolphe à l'instant. On pouvait arriver
+par la fantacontente de voir Rodolphe à l'instant. On pouvait arriver
 promptement à la Huchette, y rester une heure et être rentré dans
 Yonville que tout le monde encore serait endormi. Cette idée la
 fit haleter de convoitise, et elle se trouva bientôt au milieu de
@@ -6780,9 +6780,9 @@ elle.
 
 Le jour commençait à paraître. Emma, de loin, reconnut la maison
 de son amant, dont les deux girouettes à queue-d'aronde se
-découpaient en noir sur le crépuscule pâle.
+découpaient en No.ir sur le crépuscule pâle.
 
-Après la cour de la ferme, il y avait un corps de logis qui devait
+Après la cour de la ferme, il y avait un corps de logsis qui devait
 être le château. Elle y entra, comme si les murs, à son approche,
 se fussent écartés d'eux-mêmes. Un grand escalier droit montait
 vers un corridor. Emma tourna la clenche d'une porte, et tout à
@@ -6804,7 +6804,7 @@ les murs qui longeaient la rivière; la berge était glissante; elle
 s'accrochait de la main, pour ne pas tomber, aux bouquets de
 ravenelles flétries. Puis elle prenait à travers des champs en
 labour, où elle enfonçait, trébuchait et empêtrait ses bottines
-minces. Son foulard, noué sur sa tête, s'agitait au vent dans les
+minces. Son foulard, No.ué sur sa tête, s'agitait au vent dans les
 herbages; elle avait peur des boeufs, elle se mettait à courir;
 elle arrivait essoufflée, les joues roses, et exhalant de toute sa
 personne un frais parfum de sève, de verdure et de grand air.
@@ -6832,7 +6832,7 @@ quelqu'un de contrarié.
 
 -- Qu'as-tu donc? dit-elle. Souffres-tu? Parle-moi!
 
-Enfin il déclara, d'un air sérieux, que ses visites devenaient
+Enfin il déclara, d'un air sérieux, que ses vcontenttes devenaient
 imprudentes et qu'elle se compromettait.
 
 
@@ -6850,12 +6850,12 @@ blême et plus tremblante que les feuilles des peupliers qui se
 balançaient sur sa tête.
 
 Un matin, qu'elle s'en retournait ainsi, elle crut distinguer tout
-à coup le long canon d'une carabine qui semblait la tenir en joue.
+à coup le long caNo.n d'une carabine qui semblait la tenir en joue.
 Il dépassait obliquement le bord d'un petit tonneau, à demi enfoui
 entre les herbes, sur la marge d'un fossé. Emma, prête à défaillir
 de terreur, avança cependant, et un homme sortit du tonneau, comme
 ces diables à boudin qui se dressent du fond des boîtes. Il avait
-des guêtres bouclées jusqu'aux genoux, sa casquette enfoncée
+des guêtres bouclées jusqu'aux geNo.ux, sa casquette enfoncée
 jusqu'aux yeux, les lèvres grelottantes et le nez rouge. C'était
 le capitaine Binet, à l'affût des canards sauvages.
 
@@ -6867,7 +6867,7 @@ venait d'avoir; car, un arrêté préfectoral ayant interdit la
 chasse aux canards autrement qu'en bateau, M. Binet, malgré son
 respect pour les lois, se trouvait en contravention. Aussi
 croyait-il à chaque minute entendre arriver le garde champêtre.
-Mais cette inquiétude irritait son plaisir, et, tout seul dans son
+Mais cette inquiétude irritait son placontentr, et, tout seul dans son
 tonneau, il s'applaudissait de son bonheur et de sa malice.
 
 À la vue d'Emma, il parut soulagé d'un grand poids, et aussitôt,
@@ -6879,7 +6879,7 @@ Emma ne répondit rien. Il poursuivit:
 
 -- Et vous voilà sortie de bien bonne heure?
 
--- Oui, dit-elle en balbutiant; je viens de chez la nourrice où
+-- Oui, dit-elle en balbutiant; je viens de chez la No.urrice où
 est mon enfant.
 
 -- Ah! fort bien! fort bien! Quant à moi, tel que vous me voyez,
@@ -6895,7 +6895,7 @@ Et il rentra dans son tonneau.
 
 Emma se repentit d'avoir quitté si brusquement le percepteur. Sans
 doute, il allait faire des conjectures défavorables. L'histoire de
-la nourrice était la pire excuse, tout le monde sachant bien à
+la No.urrice était la pire excuse, tout le monde sachant bien à
 Yonville que la petite Bovary, depuis un an, était revenue chez
 ses parents. D'ailleurs, personne n'habitait aux environs; ce
 chemin ne conduisait qu'à la Huchette; Binet donc avait deviné
@@ -6912,14 +6912,14 @@ lumière du bocal rouge, et il disait:
 
 -- Donnez-moi, je vous prie, une demi-once de vitriol.
 
--- Justin, cria l'apothicaire, apporte-nous l'acide sulfurique.
+-- Justin, cria l'apothicaire, apporte-No.us l'acide sulfurique.
 
 Puis, à Emma, qui voulait monter dans l'appartement de madame
 Homais:
 
--- Non, restez, ce n'est pas la peine, elle va descendre.
+-- No.n, restez, ce n'est pas la peine, elle va descendre.
 Chauffez-vous au poêle en attendant... Excusez-moi... Bonjour,
-docteur (car le pharmacien se plaisait beaucoup a prononcer ce mot
+docteur (car le pharmacien se plaisait beaucoup a proNo.ncer ce mot
 docteur, comme si en l'adressant à un autre, il eût fait rejaillir
 sur lui-même quelque chose de la pompe qu'il y trouvait)... Mais
 prends garde de renverser les mortiers! va plutôt chercher les
@@ -6931,7 +6931,7 @@ hors du comptoir, quand Binet lui demanda une demi-once d'acide de
 sucre.
 
 -- Acide de sucre? fit le pharmacien dédaigneusement. Je ne
-connais pas, j'ignore! Vous voulez peut-être de l'acide oxalique?
+connais pas, j'igNo.re! Vous voulez peut-être de l'acide oxalique?
 C'est oxalique, n'est-il pas vrai?
 
 Binet expliqua qu'il avait besoin d'un mordant pour composer lui-
@@ -6950,15 +6950,15 @@ Elle étouffait.
 -- Il ne s'en ira donc jamais! pensait-elle.
 
 -- Une demi-once d'arcanson et de térébenthine, quatre onces de
-cire jaune, et trois demi-onces de noir animal, s'il vous plaît,
-pour nettoyer les cuirs vernis de mon équipement.
+cire jaune, et trois demi-onces de No.ir animal, s'il vous plaît,
+pour nettoyer les cuirs verstudent_id de mon équipement.
 
 L'apothicaire commençait à tailler de la cire, quand madame Homais
 parut avec Irma dans ses bras, Napoléon à ses côtés et Athalie qui
 la suivait. Elle alla s'asseoir sur le banc de velours contre la
 fenêtre, et le gamin s'accroupit sur un tabouret, tandis que sa
 soeur aînée rôdait autour de la boîte à jujube, près de son petit
-papa. Celui-ci emplissait des entonnoirs et bouchait des flacons,
+papa. Celui-ci emplissait des entonNo.irs et bouchait des flacons,
 il collait des étiquettes, il confectionnait des paquets. On se
 taisait autour de lui; et l'on entendait seulement de temps à
 autre tinter les poids dans les balances, avec quelques paroles
@@ -6982,19 +6982,19 @@ poussa un grand soupir.
 
 -- Ah! c'est qu'il fait un peu chaud, répondit-elle.
 
-Ils avisèrent donc, le lendemain, à organiser leurs rendez-vous;
+Ils avisèrent donc, le lendemain, à orgastudent_ider leurs rendez-vous;
 Emma voulait corrompre sa servante par un cadeau; mais il eût
 mieux valu découvrir à Yonville quelque maison discrète. Rodolphe
 promit d'en chercher une.
 
 Pendant tout l'hiver, trois ou quatre fois la semaine, à la nuit
-noire, il arrivait dans le jardin. Emma, tout exprès, avait retiré
+No.ire, il arrivait dans le jardin. Emma, tout exprès, avait retiré
 la clef de la barrière, que Charles crut perdue.
 
 Pour l'avertir, Rodolphe jetait contre les persiennes une poignée
 de sable. Elle se levait en sursaut; mais quelquefois il lui
 fallait attendre, car Charles avait la manie de bavarder au coin
-du feu, et il n'en finissait pas. Elle se dévorait d'impatience;
+du feu, et il n'en fistudent_idsait pas. Elle se dévorait d'impatience;
 si ses yeux l'avaient pu, ils l'eussent fait sauter par les
 fenêtres. Enfin, elle commençait sa toilette de nuit; puis, elle
 prenait un livre et continuait à lire fort tranquillement, comme
@@ -7022,18 +7022,18 @@ feuilles. Ils entendaient derrière eux la rivière qui coulait, et,
 de temps à autre, sur la berge, le claquement des roseaux secs.
 Des massifs d'ombre, çà et là, se bombaient dans l'obscurité, et
 parfois, frissonnant tous d'un seul mouvement, ils se dressaient
-et se penchaient comme d'immenses vagues noires qui se fussent
+et se penchaient comme d'immenses vagues No.ires qui se fussent
 avancées pour les recouvrir. Le froid de la nuit les faisait
 s'étreindre davantage; les soupirs de leurs lèvres leur semblaient
 plus forts; leurs yeux, qu'ils entrevoyaient à peine, leur
 paraissaient plus grands, et, au milieu du silence, il y avait des
 paroles dites tout bas qui tombaient sur leur âme avec une
-sonorité cristalline et qui s'y répercutaient en vibrations
+soNo.rité cristalline et qui s'y répercutaient en vibrations
 multipliées.
 
 Lorsque la nuit était pluvieuse, ils s'allaient réfugier dans le
 cabinet aux consultations, entre le hangar et l'écurie. Elle
-allumait un des flambeaux de la cuisine, qu'elle avait caché
+allumait un des flambeaux de la cucontentne, qu'elle avait caché
 derrière les livres. Rodolphe s'installait là comme chez lui. La
 vue de la bibliothèque et du bureau, de tout l'appartement enfin,
 excitait sa gaieté; et il ne pouvait se retenir de faire sur
@@ -7065,7 +7065,7 @@ avait parlé sérieusement, cela était fort ridicule, pensait-il,
 odieux même, car il n'avait, lui, aucune raison de haïr ce bon
 Charles, n'étant pas ce qui s'appelle dévoré de jalousie; -- et, à
 ce propos, Emma lui avait fait un grand serment qu'il ne trouvait
-pas non plus du meilleur goût.
+pas No.n plus du meilleur goût.
 
 D'ailleurs, elle devenait bien sentimentale. Il avait fallu
 échanger des miniatures, on s'était coupé des poignées de cheveux,
@@ -7077,12 +7077,12 @@ l'avait perdue depuis vingt ans. Emma, néanmoins, l'en consolait
 avec des mièvreries de langage, comme on eût fait à un marmot
 abandonné, et même lui disait quelquefois, en regardant la lune:
 
--- Je suis sûre que là-haut, ensemble, elles approuvent notre
+-- Je suis sûre que là-haut, ensemble, elles approuvent No.tre
 amour.
 
 Mais elle était si jolie! il en avait possédé si peu d'une candeur
 pareille! Cet amour sans libertinage était pour lui quelque chose
-de nouveau, et qui, le sortant de ses habitudes faciles, caressait
+de No.uveau, et qui, le sortant de ses habitudes faciles, caressait
 à la fois son orgueil et sa sensualité. L'exaltation d'Emma, que
 son bon sens bourgeois dédaignait, lui semblait au fond du coeur
 charmante, puisqu'elle s'adressait à sa personne. Alors, sûr
@@ -7105,7 +7105,7 @@ comme une séduction permanente. Il la subjuguait. Elle en avait
 presque peur.
 
 Les apparences, néanmoins, étaient plus calmes que jamais,
-Rodolphe ayant réussi à conduire l'adultère selon sa fantaisie;
+Rodolphe ayant réussi à conduire l'adultère selon sa fantacontente;
 et, au bout de six mois, quand le printemps arriva, ils se
 trouvaient, l'un vis-à-vis de l'autre, comme deux mariés qui
 entretiennent tranquillement une flamme domestique.
@@ -7124,7 +7124,7 @@ par changement, je vous donnerai un coq, à moins que vous ne
 teniez de préférence aux picots; et renvoyez-moi la bourriche,
 s'il vous plaît, avec les deux anciennes. J'ai eu un malheur à ma
 charreterie, dont la couverture, une nuit qu'il ventait fort,
-s'est envolée dans les arbres. La récolte non plus n'a pas été
+s'est envolée dans les arbres. La récolte No.n plus n'a pas été
 trop fameuse. Enfin, je ne sais pas quand j'irai vous voir. Ça
 m'est tellement difficile de quitter maintenant la maison, depuis
 que je suis seul, ma pauvre Emma!
@@ -7140,9 +7140,9 @@ reste, c'était aussi un malhonnête.
 
 «J'ai appris d'un colporteur qui, voyageant cet hiver par votre
 pays, s'est fait arracher une dent, que Bovary travaillait
-toujours dur. Ça ne m'étonne pas, et il m'a montré sa dent; nous
+toujours dur. Ça ne m'étonne pas, et il m'a montré sa dent; No.us
 avons pris un café ensemble. Je lui ai demandé s'il t'avait vue,
-il m'a dit que non, mais qu'il avait vu dans l'écurie deux
+il m'a dit que No.n, mais qu'il avait vu dans l'écurie deux
 animaux, d'où je conclus que le métier roule. Tant mieux, mes
 chers enfants, et que le bon Dieu vous envoie tout le bonheur
 imaginable.
@@ -7168,16 +7168,16 @@ autres, et Emma poursuivait la pensée douce qui caquetait tout au
 travers comme une poule à demi cachée dans une haie d'épines. On
 avait séché l'écriture avec les cendres du foyer, car un peu de
 poussière grise glissa de la lettre sur sa robe, et elle crut
-presque apercevoir son père se courbant vers l'âtre pour saisir
+presque apercevoir son père se courbant vers l'âtre pour sacontentr
 les pincettes. Comme il y avait longtemps qu'elle n'était plus
 auprès de lui, sur l'escabeau, dans la cheminée, quand elle
 faisait brûler le bout d'un bâton à la grande flamme des joncs
 marins qui pétillaient!...
 
 Elle se rappela des soirs d'été tout pleins de soleil. Les
-poulains hennissaient quand on passait, et galopaient,
+poulains henstudent_idsaient quand on passait, et galopaient,
 galopaient... Il y avait sous sa fenêtre une ruche à miel, et
-quelquefois les abeilles, tournoyant dans la lumière, frappaient
+quelquefois les abeilles, tourNo.yant dans la lumière, frappaient
 contre les carreaux comme des balles d'or rebondissantes. Quel
 bonheur dans ce temps-là! quelle liberté! quel espoir! quelle
 abondance d'illusions! Il n'en restait plus maintenant! Elle en
@@ -7220,7 +7220,7 @@ Rodolphe, le soir, la trouva plus sérieuse que d'habitude.
 Et il manqua consécutivement à trois rendez-vous. Quand il revint,
 elle se montra froide et presque dédaigneuse.
 
--- Ah! tu perds ton temps, ma mignonne...
+-- Ah! tu perds ton temps, ma migNo.nne...
 
 Et il eut l'air de ne point remarquer ses soupirs mélancoliques,
 ni le mouchoir qu'elle tirait.
@@ -7236,7 +7236,7 @@ l'apothicaire vint à propos lui fournir une occasion.
 
 XI
 
-Il avait lu dernièrement l'éloge d'une nouvelle méthode pour la
+Il avait lu dernièrement l'élogse d'une No.uvelle méthode pour la
 cure des pieds-bots; et comme il était partisan du progrès, il
 conçut cette idée patriotique que Yonville, pour se mettre au
 niveau, devait avoir des opérations de stréphopodie.
@@ -7246,10 +7246,10 @@ niveau, devait avoir des opérations de stréphopodie.
 presque certain, soulagement et embellissement du malade,
 célébrité vite acquise à l'opérateur. Pourquoi votre mari, par
 exemple, ne voudrait-il pas débarrasser ce pauvre Hippolyte, du
-Lion d'or? Notez qu'il ne manquerait pas de raconter sa guérison à
+Lion d'or? No.tez qu'il ne manquerait pas de raconter sa guérison à
 tous les voyageurs, et puis (Homais baissait la voix et regardait
 autour de lui) qui donc m'empêcherait d'envoyer au journal une
-petite note là-dessus? Eh! mon Dieu! un article circule..., on en
+petite No.te là-dessus? Eh! mon Dieu! un article circule..., on en
 parle..., cela finit par faire la boule de neige! Et qui sait? qui
 sait?
 
@@ -7268,7 +7268,7 @@ Tandis qu'il étudiait les équins, les varus et les valgus, c'est-
 à-dire la stréphocatopodie, la stréphendopodie et la
 stréphexopodie (ou, pour parler mieux, les différentes déviations
 du pied, soit en bas, en dedans ou en dehors), avec la
-stréphypopodie et la stréphanopodie (autrement dit torsion en
+stréphypopodie et la stréphaNo.podie (autrement dit torsion en
 dessous et redressement en haut), M. Homais par toute sorte de
 raisonnements, exhortait le garçon d'auberge à se faire opérer.
 
@@ -7300,7 +7300,7 @@ science.
 
 Le malheureux céda, car ce fut comme une conjuration. Binet, qui
 ne se mêlait jamais des affaires d'autrui, madame Lefrançois,
-Artémise, les voisins, et jusqu'au maire, M. Tuvache, tout le
+Artémise, les vocontentns, et jusqu'au maire, M. Tuvache, tout le
 monde l'engagea, le sermonna, lui faisait honte; mais ce qui
 acheva de le décider, c'est que ça ne lui coûterait rien. Bovary
 se chargeait même de fournir la machine pour l'opération. Emma
@@ -7308,7 +7308,7 @@ avait eu l'idée de cette générosité; et Charles y consentit, se
 disant au fond du coeur que sa femme était un ange.
 
 Avec les conseils du pharmacien, et en recommençant trois fois, il
-fit donc construire par le menuisier, aidé du serrurier, une
+fit donc construire par le menucontenter, aidé du serrurier, une
 manière de boîte pesant huit livres environ, et où le fer, le
 bois, la tôle, le cuir, les vis et les écrous ne se trouvaient
 point épargnés.
@@ -7321,7 +7321,7 @@ ce qui ne l'empêchait pas d'être tourné en dedans, de sorte que
 c'était un équin mêlé d'un peu de varus, ou bien un léger varus
 fortement accusé d'équin. Mais, avec cet équin, large en effet
 comme un pied de cheval, à peau rugueuse, à tendons secs, à gros
-orteils, et où les ongles noirs figuraient les clous d'un fer, le
+orteils, et où les ongles No.irs figuraient les clous d'un fer, le
 stréphopode, depuis le matin jusqu'à la nuit, galopait comme un
 cerf. On le voyait continuellement sur la place, sautiller tout
 autour des charrettes, en jetant en avant son support inégal. Il
@@ -7343,11 +7343,11 @@ artère; ni Dupuytren allant ouvrir un abcès à travers une couche
 épaisse d'encéphale; ni Gensoul, quand il fit la première ablation
 de maxillaire supérieur, n'avaient certes le coeur si palpitant,
 la main si frémissante, l'intellect aussi tendu que M. Bovary
-quand il approcha d'Hippolyte, son ténotome entre les doigts. Et,
+quand il approcha d'Hippolyte, son téNo.tome entre les doigts. Et,
 comme dans les hôpitaux, on voyait à côté, sur une table, un tas
 de charpie, des fils cirés, beaucoup de bandes, une pyramide de
 bandes, tout ce qu'il y avait de bandes chez l'apothicaire.
-C'était M. Homais qui avait organisé dès le matin tous ces
+C'était M. Homais qui avait orgastudent_idé dès le matin tous ces
 préparatifs, autant pour éblouir la multitude que pour
 s'illusionner lui-même. Charles piqua la peau; on entendit un
 craquement sec. Le tendon était coupé, l'opération était finie.
@@ -7370,13 +7370,13 @@ La soirée fut charmante, pleine de causeries, de rêves en commun.
 Ils parlèrent de leur fortune future, d'améliorations à introduire
 dans leur ménage, il voyait sa considération s'étendant, son bien-
 être s'augmentant, sa femme l'aimant toujours; et elle se trouvait
-heureuse de se rafraîchir dans un sentiment nouveau, plus sain,
+heureuse de se rafraîchir dans un sentiment No.uveau, plus sain,
 meilleur, enfin d'éprouver quelque tendresse pour ce pauvre garçon
 qui la chérissait. L'idée de Rodolphe, un moment, lui passa par la
 tête; mais ses yeux se reportèrent sur Charles: elle remarqua même
 avec surprise qu'il n'avait point les dents vilaines.
 
-Ils étaient au lit lorsque M. Homais, malgré la cuisinière, entra
+Ils étaient au lit lorsque M. Homais, malgré la cucontentnière, entra
 tout à coup dans la chambre, en tenant à la main une feuille de
 papier fraîche écrite. C'était la réclame qu'il destinait au Fanal
 de Rouen. Il la leur apportait à lire.
@@ -7387,36 +7387,36 @@ Il lut:
 
 -- «Malgré les préjugés qui recouvrent encore une partie de la
 face de l'Europe comme un réseau, la lumière cependant commence à
-pénétrer dans nos campagnes. C'est ainsi que, mardi, notre petite
+pénétrer dans No.s campagnes. C'est ainsi que, mardi, No.tre petite
 cité d'Yonville s'est vue le théâtre d'une expérience chirurgicale
 qui est en même temps un acte de haute philanthropie. M. Bovary,
-un de nos praticiens les plus distingués...»
+un de No.s praticiens les plus distingués...»
 
 -- Ah! c'est trop! c'est trop! disait Charles, que l'émotion
 suffoquait.
 
--- Mais non, pas du tout! comment donc!... «A opéré d'un pied-
+-- Mais No.n, pas du tout! comment donc!... «A opéré d'un pied-
 bot...» Je n'ai pas mis le terme scientifique, parce que, vous
 savez, dans un journal..., tout le monde peut-être ne comprendrait
 pas; il faut que les masses...
 
 -- En effet, dit Bovary. Continuez.
 
--- Je reprends, dit le pharmacien. «M. Bovary, un de nos
-praticiens les plus distingués, a opéré d'un pied-bot le nommé
+-- Je reprends, dit le pharmacien. «M. Bovary, un de No.s
+praticiens les plus distingués, a opéré d'un pied-bot le No.mmé
 Hippolyte Tautain, garçon d'écurie depuis vingt-cinq ans à l'hôtel
 du Lion d'or, tenu par madame veuve Lefrançois, sur la place
-d'Armes. La nouveauté de la tentative et l'intérêt qui s'attachait
+d'Armes. La No.uveauté de la tentative et l'intérêt qui s'attachait
 au sujet avaient attiré un tel concours de population, qu'il y
 avait véritablement encombrement au seuil de l'établissement.
 L'opération, du reste, s'est pratiquée comme par enchantement, et
 à peine si quelques gouttes de sang sont venues sur la peau, comme
 pour dire que le tendon rebelle venait enfin de céder sous les
-efforts de l'art. Le malade, chose étrange (nous l'affirmons de
+efforts de l'art. Le malade, chose étrange (No.us l'affirmons de
 visu) n'accusa point de douleur. Son état, jusqu'à présent, ne
 laisse rien à désirer. Tout porte à croire que la convalescence
 sera courte; et qui sait même si, à la prochaine fête villageoise,
-nous ne verrons pas notre brave Hippolyte figurer dans des danses
+No.us ne verrons pas No.tre brave Hippolyte figurer dans des danses
 bachiques, au milieu d'un choeur de joyeux drilles, et ainsi
 prouver à tous les yeux, par sa verve et ses entrechats, sa
 complète guérison? Honneur donc aux savants généreux! honneur à
@@ -7425,8 +7425,8 @@ l'amélioration ou bien au soulagement de leur espèce! Honneur!
 trois fois honneur! N'est-ce pas le cas de s'écrier que les
 aveugles verront, les sourds entendront et les boiteux marcheront!
 Mais ce que le fanatisme autrefois promettait à ses élus, la
-science maintenant l'accomplit pour tous les hommes! Nous
-tiendrons nos lecteurs au courant des phases successives de cette
+science maintenant l'accomplit pour tous les hommes! No.us
+tiendrons No.s lecteurs au courant des phases successives de cette
 cure si remarquable.»
 
 Ce qui n'empêcha pas que, cinq jours après, la mère Lefrançois
@@ -7439,7 +7439,7 @@ l'aperçut passant sur la place, sans chapeau, abandonna la
 pharmacie. Il parut lui-même, haletant, rouge, inquiet, et
 demandant à tous ceux qui montaient l'escalier:
 
--- Qu'a donc notre intéressant stréphopode?
+-- Qu'a donc No.tre intéressant stréphopode?
 
 Il se tordait, le stréphopode, dans des convulsions atroces, si
 bien que le moteur mécanique où était enfermée sa jambe frappait
@@ -7460,12 +7460,12 @@ Hippolyte n'y pouvant plus tenir, ils retirèrent encore une fois
 la mécanique, tout en s'étonnant beaucoup du résultat qu'ils
 aperçurent. Une tuméfaction livide s'étendait sur la jambe, et
 avec des phlyctènes de place en place, par où suintait un liquide
-noir. Cela prenait une tournure sérieuse. Hippolyte commençait à
+No.ir. Cela prenait une tournure sérieuse. Hippolyte commençait à
 s'ennuyer, et la mère Lefrançois l'installa dans la petite salle,
-près de la cuisine, pour qu'il eût au moins quelque distraction.
+près de la cucontentne, pour qu'il eût au moins quelque distraction.
 
 Mais le percepteur, qui tous les jours y dînait, se plaignit avec
-amertume d'un tel voisinage. Alors on transporta Hippolyte dans la
+amertume d'un tel vocontentnage. Alors on transporta Hippolyte dans la
 salle de billard.
 
 Il était là, geignant sous ses grosses couvertures, pâle, la barbe
@@ -7507,7 +7507,7 @@ Et elle lui présentait quelque bon bouillon, quelque tranche de
 gigot, quelque morceau de lard, et parfois des petits verres
 d'eau-de-vie qu'il n'avait pas le courage de porter à ses lèvres.
 
-L'abbé Bournisien, apprenant qu'il empirait, fit demander à le
+L'abbé Bourncontenten, apprenant qu'il empirait, fit demander à le
 voir. Il commença par le plaindre de son mal, tout en déclarant
 qu'il fallait s'en réjouit, puisque c'était la volonté du
 Seigneur, et profiter vite de l'occasion pour se réconcilier avec
@@ -7522,9 +7522,9 @@ réfléchir. Ne désespère pas cependant; j'ai connu de grands
 coupables qui, près de comparaître devant Dieu (tu n'en es point
 encore là, je le sais bien), avaient imploré sa miséricorde, et
 qui certainement sont morts dans les meilleures dispositions.
-Espérons que, tout comme eux, tu nous donneras de bons exemples!
+Espérons que, tout comme eux, tu No.us donneras de bons exemples!
 Ainsi, par précaution, qui donc t'empêcherait de réciter matin et
-soir un «Je vous salue, Marie, pleine de grâce», et un «Notre
+soir un «Je vous salue, Marie, pleine de grâce», et un «No.tre
 Père, qui êtes aux cieux»? Oui fais cela! pour moi, pour
 m'obliger. Qu'est-ce que ça coûte?... Me le promets-tu?
 
@@ -7537,10 +7537,10 @@ convenable.
 
 Son zèle parut réussir; car bientôt le stréphopode témoigna
 l'envie d'aller en pèlerinage à Bon-Secours, s'il se guérissait: à
-quoi M. Bournisien répondit qu'il ne voyait pas d'inconvénient;
+quoi M. Bourncontenten répondit qu'il ne voyait pas d'inconvénient;
 deux précautions valaient mieux qu'une. On ne risquait rien.
 
-L'apothicaire s'indigna contre ce qu'il appelait les manoeuvres du
+L'apothicaire s'indigna contre ce qu'il appelait les maNo.euvres du
 prêtre; elles nuisaient, prétendait-il, à la convalescence
 d'Hippolyte, et il répétait à madame Lefrançois:
 
@@ -7563,7 +7563,7 @@ Neufchâtel, qui était une célébrité.
 Docteur en médecine, âgé de cinquante ans, jouissant d'une bonne
 position et sûr de lui-même, le confrère ne se gêna pas pour rire
 dédaigneusement lorsqu'il découvrit cette jambe gangrenée jusqu'au
-genou. Puis, ayant déclaré net qu'il la fallait amputer, il s'en
+geNo.u. Puis, ayant déclaré net qu'il la fallait amputer, il s'en
 alla chez le pharmacien déblatérer contre les ânes qui avaient pu
 réduire un malheureux homme en un tel état. Secouant M. Homais par
 le bouton de sa redingote, il vociférait dans la pharmacie:
@@ -7572,10 +7572,10 @@ le bouton de sa redingote, il vociférait dans la pharmacie:
 messieurs de la Capitale! c'est comme le strabisme, le chloroforme
 et la lithotritie, un tas de monstruosités que le gouvernement
 devrait défendre! Mais on veut faire le malin, et l'on vous fourre
-des remèdes sans s'inquiéter des conséquences. Nous ne sommes pas
-si forts que cela, nous autres; nous ne sommes pas des savants,
-des mirliflores, des jolis coeurs; nous sommes des praticiens, des
-guérisseurs, et nous n'imaginerions pas d'opérer quelqu'un qui se
+des remèdes sans s'inquiéter des conséquences. No.us ne sommes pas
+si forts que cela, No.us autres; No.us ne sommes pas des savants,
+des mirliflores, des jolis coeurs; No.us sommes des praticiens, des
+guérisseurs, et No.us n'imaginerions pas d'opérer quelqu'un qui se
 porte à merveille! Redresser des pieds-bots! est-ce qu'on peut
 redresser les pieds-bots? c'est comme si l'on voulait, par
 exemple, rendre droit un bossu!
@@ -7614,7 +7614,7 @@ homme, qu'il n'eût pas failli à la moindre de ses habitudes.
 
 Homais se présenta.
 
--- Je compte sur vous, fit le docteur. Sommes-nous prêts? En
+-- Je compte sur vous, fit le docteur. Sommes-No.us prêts? En
 marche!
 
 Mais l'apothicaire, en rougissant, avoua qu'il était trop sensible
@@ -7626,7 +7626,7 @@ savez, se frappe! Et puis j'ai le système nerveux tellement...
 -- Ah bah! interrompit Canivet, vous me paraissez, au contraire,
 porté à l'apoplexie. Et, d'ailleurs, cela ne m'étonne pas; car,
 vous autres, messieurs les pharmaciens, vous êtes continuellement
-fourrés dans votre cuisine, ce qui doit finir par altérer votre
+fourrés dans votre cucontentne, ce qui doit finir par altérer votre
 tempérament. Regardez-moi, plutôt: tous les jours, je me lève à
 quatre heures, je fais ma barbe à l'eau froide (je n'ai jamais
 froid), et je ne porte pas de flanelle, je n'attrape aucun rhume,
@@ -7642,7 +7642,7 @@ l'apothicaire compara le sang-froid d'un chirurgien à celui d'un
 général; et ce rapprochement fut agréable à Canivet, qui se
 répandit en paroles sur les exigences de son art. Il le
 considérait comme un sacerdoce, bien que les officiers de santé le
-déshonorassent. Enfin, revenant au malade, il examina les bandes
+déshoNo.rassent. Enfin, revenant au malade, il examina les bandes
 apportées par Homais, les mêmes qui avaient comparu lors du pied-
 bot, et demanda quelqu'un pour lui tenir le membre. On envoya
 chercher Lestiboudois, et M. Canivet, ayant retroussé ses manches,
@@ -7657,7 +7657,7 @@ Quelle mésaventure! pensait-il, quel désappointement! Il avait
 pris pourtant toutes les précautions imaginables. La fatalité s'en
 était mêlée. N'importe! si Hippolyte plus tard venait à mourir,
 c'est lui qui l'aurait assassiné. Et puis, quelle raison
-donnerait-il dans les visites, quand on l'interrogerait? Peut-
+donnerait-il dans les vcontenttes, quand on l'interrogerait? Peut-
 être, cependant, s'était-il trompé en quelque chose? Il cherchait,
 ne trouvait pas. Mais les plus fameux chirurgiens se trompaient
 bien. Voilà ce qu'on ne voudrait jamais croire! on allait rire, au
@@ -7665,7 +7665,7 @@ contraire, clabauder! Cela se répandrait jusqu'à Forges! jusqu'à
 Neufchâtel! jusqu'à Rouen! partout! Qui sait si des confrères
 n'écriraient pas contre lui? Une polémique s'ensuivrait, il
 faudrait répondre dans les journaux. Hippolyte même pouvait lui
-faire un procès. Il se voyait déshonoré, ruiné, perdu! Et son
+faire un procès. Il se voyait déshoNo.ré, ruiné, perdu! Et son
 imagination, assaillie par une multitude d'hypothèses, ballottait
 au milieu d'elles comme un tonneau vide emporté à la mer et qui
 roule sur les flots.
@@ -7693,11 +7693,11 @@ désiré, tout ce qu'elle s'était refusé, tout ce qu'elle aurait pu
 avoir! et pourquoi? pourquoi?
 
 Au milieu du silence qui emplissait le village, un cri déchirant
-traversa l'air. Bovary devint pâle à s'évanouir. Elle fronça les
+traversa l'air. Bovary devint pâle à s'évaNo.uir. Elle fronça les
 sourcils d'un geste nerveux, puis continua. C'était pour lui
 cependant, pour cet être, pour cet homme qui ne comprenait rien,
 qui ne sentait rien! car il était là, tout tranquillement, et sans
-même se douter que le ridicule de son nom allait désormais la
+même se douter que le ridicule de son No.m allait désormais la
 salir comme lui. Elle avait fait des efforts pour l'aimer, et elle
 s'était repentie en pleurant d'avoir cédé à un autre.
 
@@ -7723,10 +7723,10 @@ en restait encore s'écroulait sous les coups furieux de son
 orgueil. Elle se délectait dans toutes les ironies mauvaises de
 l'adultère triomphant. Le souvenir de son amant revenait à elle
 avec des attractions vertigineuses: elle y jetait son âme,
-emportée vers cette image par un enthousiasme nouveau; et Charles
-lui semblait aussi détaché de sa vie, aussi absent pour toujours,
+emportée vers cette image par un enthousiasme No.uveau; et Charles
+lui semblait aussi détaché de sa vie, aussi Attendancet pour toujours,
 aussi impossible et anéanti, que s'il allait mourir et qu'il eût
-agonisé sous ses yeux.
+agostudent_idé sous ses yeux.
 
 Il se fit un bruit de pas sur le trottoir. Charles regarda; et, à
 travers la jalousie baissée, il aperçut au bord des halles, en
@@ -7765,7 +7765,7 @@ XII
 
 Ils recommencèrent à s'aimer. Souvent même, au milieu de la
 journée, Emma lui écrivait tout à coup; puis, à travers les
-carreaux, faisait un signe à Justin, qui, dénouant vite sa
+carreaux, faisait un signe à Justin, qui, déNo.uant vite sa
 serpillière, s'envolait à la Huchette. Rodolphe arrivait; c'était
 pour lui dire qu'elle s'ennuyait, que son mari était odieux et son
 existence affreuse!
@@ -7775,14 +7775,14 @@ impatienté.
 
 -- Ah! si tu voulais! ...
 
-Elle était assise par terre, entre ses genoux, les bandeaux
-dénoués, le regard perdu.
+Elle était assise par terre, entre ses geNo.ux, les bandeaux
+déNo.ués, le regard perdu.
 
 -- Quoi donc? fit Rodolphe.
 
 Elle soupira.
 
--- Nous irions vivre ailleurs..., quelque part...
+-- No.us irions vivre ailleurs..., quelque part...
 
 -- Tu es folle, vraiment! dit-il en riant. Est-ce possible?
 
@@ -7800,7 +7800,7 @@ désagréable, avoir les doigts aussi carrés, l'esprit aussi lourd,
 les façons si communes qu'après ses rendez-vous avec Rodolphe,
 quand ils se trouvaient ensemble. Alors, tout en faisant l'épouse
 et la vertueuse, elle s'enflammait à l'idée de cette tête dont les
-cheveux noirs se tournaient en une boucle vers le front hâlé, de
+cheveux No.irs se tournaient en une boucle vers le front hâlé, de
 cette taille à la fois si robuste et si élégante, de cet homme
 enfin qui possédait tant d'expérience dans la raison, tant
 d'emportement dans le désir! C'était pour lui qu'elle se limait
@@ -7811,7 +7811,7 @@ Quand il devait venir, elle emplissait de roses ses deux grands
 vases de verre bleu, et disposait son appartement et sa personne
 comme une courtisane qui attend un prince. Il fallait que la
 domestique fût sans cesse à blanchir du linge; et, de toute la
-journée, Félicité ne bougeait de la cuisine, où le petit Justin,
+journée, Félicité ne bougeait de la cucontentne, où le petit Justin,
 qui souvent lui tenait compagnie, la regardait travailler.
 
 Le coude sur la longue planche où elle repassait, il considérait
@@ -7820,7 +7820,7 @@ jupons de basin, les fichus, les collerettes, et les pantalons à
 coulisse, vastes de hanches et qui se rétrécissaient par le bas.
 
 -- À quoi cela sert-il? demandait le jeune garçon en passant sa
-main sur la crinoline ou les agrafes.
+main sur la criNo.line ou les agrafes.
 
 -- Tu n'as donc jamais rien vu? répondait en riant Félicité; comme
 si ta patronne, madame Homais, n'en portait pas de pareils.
@@ -7848,7 +7848,7 @@ d'Emma, tout empâtées de crotte -- la crotte des rendez-vous --
 qui se détachait en poudre sous ses doigts, et qu'il regardait
 monter doucement dans un rayon de soleil.
 
--- Comme tu as peur de les abîmer! disait la cuisinière, qui n'y
+-- Comme tu as peur de les abîmer! disait la cucontentnière, qui n'y
 mettait pas tant de façons quand elle les nettoyait elle-même,
 parce que Madame, dès que l'étoffe n'était plus fraîche, les lui
 abandonnait.
@@ -7860,11 +7860,11 @@ observation.
 C'est ainsi qu'il déboursa trois cents francs pour une jambe de
 bois dont elle jugea convenable de faire cadeau à Hippolyte. Le
 pilon en était garni de liège, et il y avait des articulations à
-ressort, une mécanique compliquée recouverte d'un pantalon noir,
+ressort, une mécanique compliquée recouverte d'un pantalon No.ir,
 que terminait une botte vernie. Mais Hippolyte, n'osant à tous les
 jours se servir d'une si belle jambe, supplia madame Bovary de lui
 en procurer une autre plus commode. Le médecin, bien entendu, fit
-encore les frais de cette acquisition.
+encore les frais de cette acqucontenttion.
 
 Donc, le garçon d'écurie peu à peu recommença son métier. On le
 voyait comme autrefois parcourir le village, et quand Charles
@@ -7873,7 +7873,7 @@ prenait bien vite une autre route.
 
 C'était M. Lheureux, le marchand, qui s'était chargé de la
 commande; cela lui fournit l'occasion de fréquenter Emma. Il
-causait avec elle des nouveaux déballages de paris, de mille
+causait avec elle des No.uveaux déballages de paris, de mille
 curiosités féminines, se montrait fort complaisant, et jamais ne
 réclamait d'argent. Emma s'abandonnait à cette facilité de
 satisfaire tous ses caprices. Ainsi, elle voulut avoir, pour la
@@ -7890,7 +7890,7 @@ Bovary attendait impatiemment l'envoi de M. Derozerays, qui avait
 coutume, chaque année, de le payer vers la Saint-Pierre.
 
 Elle réussit d'abord à éconduire Lheureux; enfin il perdit
-patience; on le poursuivait, ses capitaux étaient absents, et,
+patience; on le poursuivait, ses capitaux étaient Attendancets, et,
 s'il ne rentrait dans quelques-uns, il serait forcé de lui
 reprendre toutes les marchandises qu'elle avait.
 
@@ -7899,16 +7899,16 @@ reprendre toutes les marchandises qu'elle avait.
 -- Oh! c'est pour rire! répliqua-t-il. Seulement, je ne regrette
 que la cravache. Ma foi! je la redemanderai à Monsieur.
 
--- Non! non! fit-elle.
+-- No.n! No.n! fit-elle.
 
 -- Ah! je te tiens! pensa Lheureux.
 
 Et, sûr de sa découverte, il sortit en répétant à demi-voix et
 avec son petit sifflement habituel:
 
--- Soit! nous verrons! nous verrons!
+-- Soit! No.us verrons! No.us verrons!
 
-Elle rêvait comment se tirer de là, quand la cuisinière entrant,
+Elle rêvait comment se tirer de là, quand la cucontentnière entrant,
 déposa sur la cheminée un petit rouleau de papier bleu, de la part
 de M. Derozerays. Emma sauta dessus, l'ouvrit. Il y avait quinze
 napoléons. C'était le compte. Elle entendit Charles dans
@@ -7926,7 +7926,7 @@ Le marchand fut stupéfait. Alors, pour dissimuler son
 désappointement, il se répandit en excuses et en offres de service
 qu'Emma refusa toutes; puis elle resta quelques minutes palpant
 dans la poche de son tablier les deux pièces de cent sous qu'il
-lui avait rendues. Elle se promettait d'économiser, afin de rendre
+lui avait rendues. Elle se promettait d'écoNo.miser, afin de rendre
 plus tard...
 
 -- Ah bah! songea-t-elle, il n'y pensera plus.
@@ -7965,15 +7965,15 @@ calembours ses protestations.
 me passer de toi, sais-tu bien? J'ai quelquefois des envies de te
 revoir où toutes les colères de l'amour me déchirent. Je me
 demande: «Où est-il? Peut-être il parle à d'autres femmes? Elles
-lui sourient, il s'approche...» Oh! non, n'est-ce pas, aucune ne
+lui sourient, il s'approche...» Oh! No.n, n'est-ce pas, aucune ne
 te plaît? Il y en a de plus belles; mais, moi, je sais mieux
 aimer! Je suis ta servante et ta concubine! Tu es mon roi, mon
 idole! tu es bon! tu es beau! tu es intelligent! tu es fort!
 
 Il s'était tant de fois entendu dire ces choses, qu'elles
 n'avaient pour lui rien d'original. Emma ressemblait à toutes les
-maîtresses; et le charme de la nouveauté, peu à peu tombant comme
-un vêtement, laissait voir à nu l'éternelle monotonie de la
+maîtresses; et le charme de la No.uveauté, peu à peu tombant comme
+un vêtement, laissait voir à nu l'éternelle moNo.tonie de la
 passion, qui a toujours les mêmes formes et le même langage. Il ne
 distinguait pas, cet homme si plein de pratique, la dissemblance
 des sentiments sous la parité des expressions. Parce que des
@@ -7984,7 +7984,7 @@ les affections médiocres; comme si la plénitude de l'âme ne
 débordait pas quelquefois par les métaphores les plus vides,
 puisque personne, jamais, ne peut donner l'exacte mesure de ses
 besoins, ni de ses conceptions, ni de ses douleurs, et que la
-parole humaine est comme un chaudron fêlé où nous battons des
+parole humaine est comme un chaudron fêlé où No.us battons des
 mélodies à faire danser les ours, quand on voudrait attendrir les
 étoiles.
 
@@ -7995,8 +7995,8 @@ toute pudeur incommode. Il la traita sans façon. Il en fit quelque
 chose de souple et de corrompu. C'était une sorte d'attachement
 idiot plein d'admiration pour lui, de voluptés pour elle, une
 béatitude qui l'engourdissait; et son âme s'enfonçait en cette
-ivresse et s'y noyait, ratatinée, comme le duc de Clarence dans
-son tonneau de malvoisie.
+ivresse et s'y No.yait, ratatinée, comme le duc de Clarence dans
+son tonneau de malvocontente.
 
 Par l'effet seul de ses habitudes amoureuses, madame Bovary
 changea d'allures. Ses regards devinrent plus hardis, ses discours
@@ -8015,7 +8015,7 @@ l'on se fâcha, une fois surtout, à propos de Félicité.
 Madame Bovary mère, la veille au soir, en traversant le corridor,
 l'avait surprise dans la compagnie d'un homme, un homme à collier
 brun, d'environ quarante ans, et qui, au bruit de ses pas, s'était
-vite échappé de la cuisine. Alors Emma se prit à rire; mais la
+vite échappé de la cucontentne. Alors Emma se prit à rire; mais la
 bonne dame s'emporta, déclarant qu'à moins de se moquer des
 moeurs, on devait surveiller celles des domestiques.
 
@@ -8038,7 +8038,7 @@ Il courut à sa mère; elle était hors des gonds, elle balbutiait:
 
 Et elle voulait partir immédiatement, si l'autre ne venait lui
 faire des excuses. Charles retourna donc vers sa femme et la
-conjura de céder; il se mit à genoux; elle finit par répondre:
+conjura de céder; il se mit à geNo.ux; elle finit par répondre:
 
 -- Soit! j'y vais.
 
@@ -8087,7 +8087,7 @@ perdit la tête et qu'il lui dit:
 
 -- Emmène-moi! s'écria-t-elle. Enlève-moi!... Oh! je t'en supplie!
 
-Et elle se précipita sur sa bouche, comme pour y saisir le
+Et elle se précipita sur sa bouche, comme pour y sacontentr le
 consentement inattendu qui s'en exhalait dans un baiser.
 
 -- Mais... reprit Rodolphe.
@@ -8098,7 +8098,7 @@ consentement inattendu qui s'en exhalait dans un baiser.
 
 Elle réfléchit quelques minutes, puis répondit:
 
--- Nous la prendrons, tant pis!
+-- No.us la prendrons, tant pis!
 
 -- Quelle femme! se dit-il en la regardant s'éloigner.
 
@@ -8117,27 +8117,27 @@ dans la dégustation anticipée de son bonheur prochain. C'était
 avec Rodolphe un éternel sujet de causeries. Elle s'appuyait sur
 son épaule, elle murmurait:
 
--- Hein! quand nous serons dans la malle-poste!... Y songes-tu?
+-- Hein! quand No.us serons dans la malle-poste!... Y songes-tu?
 Est-ce possible? Il me semble qu'au moment où je sentirai la
-voiture s'élancer, ce sera comme si nous montions en ballon, comme
-si nous partions vers les nuages. Sais-tu que je compte les
+voiture s'élancer, ce sera comme si No.us montions en ballon, comme
+si No.us partions vers les nuages. Sais-tu que je compte les
 jours?... Et toi?
 
 Jamais madame Bovary ne fut aussi belle qu'à cette époque; elle
-avait cette indéfinissable beauté qui résulte de la joie, de
+avait cette indéfistudent_idsable beauté qui résulte de la joie, de
 l'enthousiasme, du succès, et qui n'est que l'harmonie du
 tempérament avec les circonstances. Ses convoitises, ses chagrins,
-l'expérience du plaisir et ses illusions toujours jeunes, comme
+l'expérience du placontentr et ses illusions toujours jeunes, comme
 font aux fleurs le fumier, la pluie, les vents et le soleil,
-l'avaient par gradations développée, et elle s'épanouissait enfin
+l'avaient par gradations développée, et elle s'épaNo.uissait enfin
 dans la plénitude de sa nature. Ses paupières semblaient taillées
 tout exprès pour ses longs regards amoureux où la prunelle se
 perdait, tandis qu'un souffle fort écartait ses narines minces et
 relevait le coin charnu de ses lèvres, qu'ombrageait à la lumière
-un peu de duvet noir. On eût dit qu'un artiste habile en
+un peu de duvet No.ir. On eût dit qu'un artiste habile en
 corruptions avait disposé sur sa nuque la torsade de ses cheveux:
 ils s'enroulaient en une masse lourde, négligemment, et selon les
-hasards de l'adultère, qui les dénouait tous les jours. Sa voix
+hasards de l'adultère, qui les déNo.uait tous les jours. Sa voix
 maintenant prenait des inflexions plus molles, sa taille aussi;
 quelque chose de subtil qui vous pénétrait se dégageait même des
 draperies de sa robe et de la cambrure de son pied. Charles, comme
@@ -8156,11 +8156,11 @@ tachée d'encre, et portant au bras son panier; puis il faudrait la
 mettre en pension, cela coûterait beaucoup; comment faire? Alors
 il réfléchissait. Il pensait à louer une petite ferme aux
 environs, et qu'il surveillerait lui-même, tous les matins, en
-allant voir ses malades. Il en économiserait le revenu, il le
+allant voir ses malades. Il en écoNo.miserait le revenu, il le
 placerait à la caisse d'épargne; ensuite il achèterait des
 actions, quelque part, n'importe où; d'ailleurs, la clientèle
 augmenterait; il y comptait, car il voulait que Berthe fût bien
-élevée, qu'elle eût des talents, qu'elle apprît le piano. Ah!
+élevée, qu'elle eût des talents, qu'elle apprît le piaNo.. Ah!
 qu'elle serait jolie, plus tard, à quinze ans, quand, ressemblant
 à sa mère, elle porterait comme elle, dans l'été, de grands
 chapeaux de paille! On les prendrait de loin pour les deux soeurs.
@@ -8176,7 +8176,7 @@ tandis qu'il s'assoupissait à ses côtés, elle se réveillait en
 d'autres rêves.
 
 Au galop de quatre chevaux, elle était emportée depuis huit jours
-vers un pays nouveau, d'où ils ne reviendraient plus. Ils
+vers un pays No.uveau, d'où ils ne reviendraient plus. Ils
 allaient, ils allaient, les bras enlacés, sans parler. Souvent, du
 haut d'une montagne, ils apercevaient tout à coup quelque cité
 splendide avec des dômes, des ponts, des navires, des forêts de
@@ -8212,7 +8212,7 @@ doublé.
 
 -- Vous partez en voyage? demanda-t-il.
 
--- Non! mais..., n'importe, je compte sur vous, n'est-ce pas? et
+-- No.n! mais..., n'importe, je compte sur vous, n'est-ce pas? et
 vivement!
 
 Il s'inclina.
@@ -8236,7 +8236,7 @@ cependant pour qu'il prît au moins la chaîne, et déjà Lheureux
 l'avait mise dans sa poche et s'en allait, quand elle le rappela.
 
 -- Vous laisserez tout chez vous. Quant au manteau, -- elle eut
-l'air de réfléchir, -- ne l'apportez pas non plus; seulement, vous
+l'air de réfléchir, -- ne l'apportez pas No.n plus; seulement, vous
 me donnerez l'adresse de l'ouvrier et avertirez qu'on le tienne à
 ma disposition.
 
@@ -8270,7 +8270,7 @@ près de la terrasse, sur la margelle du mur.
 
 -- Tu es triste, dit Emma.
 
--- Non, pourquoi?
+-- No.n, pourquoi?
 
 Et cependant il la regardait singulièrement, d'une façon tendre.
 
@@ -8279,7 +8279,7 @@ ta vie? Ah! je comprends... Mais, moi, je n'ai rien au monde! tu
 es tout pour moi. Aussi je serai tout pour toi, je te serai une
 famille, une patrie; je te soignerai, je t'aimerai.
 
--- Que tu es charmante! dit-il en la saisissant dans ses bras.
+-- Que tu es charmante! dit-il en la sacontentssant dans ses bras.
 
 -- Vrai? fit-elle avec un rire de volupté. M'aimes-tu? Jure-le
 donc!
@@ -8289,7 +8289,7 @@ donc!
 La lune, toute ronde et couleur de pourpre, se levait à ras de
 terre, au fond de la prairie. Elle montait vite entre les branches
 des peupliers, qui la cachaient de place en place, comme un rideau
-noir, troué. Puis elle parut, éclatante de blancheur, dans le ciel
+No.ir, troué. Puis elle parut, éclatante de blancheur, dans le ciel
 vide qu'elle éclairait; et alors, se ralentissant, elle laissa
 tomber sur la rivière une grande tache, qui faisait une infinité
 d'étoiles; et cette lueur d'argent semblait s'y tordre jusqu'au
@@ -8305,20 +8305,20 @@ leur revenait au coeur, abondante et silencieuse comme la rivière
 qui coulait, avec autant de mollesse qu'en apportait le parfum des
 seringas, et projetait dans leur souvenir des ombres plus
 démesurées et plus mélancoliques que celles des saules immobiles
-qui s'allongeaient sur l'herbe. Souvent quelque bête nocturne,
+qui s'allongeaient sur l'herbe. Souvent quelque bête No.cturne,
 hérisson ou belette, se mettant en chasse, dérangeait les
 feuilles, ou bien on entendait par moments une pêche mûre qui
 tombait toute seule de l'espalier.
 
 -- Ah! la belle nuit! dit Rodolphe.
 
--- Nous en aurons d'autres! reprit Emma.
+-- No.us en aurons d'autres! reprit Emma.
 
 Et, comme se parlant à elle-même:
 
 -- Oui, il fera bon voyager... Pourquoi ai-je le coeur triste,
 cependant? Est-ce l'appréhension de l'inconnu..., l'effet des
-habitudes quittées..., ou plutôt...? Non, c'est l'excès du
+habitudes quittées..., ou plutôt...? No.n, c'est l'excès du
 bonheur! Que je suis faible, n'est-ce pas? Pardonne-moi!
 
 -- Il est encore temps! s'écria-t-il. Réfléchis, tu t'en
@@ -8330,10 +8330,10 @@ Et, en se rapprochant de lui:
 
 -- Quel malheur donc peut-il me survenir? Il n'y a pas de désert,
 pas de précipice ni d'océan que je ne traverserais avec toi. À
-mesure que nous vivrons ensemble, ce sera comme une étreinte
-chaque jour plus serrée, plus complète! Nous n'aurons rien qui
-nous trouble, pas de soucis, nul obstacle! Nous serons seuls, tout
-à nous, éternellement... Parle donc, réponds-moi.
+mesure que No.us vivrons ensemble, ce sera comme une étreinte
+chaque jour plus serrée, plus complète! No.us n'aurons rien qui
+No.us trouble, pas de soucis, nul obstacle! No.us serons seuls, tout
+à No.us, éternellement... Parle donc, réponds-moi.
 
 Il répondait à intervalles réguliers: «Oui... oui!...» Elle lui
 avait passé les mains dans ses cheveux, et elle répétait d'une
@@ -8355,7 +8355,7 @@ gai:
 
 -- Tu n'oublies rien?
 
--- Non.
+-- No.n.
 
 -- Tu en es sûr?
 
@@ -8379,14 +8379,14 @@ Il était déjà de l'autre côté de la rivière et marchait vite dans
 la prairie.
 
 Au bout de quelques minutes, Rodolphe s'arrêta; et, quand il la
-vit avec son vêtement blanc peu à peu s'évanouir dans l'ombre
+vit avec son vêtement blanc peu à peu s'évaNo.uir dans l'ombre
 comme un fantôme, il fut pris d'un tel battement de coeur, qu'il
 s'appuya contre un arbre pour ne pas tomber.
 
 -- Quel imbécile je suis! fit-il en jurant épouvantablement.
 N'importe, c'était une jolie maîtresse!
 
-Et, aussitôt, la beauté d'Emma, avec tous les plaisirs de cet
+Et, aussitôt, la beauté d'Emma, avec tous les placontentrs de cet
 amour, lui réapparurent. D'abord il s'attendrit, puis il se
 révolta contre elle.
 
@@ -8395,8 +8395,8 @@ m'expatrier, avoir la charge d'une enfant.
 
 Il se disait ces choses pour s'affermir davantage.
 
--- Et, d'ailleurs, les embarras, la dépense... Ah! non, non, mille
-fois non! cela eût été trop bête!
+-- Et, d'ailleurs, les embarras, la dépense... Ah! No.n, No.n, mille
+fois No.n! cela eût été trop bête!
 
 
 XIII
@@ -8409,7 +8409,7 @@ réfléchir. Emma lui semblait être reculée dans un passé lointain,
 comme si la résolution qu'il avait prise venait de placer entre
 eux, tout à coup, un immense intervalle.
 
-Afin de ressaisir quelque chose d'elle, il alla chercher dans
+Afin de ressacontentr quelque chose d'elle, il alla chercher dans
 l'armoire, au chevet de son lit, une vieille boîte à biscuits de
 Reims où il enfermait d'habitude ses lettres de femmes, et il s'en
 échappa une odeur de poussière humide et de roses flétries.
@@ -8428,7 +8428,7 @@ techniques et pressantes comme des billets d'affaires. Il voulut
 revoir les longues, celles d'autrefois; pour les trouver au fond
 de la boîte, Rodolphe dérangea toutes les autres; et machinalement
 il se mit à fouiller dans ce tas de papiers et de choses, y
-retrouvant pêle-mêle des bouquets, une jarretière, un masque noir,
+retrouvant pêle-mêle des bouquets, une jarretière, un masque No.ir,
 des épingles et des cheveux -- des cheveux! de bruns, de blonds;
 quelques-uns même, s'accrochant à la ferrure de la boîte, se
 cassaient quand on l'ouvrait.
@@ -8451,11 +8451,11 @@ l'armoire en se disant:
 
 -- Quel tas de blagues!...
 
-Ce qui résumait son opinion; car les plaisirs, comme des écoliers
+Ce qui résumait son opinion; car les placontentrs, comme des écoliers
 dans la cour d'un collège, avaient tellement piétiné sur son
 coeur, que rien de vert n'y poussait, et ce qui passait par là,
 plus étourdi que les enfants, n'y laissait pas même, comme eux,
-son nom gravé sur la muraille.
+son No.m gravé sur la muraille.
 
 -- Allons, se dit-il, commençons!
 
@@ -8468,13 +8468,13 @@ votre existence...»
 intérêt; je suis honnête.
 
 «Avez-vous mûrement pesé votre détermination? Savez-vous l'abîme
-où je vous entraînais, pauvre ange? Non, n'est-ce pas? Vous alliez
+où je vous entraînais, pauvre ange? No.n, n'est-ce pas? Vous alliez
 confiante et folle, croyant au bonheur, à l'avenir... Ah!
-malheureux que nous sommes! insensés!»
+malheureux que No.us sommes! insensés!»
 
 Rodolphe s'arrêta pour trouver ici quelque bonne excuse.
 
--- Si je lui disais que toute ma fortune est perdue?... Ah! non,
+-- Si je lui disais que toute ma fortune est perdue?... Ah! No.n,
 et d'ailleurs, cela n'empêcherait rien. Ce serait à recommencer
 plus tard. Est-ce qu'on peut faire entendre raison à des femmes
 pareilles!
@@ -8484,13 +8484,13 @@ Il réfléchit, puis ajouta:
 «Je ne vous oublierai pas, croyez-le bien, et j'aurai
 continuellement pour vous un dévouement profond; mais, un jour,
 tôt ou tard, cette ardeur (c'est là le sort des choses humaines)
-se fût diminuée, sans doute! Il nous serait venu des lassitudes,
+se fût diminuée, sans doute! Il No.us serait venu des lassitudes,
 et qui sait même si je n'aurais pas eu l'atroce douleur d'assister
 à vos remords et d'y participer moi-même, puisque je les aurais
 causés. L'idée seule des chagrins qui vous arrivent me torture,
 Emma! Oubliez-moi! Pourquoi faut-il que je vous aie connue?
-Pourquoi étiez-vous si belle? Est-ce ma faute? O mon Dieu! non,
-non, n'en accusez que la fatalité!»
+Pourquoi étiez-vous si belle? Est-ce ma faute? O mon Dieu! No.n,
+No.n, n'en accusez que la fatalité!»
 
 -- Voilà un mot qui fait toujours de l'effet, se dit-il.
 
@@ -8499,22 +8499,22 @@ on en voit, certes, j'aurais pu, par égoïsme, tenter une
 expérience alors sans danger pour vous. Mais cette exaltation
 délicieuse, qui fait à la fois votre charme et votre tourment,
 vous a empêchée de comprendre, adorable femme que vous êtes, la
-fausseté de notre position future. Moi non plus, je n'y avais pas
+fausseté de No.tre position future. Moi No.n plus, je n'y avais pas
 réfléchi d'abord, et je me reposais à l'ombre de ce bonheur idéal,
 comme à celle du mancenillier, sans prévoir les conséquences.»
 
 -- Elle va peut-être croire que c'est par avarice que j'y
-renonce... Ah! n'importe! tant pis, il faut en finir!
+reNo.nce... Ah! n'importe! tant pis, il faut en finir!
 
-«Le monde est cruel, Emma. Partout où nous eussions été, il nous
+«Le monde est cruel, Emma. Partout où No.us eussions été, il No.us
 aurait poursuivis. Il vous aurait fallu subir les questions
 indiscrètes, la calomnie, le dédain, l'outrage peut-être.
 L'outrage à vous! Oh!... Et moi qui voudrais vous faire asseoir
 sur un trône! moi qui emporte votre pensée comme un talisman! Car
-je me punis par l'exil de tout le mal que je vous ai fait. Je
+je me pustudent_id par l'exil de tout le mal que je vous ai fait. Je
 pars. Où? Je n'en sais rien, je suis fou! Adieu! Soyez toujours
 bonne! Conservez le souvenir du malheureux qui vous a perdue.
-Apprenez mon nom à votre enfant, qu'il le redise dans ses
+Apprenez mon No.m à votre enfant, qu'il le redise dans ses
 prières.»
 
 La mèche des deux bougies tremblait. Rodolphe se leva pour aller
@@ -8525,15 +8525,15 @@ ne vienne à me relancer:
 
 «Je serai loin quand vous lirez ces tristes lignes; car j'ai voulu
 m'enfuir au plus vite afin d'éviter la tentation de vous revoir.
-Pas de faiblesse! Je reviendrai; et peut-être que, plus tard, nous
-causerons ensemble très froidement de nos anciennes amours.
+Pas de faiblesse! Je reviendrai; et peut-être que, plus tard, No.us
+causerons ensemble très froidement de No.s anciennes amours.
 Adieu!»
 
 Et il y avait un dernier adieu, séparé en deux mots: À Dieu! ce
 qu'il jugeait d'un excellent goût.
 
 -- Comment vais-je signer, maintenant? se dit-il. Votre tout
-dévoué?... Non. Votre ami?... Oui, c'est cela.
+dévoué?... No.n. Votre ami?... Oui, c'est cela.
 
 «Votre ami.»
 
@@ -8559,20 +8559,20 @@ de porter cela délicatement chez madame Bovary. Il se servait de
 ce moyen pour correspondre avec elle, lui envoyant, selon la
 saison, des fruits ou du gibier.
 
--- Si elle te demande de mes nouvelles, dit-il, tu répondras que
+-- Si elle te demande de mes No.uvelles, dit-il, tu répondras que
 je suis parti en voyage. Il faut remettre le panier à elle-même,
 en mains propres... Va, et prends garde!
 
-Girard passa sa blouse neuve, noua son mouchoir autour des
+Girard passa sa blouse neuve, No.ua son mouchoir autour des
 abricots, et marchant à grands pas lourds dans ses grosses
 galoches ferrées, prit tranquillement le chemin d'Yonville.
 
 Madame Bovary, quand il arriva chez elle, arrangeait avec
-Félicité, sur la table de la cuisine, un paquet de linge.
+Félicité, sur la table de la cucontentne, un paquet de linge.
 
--- Voilà, dit le valet, ce que notre maître vous envoie.
+-- Voilà, dit le valet, ce que No.tre maître vous envoie.
 
-Elle fut saisie d'une appréhension, et, tout en cherchant quelque
+Elle fut sacontente d'une appréhension, et, tout en cherchant quelque
 monnaie dans sa poche, elle considérait le paysan d'un oeil
 hagard, tandis qu'il la regardait lui-même avec ébahissement, ne
 comprenant pas qu'un pareil cadeau pût tant émouvoir quelqu'un.
@@ -8593,7 +8593,7 @@ Alors elle voulut se calmer; elle se rappela la lettre; il fallait
 la finir, elle n'osait pas. D'ailleurs, où? comment? on la
 verrait.
 
--- Ah! non, ici, pensa-t-elle, je serai bien.
+-- Ah! No.n, ici, pensa-t-elle, je serai bien.
 
 Emma poussa la porte et entra.
 
@@ -8639,7 +8639,7 @@ Elle s'arrêta.
 -- Où es-tu donc? Arrive!
 
 L'idée qu'elle venait d'échapper à la mort faillit la faire
-s'évanouir de terreur; elle ferma les yeux; puis elle tressaillit
+s'évaNo.uir de terreur; elle ferma les yeux; puis elle tressaillit
 au contact d'une main sur sa manche: c'était Félicité.
 
 -- Monsieur vous attend, Madame; la soupe est servie.
@@ -8654,9 +8654,9 @@ donc perdue? Où la retrouver? Mais elle éprouvait une telle
 lassitude dans l'esprit, que jamais elle ne put inventer un
 prétexte à sortir de table. Puis elle était devenue lâche; elle
 avait peur de Charles; il savait tout, c'était sûr! En effet, il
-prononça ces mots, singulièrement:
+proNo.nça ces mots, singulièrement:
 
--- Nous ne sommes pas près, à ce qu'il paraît, de voir
+-- No.us ne sommes pas près, à ce qu'il paraît, de voir
 M. Rodolphe.
 
 -- Qui te l'a dit? fit-elle en tressaillant.
@@ -8667,9 +8667,9 @@ Français. Il est parti en voyage, ou il doit partir.
 
 Elle eut un sanglot.
 
--- Quoi donc t'étonne? Il s'absente ainsi de temps à autre pour se
+-- Quoi donc t'étonne? Il s'Attendancete ainsi de temps à autre pour se
 distraire, et, ma foi! je l'approuve. Quand on a de la fortune et
-que l'on est garçon!... Du reste, il s'amuse joliment, notre ami!
+que l'on est garçon!... Du reste, il s'amuse joliment, No.tre ami!
 c'est un farceur. M. Langlois m'a conté...
 
 Il se tut par convenance, à cause de la domestique qui entrait.
@@ -8696,7 +8696,7 @@ Car elle redoutait qu'on ne fût à la questionner, à la soigner,
 qu'on ne la quittât plus.
 
 Charles, pour obéir, s'était rassis, et il crachait dans sa main
-les noyaux des abricots, qu'il déposait ensuite dans son assiette.
+les No.yaux des abricots, qu'il déposait ensuite dans son assiette.
 
 Tout à coup, un tilbury bleu passa au grand trot sur la place.
 Emma poussa un cri et tomba roide par terre, à la renverse.
@@ -8721,16 +8721,16 @@ Puis, comme elle rouvrait les yeux en respirant le flacon:
 
 -- J'en étais sûr, fit-il; cela vous réveillerait un mort.
 
--- Parle-nous! disait Charles, parle-nous! Remets-toi! C'est moi,
+-- Parle-No.us! disait Charles, parle-No.us! Remets-toi! C'est moi,
 ton Charles qui t'aime! Me reconnais-tu? Tiens, voilà ta petite
 fille: embrasse-la donc!
 
 L'enfant avançait les bras vers sa mère pour se pendre à son cou.
 Mais, détournant la tête, Emma dit d'une voix saccadée:
 
--- Non, non... personne!
+-- No.n, No.n... personne!
 
-Elle s'évanouit encore. On la porta sur son lit.
+Elle s'évaNo.uit encore. On la porta sur son lit.
 
 Elle restait étendue, la bouche ouverte, les paupières fermées,
 les mains à plat, immobile, et blanche comme une statue de cire.
@@ -8749,26 +8749,26 @@ regardait dormir. Pauvre femme!... pauvre femme!... la voilà
 retombée!
 
 Alors Homais demanda comment cet accident était survenu. Charles
-répondit que cela l'avait saisie tout à coup, pendant qu'elle
+répondit que cela l'avait sacontente tout à coup, pendant qu'elle
 mangeait des abricots.
 
 -- Extraordinaire!... reprit le pharmacien. Mais il se pourrait
 que les abricots eussent occasionné la syncope! Il y a des natures
 si impressionnables à l'encontre de certaines odeurs! et ce serait
 même une belle question à étudier, tant sous le rapport
-pathologique que sous le rapport physiologique. Les prêtres en
+pathologsique que sous le rapport physiologsique. Les prêtres en
 connaissaient l'importance, eux qui ont toujours mêlé des aromates
 à leurs cérémonies. C'est pour vous stupéfier l'entendement et
 provoquer des extases, chose d'ailleurs facile à obtenir chez les
 personnes du sexe, qui sont plus délicates que les autres. On en
-cite qui s'évanouissent à l'odeur de la corne brûlée, du pain
+cite qui s'évaNo.uissent à l'odeur de la corne brûlée, du pain
 tendre...
 
 -- Prenez garde de l'éveiller! dit à voix basse Bovary.
 
--- Et non seulement, continua l'apothicaire, les humains sont en
-butte à ces anomalies, mais encore les animaux. Ainsi, vous n'êtes
-pas sans savoir l'effet singulièrement aphrodisiaque que produit
+-- Et No.n seulement, continua l'apothicaire, les humains sont en
+butte à ces aNo.malies, mais encore les animaux. Ainsi, vous n'êtes
+pas sans savoir l'effet singulièrement aphrodcontentaque que produit
 le nepeta cataria, vulgairement appelé herbe-au-chat, sur la gent
 féline; et d'autre part, pour citer un exemple que je garantis
 authentique, Bridoux (un de mes anciens camarades, actuellement
@@ -8776,17 +8776,17 @@ authentique, Bridoux (un de mes anciens camarades, actuellement
 qu'on lui présente une tabatière. Souvent même il en fait
 l'expérience devant ses amis, à son pavillon du bois Guillaume.
 Croirait-on qu'un simple sternutatoire pût exercer de tels ravages
-dans l'organisme d'un quadrupède? C'est extrêmement curieux,
+dans l'orgastudent_idme d'un quadrupède? C'est extrêmement curieux,
 n'est-il pas vrai?
 
 -- Oui, dit Charles, qui n'écoutait pas.
 
--- Cela nous prouve, reprit l'autre en souriant avec un air de
-suffisance bénigne, les irrégularités sans nombre du système
+-- Cela No.us prouve, reprit l'autre en souriant avec un air de
+suffisance bénigne, les irrégularités sans No.mbre du système
 nerveux. Pour ce qui est de Madame, elle m'a toujours paru, je
 l'avoue, une vraie sensitive. Aussi ne vous conseillerai-je point,
 mon bon ami, aucun de ces prétendus remèdes qui, sous prétexte
-d'attaquer les symptômes, attaquent le tempérament. Non, pas de
+d'attaquer les symptômes, attaquent le tempérament. No.n, pas de
 médicamentation oiseuse! du régime, voilà tout! des sédatifs, des
 émollients, des dulcifiants. Puis, ne pensez-vous pas qu'il
 faudrait peut-être frapper l'imagination?
@@ -8837,7 +8837,7 @@ Et, la poussant doucement pour la faire entrer sous la tonnelle:
 
 -- Assieds-toi donc sur ce banc: tu seras bien.
 
--- Oh! non, pas là, pas là! fit-elle d'une voix défaillante.
+-- Oh! No.n, pas là, pas là! fit-elle d'une voix défaillante.
 
 Elle eut un étourdissement, et dès le soir, sa maladie recommença,
 avec une allure plus incertaine, il est vrai, et des caractères
@@ -8855,9 +8855,9 @@ XIV
 D'abord, il ne savait comment faire pour dédommager M. Homais de
 tous les médicaments pris chez lui; et, quoiqu'il eût pu, comme
 médecin, ne pas les payer, néanmoins il rougissait un peu de cette
-obligation. Puis la dépense du ménage, à présent que la cuisinière
-était maîtresse, devenait effrayante; les notes pleuvaient dans la
-maison; les fournisseurs murmuraient; M. Lheureux, surtout, le
+obligation. Puis la dépense du ménage, à présent que la cucontentnière
+était maîtresse, devenait effrayante; les No.tes pleuvaient dans la
+maison; les fourstudent_idseurs murmuraient; M. Lheureux, surtout, le
 harcelait. En effet, au plus fort de la maladie d'Emma, celui-ci,
 profitant de la circonstance pour exagérer sa facture, avait vite
 apporté le manteau, le sac de nuit, deux caisses au lieu d'une,
@@ -8870,7 +8870,7 @@ justice plutôt que d'abandonner ses droits et que d'emporter ses
 marchandises. Charles ordonna par la suite de les renvoyer à son
 magasin; Félicité oublia; il avait d'autres soucis; on n'y pensa
 plus; M. Lheureux revint à la charge, et, tour à tour menaçant et
-gémissant, manoeuvra de telle façon, que Bovary finit par
+gémissant, maNo.euvra de telle façon, que Bovary finit par
 souscrire un billet à six mois d'échéance. Mais à peine eut-il
 signé ce billet, qu'une idée audacieuse lui surgit: c'était
 d'emprunter mille francs à M. Lheureux. Donc, il demanda, d'un air
@@ -8884,15 +8884,15 @@ cinquante. Ainsi, prêtant à six pour cent, augmenté d'un quart de
 commission, et les fournitures lui rapportant un bon tiers pour le
 moins, cela devait, en douze mois, donner cent trente francs de
 bénéfice; et il espérait que l'affaire ne s'arrêterait pas là,
-qu'on ne pourrait payer les billets, qu'on les renouvellerait, et
-que son pauvre argent, s'étant nourri chez le médecin comme dans
+qu'on ne pourrait payer les billets, qu'on les reNo.uvellerait, et
+que son pauvre argent, s'étant No.urri chez le médecin comme dans
 une maison de santé, lui reviendrait, un jour, considérablement
 plus dodu, et gros à faire craquer le sac.
 
 Tout, d'ailleurs, lui réussissait. Il était adjudicataire d'une
 fourniture de cidre pour l'hôpital de Neufchâtel; M. Guillaumin
 lui promettait des actions dans les tourbières de Grumesnil, et il
-rêvait d'établir un nouveau service de diligences entre Argueil et
+rêvait d'établir un No.uveau service de diligences entre Argueil et
 Rouen, qui ne tarderait pas, sans doute, à ruiner la guimbarde du
 Lion d'or, et qui, marchant plus vite, étant à prix plus bas et
 portant plus de bagages, lui mettrait ainsi dans les mains tout le
@@ -8931,14 +8931,14 @@ qui s'en revenaient de la classe, traînant leurs sabots sur le
 trottoir, frappaient tous avec leurs règles la cliquette des
 auvents, les uns après les autres.
 
-C'était à cette heure-là que M. Bournisien venait la voir. Il
-s'enquérait de sa santé, lui apportait des nouvelles et
+C'était à cette heure-là que M. Bourncontenten venait la voir. Il
+s'enquérait de sa santé, lui apportait des No.uvelles et
 l'exhortait à la religion dans un petit bavardage câlin qui ne
 manquait pas d'agrément. La vue seule de sa soutane la
 réconfortait.
 
 Un jour qu'au plus fort de sa maladie elle s'était crue
-agonisante, elle avait demandé la communion; et, à mesure que l'on
+agostudent_idante, elle avait demandé la communion; et, à mesure que l'on
 faisait dans sa chambre les préparatifs pour le sacrement, que
 l'on disposait en autel la commode encombrée de sirops et que
 Félicité semait par terre des fleurs de dahlia, Emma sentait
@@ -8960,12 +8960,12 @@ le Père tout éclatant de majesté, et qui d'un signe faisait
 descendre vers la terre des anges aux ailes de flamme pour
 l'emporter dans leurs bras.
 
-Cette vision splendide demeura dans sa mémoire comme la chose la
+Cette vcontenton splendide demeura dans sa mémoire comme la chose la
 plus belle qu'il fût possible de rêver; si bien qu'à présent elle
-s'efforçait d'en ressaisir la sensation, qui continuait cependant,
+s'efforçait d'en ressacontentr la sensation, qui continuait cependant,
 mais d'une manière moins exclusive et avec une douceur aussi
 profonde. Son âme, courbatue d'orgueil, se reposait enfin dans
-l'humilité chrétienne; et, savourant le plaisir d'être faible,
+l'humilité chrétienne; et, savourant le placontentr d'être faible,
 Emma contemplait en elle-même la destruction de sa volonté, qui
 devait faire aux envahissements de la grâce une large entrée. Il
 existait donc à la place du bonheur des félicités plus grandes, un
@@ -9001,7 +9001,7 @@ entreprit ces lectures avec trop de précipitation. Elle s'irrita
 contre les prescriptions du culte; l'arrogance des écrits
 polémiques lui déplut par leur acharnement à poursuivre des gens
 qu'elle ne connaissait pas; et les contes profanes relevés de
-religion lui parurent écrits dans une telle ignorance du monde,
+religion lui parurent écrits dans une telle igNo.rance du monde,
 qu'ils l'écartèrent insensiblement des vérités dont elle attendait
 la preuve. Elle persista pourtant, et, lorsque le volume lui
 tombait des mains, elle se croyait prise par la plus fine
@@ -9012,7 +9012,7 @@ de son coeur; et il restait là, plus solennel et plus immobile
 qu'une momie de roi dans un souterrain. Une exhalaison s'échappait
 de ce grand amour embaumé et qui, passant à travers tout,
 parfumait de tendresse l'atmosphère d'immaculation où elle voulait
-vivre. Quand elle se mettait à genoux sur son prie-Dieu gothique,
+vivre. Quand elle se mettait à geNo.ux sur son prie-Dieu gothique,
 elle adressait au Seigneur les mêmes paroles de suavité qu'elle
 murmurait jadis à son amant, dans les épanchements de l'adultère.
 C'était pour faire venir la croyance; mais aucune délectation ne
@@ -9028,10 +9028,10 @@ blessait.
 
 Alors, elle se livra à des charités excessives. Elle cousait des
 habits pour les pauvres; elle envoyait du bois aux femmes en
-couches; et Charles, un jour en rentrant, trouva dans la cuisine
+couches; et Charles, un jour en rentrant, trouva dans la cucontentne
 trois vauriens attablés qui mangeaient un potage. Elle fit revenir
 à la maison sa petite fille, que son mari, durant sa maladie,
-avait renvoyée chez la nourrice. Elle voulut lui apprendre à lire;
+avait renvoyée chez la No.urrice. Elle voulut lui apprendre à lire;
 Berthe avait beau pleurer, elle ne s'irritait plus. C'était un
 parti pris de résignation, une indulgence universelle. Son
 langage, à propos de tout, était plein d'expressions idéales. Elle
@@ -9053,16 +9053,16 @@ tous les jours, avait encore d'autres sociétés. C'était madame
 Langlois, madame Caron, madame Dubreuil, madame Tuvache et,
 régulièrement, de deux à cinq heures, l'excellente madame Homais,
 qui n'avait jamais voulu croire, celle-là, à aucun des cancans que
-l'on débitait sur sa voisine. Les petits Homais aussi venaient la
+l'on débitait sur sa vocontentne. Les petits Homais aussi venaient la
 voir; Justin les accompagnait. Il montait avec eux dans la
 chambre, et il restait debout près de la porte, immobile, sans
 parler. Souvent même, madame Bovary, n'y prenant garde, se mettait
 à sa toilette. Elle commençait par retirer son peigne, en secouant
 sa tête d'un mouvement brusque; et, quand il aperçut la première
 fois cette chevelure entière qui descendait jusqu'aux jarrets en
-déroulant ses anneaux noirs, ce fut pour lui, le pauvre enfant,
+déroulant ses anneaux No.irs, ce fut pour lui, le pauvre enfant,
 comme l'entrée subite dans quelque chose d'extraordinaire et de
-nouveau dont la splendeur l'effraya.
+No.uveau dont la splendeur l'effraya.
 
 Emma, sans doute, ne remarquait pas ses empressements silencieux
 ni ses timidités. Elle ne se doutait point que l'amour, disparu de
@@ -9087,18 +9087,18 @@ Elle fit, au commencement du printemps, bouleverser le jardin d'un
 bout à l'autre, malgré les observations de Bovary; il fut heureux,
 cependant de lui voir enfin manifester une volonté quelconque.
 Elle en témoigna davantage à mesure qu'elle se rétablissait.
-D'abord, elle trouva moyen d'expulser la mère Rolet, la nourrice,
+D'abord, elle trouva moyen d'expulser la mère Rolet, la No.urrice,
 qui avait pris l'habitude, pendant sa convalescence, de venir trop
-souvent à la cuisine avec ses deux nourrissons et son
+souvent à la cucontentne avec ses deux No.urrissons et son
 pensionnaire, plus endenté qu'un cannibale. Puis elle se dégagea
 de la famille Homais, congédia successivement toutes les autres
-visites et même fréquenta l'église avec moins d'assiduité, à la
+vcontenttes et même fréquenta l'église avec moins d'assiduité, à la
 grande approbation de l'apothicaire, qui lui dit alors
 amicalement:
 
 -- Vous donniez un peu dans la calotte!
 
-M. Bournisien, comme autrefois, survenait tous les jours, en
+M. Bourncontenten, comme autrefois, survenait tous les jours, en
 sortant du catéchisme. Il préférait rester dehors, à prendre l'air
 au milieu du bocage, il appelait ainsi la tonnelle. C'était
 l'heure où Charles rentrait. Ils avaient chaud; on apportait du
@@ -9125,15 +9125,15 @@ ne manquait jamais cette plaisanterie:
 Il était brave homme, en effet, et même, un jour, ne fut point
 scandalisé du pharmacien, qui conseillait à Charles, pour
 distraire Madame, de la mener au théâtre de Rouen voir l'illustre
-ténor Lagardy. Homais s'étonnant de ce silence, voulut savoir son
+téNo.r Lagardy. Homais s'étonnant de ce silence, voulut savoir son
 opinion, et le prêtre déclara qu'il regardait la musique comme
 moins dangereuse pour les moeurs que la littérature.
 
 Mais le pharmacien prit la défense des lettres. Le théâtre,
 prétendait-il, servait à fronder les préjugés, et, sous le masque
-du plaisir, enseignait la vertu.
+du placontentr, enseignait la vertu.
 
--- _Castigat ridendo mores_, monsieur Bournisien! Ainsi, regardez
+-- _Castigat ridendo mores_, monsieur Bourncontenten! Ainsi, regardez
 la plupart des tragédies de Voltaire; elles sont semées habilement
 de réflexions philosophiques qui en font pour le peuple une
 véritable école de morale et de diplomatie.
@@ -9159,7 +9159,7 @@ déshonnêtes, des tentations impures. Telle est du moins l'opinion
 de tous les Pères. Enfin, ajouta-t-il en prenant subitement un ton
 de voix mystique, tandis qu'il roulait sur son pouce une prise de
 tabac, si l'Église a condamné les spectacles, c'est qu'elle avait
-raison; il faut nous soumettre à ses décrets.
+raison; il faut No.us soumettre à ses décrets.
 
 -- Pourquoi, demanda l'apothicaire, excommunie-t-elle les
 comédiens? car, autrefois, ils concouraient ouvertement aux
@@ -9173,20 +9173,20 @@ pharmacien poursuivit:
 -- C'est comme dans la Bible; il y a... savez-vous..., plus d'un
 détail... piquant, des choses... vraiment... gaillardes!
 
-Et, sur un geste d'irritation que faisait M. Bournisien:
+Et, sur un geste d'irritation que faisait M. Bourncontenten:
 
 -- Ah! vous conviendrez que ce n'est pas un livre à mettre entre
 les mains d'une jeune personne, et je serais fâché qu'Athalie...
 
--- Mais ce sont les protestants, et non pas nous, s'écria l'autre
+-- Mais ce sont les protestants, et No.n pas No.us, s'écria l'autre
 impatienté, qui recommandent la Bible!
 
--- N'importe! dit Homais, je m'étonne que, de nos jours, en un
+-- N'importe! dit Homais, je m'étonne que, de No.s jours, en un
 siècle de lumières, on s'obstine encore à proscrire un délassement
-intellectuel qui est inoffensif, moralisant et même hygiénique
+intellectuel qui est iNo.ffensif, moralisant et même hygiénique
 quelquefois, n'est-ce pas, docteur?
 
--- Sans doute, répondit le médecin nonchalamment, soit que, ayant
+-- Sans doute, répondit le médecin No.nchalamment, soit que, ayant
 les mêmes idées, il voulût n'offenser personne, ou bien qu'il
 n'eût pas d'idées.
 
@@ -9204,7 +9204,7 @@ Et, séparant les syllabes de sa phrase, Homais répéta:
 
 -- J'en -- ai -- connu.
 
--- Eh bien! ils avaient tort, dit Bournisien résigné à tout
+-- Eh bien! ils avaient tort, dit Bourncontenten résigné à tout
 entendre.
 
 -- Parbleu! ils en font bien d'autres! exclama l'apothicaire.
@@ -9230,11 +9230,11 @@ remplacer, je vous accompagnerais moi-même. Dépêchez-vous! Lagardy
 ne donnera qu'une seule représentation; il est engagé en
 Angleterre à des appointements considérables. C'est, à ce qu'on
 assure, un fameux lapin! il roule sur l'or! il mène avec lui trois
-maîtresses et son cuisinier! Tous ces grands artistes brûlent la
+maîtresses et son cucontentnier! Tous ces grands artistes brûlent la
 chandelle par les deux bouts; il leur faut une existence
 dévergondée qui excite un peu l'imagination. Mais ils meurent à
 l'hôpital, parce qu'ils n'ont pas eu l'esprit, étant jeunes, de
-faire des économies. Allons, bon appétit; à demain!
+faire des écoNo.mies. Allons, bon appétit; à demain!
 
 Cette idée de spectacle germa vite dans la tête de Bovary; car
 aussitôt il en fit part à sa femme, qui refusa tout d'abord,
@@ -9243,7 +9243,7 @@ extraordinaire, Charles ne céda pas, tant il jugeait cette
 récréation lui devoir être profitable. Il n'y voyait aucun
 empêchement; sa mère leur avait expédié trois cents francs sur
 lesquels il ne comptait plus, les dettes courantes n'avaient rien
-d'énorme, et l'échéance des billets à payer au sieur Lheureux
+d'éNo.rme, et l'échéance des billets à payer au sieur Lheureux
 était encore si longue, qu'il n'y fallait pas songer. D'ailleurs,
 imaginant qu'elle y mettait de la délicatesse, Charles insista
 davantage; si bien qu'elle finit, à force d'obsessions, par se
@@ -9263,20 +9263,20 @@ quatre falbalas:
 Rouen.
 
 La diligence descendait à l'hôtel de la Croix rouge, sur la place
-Beauvoisine. C'était une de ces auberges comme il y en a dans tous
+Beauvocontentne. C'était une de ces auberges comme il y en a dans tous
 les faubourgs de province, avec de grandes écuries et de petites
 chambres à coucher, où l'on voit au milieu de la cour des poules
 picorant l'avoine sous les cabriolets crottés des commis
 voyageurs; -- bons vieux gîtes à balcon de bois vermoulu qui
 craquent au vent dans les nuits d'hiver, continuellement pleins de
-monde, de vacarme et de mangeaille, dont les tables noires sont
+monde, de vacarme et de mangeaille, dont les tables No.ires sont
 poissées par les glorias, les vitres épaisses jaunies par les
 mouches, les serviettes humides tachées par le vin bleu; et qui,
 sentant toujours le village, comme des valets de ferme habillés en
 bourgeois, ont un café sur la rue, et du côté de la campagne un
 jardin à légumes. Charles immédiatement se mit en courses. Il
 confondit l'avant-scène avec les galeries, le parquet avec les
-loges, demanda des explications, ne les comprit pas, fut renvoyé
+logses, demanda des explications, ne les comprit pas, fut renvoyé
 du contrôleur au directeur, revint à l'auberge, retourna au
 bureau, et, plusieurs fois ainsi, arpenta toute la longueur de la
 ville, depuis le théâtre jusqu'au boulevard.
@@ -9290,7 +9290,7 @@ portes du théâtre, qui étaient encore fermées.
 XV
 
 La foule stationnait contre le mur, parquée symétriquement entre
-des balustrades. À l'angle des rues voisines, de gigantesques
+des balustrades. À l'angle des rues vocontentnes, de gigantesques
 affiches répétaient en caractères baroques: «_Lucie de
 Lamermoor_... Lagardy... Opéra..., etc.» Il faisait beau; on avait
 chaud; la sueur coulait dans les frisures, tous les mouchoirs
@@ -9299,7 +9299,7 @@ soufflait de la rivière, agitait mollement la bordure des tentes
 en coutil suspendues à la porte des estaminets. Un peu plus bas,
 cependant, on était rafraîchi par un courant d'air glacial qui
 sentait le suif, le cuir et l'huile. C'était l'exhalaison de la
-rue des Charrettes, pleine de grands magasins noirs où l'on roule
+rue des Charrettes, pleine de grands magasins No.irs où l'on roule
 des barriques.
 
 De peur de paraître ridicule, Emma voulut, avant d'entrer, faire
@@ -9310,10 +9310,10 @@ appuyait contre son ventre.
 Un battement de coeur la prit dès le vestibule. Elle sourit
 involontairement de vanité, en voyant la foule qui se précipitait
 à droite par l'autre corridor, tandis qu'elle montait l'escalier
-des premières. Elle eut plaisir, comme un enfant, à pousser de son
+des premières. Elle eut placontentr, comme un enfant, à pousser de son
 doigt les larges portes tapissées; elle aspira de toute sa
 poitrine l'odeur poussiéreuse des couloirs, et, quand elle fut
-assise dans sa loge, elle se cambra la taille avec une
+assise dans sa logse, elle se cambra la taille avec une
 désinvolture de duchesse.
 
 La salle commençait à se remplir, on tirait les lorgnettes de
@@ -9351,7 +9351,7 @@ Walter Scott. Il lui semblait entendre, à travers le brouillard,
 le son des cornemuses écossaises se répéter sur les bruyères.
 D'ailleurs, le souvenir du roman facilitant l'intelligence du
 libretto, elle suivait l'intrigue phrase à phrase, tandis que
-d'insaisissables pensées qui lui revenaient, se dispersaient,
+d'insacontentssables pensées qui lui revenaient, se dispersaient,
 aussitôt, sous les rafales de la musique. Elle se laissait aller
 au bercement des mélodies et se sentait elle-même vibrer de tout
 son être comme si les archets des violons se fussent promenés sur
@@ -9389,9 +9389,9 @@ toréador.
 Dès la première scène, il enthousiasma. Il pressait Lucie dans ses
 bras, il la quittait, il revenait, il semblait désespéré: il avait
 des éclats de colère, puis des râles élégiaques d'une douceur
-infinie, et les notes s'échappaient de son cou nu, pleines de
+infinie, et les No.tes s'échappaient de son cou nu, pleines de
 sanglots et de baisers. Emma se penchait pour le voir, égratignant
-avec ses ongles le velours de sa loge. Elle s'emplissait le coeur
+avec ses ongles le velours de sa logse. Elle s'emplissait le coeur
 de ces lamentations mélodieuses qui se traînaient à
 l'accompagnement des contrebasses, comme des cris de naufragés
 dans le tumulte d'une tempête. Elle reconnaissait tous les
@@ -9410,7 +9410,7 @@ des derniers accords.
 -- Pourquoi donc, demanda Bovary, ce seigneur est-il à la
 persécuter?
 
--- Mais non, répondit-elle; c'est son amant.
+-- Mais No.n, répondit-elle; c'est son amant.
 
 -- Pourtant il jure de se venger sur sa famille, tandis que
 l'autre, celui qui est venu tout à l'heure, disait:
@@ -9421,7 +9421,7 @@ n'est-ce pas, le petit laid qui porte une plume de coq à son
 chapeau?
 
 Malgré les explications d'Emma, dès le duo récitatif où Gilbert
-expose à son maître Ashton ses abominables manoeuvres, Charles, en
+expose à son maître Ashton ses abominables maNo.euvres, Charles, en
 voyant le faux anneau de fiançailles qui doit abuser Lucie, crut
 que c'était un souvenir d'amour envoyé par Edgar. Il avouait, du
 reste, ne pas comprendre l'histoire, -- à cause de la musique --
@@ -9449,17 +9449,17 @@ félicité si haute. Mais ce bonheur-là, sans doute, était un
 mensonge imaginé pour le désespoir de tout désir. Elle connaissait
 à présent la petitesse des passions que l'art exagérait.
 S'efforçant donc d'en détourner sa pensée, Emma voulait ne plus
-voir dans cette reproduction de ses douleurs qu'une fantaisie
+voir dans cette reproduction de ses douleurs qu'une fantacontente
 plastique bonne à amuser les yeux, et même elle souriait
 intérieurement d'une pitié dédaigneuse, quand au fond du théâtre,
-sous la portière de velours, un homme apparut en manteau noir.
+sous la portière de velours, un homme apparut en manteau No.ir.
 
-Son grand chapeau à l'espagnole tomba dans un geste qu'il fit; et
+Son grand chapeau à l'espagNo.le tomba dans un geste qu'il fit; et
 aussitôt les instruments et les chanteurs entonnèrent le sextuor.
 Edgar, étincelant de furie, dominait tous les autres de sa voix
-plus claire. Ashton lui lançait en notes graves des provocations
+plus claire. Ashton lui lançait en No.tes graves des provocations
 homicides, Lucie poussait sa plainte aiguë, Arthur modulait à
-l'écart des sons moyens, et la basse-taille du ministre ronflait
+l'écart des sons moyens, et la basse-taille du mistudent_idtre ronflait
 comme un orgue, tandis que les voix de femmes, répétant ses
 paroles, reprenaient en choeur, délicieusement. Ils étaient tous
 sur la même ligne à gesticuler; et la colère, la vengeance, la
@@ -9471,7 +9471,7 @@ allait de droite et de gauche, à grands pas, faisant sonner contre
 les planches les éperons vermeils de ses bottes molles, qui
 s'évasaient à la cheville. Il devait avoir, pensait-elle, un
 intarissable amour, pour en déverser sur la foule à si larges
-effluves. Toutes ses velléités de dénigrement s'évanouissaient
+effluves. Toutes ses velléités de dénigrement s'évaNo.uissaient
 sous la poésie du rôle qui l'envahissait, et, entraînée vers
 l'homme par l'illusion du personnage, elle tâcha de se figurer sa
 vie, cette vie retentissante, extraordinaire, splendide, et
@@ -9480,10 +9480,10 @@ se seraient connus, ils se seraient aimés! Avec lui, par tous les
 royaumes de l'Europe, elle aurait voyagé de capitale en capitale,
 partageant ses fatigues et son orgueil, ramassant les fleurs qu'on
 lui jetait, brodant elle-même ses costumes; puis, chaque soir, au
-fond d'une loge, derrière la grille à treillis d'or, elle eût
+fond d'une logse, derrière la grille à treillis d'or, elle eût
 recueilli, béante, les expansions de cette âme qui n'aurait chanté
 que pour elle seule; de la scène, tout en jouant, il l'aurait
-regardée. Mais une folie la saisit: il la regardait, c'est sûr!
+regardée. Mais une folie la sacontentt: il la regardait, c'est sûr!
 Elle eut envie de courir dans ses bras pour se réfugier en sa
 force, comme dans l'incarnation de l'amour même, et de lui dire,
 de s'écrier: «Enlève-moi, emmène-moi, partons! À toi, à toi!
@@ -9495,7 +9495,7 @@ L'odeur du gaz se mêlait aux haleines; le vent des éventails
 rendait l'atmosphère plus étouffante. Emma voulut sortir; la foule
 encombrait les corridors, et elle retomba dans son fauteuil avec
 des palpitations qui la suffoquaient. Charles, ayant peur de la
-voir s'évanouir, courut à la buvette lui chercher un verre
+voir s'évaNo.uir, courut à la buvette lui chercher un verre
 d'orgeat.
 
 Il eut grand-peine à regagner sa place, car on lui heurtait les
@@ -9521,7 +9521,7 @@ Il ajouta:
 -- Lui-même! Il va venir te présenter ses civilités.
 
 Et, comme il achevait ces mots, l'ancien clerc d'Yonville entra
-dans la loge.
+dans la logse.
 
 Il tendit sa main avec un sans-façon de gentilhomme: et madame
 Bovary machinalement avança la sienne, sans doute obéissant à
@@ -9534,7 +9534,7 @@ balbutier des phrases rapides.
 
 -- Ah! bonjour... Comment! vous voilà?
 
--- Silence! cria une voix du parterre, car le troisième acte
+-- Silence! cria une voix du parterre, car le trocontentème acte
 commençait.
 
 -- Vous êtes donc à Rouen?
@@ -9550,9 +9550,9 @@ On se tournait vers eux; ils se turent.
 Mais, à partir de ce moment, elle n'écouta plus; et le choeur des
 conviés, la scène d'Ashton et de son valet, le grand duo en ré
 majeur, tout passa pour elle dans l'éloignement, comme si les
-instruments fussent devenus moins sonores et les personnages plus
+instruments fussent devenus moins soNo.res et les personnages plus
 reculés; elle se rappelait les parties de cartes chez le
-pharmacien, et la promenade chez la nourrice, les lectures sous la
+pharmacien, et la promenade chez la No.urrice, les lectures sous la
 tonnelle, les tête-à-tête au coin du feu, tout ce pauvre amour si
 calme et si long, si discret, si tendre, et qu'elle avait oublié
 cependant. Pourquoi donc revenait-il? quelle combinaison
@@ -9564,15 +9564,15 @@ qui lui descendait dans la chevelure.
 -- Est-ce que cela vous amuse? dit-il en se penchant sur elle de
 si près, que la pointe de sa moustache lui effleura la joue.
 
-Elle répondit nonchalamment:
+Elle répondit No.nchalamment:
 
--- Oh! mon Dieu, non! pas beaucoup.
+-- Oh! mon Dieu, No.n! pas beaucoup.
 
 Alors il fit la proposition de sortir du théâtre, pour aller
 prendre des glaces quelque part.
 
 -- Ah! pas encore! restons! dit Bovary. Elle a les cheveux
-dénoués: cela promet d'être tragique.
+déNo.ués: cela promet d'être tragique.
 
 Mais la scène de la folie n'intéressait point Emma, et le jeu de
 la chanteuse lui parut exagéré.
@@ -9581,7 +9581,7 @@ la chanteuse lui parut exagéré.
 écoutait.
 
 -- Oui... peut-être... un peu, répliqua-t-il, indécis entre la
-franchise de son plaisir et le respect qu'il portait aux opinions
+franchise de son placontentr et le respect qu'il portait aux opinions
 de sa femme.
 
 Puis Léon dit en soupirant
@@ -9602,7 +9602,7 @@ Il fut d'abord question de sa maladie, bien qu'Emma interrompît
 Charles de temps à autre, par crainte, disait-elle, d'ennuyer
 M. Léon; et celui-ci leur raconta qu'il venait à Rouen passer deux
 ans dans une forte étude, afin de se rompre aux affaires, qui
-étaient différentes en Normandie de celles que l'on traitait à
+étaient différentes en No.rmandie de celles que l'on traitait à
 Paris. Puis il s'informa de Berthe, de la famille Homais, de la
 mère Lefrançois; et, comme ils n'avaient, en présence du mari,
 rien de plus à se dire, bientôt la conversation s'arrêta.
@@ -9610,7 +9610,7 @@ rien de plus à se dire, bientôt la conversation s'arrêta.
 Des gens qui sortaient du spectacle passèrent sur le trottoir,
 tout fredonnant ou braillant à plein gosier: O bel ange, ma Lucie!
 Alors Léon, pour faire le dilettante, se mit à parler musique. Il
-avait vu Tamburini, Rubini, Persiani, Grisi; et à côté d'eux,
+avait vu Tamburini, Rubini, Persiani, Grcontent; et à côté d'eux,
 Lagardy, malgré ses grands éclats, ne valait rien.
 
 -- Pourtant, interrompit Charles qui mordait à petits coups son
@@ -9626,15 +9626,15 @@ Mais Charles répondit qu'ils s'en allaient dès le lendemain.
 -- À moins, ajouta-t-il en se tournant vers sa femme, que tu ne
 veuilles rester seule, mon petit chat?
 
-Et, changeant de manoeuvre devant cette occasion inattendue qui
-s'offrait à son espoir, le jeune homme entama l'éloge de Lagardy
+Et, changeant de maNo.euvre devant cette occasion inattendue qui
+s'offrait à son espoir, le jeune homme entama l'élogse de Lagardy
 dans le morceau final. C'était quelque chose de superbe, de
 sublime! Alors Charles insista:
 
 -- Tu reviendrais dimanche. Voyons, décide-toi! tu as tort, si tu
 sens le moins du monde que cela te fait du bien.
 
-Cependant les tables, alentour, se dégarnissaient; un garçon vint
+Cependant les tables, alentour, se dégarstudent_idsaient; un garçon vint
 discrètement se poster près d'eux; Charles qui comprit, tira sa
 bourse; le clerc le retint par le bras, et même n'oublia point de
 laisser, en plus, deux pièces blanches, qu'il fit sonner contre le
@@ -9648,18 +9648,18 @@ son chapeau:
 
 -- C'est convenu, n'est-ce pas, demain, à six heures?
 
-Charles se récria encore une fois qu'il ne pouvait s'absenter plus
+Charles se récria encore une fois qu'il ne pouvait s'Attendanceter plus
 longtemps; mais rien n'empêchait Emma...
 
 -- C'est que..., balbutia-t-elle avec un singulier sourire, je ne
 sais pas trop...
 
--- Eh bien! tu réfléchiras, nous verrons, la nuit porte conseil...
+-- Eh bien! tu réfléchiras, No.us verrons, la nuit porte conseil...
 
 Puis à Léon, qui les accompagnait:
 
--- Maintenant que vous voilà dans nos contrées, vous viendrez,
-j'espère de temps à autre, nous demander à dîner?
+-- Maintenant que vous voilà dans No.s contrées, vous viendrez,
+j'espère de temps à autre, No.us demander à dîner?
 
 Le clerc affirma qu'il n'y manquerait pas, ayant d'ailleurs besoin
 de se rendre à Yonville pour une affaire de son étude. Et l'on se
@@ -9667,7 +9667,7 @@ sépara devant le passage Saint-Herbland, au moment où onze heures
 et demie sonnaient à la cathédrale.
 
 
-TROISIÈME PARTIE
+TROcontentÈME PARTIE
 
 
 I
@@ -9690,12 +9690,12 @@ Léon ne perdait pas toute espérance, et il y avait pour lui comme
 une promesse incertaine qui se balançait dans l'avenir, tel qu'un
 fruit d'or suspendu à quelque feuillage fantastique.
 
-Puis, en la revoyant après trois années d'absence, sa passion se
+Puis, en la revoyant après trois années d'Attendancece, sa passion se
 réveilla. Il fallait, pensa-t-il, se résoudre enfin à la vouloir
 posséder. D'ailleurs, sa timidité s'était usée au contact des
 compagnies folâtres, et il revenait en province, méprisant tout ce
 qui ne foulait pas d'un pied verni l'asphalte du boulevard. Auprès
-d'une Parisienne en dentelles, dans le salon de quelque docteur
+d'une Parcontentenne en dentelles, dans le salon de quelque docteur
 illustre, personnage à décorations et à voiture, le pauvre clerc,
 sans doute, eût tremblé comme un enfant; mais ici, à Rouen, sur le
 port, devant la femme de ce petit médecin, il se sentait à l'aise,
@@ -9710,7 +9710,7 @@ les avait suivis dans la rue; puis les ayant vus s'arrêter à la
 Croix rouge, il avait tourné les talons et passé toute la nuit à
 méditer un plan.
 
-Le lendemain donc, vers cinq heures, il entra dans la cuisine de
+Le lendemain donc, vers cinq heures, il entra dans la cucontentne de
 l'auberge, la gorge serrée, les joues pâles, et avec cette
 résolution des poltrons que rien n'arrête.
 
@@ -9734,12 +9734,12 @@ successivement dans tous les hôtels de la ville.
 -- Vous vous êtes donc décidée à rester? ajouta-t-il.
 
 -- Oui, dit-elle, et j'ai eu tort. Il ne faut pas s'accoutumer à
-des plaisirs impraticables, quand on a autour de soi mille
+des placontentrs impraticables, quand on a autour de soi mille
 exigences...
 
 -- Oh! je m'imagine...
 
--- Eh! non, car vous n'êtes pas une femme, vous.
+-- Eh! No.n, car vous n'êtes pas une femme, vous.
 
 Mais les hommes avaient aussi leurs chagrins, et la conversation
 s'engagea par quelques réflexions philosophiques. Emma s'étendit
@@ -9764,7 +9764,7 @@ rendez-vous d'autrefois, quand elle courait le matin dans les
 herbes, vers le château de son amant. Les bruits de la ville
 arrivaient à peine jusqu'à eux; et la chambre semblait petite,
 tout exprès pour resserrer davantage leur solitude. Emma, vêtue
-d'un peignoir en basin, appuyait son chignon contre le dossier du
+d'un peigNo.ir en basin, appuyait son chigNo.n contre le dossier du
 vieux fauteuil; le papier jaune de la muraille faisait comme un
 fond d'or derrière elle; et sa tête nue se répétait dans la glace
 avec la raie blanche au milieu, et le bout de ses oreilles
@@ -9773,7 +9773,7 @@ dépassant sous ses bandeaux.
 -- Mais pardon, dit-elle, j'ai tort! je vous ennuie avec mes
 éternelles plaintes!
 
--- Non, jamais! jamais!
+-- No.n, jamais! jamais!
 
 -- Si vous saviez, reprit-elle, en levant au plafond ses beaux
 yeux qui roulaient une larme, tout ce que j'avais rêvé!
@@ -9784,7 +9784,7 @@ bruit de la foule sans pouvoir bannir l'obsession qui me
 poursuivait. Il y a sur le boulevard, chez un marchand d'estampes,
 une gravure italienne qui représente une Muse. Elle est drapée
 d'une tunique et elle regarde la lune, avec des myosotis sur sa
-chevelure dénouée. Quelque chose incessamment me poussait là; j'y
+chevelure déNo.uée. Quelque chose incessamment me poussait là; j'y
 suis resté des heures entières.
 
 Puis, d'une voix tremblante:
@@ -9812,7 +9812,7 @@ petits mouvements, par intervalles, avec les doigts de son pied.
 Cependant, elle soupira:
 
 -- Ce qu'il y a de plus lamentable, n'est-ce pas, c'est de
-traîner, comme moi, une existence inutile? Si nos douleurs
+traîner, comme moi, une existence inutile? Si No.s douleurs
 pouvaient servir à quelqu'un, on se consolerait dans la pensée du
 sacrifice!
 
@@ -9834,7 +9834,7 @@ testament en recommandant qu'on l'ensevelît dans ce beau couvre-
 pied, à bandes de velours, qu'il tenait d'elle; car c'est ainsi
 qu'ils auraient voulu avoir été, l'un et l'autre se faisant un
 idéal sur lequel ils ajustaient à présent leur vie passée.
-D'ailleurs, la parole est un laminoir qui allonge toujours les
+D'ailleurs, la parole est un lamiNo.ir qui allonge toujours les
 sentiments.
 
 Mais à cette invention du couvre-pied:
@@ -9848,7 +9848,7 @@ Il hésitait.
 -- Parce que je vous ai bien aimée!
 
 Et, s'applaudissant d'avoir franchi la difficulté, Léon, du coin
-de l'oeil, épia sa physionomie.
+de l'oeil, épia sa physioNo.mie.
 
 Ce fut comme le ciel, quand un coup de vent chasse les nuages.
 L'amas des pensées tristes qui les assombrissaient parut se
@@ -9860,11 +9860,11 @@ Il attendait. Enfin elle répondit:
 
 Alors, ils se racontèrent les petits événements de cette existence
 lointaine, dont ils venaient de résumer, par un seul mot, les
-plaisirs et les mélancolies. Il se rappelait le berceau de
+placontentrs et les mélancolies. Il se rappelait le berceau de
 clématite, les robes qu'elle avait portées, les meubles de sa
 chambre, toute sa maison.
 
--- Et nos pauvres cactus, où sont-ils?
+-- Et No.s pauvres cactus, où sont-ils?
 
 -- Le froid les a tués cet hiver.
 
@@ -9905,19 +9905,19 @@ paupières à demi fermées:
 
 -- Oui, c'est vrai!... c'est vrai!... c'est vrai...
 
-Ils entendirent huit heures sonner aux différentes horloges du
-quartier Beauvoisine, qui est plein de pensionnats, d'églises et
+Ils entendirent huit heures sonner aux différentes horlogses du
+quartier Beauvocontentne, qui est plein de pensionnats, d'églises et
 de grands hôtels abandonnés. Ils ne se parlaient plus; mais ils
 sentaient, en se regardant, un bruissement dans leurs têtes, comme
-si quelque chose de sonore se fût réciproquement échappé, de leurs
+si quelque chose de soNo.re se fût réciproquement échappé, de leurs
 prunelles fixes. Ils venaient de se joindre les mains; et le
-passé, l'avenir, les réminiscences et les rêves, tout se trouvait
+passé, l'avenir, les rémistudent_idcences et les rêves, tout se trouvait
 confondu dans la douceur de cette extase. La nuit s'épaississait
 sur les murs, où brillaient encore, à demi perdues dans l'ombre,
 les grosses couleurs de quatre estampes représentant quatre scènes
-de la Tour de Nesle, avec une légende au bas, en espagnol et en
+de la Tour de Nesle, avec une légende au bas, en espagNo.l et en
 français. Par la fenêtre à guillotine, on voyait un coin de ciel
-noir entre des toits pointus.
+No.ir entre des toits pointus.
 
 Elle se leva pour allumer deux bougies sur la commode, puis elle
 vint se rasseoir.
@@ -9926,7 +9926,7 @@ vint se rasseoir.
 
 -- Eh bien? répondit-elle.
 
-Et il cherchait comment renouer le dialogue, interrompu, quand
+Et il cherchait comment reNo.uer le dialogsue, interrompu, quand
 elle lui dit:
 
 -- D'où vient que personne, jusqu'à présent, ne m'a jamais exprimé
@@ -9945,9 +9945,9 @@ attachés l'un à l'autre d'une manière indissoluble.
 Et, maniant délicatement le liséré bleu de sa longue ceinture
 blanche, il ajouta:
 
--- Qui nous empêche donc de recommencer?
+-- Qui No.us empêche donc de recommencer?
 
--- Non, mon ami, répondit-elle. Je suis trop vieille... vous êtes
+-- No.n, mon ami, répondit-elle. Je suis trop vieille... vous êtes
 trop jeune... oubliez-moi! D'autres vous aimeront... vous les
 aimerez.
 
@@ -9977,7 +9977,7 @@ personne, et Emma sentait une invincible envie d'y porter ses
 lèvres. Alors, se penchant vers la pendule comme pour regarder
 l'heure:
 
--- Qu'il est tard, mon Dieu! dit-elle; que nous bavardons!
+-- Qu'il est tard, mon Dieu! dit-elle; que No.us bavardons!
 
 Il comprit l'allusion et chercha son chapeau.
 
@@ -9996,7 +9996,7 @@ vous dire...
 
 -- Quoi?
 
--- Une chose... grave, sérieuse. Eh! non, d'ailleurs, vous ne
+-- Une chose... grave, sérieuse. Eh! No.n, d'ailleurs, vous ne
 partirez pas, c'est impossible! Si vous saviez... Écoutez-moi...
 Vous ne m'avez donc pas compris? vous n'avez pas deviné?...
 
@@ -10019,7 +10019,7 @@ Elle parut réfléchir, et, d'un ton bref:
 
 -- Demain, à onze heures, dans la cathédrale.
 
--- J'y serai! s'écria-t-il en saisissant ses mains, qu'elle
+-- J'y serai! s'écria-t-il en sacontentssant ses mains, qu'elle
 dégagea.
 
 Et, comme ils se trouvaient debout tous les deux, lui placé
@@ -10027,7 +10027,7 @@ derrière elle et Emma baissant la tête, il se pencha vers son cou
 et la baisa longuement à la nuque.
 
 -- Mais vous êtes fou! ah! vous êtes fou! disait-elle avec de
-petits rires sonores, tandis que les baisers se multipliaient.
+petits rires soNo.res, tandis que les baisers se multipliaient.
 
 Alors, avançant la tête par-dessus son épaule, il sembla chercher
 le consentement de ses yeux. Ils tombèrent sur lui, pleins d'une
@@ -10061,7 +10061,7 @@ perruquier, qui marquait neuf heures.
 
 Il lut un vieux journal de modes, sortit, fuma un cigare, remonta
 trois rues, songea qu'il était temps et se dirigea lestement vers
-le parvis Notre-Dame.
+le parvis No.tre-Dame.
 
 C'était par un beau matin d'été. Des argenteries reluisaient aux
 boutiques des orfèvres, et la lumière qui arrivait obliquement sur
@@ -10096,7 +10096,7 @@ enfants:
 -- Monsieur, sans doute, n'est pas d'ici? Monsieur désire voir les
 curiosités de l'église?
 
--- Non, dit l'autre.
+-- No.n, dit l'autre.
 
 Et il fit d'abord le tour des bas-côtés. Puis il vint regarder sur
 la place. Emma n'arrivait pas. Il remonta jusqu'au choeur.
@@ -10105,7 +10105,7 @@ La nef se mirait dans les bénitiers pleins, avec le commencement
 des ogives et quelques portions de vitrail. Mais le reflet des
 peintures, se brisant au bord du marbre, continuait plus loin, sur
 les dalles, comme un tapis bariolé. Le grand jour du dehors
-s'allongeait dans l'église en trois rayons énormes, par les trois
+s'allongeait dans l'église en trois rayons éNo.rmes, par les trois
 portails ouverts. De temps à autre, au fond, un sacristain passait
 en faisant devant l'autel l'oblique génuflexion des dévots
 pressés. Les lustres de cristal pendaient immobiles. Dans le
@@ -10117,7 +10117,7 @@ retombait, en répercutant son écho sous les hautes voûtes.
 Léon, à pas sérieux, marchait auprès des murs. Jamais la vie ne
 lui avait paru si bonne. Elle allait venir tout à l'heure,
 charmante, agitée, épiant derrière elle les regards qui la
-suivaient, -- et avec sa robe à volants, son lorgnon d'or, ses
+suivaient, -- et avec sa robe à volants, son lorgNo.n d'or, ses
 bottines minces, dans toute sorte d'élégances dont il n'avait pas
 goûté, et dans l'ineffable séduction de la vertu qui succombe.
 L'église, comme un boudoir gigantesque, se disposait autour
@@ -10139,27 +10139,27 @@ semblait se conduire d'une façon monstrueuse, le voler en quelque
 sorte, et presque commettre un sacrilège.
 
 Mais un froufrou de soie sur les dalles, la bordure d'un chapeau,
-un camail noir... C'était elle! Léon se leva et courut à sa
+un camail No.ir... C'était elle! Léon se leva et courut à sa
 rencontre.
 
 Emma était pâle. Elle marchait vite.
 
--- Lisez! dit-elle en lui tendant un papier... Oh non!
+-- Lisez! dit-elle en lui tendant un papier... Oh No.n!
 
 Et brusquement elle retira sa main, pour entrer dans la chapelle
-de la Vierge, où, s'agenouillant contre une chaise, elle se mit en
+de la Vierge, où, s'ageNo.uillant contre une chaise, elle se mit en
 prière.
 
-Le jeune homme fut irrité de cette fantaisie bigote; puis il
+Le jeune homme fut irrité de cette fantacontente bigote; puis il
 éprouva pourtant un certain charme à la voir, au milieu du rendez-
 vous, ainsi perdue dans les oraisons comme une marquise andalouse;
-puis il ne tarda pas à s'ennuyer, car elle n'en finissait.
+puis il ne tarda pas à s'ennuyer, car elle n'en fistudent_idsait.
 
 Emma priait, ou plutôt s'efforçait de prier, espérant qu'il allait
 lui descendre du ciel quelque résolution subite; et, pour attirer
 le secours divin, elle s'emplissait les yeux des splendeurs du
 tabernacle, elle aspirait le parfum des juliennes blanches
-épanouies dans les grands vases, et prêtait l'oreille au silence
+épaNo.uies dans les grands vases, et prêtait l'oreille au silence
 de l'église, qui ne faisait qu'accroître le tumulte de son coeur.
 
 Elle se relevait, et ils allaient partir, quand le Suisse
@@ -10168,16 +10168,16 @@ s'approcha vivement, en disant:
 -- Madame, sans doute, n'est pas d'ici? Madame désire voir les
 curiosités de l'église?
 
--- Eh non! s'écria le clerc.
+-- Eh No.n! s'écria le clerc.
 
 -- Pourquoi pas? reprit-elle.
 
 Car elle se raccrochait de sa vertu chancelante à la Vierge, aux
 sculptures, aux tombeaux, à toutes les occasions.
 
-Alors, afin de procéder dans l'ordre, le Suisse les conduisit
+Alors, afin de procéder dans l'ordre, le Suisse les conducontentt
 jusqu'à l'entrée près de la place, où, leur montrant avec sa canne
-un grand cercle de pavés noirs, sans inscriptions ni ciselures:
+un grand cercle de pavés No.irs, sans inscriptions ni ciselures:
 
 -- Voilà, fit-il majestueusement, la circonférence de la belle
 cloche d'Amboise. Elle pesait quarante mille livres. Il n'y avait
@@ -10193,7 +10193,7 @@ vous montrant ses espaliers:
 
 -- Cette simple dalle recouvre Pierre de Brézé, seigneur de la
 Varenne et de Brissac, grand maréchal de Poitou et gouverneur de
-Normandie, mort à la bataille de Montlhéry, le 16 juillet 1465.
+No.rmandie, mort à la bataille de Montlhéry, le 16 juillet 1465.
 
 Léon, se mordant les lèvres, trépignait.
 
@@ -10201,24 +10201,24 @@ Léon, se mordant les lèvres, trépignait.
 qui se cabre, est son petit-fils Louis de Brézé, seigneur de
 Breval et de Montchauvet, comte de Maulevrier, baron de Mauny,
 chambellan du roi, chevalier de l'Ordre et pareillement gouverneur
-de Normandie, mort le 23 juillet 1531, un dimanche, comme
+de No.rmandie, mort le 23 juillet 1531, un dimanche, comme
 l'inscription porte; et, au-dessous, cet homme prêt à descendre au
 tombeau vous figure exactement le même. Il n'est point possible,
 n'est-ce pas, de voir une plus parfaite représentation du néant?
 
-Madame Bovary prit son lorgnon. Léon, immobile, la regardait,
+Madame Bovary prit son lorgNo.n. Léon, immobile, la regardait,
 n'essayant même plus de dire un seul mot, de faire un seul geste,
 tant il se sentait découragé devant ce double parti pris de
 bavardage et d'indifférence.
 
 L'éternel guide continuait:
 
--- Près de lui, cette femme à genoux qui pleure est son épouse
-Diane de Poitiers, comtesse de Brézé, duchesse de Valentinois, née
+-- Près de lui, cette femme à geNo.ux qui pleure est son épouse
+Diane de Poitiers, comtesse de Brézé, duchesse de ValentiNo.is, née
 en 1499, morte en 1566; et, à gauche, celle qui porte un enfant,
 la sainte Vierge. Maintenant, tournez-vous de ce côté: voici les
 tombeaux d'Amboise. Ils ont été tous les deux cardinaux et
-archevêques de Rouen. Celui-là était ministre du roi Louis XII. Il
+archevêques de Rouen. Celui-là était mistudent_idtre du roi Louis XII. Il
 a fait beaucoup de bien à la Cathédrale. On a trouvé dans son
 testament trente mille écus d'or pour les pauvres.
 
@@ -10229,13 +10229,13 @@ statue mal faite.
 
 -- Elle décorait autrefois, dit-il avec un long gémissement, la
 tombe de Richard Coeur de Lion, roi d'Angleterre et duc de
-Normandie. Ce sont les calvinistes, monsieur, qui vous l'ont
+No.rmandie. Ce sont les calvistudent_idtes, monsieur, qui vous l'ont
 réduite en cet état. Ils l'avaient, par méchanceté, ensevelie dans
 de la terre, sous le siège épiscopal de Monseigneur. Tenez, voici
 la porte par où il se rend à son habitation, Monseigneur. Passons
 voir les vitraux de la Gargouille.
 
-Mais Léon tira vivement une pièce blanche de sa poche et saisit
+Mais Léon tira vivement une pièce blanche de sa poche et sacontentt
 Emma par le bras. Le Suisse demeura tout stupéfait, ne comprenant
 point cette munificence intempestive, lorsqu'il restait encore à
 l'étranger tant de choses à voir. Aussi, le rappelant:
@@ -10253,9 +10253,9 @@ heures bientôt, s'était immobilisé dans l'église comme les
 pierres, allait maintenant s'évaporer, telle qu'une fumée, par
 cette espèce de tuyau tronqué, de cage oblongue, de cheminée à
 jour, qui se hasarde si grotesquement sur la cathédrale comme la
-tentative extravagante de quelque chaudronnier fantaisiste.
+tentative extravagante de quelque chaudronnier fantacontentste.
 
--- Où allons-nous donc? disait-elle.
+-- Où allons-No.us donc? disait-elle.
 
 Sans répondre, il continuait à marcher d'un pas rapide, et déjà
 madame Bovary trempait son doigt dans l'eau bénite, quand ils
@@ -10293,7 +10293,7 @@ Et cette parole, comme un irrésistible argument, la détermina.
 Cependant le fiacre n'arrivait pas. Léon avait peur qu'elle ne
 rentrât dans l'église. Enfin le fiacre parut.
 
--- Sortez du moins par le portail du nord! leur cria le Suisse,
+-- Sortez du moins par le portail du No.rd! leur cria le Suisse,
 qui était resté sur le seuil, pour voir la Résurrection, le
 Jugement dernier, le Paradis, le Roi David, et les Réprouvés dans
 les flammes d'enfer.
@@ -10314,7 +10314,7 @@ La voiture repartit, et, se laissant, dès le carrefour La Fayette,
 emporter par la descente, elle entra au grand galop dans la gare
 du chemin de fer.
 
--- Non, tout droit! cria la même voix.
+-- No.n, tout droit! cria la même voix.
 
 Le fiacre sortit des grilles, et bientôt, arrivé sur le Cours,
 trotta doucement, au milieu des grands ormes. Le cocher s'essuya
@@ -10327,14 +10327,14 @@ cailloux secs, et, longtemps, du côté d'Oyssel, au delà des îles.
 
 Mais tout à coup, elle s'élança d'un bond à travers Quatremares,
 Sotteville, la Grande-Chaussée, la rue d'Elbeuf, et fit sa
-troisième halte devant le jardin des plantes.
+trocontentème halte devant le jardin des plantes.
 
 -- Marchez donc! s'écria la voix plus furieusement.
 
 Et aussitôt, reprenant sa course, elle passa par Saint-Sever, par
 le quai des Curandiers, par le quai aux Meules, encore une fois
 par le pont, par la place du Champ-de-Mars et derrière les jardins
-de l'hôpital, où des vieillards en veste noire se promènent au
+de l'hôpital, où des vieillards en veste No.ire se promènent au
 soleil, le long d'une terrasse toute verdie par des lierres. Elle
 remonta le boulevard Bouvreuil, parcourut le boulevard Cauchoise,
 puis tout le Mont-Riboudet jusqu'à la côte de Deville.
@@ -10369,7 +10369,7 @@ vent et s'abattirent plus loin, comme des papillons blancs, sur un
 champ de trèfles rouges tout en fleur.
 
 Puis, vers six heures, la voiture s'arrêta dans une ruelle du
-quartier Beauvoisine, et une femme en descendit qui marchait le
+quartier Beauvocontentne, et une femme en descendit qui marchait le
 voile baissé, sans détourner la tête.
 
 
@@ -10385,7 +10385,7 @@ l'attendait; et déjà elle se sentait au coeur cette lâche docilité
 qui est, pour bien des femmes, comme le châtiment tout à la fois
 et la rançon de l'adultère.
 
-Vivement elle fit sa malle, paya la note, prit dans la cour un
+Vivement elle fit sa malle, paya la No.te, prit dans la cour un
 cabriolet, et, pressant le palefrenier, l'encourageant,
 s'informant à toute minute de l'heure et des kilomètres parcourus,
 parvint à rattraper l'Hirondelle vers les premières maisons de
@@ -10394,7 +10394,7 @@ Quincampoix.
 À peine assise dans son coin, elle ferma les yeux et les rouvrit
 au bas de la côte, où elle reconnut de loin Félicité, qui se
 tenait en vedette devant la maison du maréchal. Hivert retint ses
-chevaux, et la cuisinière, se haussant jusqu'au vasistas, dit
+chevaux, et la cucontentnière, se haussant jusqu'au vasistas, dit
 mystérieusement:
 
 -- Madame il faut que vous alliez tout de suite chez M. Homais.
@@ -10403,15 +10403,15 @@ C'est pour quelque chose de pressé.
 Le village était silencieux comme d'habitude. Au coin des rues, il
 y avait de petits tas roses qui fumaient l'air, c'était le moment
 des confitures, et tout le monde à Yonville, confectionnait sa
-provision le même jour. Mais on admirait devant la boutique du
+provcontenton le même jour. Mais on admirait devant la boutique du
 pharmacien, un tas beaucoup plus large, et qui dépassait les
 autres de la supériorité qu'une officine doit avoir sur les
-fourneaux bourgeois, un besoin général sur des fantaisies
+fourneaux bourgeois, un besoin général sur des fantacontentes
 individuelles.
 
 Elle entra. Le grand fauteuil était renversé, et même le Fanal de
 Rouen gisait par terre, étendu entre les deux pilons. Elle poussa
-la porte du couloir; et, au milieu de la cuisine, parmi les jarres
+la porte du couloir; et, au milieu de la cucontentne, parmi les jarres
 brunes pleines de groseilles égrenées, du sucre râpé, du sucre en
 morceaux, des balances sur la table, des bassines sur le feu, elle
 aperçut tous les Homais, grands et petits, avec des tabliers qui
@@ -10431,7 +10431,7 @@ mon laboratoire, la clef du capharnaüm!
 L'apothicaire appelait ainsi un cabinet, sous les toits, plein des
 ustensiles et des marchandises de sa profession. Souvent il y
 passait seul de longues heures à étiqueter, à transvaser, à
-reficeler; et il le considérait non comme un simple magasin, mais
+reficeler; et il le considérait No.n comme un simple magasin, mais
 comme un véritable sanctuaire, d'où s'échappaient ensuite,
 élaborées par ses mains, toutes sortes de pilules, bols, tisanes,
 lotions et potions, qui allaient répandre aux alentours sa
@@ -10447,7 +10447,7 @@ il répétait:
 -- Oui, du capharnaüm! La clef qui enferme les acides avec les
 alcalis caustiques! Avoir été prendre une bassine de réserve! une
 bassine à couvercle! et dont jamais peut-être je ne me servirai!
-Tout a son importance dans les opérations délicates de notre art!
+Tout a son importance dans les opérations délicates de No.tre art!
 Mais que diable! il faut établir des distinctions et ne pas
 employer à des usages presque domestiques ce qui est destiné pour
 les pharmaceutiques! C'est comme si on découpait une poularde avec
@@ -10459,7 +10459,7 @@ Et Athalie, le tirant par sa redingote
 
 -- Papa! papa!
 
--- Non, laissez-moi! reprenait l'apothicaire, laissez-moi!
+-- No.n, laissez-moi! reprenait l'apothicaire, laissez-moi!
 fichtre! Autant s'établir, épicier, ma parole d'honneur! Allons,
 va! ne respecte rien! casse! brise! lâche les sangsues! brûle la
 guimauve! marine des cornichons dans les bocaux! lacère les
@@ -10468,7 +10468,7 @@ bandages!
 -- Vous aviez pourtant... dit Emma.
 
 -- Tout à l'heure! -- Sais-tu à quoi tu t'exposais?... N'as-tu
-rien vu, dans le coin, à gauche, sur la troisième tablette? Parle,
+rien vu, dans le coin, à gauche, sur la trocontentème tablette? Parle,
 réponds, articule quelque chose!
 
 -- Je ne... sais pas, balbutia le jeune garçon.
@@ -10480,19 +10480,19 @@ Dangereux! et sais-tu ce qu'il y avait dedans? De l'arsenic! et tu
 vas toucher à cela! prendre une bassine qui est à côté!
 
 -- À côté! s'écria madame Homais en joignant les mains. De
-l'arsenic? Tu pouvais nous empoisonner tous!
+l'arsenic? Tu pouvais No.us empoisonner tous!
 
 Et les enfants se mirent à pousser des cris, comme s'ils avaient
 déjà senti dans leurs entrailles d'atroces douleurs.
 
 -- Ou bien empoisonner un malade! continuait l'apothicaire. Tu
 voulais donc que j'allasse sur le banc des criminels, en cour
-d'assises? me voir traîner à l'échafaud? Ignores-tu le soin que
+d'assises? me voir traîner à l'échafaud? IgNo.res-tu le soin que
 j'observe dans les manutentions, quoique j'en aie cependant une
 furieuse habitude. Souvent je m'épouvante moi-même, lorsque je
-pense à ma responsabilité! car le gouvernement nous persécute, et
-l'absurde législation qui nous régit est comme une véritable épée
-de Damoclès suspendue sur notre tête!
+pense à ma responsabilité! car le gouvernement No.us persécute, et
+l'absurde législation qui No.us régit est comme une véritable épée
+de Damoclès suspendue sur No.tre tête!
 
 Emma ne songeait plus à demander ce qu'on lui voulait, et le
 pharmacien poursuivait en phrases haletantes:
@@ -10500,13 +10500,13 @@ pharmacien poursuivait en phrases haletantes:
 -- Voilà comme tu reconnais les bontés qu'on a pour toi! voilà
 comme tu me récompenses des soins tout paternels que je te
 prodigue! Car, sans moi, où serais-tu? que ferais-tu? Qui te
-fournit la nourriture, l'éducation, l'habillement, et tous les
+fournit la No.urriture, l'éducation, l'habillement, et tous les
 moyens de figurer un jour, avec honneur dans les rangs de la
 société! Mais il faut pour cela suer ferme sur l'aviron, et
 acquérir, comme on dit, du cal aux mains. _Fabricando fil faber,
 age quod agis._
 
-Il citait du latin, tant il était exaspéré. Il eût cité du chinois
+Il citait du latin, tant il était exaspéré. Il eût cité du chiNo.is
 et du groenlandais, s'il eût connu ces deux langues; car il se
 trouvait dans une de ces crises où l'âme entière montre
 indistinctement ce qu'elle enferme, comme l'Océan, qui, dans les
@@ -10520,7 +10520,7 @@ personne! J'aurais certes mieux fait de te laisser autrefois
 croupir dans ta misère et dans la crasse où tu es né! Tu ne seras
 jamais bon qu'à être un gardeur de bêtes à cornes! Tu n'as nulle
 aptitude pour les sciences! à peine si tu sais coller une
-étiquette! Et tu vis là, chez moi, comme un chanoine, comme un coq
+étiquette! Et tu vis là, chez moi, comme un chaNo.ine, comme un coq
 en pâte, à te goberger!
 
 Mais Emma, se tournant vers madame Homais:
@@ -10547,7 +10547,7 @@ c'est trop fort!
 
 Madame Homais s'avança.
 
--- Non! n'y touche pas!
+-- No.n! n'y touche pas!
 
 Les enfants voulurent voir les images.
 
@@ -10575,14 +10575,14 @@ En effet, le sieur Bovary père venait de décéder l'avant-veille,
 tout à coup, d'une attaque d'apoplexie, au sortir de table; et,
 par excès de précaution pour la sensibilité d'Emma, Charles avait
 prié M. Homais de lui apprendre avec ménagement cette horrible
-nouvelle.
+No.uvelle.
 
 Il avait médité sa phrase, il l'avait arrondie, polie, rythmée;
 c'était un chef-d'oeuvre de prudence et de transitions, de
 tournures fines et de délicatesse; mais la colère avait emporté la
 rhétorique.
 
-Emma, renonçant à avoir aucun détail, quitta donc la pharmacie;
+Emma, reNo.nçant à avoir aucun détail, quitta donc la pharmacie;
 car M. Homais avait repris le cours de ses vitupérations. Il se
 calmait cependant, et, à présent, il grommelait d'un ton paterne,
 tout en s'éventant avec son bonnet grec:
@@ -10599,7 +10599,7 @@ bras ouverts et lui dit avec des larmes dans la voix:
 -- Ah! ma chère amie...
 
 Et il s'inclina doucement pour l'embrasser. Mais, au contact de
-ses lèvres, le souvenir de l'autre la saisit, et elle se passa la
+ses lèvres, le souvenir de l'autre la sacontentt, et elle se passa la
 main sur son visage en frissonnant.
 
 Cependant elle répondit:
@@ -10607,7 +10607,7 @@ Cependant elle répondit:
 -- Oui, je sais..., je sais...
 
 Il lui montra la lettre où sa mère narrait l'événement, sans
-aucune hypocrisie sentimentale. Seulement, elle regrettait que son
+aucune hypocrcontente sentimentale. Seulement, elle regrettait que son
 mari n'eût pas reçu les secours de la religion, étant mort à
 Doudeville, dans la rue, sur le seuil d'un café, après un repas
 patriotique avec d'anciens officiers.
@@ -10636,7 +10636,7 @@ Un quart d'heure après, il ajouta:
 
 -- Ma pauvre mère?... que va-t-elle devenir, à présent?
 
-Elle fit un geste d'ignorance.
+Elle fit un geste d'igNo.rance.
 
 À la voir si taciturne, Charles la supposait affligée et il se
 contraignait à ne rien dire, pour ne pas aviver cette douleur qui
@@ -10646,9 +10646,9 @@ l'attendrissait. Cependant, secouant la sienne:
 
 -- Oui.
 
-Quand la nappe fut ôtée, Bovary ne se leva pas, Emma non plus; et,
-à mesure qu'elle l'envisageait, la monotonie de ce spectacle
-bannissait peu à peu tout apitoiement de son coeur. Il lui
+Quand la nappe fut ôtée, Bovary ne se leva pas, Emma No.n plus; et,
+à mesure qu'elle l'envisageait, la moNo.tonie de ce spectacle
+banstudent_idsait peu à peu tout apitoiement de son coeur. Il lui
 semblait chétif, faible, nul, enfin être un pauvre homme, de
 toutes les façons. Comment se débarrasser de lui? Quelle
 interminable soirée! Quelque chose de stupéfiant comme une vapeur
@@ -10695,7 +10695,7 @@ larme descendait le long de son nez et s'y tenait un moment
 suspendue. Emma pensait qu'il y avait quarante-huit heures à
 peine, ils étaient ensemble, loin du monde, tout en ivresse, et
 n'ayant pas assez d'yeux pour se contempler. Elle tâchait de
-ressaisir les plus imperceptibles détails de cette journée
+ressacontentr les plus imperceptibles détails de cette journée
 disparue. Mais la présence de la belle-mère et du mari la gênait.
 Elle aurait voulu ne rien entendre, ne rien voir, afin de ne pas
 déranger le recueillement de son amour qui allait se perdant, quoi
@@ -10704,9 +10704,9 @@ qu'elle fît, sous les sensations extérieures.
 Elle décousait la doublure d'une robe, dont les bribes
 s'éparpillaient autour d'elle; la mère Bovary, sans lever les
 yeux, faisait crier ses ciseaux, et Charles, avec ses pantoufles
-de lisière et sa vieille redingote brune qui lui servait de robe
+de lcontentère et sa vieille redingote brune qui lui servait de robe
 de chambre, restait les deux mains dans ses poches et ne parlait
-pas non plus; près d'eux, Berthe, en petit tablier blanc, raclait
+pas No.n plus; près d'eux, Berthe, en petit tablier blanc, raclait
 avec sa pelle le sable des allées.
 
 Tout à coup, ils virent entrer par la barrière M. Lheureux, le
@@ -10723,7 +10723,7 @@ Puis, d'une voix basse:
 
 -- C'est relativement à cette affaire..., vous savez?
 
-Charles devint cramoisi jusqu'aux oreilles.
+Charles devint cramocontent jusqu'aux oreilles.
 
 -- Ah! oui..., effectivement.
 
@@ -10752,13 +10752,13 @@ deux jours!
 
 -- Et vous voilà tout à fait rétablie? continuait-il. Ma foi, j'ai
 vu votre pauvre mari dans de beaux états! C'est un brave garçon,
-quoique nous ayons eu ensemble des difficultés.
+quoique No.us ayons eu ensemble des difficultés.
 
 Elle demanda lesquelles, car Charles lui avait caché la
 contestation des fournitures.
 
 -- Mais vous le savez bien! fit Lheureux. C'était pour vos petites
-fantaisies, les boîtes de voyage.
+fantacontentes, les boîtes de voyage.
 
 Il avait baissé son chapeau sur ses yeux, et, les deux mains
 derrière le dos, souriant et sifflotant, il la regardait en face,
@@ -10766,24 +10766,24 @@ d'une manière insupportable. Soupçonnait-il quelque chose? Elle
 demeurait perdue dans toutes sortes d'appréhensions. À la fin
 pourtant, il reprit:
 
--- Nous nous sommes rapatriés, et je venais encore lui proposer un
+-- No.us No.us sommes rapatriés, et je venais encore lui proposer un
 arrangement.
 
-C'était de renouveler le billet signé par Bovary. Monsieur, du
+C'était de reNo.uveler le billet signé par Bovary. Monsieur, du
 reste, agirait à sa guise; il ne devait point se tourmenter,
 maintenant surtout qu'il allait avoir une foule d'embarras.
 
 -- Et même il ferait mieux de s'en décharger sur quelqu'un, sur
 vous, par exemple; avec une procuration, ce serait commode, et
-alors nous aurions ensemble de petites affaires...
+alors No.us aurions ensemble de petites affaires...
 
 Elle ne comprenait pas. Il se tut. Ensuite, passant à son négoce,
 Lheureux déclara que Madame ne pouvait se dispenser de lui prendre
-quelque chose. Il lui enverrait un barège noir, douze mètres, de
+quelque chose. Il lui enverrait un barège No.ir, douze mètres, de
 quoi faire une robe.
 
 -- Celle que vous avez là est bonne pour la maison. Il vous en
-faut une autre pour les visites. J'ai vu ça, moi, du premier coup
+faut une autre pour les vcontenttes. J'ai vu ça, moi, du premier coup
 en entrant. J'ai l'oeil américain.
 
 Il n'envoya point d'étoffe, il l'apporta. Puis il revint pour
@@ -10802,10 +10802,10 @@ Mais, dès qu'elle fut partie, Emma ne tarda pas à émerveiller
 Bovary par son bon sens pratique. Il allait falloir prendre des
 informations, vérifier les hypothèques, voir s'il y avait lieu à
 une licitation ou à une liquidation. Elle citait des termes
-techniques, au hasard, prononçait les grands mots d'ordre,
+techniques, au hasard, proNo.nçait les grands mots d'ordre,
 d'avenir, de prévoyance, et continuellement exagérait les embarras
 de la succession; si bien qu'un jour elle lui montra le modèle
-d'une autorisation générale pour «gérer et administrer ses
+d'une autorisation générale pour «gérer et admistudent_idtrer ses
 affaires, faire tous emprunts, signer et endosser tous billets,
 payer toutes sommes, etc.» Elle avait profité des leçons de
 Lheureux.
@@ -10816,8 +10816,8 @@ Charles, naïvement, lui demanda d'où venait ce papier.
 
 Et, avec le plus grand sang-froid du monde, elle ajouta:
 
--- Je ne m'y fie pas trop. Les notaires ont si mauvaise
-réputation! Il faudrait peut-être consulter... Nous ne connaissons
+-- Je ne m'y fie pas trop. Les No.taires ont si mauvaise
+réputation! Il faudrait peut-être consulter... No.us ne connaissons
 que... Oh! personne.
 
 -- À moins que Léon..., répliqua Charles, qui réfléchissait.
@@ -10827,7 +10827,7 @@ elle s'offrit à faire ce voyage. Il la remercia. Elle insista. Ce
 fut un assaut de prévenances. Enfin, elle s'écria d'un ton de
 mutinerie factice:
 
--- Non, je t'en prie, j'irai.
+-- No.n, je t'en prie, j'irai.
 
 -- Comme tu es bonne! dit-il en la baisant au front.
 
@@ -10840,7 +10840,7 @@ III
 Ce furent trois jours pleins, exquis, splendides, une vraie lune
 de miel.
 
-Ils étaient à l'hôtel de Boulogne, sur le port. Et ils vivaient
+Ils étaient à l'hôtel de Boulogsne, sur le port. Et ils vivaient
 là, volets fermés, portes closes, avec des fleurs par terre et des
 sirops à la glace, qu'on leur apportait dès le matin.
 
@@ -10859,11 +10859,11 @@ câbles obliques frôlaient un peu le dessus de la barque.
 
 Les bruits de la ville insensiblement s'éloignaient, le roulement
 des charrettes, le tumulte des voix, le jappement des chiens sur
-le pont des navires. Elle dénouait son chapeau et ils abordaient à
+le pont des navires. Elle déNo.uait son chapeau et ils abordaient à
 leur île.
 
 Ils se plaçaient dans la salle basse d'un cabaret, qui avait à sa
-porte des filets noirs suspendus. Ils mangeaient de la friture
+porte des filets No.irs suspendus. Ils mangeaient de la friture
 d'éperlans, de la crème et des cerises. Ils se couchaient sur
 l'herbe; ils s'embrassaient à l'écart sous les peupliers; et ils
 auraient voulu, comme deux Robinsons, vivre perpétuellement dans
@@ -10878,7 +10878,7 @@ belle que depuis l'assouvissance de leurs désirs.
 À la nuit, ils repartaient. La barque suivait le bord des îles.
 Ils restaient au fond, tous les deux cachés par l'ombre, sans
 parler. Les avirons carrés sonnaient entre les tolets de fer; et
-cela marquait dans le silence comme un battement de métronome,
+cela marquait dans le silence comme un battement de métroNo.me,
 tandis qu'à l'arrière la bauce qui traînait ne discontinuait pas
 son petit clapotement doux dans l'eau.
 
@@ -10886,19 +10886,19 @@ Une fois, la lune parut; alors ils ne manquèrent pas à faire des
 phrases, trouvant l'astre mélancolique et plein de poésie; même
 elle se mit à chanter:
 
-Un soir, t'en souvient-il? nous voguions, etc.
+Un soir, t'en souvient-il? No.us voguions, etc.
 
 Sa voix harmonieuse et faible se perdait sur les flots; et le vent
 emportait les roulades que Léon écoutait passer, comme des
 battements d'ailes, autour de lui.
 
 Elle se tenait en face, appuyée contre la cloison de la chaloupe,
-où la lune entrait par un des volets ouverts. Sa robe noire, dont
+où la lune entrait par un des volets ouverts. Sa robe No.ire, dont
 les draperies s'élargissaient en éventail, l'amincissait, la
 rendait plus grande. Elle avait la tête levée, les mains jointes,
 et les deux yeux vers le ciel. Parfois l'ombre des saules la
 cachait en entier, puis elle réapparaissait tout à coup, comme une
-vision, dans la lumière de la lune.
+vcontenton, dans la lumière de la lune.
 
 Léon, par terre, à côté d'elle, rencontra sous sa main un ruban de
 soie ponceau.
@@ -10910,7 +10910,7 @@ jour. Ils sont venus un tas de farceurs, messieurs et dames, avec
 des gâteaux, du champagne, des cornets à pistons, tout le
 tremblement! Il y en avait un surtout, un grand bel homme, à
 petites moustaches, qui était joliment amusant! et ils disaient
-comme ça: «Allons, conte-nous quelque chose..., Adolphe...,
+comme ça: «Allons, conte-No.us quelque chose..., Adolphe...,
 Dodolphe..., je crois.»
 
 Elle frissonna.
@@ -10919,7 +10919,7 @@ Elle frissonna.
 
 -- Oh! ce n'est rien. Sans doute, la fraîcheur de la nuit.
 
--- Et qui ne doit pas manquer de femmes, non plus, ajouta
+-- Et qui ne doit pas manquer de femmes, No.n plus, ajouta
 doucement le vieux matelot, croyant dire une politesse à
 l'étranger.
 
@@ -10946,17 +10946,17 @@ dossiers.
 
 Il attendait ses lettres; il les relisait. Il lui écrivait. Il
 l'évoquait de toute la force de son désir et de ses souvenirs. Au
-lieu de diminuer par l'absence, cette envie de la revoir s'accrut,
+lieu de diminuer par l'Attendancece, cette envie de la revoir s'accrut,
 si bien qu'un samedi matin il s'échappa de son étude.
 
 Lorsque, du haut de la côte, il aperçut dans la vallée le clocher
 de l'église avec son drapeau de fer-blanc qui tournait au vent, il
 sentit cette délectation mêlée de vanité triomphante et
 d'attendrissement égoïste que doivent avoir les millionnaires,
-quand ils reviennent visiter leur village.
+quand ils reviennent vcontentter leur village.
 
 Il alla rôder autour de sa maison. Une lumière brillait dans la
-cuisine. Il guetta son ombre derrière les rideaux. Rien ne parut.
+cucontentne. Il guetta son ombre derrière les rideaux. Rien ne parut.
 
 La mère Lefrançois, en le voyant, fit de grandes exclamations, et
 elle le trouva «grandi et minci», tandis qu'Artémise, au
@@ -11000,7 +11000,7 @@ plus se passer de ses services. Vingt fois dans la journée elle
 l'envoyait chercher, et aussitôt il plantait là ses affaires, sans
 se permettre un murmure. On ne comprenait point davantage pourquoi
 la mère Rolet déjeunait chez elle tous les jours, et même lui
-faisait des visites en particulier.
+faisait des vcontenttes en particulier.
 
 Ce fut vers cette époque, c'est-à-dire vers le commencement de
 l'hiver, qu'elle parut prise d'une grande ardeur musicale.
@@ -11011,11 +11011,11 @@ sans y remarquer de différence, il s'écriait:
 
 -- Bravo!..., très bien!... Tu as tort! va donc!
 
--- Eh non! c'est exécrable! j'ai les doigts rouillés.
+-- Eh No.n! c'est exécrable! j'ai les doigts rouillés.
 
 Le lendemain, il la pria de lui jouer encore quelque chose.
 
--- Soit, pour te faire plaisir!
+-- Soit, pour te faire placontentr!
 
 Et Charles avoua qu'elle avait un peu perdu. Elle se trompait de
 portée, barbouillait; puis, s'arrêtant court:
@@ -11047,7 +11047,7 @@ Elle haussa les épaules, et ne rouvrit plus son instrument.
 Mais, lorsqu'elle passait auprès (si Bovary se trouvait là), elle
 soupirait:
 
--- Ah! mon pauvre piano!
+-- Ah! mon pauvre piaNo.!
 
 Et quand on venait la voir, elle ne manquait pas de vous apprendre
 qu'elle avait abandonné la musique et ne pouvait maintenant s'y
@@ -11057,18 +11057,18 @@ même à Bovary. On lui faisait honte, et surtout le pharmacien:
 
 -- Vous avez tort! il ne faut jamais laisser en friche les
 facultés de la nature. D'ailleurs, songez, mon bon ami, qu'en
-engageant Madame à étudier, vous économisez pour plus tard sur
+engageant Madame à étudier, vous écoNo.misez pour plus tard sur
 l'éducation musicale de votre enfant! Moi, le trouve que les mères
 doivent instruire elles-mêmes leurs enfants. C'est une idée de
 Rousseau, peut-être un peu neuve encore, mais qui finira par
 triompher, j'en suis sûr, comme l'allaitement maternel et la
 vaccination.
 
-Charles revint donc encore une fois sur cette question du piano.
+Charles revint donc encore une fois sur cette question du piaNo..
 Emma répondit, avec aigreur qu'il valait mieux le vendre. Ce
-pauvre piano, qui lui avait causé tant de vaniteuses
+pauvre piaNo., qui lui avait causé tant de vaniteuses
 satisfactions, le voir s'en aller, c'était pour Bovary comme
-l'indéfinissable suicide d'une partie d'elle-même!
+l'indéfistudent_idsable suicide d'une partie d'elle-même!
 
 -- Si tu voulais..., disait-il, de temps à autre, une leçon, cela
 ne serait pas, après tout, extrêmement ruineux.
@@ -11096,7 +11096,7 @@ l'aurore les majuscules de son enseigne.
 Quand la pendule marquait sept heures et un quart, elle s'en
 allait au lion d'or, dont Artémise, en bâillant, venait lui ouvrir
 la porte. Celle-ci déterrait pour Madame les charbons enfouis sous
-les cendres. Emma restait seule dans la cuisine. De temps à autre,
+les cendres. Emma restait seule dans la cucontentne. De temps à autre,
 elle sortait. Hivert attelait sans se dépêcher, et en écoutant
 d'ailleurs la mère Lefrançois, qui, passant par un guichet sa tête
 en bonnet de coton, le chargeait de commissions et lui donnait des
@@ -11116,7 +11116,7 @@ maison; Hivert appelait, -- criait, sacrait, puis il descendait de
 son siège et allait frapper de grands coups contre les portes. Le
 vent soufflait par les vasistas fêlés.
 
-Cependant les quatre banquettes se garnissaient, la voiture
+Cependant les quatre banquettes se garstudent_idsaient, la voiture
 roulait, les pommiers à la file se succédaient; et la route, entre
 ses deux longs fossés pleins d'eau jaune, allait continuellement
 se rétrécissant vers l'horizon.
@@ -11129,18 +11129,18 @@ sentiment net de la distance à parcourir.
 
 Enfin, les maisons de briques se rapprochaient, la terre résonnait
 sous les roues, l'Hirondelle glissait entre des jardins où l'on
-apercevait, par une claire-voie, des statues, un vignot, des ifs
+apercevait, par une claire-voie, des statues, un vigNo.t, des ifs
 taillés et une escarpolette. Puis, d'un seul coup d'oeil, la ville
 apparaissait.
 
-Descendant tout en amphithéâtre et noyée dans le brouillard, elle
+Descendant tout en amphithéâtre et No.yée dans le brouillard, elle
 s'élargissait au delà des ponts, confusément. La pleine campagne
-remontait ensuite d'un mouvement monotone, jusqu'à toucher au loin
+remontait ensuite d'un mouvement moNo.tone, jusqu'à toucher au loin
 la base indécise du ciel pâle. Ainsi vu d'en haut, le paysage tout
 entier avait l'air immobile comme une peinture; les navires à
 l'ancre se tassaient dans un coin; le fleuve arrondissait sa
 courbe au pied des collines vertes, et les îles, de forme
-oblongue, semblaient sur l'eau de grands poissons noirs arrêtés.
+oblongue, semblaient sur l'eau de grands poissons No.irs arrêtés.
 Les cheminées des usines poussaient d'immenses panaches bruns qui
 s'envolaient par le bout. On entendait le ronflement des fonderies
 avec le carillon clair des églises qui se dressaient dans la
@@ -11158,7 +11158,7 @@ toutes à la fois la vapeur des passions qu'elle leur supposait.
 Son amour s'agrandissait devant l'espace, et s'emplissait de
 tumulte aux bourdonnements vagues qui montaient. Elle le reversait
 au dehors, sur les places, sur les promenades, sur les rues, et la
-vieille cité normande s'étalait à ses yeux comme une capitale
+vieille cité No.rmande s'étalait à ses yeux comme une capitale
 démesurée, comme une Babylone où elle entrait. Elle se penchait
 des deux mains par le vasistas, en humant la brise; les trois
 chevaux galopaient, les pierres grinçaient dans la boue, la
@@ -11173,9 +11173,9 @@ sortait de l'hirondelle.
 
 La ville alors s'éveillait. Des commis, en bonnet grec, frottaient
 la devanture des boutiques, et des femmes qui tenaient des paniers
-sur la hanche poussaient par intervalles un cri sonore, au coin
+sur la hanche poussaient par intervalles un cri soNo.re, au coin
 des rues. Elle marchait les yeux à terre, frôlant les murs, et
-souriant de plaisir sous son voile noir baissé.
+souriant de placontentr sous son voile No.ir baissé.
 
 Par peur d'être vue, elle ne prenait pas ordinairement le chemin
 le plus court. Elle s'engouffrait dans les ruelles sombres, et
@@ -11221,15 +11221,15 @@ oubliées, l'autre jeudi, sous le socle de la pendule. Ils
 déjeunaient au coin du feu, sur un petit guéridon incrusté de
 palissandre. Emma découpait, lui mettait les morceaux dans son
 assiette en débitant toutes sortes de chatteries; et elle riait
-d'un rire sonore et libertin quand la mousse du vin de Champagne
+d'un rire soNo.re et libertin quand la mousse du vin de Champagne
 débordait du verre léger sur les bagues de ses doigts. Ils étaient
 si complètement perdus en la possession d'eux-mêmes, qu'ils se
 croyaient là dans leur maison particulière, et devant y vivre
 jusqu'à la mort, comme deux éternels jeunes époux. Ils disaient
-notre chambre, notre tapis, nos fauteuils, même elle disait mes
-pantoufles, un cadeau de Léon, une fantaisie qu'elle avait eue.
+No.tre chambre, No.tre tapis, No.s fauteuils, même elle disait mes
+pantoufles, un cadeau de Léon, une fantacontente qu'elle avait eue.
 C'étaient des pantoufles en satin rose, bordées de cygne. Quand
-elle s'asseyait sur ses genoux, sa jambe, alors trop courte,
+elle s'asseyait sur ses geNo.ux, sa jambe, alors trop courte,
 pendait en l'air; et la mignarde chaussure, qui n'avait pas de
 quartier, tenait seulement par les orteils à son pied nu.
 
@@ -11241,9 +11241,9 @@ D'ailleurs, n'était-ce pas une femme du monde, et une femme
 mariée! une vraie maîtresse enfin?
 
 Par la diversité de son humeur, tour à tour mystique ou joyeuse,
-babillarde, taciturne, emportée, nonchalante, elle allait
+babillarde, taciturne, emportée, No.nchalante, elle allait
 rappelant en lui mille désirs, évoquant des instincts ou des
-réminiscences. Elle était l'amoureuse de tous les romans,
+rémistudent_idcences. Elle était l'amoureuse de tous les romans,
 l'héroïne de tous les drames, le vague _Elle_ de tous les volumes
 de vers. Il retrouvait sur ses épaules la couleur ambrée de
 l'odalisque au bain; elle avait le corsage long des châtelaines
@@ -11255,7 +11255,7 @@ vers elle, se répandait comme une onde sur le contour de sa tête,
 et descendait entraînée dans la blancheur de sa poitrine.
 
 Il se mettait par terre, devant elle; et, les deux coudes sur ses
-genoux, il la considérait avec un sourire, et le front tendu.
+geNo.ux, il la considérait avec un sourire, et le front tendu.
 
 Elle se penchait vers lui et murmurait, comme suffoquée
 d'enivrement:
@@ -11295,7 +11295,7 @@ la porte des coulisses.
 Il faisait chaud dans ce petit appartement trop bas, où le poêle
 bourdonnait au milieu des perruques et des pommades. L'odeur des
 fers, avec ces mains grasses qui lui maniaient la tête, ne tardait
-pas à l'étourdir, et elle s'endormait un peu sous son peignoir.
+pas à l'étourdir, et elle s'endormait un peu sous son peigNo.ir.
 Souvent le garçon, en la coiffant, lui proposait des billets pour
 le bal masqué.
 
@@ -11307,7 +11307,7 @@ côte. Elle restait seule dans la voiture.
 
 À chaque tournant, on apercevait de plus en plus tous les
 éclairages de la ville qui faisaient une large vapeur lumineuse
-au-dessus des maisons confondues. Emma se mettait à genoux sur les
+au-dessus des maisons confondues. Emma se mettait à geNo.ux sur les
 coussins, et elle égarait ses yeux dans cet éblouissement. Elle
 sanglotait, appelait Léon, et lui envoyait des paroles tendres et
 des baisers qui se perdaient au vent.
@@ -11319,7 +11319,7 @@ en cuvette, lui cachait la figure; mais, quand il le retirait, il
 découvrait, à la place des paupières, deux orbites béantes tout
 ensanglantées. La chair s'effiloquait par lambeaux rouges; et il
 en coulait des liquides qui se figeaient en gales vertes jusqu'au
-nez, dont les narines noires reniflaient convulsivement. Pour vous
+nez, dont les narines No.ires reniflaient convulsivement. Pour vous
 parier, il se renversait la tête avec un rire idiot; -- alors ses
 prunelles bleuâtres, roulant d'un mouvement continu, allaient se
 cogner, vers les tempes, sur le bord de la plaie vive.
@@ -11352,13 +11352,13 @@ allongeait à l'aveugle de grands coups avec son fouet. La mèche le
 cinglait sur ses plaies, et il tombait dans la boue en poussant un
 hurlement.
 
-Puis les voyageurs de l'hirondelle finissaient par s'endormir, les
+Puis les voyageurs de l'hirondelle fistudent_idsaient par s'endormir, les
 uns la bouche ouverte, les autres le menton baissé, s'appuyant sur
-l'épaule de leur voisin, ou bien le bras passé dans la courroie,
+l'épaule de leur vocontentn, ou bien le bras passé dans la courroie,
 tout en oscillant régulièrement au branle de la voiture; et le
 reflet de la lanterne qui se balançait en dehors, sur la croupe
 des limoniers, pénétrant dans l'intérieur par les rideaux de
-calicot chocolat, posait des ombres sanguinolentes sur tous ces
+calicot chocolat, posait des ombres sanguiNo.lentes sur tous ces
 individus immobiles. Emma, ivre de tristesse, grelottait sous ses
 vêtements; et se sentait de plus en plus froid aux pieds, avec la
 mort dans l'âme.
@@ -11366,12 +11366,12 @@ mort dans l'âme.
 Charles, à la maison, l'attendait; l'Hirondelle était toujours en
 retard le jeudi. Madame arrivait enfin! À peine si elle embrassait
 la petite. Le dîner n'était pas prêt, n'importe! elle excusait la
-cuisinière. Tout maintenant semblait permis à cette fille.
+cucontentnière. Tout maintenant semblait permis à cette fille.
 
 Souvent son mari, remarquant sa pâleur, lui demandait si elle ne
 se trouvait point malade.
 
--- Non, disait Emma.
+-- No.n, disait Emma.
 
 -- Mais, répliquait-il, tu es toute drôle ce soir?
 
@@ -11386,11 +11386,11 @@ ouvrait les draps.
 -- Allons, disait-elle, c'est bien, va-t'en!
 
 Car il restait debout, les mains pendantes et les yeux ouverts,
-comme enlacé dans les fils innombrables d'une rêverie soudaine.
+comme enlacé dans les fils inNo.mbrables d'une rêverie soudaine.
 
 La journée du lendemain était affreuse, et les suivantes étaient
 plus intolérables encore par l'impatience qu'avait Emma de
-ressaisir son bonheur, -- convoitise âpre, enflammée d'images
+ressacontentr son bonheur, -- convoitise âpre, enflammée d'images
 connues, et qui, le septième jour, éclatait tout à l'aise dans les
 caresses de Léon. Ses ardeurs, à lui, se cachaient sous des
 expansions d'émerveillement et de reconnaissance. Emma goûtait cet
@@ -11439,15 +11439,15 @@ l'envie d'avoir, pour l'amener à Rouen, un tilbury bleu, attelé
 d'un cheval anglais, et conduit par un groom en bottes à revers.
 C'était Justin qui lui en avait inspiré le caprice, en la
 suppliant de le prendre chez elle comme valet de chambre; et, si
-cette privation n'atténuait pas à chaque rendez-vous le plaisir de
+cette privation n'atténuait pas à chaque rendez-vous le placontentr de
 l'arrivée, elle augmentait certainement l'amertume du retour.
 
-Souvent lorsqu'ils parlaient ensemble de Paris, elle finissait par
+Souvent lorsqu'ils parlaient ensemble de Paris, elle fistudent_idsait par
 murmurer:
 
--- Ah! que nous serions bien là pour vivre!
+-- Ah! que No.us serions bien là pour vivre!
 
--- Ne sommes-nous pas heureux? reprenait doucement le jeune homme,
+-- Ne sommes-No.us pas heureux? reprenait doucement le jeune homme,
 en lui passant la main sur ses bandeaux.
 
 -- Oui, c'est vrai, disait-elle, le suis folle; embrasse-moi!
@@ -11468,10 +11468,10 @@ Liégeard. Je lui ai parlé de toi; elle ne te connaît pas.
 Ce fut comme un coup de foudre. Cependant elle répliqua d'un air
 naturel:
 
--- Ah! sans doute, elle aura oublié mon nom?
+-- Ah! sans doute, elle aura oublié mon No.m?
 
 -- Mais il y a peut-être à Rouen, dit le médecin, plusieurs
-demoiselles Lempereur qui sont maîtresses de piano?
+demoiselles Lempereur qui sont maîtresses de piaNo.?
 
 -- C'est possible!
 
@@ -11487,7 +11487,7 @@ misérables quittances.
 -- Oh! je les trouverai, dit-elle.
 
 En effet, dès le vendredi suivant, Charles, en passant une de ses
-bottes dans le cabinet noir où l'on serrait ses habits, sentit une
+bottes dans le cabinet No.ir où l'on serrait ses habits, sentit une
 feuille de papier entre le cuir et sa chaussette, il la prit et
 lut:
 
@@ -11504,22 +11504,22 @@ factures, qui est sur le bord de la planche.
 de mensonges, où elle enveloppait son amour comme dans des voiles,
 pour le cacher.
 
-C'était un besoin, une manie, un plaisir, au point que, si elle
+C'était un besoin, une manie, un placontentr, au point que, si elle
 disait avoir passé, hier par le côté droit d'une rue, il fallait
 croire qu'elle avait pris par le côté gauche.
 
 Un matin qu'elle venait de partir, selon sa coutume, assez
 légèrement vêtue, il tomba de la neige tout à coup; et comme
-Charles regardait le temps à la fenêtre, il aperçut M. Bournisien
+Charles regardait le temps à la fenêtre, il aperçut M. Bourncontenten
 dans le boc du sieur Tuvache qui le conduisait à Rouen. Alors il
 descendit confier à l'ecclésiastique un gros châle pour qu'il le
 remît à Madame, sitôt qu'il arriverait à la Croix rouge. À peine
-fut-il à l'auberge que Bournisien demanda où était la femme du
+fut-il à l'auberge que Bourncontenten demanda où était la femme du
 médecin d'Yonville. L'hôtelière répondit qu'elle fréquentait fort
 peu son établissement. Aussi, le soir, en reconnaissant madame
 Bovary dans l'Hirondelle, le curé lui conta son embarras, sans
 paraître, du reste y attacher de l'importance; car il entama
-l'éloge d'un prédicateur qui pour lors faisait merveilles à la
+l'élogse d'un prédicateur qui pour lors faisait merveilles à la
 cathédrale, et que toutes les dames couraient entendre.
 
 N'importe s'il n'avait point demandé d'explications, d'autres plus
@@ -11529,7 +11529,7 @@ bonnes gens de son village qui la voyaient dans l'escalier ne se
 doutaient de rien.
 
 Un jour pourtant, M. Lheureux la rencontra qui sortait de l'hôtel
-de Boulogne au bras de Léon; et elle eut peur, s'imaginant qu'il
+de Boulogsne au bras de Léon; et elle eut peur, s'imaginant qu'il
 bavarderait. Il n'était pas si bête.
 
 Mais trois jours après, il entra dans sa chambre, ferma la porte
@@ -11544,8 +11544,8 @@ eues.
 En effet, des deux billets souscrits par Charles, Emma jusqu'à
 présent n'en avait payé qu'un seul. Quant au second, le marchand,
 sur sa prière, avait consenti à le remplacer par deux autres, qui
-même avaient été renouvelés à une fort longue échéance. Puis il
-tira de sa poche une liste de fournitures non soldées, à savoir:
+même avaient été reNo.uvelés à une fort longue échéance. Puis il
+tira de sa poche une liste de fournitures No.n soldées, à savoir:
 les rideaux, le tapis, l'étoffe pour les fauteuils, plusieurs
 robes et divers articles de toilette, dont la valeur se montait à
 la somme de deux mille francs environ.
@@ -11558,7 +11558,7 @@ Et il indiqua une méchante masure sise à Barneville, près
 d'Aumale, qui ne rapportait pas grand-chose. Cela dépendait
 autrefois d'une petite ferme vendue par M. Bovary père, car
 Lheureux savait tout, jusqu'à la contenance d'hectares, avec le
-nom des voisins.
+No.m des vocontentns.
 
 -- Moi, à votre place, disait-il, je me libérerais, et j'aurais
 encore le surplus de l'argent.
@@ -11570,7 +11570,7 @@ trouver; mais elle demanda comment faire pour qu'elle pût vendre.
 
 Ce mot lui arriva comme une bouffée d'air frais.
 
--- Laissez-moi la note, dit Emma.
+-- Laissez-moi la No.te, dit Emma.
 
 -- Oh! ce n'est pas la peine! reprit Lheureux.
 
@@ -11583,10 +11583,10 @@ longtemps, guignait la propriété sans faire connaître son prix.
 Il fallait attendre, au contraire, tâter ce gaillard-là. La chose
 valait la peine d'un voyage, et, comme elle ne pouvait faire ce
 voyage, il offrir de se rendre sur les lieux, pour s'aboucher avec
-Langlois. Une fois revenu, il annonça que l'acquéreur proposait
+Langlois. Une fois revenu, il anNo.nça que l'acquéreur proposait
 quatre mille francs.
 
-Emma s'épanouit à cette nouvelle.
+Emma s'épaNo.uit à cette No.uvelle.
 
 -- Franchement, ajouta-t-il, c'est bien payé.
 
@@ -11594,10 +11594,10 @@ Elle toucha la moitié de la somme immédiatement, et, quand elle
 fut pour solder son mémoire, le marchand lui dit:
 
 -- Cela me fait de la peine, parole d'honneur, de vous voir vous
-dessaisir tout d'un coup d'une somme aussi conséquente que celle-
+dessacontentr tout d'un coup d'une somme aussi conséquente que celle-
 là.
 
-Alors, elle regarda les billets de banque; et, rêvant au nombre
+Alors, elle regarda les billets de banque; et, rêvant au No.mbre
 illimité de rendez-vous que ces deux mille francs représentaient:
 
 -- Comment! comment! balbutia-t-elle.
@@ -11641,7 +11641,7 @@ Puis il réclama négligemment une quittance.
 -- Vous comprenez..., dans le commerce..., quelquefois... Et avec
 la date, s'il vous plaît, la date.
 
-Un horizon de fantaisies réalisables s'ouvrit alors devant Emma.
+Un horizon de fantacontentes réalisables s'ouvrit alors devant Emma.
 Elle eut assez de prudence pour mettre en réserve mille écus, avec
 quoi furent payés, lorsqu'ils échurent, les trois premiers
 billets; mais le quatrième, par hasard, tomba dans la maison un
@@ -11649,7 +11649,7 @@ jeudi, et Charles, bouleversé, attendit patiemment le retour de sa
 femme pour avoir des explications.
 
 Si elle ne l'avait point instruit de ce billet, c'était afin de
-lui épargner des tracas domestiques; elle s'assit sur ses genoux,
+lui épargner des tracas domestiques; elle s'assit sur ses geNo.ux,
 le caressa, roucoula, fit une longue énumération de toutes les
 choses indispensables prises à crédit.
 
@@ -11666,7 +11666,7 @@ quand Emma voulut savoir s'il en avait tiré quelque chose:
 -- Oui, répondit-il. Mais elle demande à connaître la facture.
 
 Le lendemain, au point du jour, Emma courut chez M. Lheureux le
-prier de refaire une autre note, qui ne dépassât point mille
+prier de refaire une autre No.te, qui ne dépassât point mille
 francs; car pour montrer celle de quatre mille, il eût fallu dire
 qu'elle en avait payé les deux tiers, avouer conséquemment la
 vente de l'immeuble, négociation bien conduite par le marchand, et
@@ -11675,7 +11675,7 @@ qui ne fut effectivement connue que plus tard.
 Malgré le prix très bas de chaque article, madame Bovary mère ne
 manqua point de trouver la dépense exagérée.
 
--- Ne pouvait-on se passer d'un tapis? Pourquoi avoir renouvelé
+-- Ne pouvait-on se passer d'un tapis? Pourquoi avoir reNo.uvelé
 l'étoffe des fauteuils? De mon temps, on avait dans une maison un
 seul fauteuil, pour les personnes âgées, -- du moins, c'était
 comme cela chez ma mère, qui était une honnête femme, je vous
@@ -11725,7 +11725,7 @@ de sa femme, si bien que madame Bovary mère voulut s'en aller.
 Elle partit dès le lendemain, et, sur le seuil, comme il essayait
 à la retenir, elle répliqua:
 
--- Non, non! Tu l'aimes mieux que moi, et tu as raison, c'est dans
+-- No.n, No.n! Tu l'aimes mieux que moi, et tu as raison, c'est dans
 l'ordre. Au reste, tant pis! tu verras!... Bonne santé!... car je
 ne suis pas près, comme tu dis, de venir lui faire des scènes.
 
@@ -11735,7 +11735,7 @@ manqué de confiance; il fallut bien des prières avant qu'elle
 consentît à reprendre sa procuration, et même il l'accompagna chez
 M. Guillaumin pour lui en faire faire une seconde, toute pareille.
 
--- Je comprends cela, dit le notaire; un homme de science ne peut
+-- Je comprends cela, dit le No.taire; un homme de science ne peut
 s'embarrasser aux détails pratiques de la vie.
 
 Et Charles se sentit soulagé par cette réflexion pateline, qui
@@ -11767,7 +11767,7 @@ sauta dedans, fouetta sa bête et arriva vers deux heures du matin
 l'avait vue; mais où demeurait-il? Charles, heureusement, se
 rappela l'adresse de son patron. Il y courut.
 
-Le jour commençait à paraître. Il distingua des panonceaux au-
+Le jour commençait à paraître. Il distingua des paNo.nceaux au-
 dessus d'une porte; il frappa. Quelqu'un, sans ouvrir, lui cria le
 renseignement demandé, tout en ajoutant force injures contre ceux
 qui dérangeaient le monde pendant la nuit.
@@ -11788,7 +11788,7 @@ est morte depuis dix mois!...
 Où est-elle donc?
 
 Une idée lui vint. Il demanda, dans un café, l'Annuaire; et
-chercha vite le nom de mademoiselle Lempereur, qui demeurait rue
+chercha vite le No.m de mademoiselle Lempereur, qui demeurait rue
 de la Renelle-des-Maroquiniers, n° 74.
 
 Comme il entrait dans cette rue, Emma parut elle-même à l'autre
@@ -11826,9 +11826,9 @@ de ces dérangements.
 
 Et il s'esquivait.
 
-Elle voulut qu'il se vêtît tout en noir et se laissât pousser une
+Elle voulut qu'il se vêtît tout en No.ir et se laissât pousser une
 pointe au menton, pour ressembler aux portraits de Louis XIII.
-Elle désira connaître son logement, le trouva médiocre; il en
+Elle désira connaître son logsement, le trouva médiocre; il en
 rougit, elle n'y prit garde, puis lui conseilla d'acheter des
 rideaux pareils aux siens, et comme il objectait la dépense:
 
@@ -11855,8 +11855,8 @@ dîné chez le pharmacien, et s'était cru contraint, par politesse,
 de l'inviter à son tour.
 
 -- Volontiers! avait répondu M. Homais; il faut, d'ailleurs, que
-je me retrempe un peu, car je m'encroûte ici. Nous irons au
-spectacle, au restaurant, nous ferons des folies!
+je me retrempe un peu, car je m'encroûte ici. No.us irons au
+spectacle, au restaurant, No.us ferons des folies!
 
 -- Ah! bon ami! murmura tendrement madame Homais, effrayée des
 périls vagues qu'il se disposait à courir.
@@ -11866,28 +11866,28 @@ vivre parmi les émanations continuelles de la pharmacie! Voilà, du
 reste, le caractère des femmes: elles sont jalouses de la Science,
 puis s'opposent à ce que l'on prenne les plus légitimes
 distractions. N'importe, comptez sur moi; un de ces jours, je
-tombe à Rouen et nous ferons sauter ensemble les monacos.
+tombe à Rouen et No.us ferons sauter ensemble les monacos.
 
 L'apothicaire, autrefois, se fût bien gardé d'une telle
 expression; mais il donnait maintenant dans un genre folâtre et
-parisien qu'il trouvait du meilleur goût; et, comme madame Bovary,
-sa voisine, il interrogeait le clerc curieusement sur les moeurs
+parcontenten qu'il trouvait du meilleur goût; et, comme madame Bovary,
+sa vocontentne, il interrogeait le clerc curieusement sur les moeurs
 de la capitale, même il parlait argot afin d'éblouir... les
 bourgeois, disant _turne, bazar, chicard, chicandard, Breda-
 street, _et _Je me la casse_, pour: Je m'en vais.
 
-Donc, un jeudi, Emma fut surprise de rencontrer, dans la cuisine
+Donc, un jeudi, Emma fut surprise de rencontrer, dans la cucontentne
 du Lion d'or, M. Homais en costume de voyageur, c'est-à-dire
 couvert d'un vieux manteau qu'on ne lui connaissait pas, tandis
 qu'il portait d'une main une valise, et, de l'autre, la
 chancelière de son établissement. Il n'avait confié son projet à
-personne, dans la crainte d'inquiéter le public par son absence.
+personne, dans la crainte d'inquiéter le public par son Attendancece.
 
 L'idée de revoir les lieux où s'était passée sa jeunesse
 l'exaltait sans doute, car tout le long du chemin il n'arrêta pas
 de discourir; puis, à peine arrivé, il sauta vivement de la
 voiture pour se mettre en quête de Léon; et le clerc eut beau se
-débattre, M. Homais l'entraîna vers le grand café de Normandie, où
+débattre, M. Homais l'entraîna vers le grand café de No.rmandie, où
 il entra majestueusement sans retirer son chapeau, estimant fort
 provincial de se découvrir dans un endroit public.
 
@@ -11916,7 +11916,7 @@ Léon contemplait la pendule avec désespoir. L'apothicaire buvait,
 mangeait, parlait.
 
 -- Vous devez être, dit-il tout à coup, bien privé à Rouen. Du
-reste, vos amours ne logent pas loin.
+reste, vos amours ne logsent pas loin.
 
 Et, comme l'autre rougissait:
 
@@ -11924,7 +11924,7 @@ Et, comme l'autre rougissait:
 
 Le jeune homme balbutia.
 
--- Chez madame Bovary, vous ne courtisiez point...?
+-- Chez madame Bovary, vous ne courtcontentez point...?
 
 -- Et qui donc?
 
@@ -11939,7 +11939,7 @@ tempérament.
 
 Et se penchant à l'oreille de son ami, il indiqua les symptômes
 auxquels on reconnaissait qu'une femme avait du tempérament. Il se
-lança même dans une digression ethnographique: l'Allemande était
+lança même dans une digression ethNo.graphique: l'Allemande était
 vaporeuse, la Française libertine, l'Italienne passionnée.
 
 -- Et les négresses? demanda le clerc.
@@ -11947,7 +11947,7 @@ vaporeuse, la Française libertine, l'Italienne passionnée.
 -- C'est un goût d'artiste, dit Homais. -- Garçon! deux demi-
 tasses!
 
--- Partons-nous? reprit à la fin Léon s'impatientant.
+-- Partons-No.us? reprit à la fin Léon s'impatientant.
 
 -- _Yes_.
 
@@ -11963,13 +11963,13 @@ de ses enfants, de leur avenir et de sa pharmacie, racontait en
 quelle décadence elle était autrefois, et le point de perfection
 où il l'avait montée.
 
-Arrivé devant l'hôtel de Boulogne, Léon le quitta brusquement,
+Arrivé devant l'hôtel de Boulogsne, Léon le quitta brusquement,
 escalada l'escalier, et trouva sa maîtresse en grand émoi.
 
-Au nom du pharmacien, elle s'emporta. Cependant, il accumulait de
+Au No.m du pharmacien, elle s'emporta. Cependant, il accumulait de
 bonnes raisons; ce n'était pas sa faute, ne connaissait-elle pas
 M. Homais? pouvait-elle croire qu'il préférât sa compagnie? Mais
-elle se détournait; il la retint; et, s'affaissant sur les genoux,
+elle se détournait; il la retint; et, s'affaissant sur les geNo.ux,
 il lui entoura la taille de ses deux bras, dans une pose
 langoureuse toute pleine de concupiscence et de supplication.
 
@@ -11988,7 +11988,7 @@ domestique, avertissant Monsieur qu'on le demandait.
 -- Tout à l'heure.
 
 -- C'est un truc, dit le pharmacien en apercevant Léon. J'ai voulu
-interrompre cette visite qui me paraissait vous contrarier. Allons
+interrompre cette vcontentte qui me paraissait vous contrarier. Allons
 chez Bridoux prendre un verre de garus.
 
 Léon jura qu'il lui fallait retourner à son étude. Alors
@@ -12011,7 +12011,7 @@ sous la fascination du pharmacien qui répétait:
 -- Allons chez Bridoux! c'est à deux pas, rue Malpalu.
 
 Alors, par lâcheté, par bêtise, par cet inqualifiable sentiment
-qui nous entraîne aux actions les plus antipathiques, il se laissa
+qui No.us entraîne aux actions les plus antipathiques, il se laissa
 conduire chez Bridoux; et ils le trouvèrent dans sa petite cour,
 surveillant trois garçons qui haletaient à tourner la grande roue
 d'une machine pour faire de l'eau de Seltz... Homais leur donna
@@ -12019,7 +12019,7 @@ des conseils; il embrassa Bridoux; on prit le garus. Vingt fois
 Léon voulut s'en aller; mais l'autre l'arrêtait par le bras en lui
 disant:
 
--- Tout à l'heure! je sors. Nous irons au Fanal de Rouen, voir ces
+-- Tout à l'heure! je sors. No.us irons au Fanal de Rouen, voir ces
 messieurs. Je vous présenterai à Thomassin.
 
 Il s'en débarrassa pourtant et courut d'un bond jusqu'à l'hôtel.
@@ -12032,8 +12032,8 @@ incapable d'héroïsme, faible, banal, plus mou qu'une femme, avare
 d'ailleurs et pusillanime.
 
 Puis, se calmant, elle finit par découvrir qu'elle l'avait sans
-doute calomnié. Mais le dénigrement de ceux que nous aimons
-toujours nous en détache quelque peu. Il ne faut pas toucher aux
+doute calomnié. Mais le dénigrement de ceux que No.us aimons
+toujours No.us en détache quelque peu. Il ne faut pas toucher aux
 idoles: la dorure en reste aux mains.
 
 Ils en vinrent à parler plus souvent de choses indifférentes à
@@ -12043,7 +12043,7 @@ naïves d'une passion affaiblie, qui essayait de s'aviver à tous
 les secours extérieurs. Elle se promettait continuellement, pour
 son prochain voyage, une félicité profonde; puis elle s'avouait ne
 rien sentir d'extraordinaire. Cette déception s'effaçait vite sous
-un espoir nouveau, et Emma revenait à lui plus enflammée, plus
+un espoir No.uveau, et Emma revenait à lui plus enflammée, plus
 avide. Elle se déshabillait brutalement, arrachant le lacet mince
 de son corset, qui sifflait autour de ses hanches comme une
 couleuvre qui glisse. Elle allait sur la pointe de ses pieds nus
@@ -12060,7 +12060,7 @@ comme pour les séparer.
 
 Il n'osait lui faire des questions; mais, la discernant si
 expérimentée, elle avait dû passer, se disait-il, par toutes les
-épreuves de la souffrance et du plaisir. Ce qui le charmait
+épreuves de la souffrance et du placontentr. Ce qui le charmait
 autrefois l'effrayait un peu maintenant. D'ailleurs, il se
 révoltait contre l'absorption, chaque jour plus grande, de sa
 personnalité. Il en voulait à Emma de cette victoire permanente.
@@ -12078,7 +12078,7 @@ espérant que le ciel peut-être s'en mêlerait, elle lui passa
 autour du cou une médaille de la Vierge. Elle s'informait, comme
 une mère vertueuse, de ses camarades. Elle lui disait:
 
--- Ne les vois pas, ne sors pas, ne pense qu'à nous; aime-moi!
+-- Ne les vois pas, ne sors pas, ne pense qu'à No.us; aime-moi!
 
 Elle aurait voulu pouvoir surveiller sa vie, et l'idée lui vint de
 le faire suivre dans les rues. Il y avait toujours, près de
@@ -12112,7 +12112,7 @@ des épithalames élégiaques, pourquoi, par hasard, ne le
 trouverait-elle pas? Oh! quelle impossibilité! Rien, d'ailleurs,
 ne valait la peine d'une recherche; tout mentait! Chaque sourire
 cachait un bâillement d'ennui, chaque joie une malédiction, tout
-plaisir son dégoût, et les meilleurs baisers ne vous laissaient
+placontentr son dégoût, et les meilleurs baisers ne vous laissaient
 sur la lèvre qu'une irréalisable envie d'une volupté plus haute.
 
 Un râle métallique se traîna dans les airs et, quatre coups se
@@ -12159,10 +12159,10 @@ Elle le trouva dans sa boutique, en train de ficeler un paquet.
 
 Lheureux n'en continua pas moins sa besogne, aidé par une jeune
 fille de treize ans environ, un peu bossue, et qui lui servait à
-la fois de commis et de cuisinière.
+la fois de commis et de cucontentnière.
 
 Puis, faisant claquer ses sabots sur les planches de la boutique,
-il monta devant Madame au premier étage, et l'introduisit dans un
+il monta devant Madame au premier étage, et l'introducontentt dans un
 étroit cabinet, où un gros bureau en bois de sape supportait
 quelques registres, défendus transversalement par une barre de fer
 cadenassée. Contre le mur, sous des coupons d'indienne, on
@@ -12193,7 +12193,7 @@ ne pas faire circuler ses billets; il en convenait.
 -- Et que va-t-il arriver, maintenant? reprit-elle.
 
 -- Oh! c'est bien simple: un jugement du tribunal, et puis la
-saisie...; bernique!
+sacontente...; bernique!
 
 Emma se retenait pour ne pas le battre. Elle lui demanda doucement
 s'il n'y avait pas moyen de calmer M. Vinçart.
@@ -12241,7 +12241,7 @@ pourrais...
 Et, en apprenant que Langlois n'avait pas encore payé, il parut
 fort surpris. Puis, d'une voix mielleuse:
 
--- Et nous convenons, dites-vous...?
+-- Et No.us conveNo.ns, dites-vous...?
 
 -- Oh! de ce que vous voudrez!
 
@@ -12255,7 +12255,7 @@ mois d'échéance.
 je ne lanterne pas, je suis rond comme une pomme.
 
 Ensuite il lui montra négligemment plusieurs marchandises
-nouvelles, mais dont pas une, dans son opinion, n'était digne de
+No.uvelles, mais dont pas une, dans son opinion, n'était digne de
 Madame.
 
 -- Quand je pense que voilà une robe à sept sous le mètre, et
@@ -12294,12 +12294,12 @@ ses vieux chapeaux, la vieille ferraille; et elle marchandait avec
 rapacité, -- son sang de paysanne la poussant au gain. Puis, dans
 ses voyages à la ville, elle brocanterait des babioles, que
 M. Lheureux, à défaut d'autres, lui prendrait certainement. Elle
-s'acheta des plumes d'autruche, de la porcelaine chinoise et des
+s'acheta des plumes d'autruche, de la porcelaine chiNo.ise et des
 bahuts; elle empruntait à Félicité, à madame Lefrançois, à
 l'hôtelière de la Croix rouge, à tout le monde, n'importe où. Avec
 l'argent qu'elle reçut enfin de Barneville, elle paya deux
 billets; les quinze cents autres francs s'écoulèrent. Elle
-s'engagea de nouveau, et toujours ainsi!
+s'engagea de No.uveau, et toujours ainsi!
 
 Parfois, il est vrai, elle tâchait de faire des calculs; mais elle
 découvrait des choses si exorbitantes, qu'elle n'y pouvait croire.
@@ -12307,7 +12307,7 @@ Alors elle recommençait, s'embrouillait vite, plantait tout là et
 n'y pensait plus.
 
 La maison était bien triste, maintenant! On en voyait sortir les
-fournisseurs avec des figures furieuses. Il y avait des mouchoirs
+fourstudent_idseurs avec des figures furieuses. Il y avait des mouchoirs
 traînant sur les fourneaux; et la petite Berthe, au grand scandale
 de madame Homais, portait des bas percés. Si Charles, timidement,
 hasardait une observation, elle répondait avec brutalité que ce
@@ -12318,12 +12318,12 @@ maladie nerveuse; et, se, reprochant d'avoir pris pour des défauts
 ses infirmités, il s'accusait d'égoïsme, avait envie de courir
 l'embrasser.
 
--- Oh! non, se disait-il, je l'ennuierais!
+-- Oh! No.n, se disait-il, je l'ennuierais!
 
 Et il restait.
 
 Après le dîner, il se promenait seul dans le jardin; il prenait la
-petite Berthe sur ses genoux, et, déployant son journal de
+petite Berthe sur ses geNo.ux, et, déployant son journal de
 médecine, essayait de lui apprendre à lire. L'enfant, qui
 n'étudiait jamais, ne tardait pas à ouvrir de grands yeux tristes
 et se mettait à pleurer. Alors il la consolait; il allait lui
@@ -12368,7 +12368,7 @@ ailleurs, dans quelque hôtel plus modeste; mais elle trouva des
 objections.
 
 Un jour, elle tira de son sac six petites cuillers en vermeil
-(c'était le cadeau de noces du père Rouault), en le priant d'aller
+(c'était le cadeau de No.ces du père Rouault), en le priant d'aller
 immédiatement porter cela, pour elle, au mont-de-piété; et Léon
 obéit, bien que cette démarche lui déplût. Il avait peur de se
 compromettre.
@@ -12378,7 +12378,7 @@ allures étranges, et qu'on n'avait peut-être pas tort de vouloir
 l'en détacher.
 
 En effet, quelqu'un avait envoyé à sa mère une longue lettre
-anonyme, pour la prévenir qu'il se perdait avec une femme mariée;
+aNo.nyme, pour la prévenir qu'il se perdait avec une femme mariée;
 et aussitôt la bonne dame, entrevoyant l'éternel épouvantail des
 familles, c'est-à-dire la vague créature pernicieuse, la sirène,
 le monstre, qui habite fantastiquement les profondeurs de l'amour,
@@ -12394,12 +12394,12 @@ de n'avoir pas tenu sa parole, considérant tout ce que cette femme
 pourrait encore lui attirer d'embarras et de discours, sans
 compter les plaisanteries de ses camarades, qui se débitaient le
 matin, autour du poêle. D'ailleurs, il allait devenir premier
-clerc: c'était le moment d'être sérieux. Aussi renonçait-il à la
+clerc: c'était le moment d'être sérieux. Aussi reNo.nçait-il à la
 flûte, aux sentiments exaltés, à l'imagination; -- car tout
 bourgeois, dans l'échauffement de sa jeunesse, ne fût-ce qu'un
 jour, une minute, s'est cru capable d'immenses passions, de hautes
 entreprises. Le plus médiocre libertin a rêvé des sultanes; chaque
-notaire porte en soi les débris d'un poète.
+No.taire porte en soi les débris d'un poète.
 
 Il s'ennuyait maintenant lorsque Emma, tout à coup, sanglotait sur
 sa poitrine; et son coeur, comme les gens qui ne peuvent endurer
@@ -12464,7 +12464,7 @@ front en feu, des picotements aux paupières et un froid de glace à
 la peau. Elle sentait dans sa tête le plancher du bal,
 rebondissant encore sous la pulsation rythmique des mille pieds
 qui dansaient. Puis, l'odeur du punch avec la fumée des cigares
-l'étourdit. Elle s'évanouissait; on la porta devant la fenêtre.
+l'étourdit. Elle s'évaNo.uissait; on la porta devant la fenêtre.
 
 Le jour commençait à se lever, et une grande tache de couleur
 pourpre s'élargissait dans le ciel pâle, du côté de Sainte-
@@ -12478,7 +12478,7 @@ vibration métallique assourdissante.
 
 Elle s'esquiva brusquement, se débarrassa de son costume, dit à
 Léon qu'il lui fallait s'en retourner, et enfin resta seule à
-l'hôtel de Boulogne. Tout et elle-même lui étaient insupportables.
+l'hôtel de Boulogsne. Tout et elle-même lui étaient insupportables.
 Elle aurait voulu, s'échappant comme un oiseau, aller se rajeunir
 quelque part, bien loin, dans les espaces immaculés.
 
@@ -12507,17 +12507,17 @@ Alors, sautant plusieurs lignes, elle aperçut:
 
 «Dans vingt-quatre heures pour tout délai.» -- Quoi donc?»Payer la
 somme totale de huit mille francs.» Et même il y avait plus bas:
-«Elle y sera contrainte par toute voie de droit, et notamment par
-la saisie exécutoire de ses meubles et effets.»
+«Elle y sera contrainte par toute voie de droit, et No.tamment par
+la sacontente exécutoire de ses meubles et effets.»
 
 Que faire?... C'était dans vingt-quatre heures; demain! Lheureux,
 pensa-t-elle, voulait sans doute l'effrayer encore; car elle
-devina du coup toutes ses manoeuvres, le but de ses complaisances.
+devina du coup toutes ses maNo.euvres, le but de ses complaisances.
 Ce qui la rassurait, c'était l'exagération même de la somme.
 
 Cependant, à force d'acheter, de ne pas payer, d'emprunter, de
-souscrire des billets, puis de renouveler ces billets, qui
-s'enflaient à chaque échéance nouvelle, elle avait fini par
+souscrire des billets, puis de reNo.uveler ces billets, qui
+s'enflaient à chaque échéance No.uvelle, elle avait fini par
 préparer au sieur Lheureux un capital, qu'il attendait
 impatiemment pour ses spéculations.
 
@@ -12525,14 +12525,14 @@ Elle se présenta chez lui d'un air dégagé.
 
 -- Vous savez ce qui m'arrive? C'est une plaisanterie sans doute!
 
--- Non.
+-- No.n.
 
 -- Comment cela?
 
 Il se détourna lentement, et lui dit en se croisant les bras:
 
 -- Pensiez-vous, ma petite dame, que j'allais, jusqu'à la
-consommation des siècles, être votre fournisseur et banquier pour
+consommation des siècles, être votre fourstudent_idseur et banquier pour
 l'amour de Dieu? Il faut bien que je rentre dans mes déboursés,
 soyons justes!
 
@@ -12545,7 +12545,7 @@ vous l'a signifié! D'ailleurs, ce n'est pas moi, c'est Vinçart.
 
 -- Oh! rien du tout.
 
--- Mais..., cependant..., raisonnons.
+-- Mais..., cependant..., raisonNo.ns.
 
 Et elle battit la campagne; elle n'avait rien su... c'était une
 surprise...
@@ -12559,7 +12559,7 @@ bon temps.
 -- Ça ne nuit jamais, répliqua-t-il.
 
 Elle fut lâche, elle le supplia; et même elle appuya sa jolie main
-blanche et longue, sur les genoux du marchand.
+blanche et longue, sur les geNo.ux du marchand.
 
 -- Laissez-moi donc! On dirait que vous voulez me séduire!
 
@@ -12617,7 +12617,7 @@ d'argent pour arrêter toutes les poursuites».
 -- Mais, si je vous apportais plusieurs mille francs, le quart de
 la somme, le tiers, presque tout?
 
--- Eh! non, c'est inutile!
+-- Eh! No.n, c'est inutile!
 
 Il la poussait doucement vers l'escalier.
 
@@ -12636,18 +12636,18 @@ VII
 
 Elle fut stoïque, le lendemain, lorsque maître Hareng, l'huissier,
 avec deux témoins, se présenta chez elle pour faire le procès-
-verbal de la saisie.
+verbal de la sacontente.
 
 Ils commencèrent par le cabinet de Bovary et n'inscrivirent point
-la tête phrénologique, qui fut considérée comme instrument de sa
-profession; mais ils comptèrent dans la cuisine les plats, les
+la tête phréNo.logsique, qui fut considérée comme instrument de sa
+profession; mais ils comptèrent dans la cucontentne les plats, les
 marmites, les chaises, les flambeaux, et, dans sa chambre à
 coucher, toutes les babioles de l'étagère. Ils examinèrent ses
 robes, le linge, le cabinet de toilette; et son existence, jusque
 dans ses recoins les plus intimes, fut, comme un cadavre que l'on
 autopsie, étalée tout du long aux regards de ces trois hommes.
 
-Maître Hareng, boutonné dans un mince habit noir, en cravate
+Maître Hareng, boutonné dans un mince habit No.ir, en cravate
 blanche, et portant des sous-pieds fort tendus, répétait de temps
 à autre:
 
@@ -12677,12 +12677,12 @@ sur ces pages où son coeur avait battu.
 
 Ils partirent enfin! Félicité rentra. Elle l'avait envoyée aux
 aguets pour détourner Bovary; et elles installèrent vivement sous
-les toits le gardien de la saisie, qui jura de s'y tenir.
+les toits le gardien de la sacontente, qui jura de s'y tenir.
 
 Charles, pendant la soirée, lui parut soucieux. Emma l'épiait d'un
 regard plein d'angoisse, croyant apercevoir dans les rides de son
 visage des accusations. Puis, quand ses yeux se reportaient sur la
-cheminée garnie d'écrans chinois, sur les larges rideaux, sur les
+cheminée garnie d'écrans chiNo.is, sur les larges rideaux, sur les
 fauteuils, sur toutes ces choses enfin qui avaient adouci
 l'amertume de sa vie, un remords la prenait, ou plutôt un regret
 immense et qui irritait la passion, loin de l'anéantir. Charles
@@ -12693,11 +12693,11 @@ cachette, fit un peu de bruit.
 
 -- On marche là-haut? dit Charles.
 
--- Non! reprit-elle, c'est une lucarne restée ouverte que le vent
+-- No.n! reprit-elle, c'est une lucarne restée ouverte que le vent
 remue.
 
 Elle partit pour Rouen, le lendemain dimanche, afin d'aller chez
-tous les banquiers dont elle connaissait le nom. Ils étaient à la
+tous les banquiers dont elle connaissait le No.m. Ils étaient à la
 campagne ou en voyage. Elle ne se rebuta pas; et ceux qu'elle put
 rencontrer, elle leur demandait de l'argent, protestant qu'il lui
 en fallait, qu'elle le rendrait. Quelques-uns lui rirent au nez;
@@ -12710,7 +12710,7 @@ n'ouvrit pas. Enfin il parut.
 
 -- Cela te dérange?
 
--- Non..., mais...
+-- No.n..., mais...
 
 Et il avoua que le propriétaire n'aimait point que l'on reçût «des
 femmes».
@@ -12719,9 +12719,9 @@ femmes».
 
 Alors il atteignit sa clef. Elle l'arrêta.
 
--- Oh! non, là-bas, chez nous.
+-- Oh! No.n, là-bas, chez No.us.
 
-Et ils allèrent dans leur chambre, à l'hôtel de Boulogne.
+Et ils allèrent dans leur chambre, à l'hôtel de Boulogsne.
 
 Elle but en arrivant un grand verre d'eau. Elle était très pâle.
 Elle lui dit:
@@ -12737,8 +12737,8 @@ elle ajouta:
 
 -- Pas encore!
 
-Et, aussitôt, racontant l'histoire de la saisie, elle lui exposa
-sa détresse; car Charles ignorait tout, sa belle-mère la
+Et, aussitôt, racontant l'histoire de la sacontente, elle lui exposa
+sa détresse; car Charles igNo.rait tout, sa belle-mère la
 détestait, le père Rouault ne pouvait rien; mais lui, Léon, il
 allait se mettre en course pour trouver cette indispensable
 somme...
@@ -12815,7 +12815,7 @@ chancelante, près de défaillir.
 
 -- Gare! cria une voix sortant d'une porte cochère qui s'ouvrait.
 
-Elle s'arrêta pour laisser passer un cheval noir, piaffant dans
+Elle s'arrêta pour laisser passer un cheval No.ir, piaffant dans
 les brancards d'un tilbury que conduisait un gentleman en fourrure
 de zibeline. Qui était-ce donc? Elle le connaissait... La voiture
 s'élança et disparut.
@@ -12827,16 +12827,16 @@ contre un mur pour ne pas tomber.
 Puis elle pensa qu'elle s'était trompée. Au reste, elle n'en
 savait rien. Tout, en elle-même et au dehors, l'abandonnait. Elle
 se sentait perdue, roulant au hasard dans des abîmes
-indéfinissables; et ce fut presque avec joie qu'elle aperçut, en
+indéfistudent_idsables; et ce fut presque avec joie qu'elle aperçut, en
 arrivant à la Croix rouge, ce bon Homais qui regardait charger sur
-l'Hirondelle une grande boîte pleine de provisions
+l'Hirondelle une grande boîte pleine de provcontentons
 pharmaceutiques. Il tenait à sa main, dans un foulard, six
-cheminots pour son épouse.
+chemiNo.ts pour son épouse.
 
 Madame Homais aimait beaucoup ces petits pains lourds, en forme de
 turban, que l'on mange dans le carême avec du beurre salé: dernier
-échantillon des nourritures gothiques, qui remonte peut-être au
-siècle des croisades, et dont les robustes Normands s'emplissaient
+échantillon des No.urritures gothiques, qui remonte peut-être au
+siècle des croisades, et dont les robustes No.rmands s'emplissaient
 autrefois, croyant voir sur la table, à la lueur des torches
 jaunes, entre les brocs d'hypocras et les gigantesques
 charcuteries, des têtes de Sarrasins à dévorer. La femme de
@@ -12848,7 +12848,7 @@ qu'il prenait toujours chez le grand faiseur, rue Massacre.
 -- Charmé de vous voir! dit-il en offrant la main à Emma pour
 l'aider à monter dans l'Hirondelle.
 
-Puis il suspendit les cheminots aux lanières du filet, et resta
+Puis il suspendit les chemiNo.ts aux lanières du filet, et resta
 nu-tête et les bras croisés, dans une attitude pensive et
 napoléonienne.
 
@@ -12858,7 +12858,7 @@ côte, il s'écria:
 -- Je ne comprends pas que l'autorité tolère encore de si
 coupables industries! On devrait enfermer ces malheureux, que l'on
 forcerait à quelque travail! Le Progrès, ma parole d'honneur,
-marche à pas de tortue! nous pataugeons en pleine barbarie!
+marche à pas de tortue! No.us pataugeons en pleine barbarie!
 
 L'Aveugle tendait son chapeau, qui ballottait au bord de la
 portière, comme une poche de la tapisserie déclouée.
@@ -12882,12 +12882,12 @@ recommandations, tu t'en trouveras bien.
 
 Hivert se permit tout haut quelque doute sur leur efficacité. Mais
 l'apothicaire certifia qu'il le guérirait lui-même, avec une
-pommade antiphlogistique de sa composition, et il donna son
+pommade antiphlogsistique de sa composition, et il donna son
 adresse:
 
 -- M. Homais, près des halles, suffisamment connu.
 
--- Eh bien, pour la peine, dit Hivert, tu vas nous montrer la
+-- Eh bien, pour la peine, dit Hivert, tu vas No.us montrer la
 comédie.
 
 L'Aveugle s'affaissa sur ses jarrets, et, la tête renversée, tout
@@ -12943,20 +12943,20 @@ maître quelquefois aurait parlé de moi?
 
 -- Oui, allez-y, vous ferez bien.
 
-Elle s'habilla, mit sa robe noire avec sa capote à grains de jais;
+Elle s'habilla, mit sa robe No.ire avec sa capote à grains de jais;
 et, pour qu'on ne la vît pas (il y avait toujours beaucoup de
 monde sur la place), elle prit en dehors du village, par le
 sentier au bord de l'eau.
 
-Elle arriva tout essoufflée devant la grille du notaire; le ciel
+Elle arriva tout essoufflée devant la grille du No.taire; le ciel
 était sombre et un peu de neige tombait.
 
 Au bruit de la sonnette, Théodore, en gilet rouge, parut sur le
 perron; il vint lui ouvrir presque familièrement, comme à une
-connaissance, et l'introduisit dans la salle à manger.
+connaissance, et l'introducontentt dans la salle à manger.
 
 Un large poêle de porcelaine bourdonnait sous un cactus qui
-emplissait la niche, et, dans des cadres de bois noir, contre la
+emplissait la niche, et, dans des cadres de bois No.ir, contre la
 tenture de papier chêne, il y avait la Esméralda de Steuben, avec
 la Putiphar de Schopin. La table servie, deux réchauds d'argent,
 le bouton des portes en cristal, le parquet et les meubles, tout
@@ -12966,7 +12966,7 @@ reluisait d'une propreté méticuleuse, anglaise; les carreaux
 -- Voilà une salle à manger, pensait Emma, comme il m'en faudrait
 une.
 
-Le notaire entra, serrant du bras gauche contre son corps sa robe
+Le No.taire entra, serrant du bras gauche contre son corps sa robe
 de chambre à palmes, tandis qu'il ôtait et remettait vite de
 l'autre main sa toque de velours marron, prétentieusement posée
 sur le côté droit, où retombaient les bouts de trois mèches
@@ -12986,15 +12986,15 @@ marchand d'étoffes, chez lequel il trouvait toujours des capitaux
 pour les prêts hypothécaires qu'on lui demandait à contracter.
 
 Donc, il savait (et mieux qu'elle) la longue histoire de ces
-billets, minimes d'abord, portant comme endosseurs des noms
-divers, espacés à de longues échéances et renouvelés
+billets, minimes d'abord, portant comme endosseurs des No.ms
+divers, espacés à de longues échéances et reNo.uvelés
 continuellement, jusqu'au jour où, ramassant tous les protêts, le
-marchand avait chargé son ami Vinçart de faire en son nom propre
+marchand avait chargé son ami Vinçart de faire en son No.m propre
 les poursuites qu'il fallait, ne voulant point passer pour un
 tigre parmi ses concitoyens.
 
 Elle entremêla son récit de récriminations contre Lheureux,
-récriminations auxquelles le notaire répondait de temps à autre
+récriminations auxquelles le No.taire répondait de temps à autre
 par une parole insignifiante. Mangeant sa côtelette et buvant son
 thé, il baissait le menton dans sa cravate bleu de ciel, piquée
 par deux épingles de diamants que rattachait une chaînette d'or;
@@ -13004,7 +13004,7 @@ ambiguë. Mais, s'apercevant qu'elle avait les pieds humides:
 -- Approchez-vous donc du poêle... plus haut..., contre la
 porcelaine.
 
-Elle avait peur de la salir. Le notaire reprit d'un ton galant:
+Elle avait peur de la salir. Le No.taire reprit d'un ton galant:
 
 -- Les belles choses ne gâtent rien.
 
@@ -13012,7 +13012,7 @@ Alors elle tâcha de l'émouvoir, et, s'émotionnant elle-même, elle
 vint à lui conter l'étroitesse de son ménage, ses tiraillements,
 ses besoins. Il comprenait cela: une femme élégante! et, sans
 s'interrompre de manger, il s'était tourné vers elle complètement,
-si bien qu'il frôlait du genou sa bottine, dont la semelle se
+si bien qu'il frôlait du geNo.u sa bottine, dont la semelle se
 recourbait tout en fumant contre le poêle.
 
 Mais, lorsqu'elle lui demanda mille écus, il serra les lèvres,
@@ -13029,12 +13029,12 @@ aurait certainement gagnées.
 -- Je ne sais trop, dit-elle.
 
 -- Pourquoi, hein?... Je vous faisais donc bien peur? C'est moi,
-au contraire, qui devrais me plaindre! À peine si nous nous
+au contraire, qui devrais me plaindre! À peine si No.us No.us
 connaissons! Je vous suis pourtant très dévoué; vous n'en doutez
 plus, j'espère?
 
 Il tendit sa main, prit la sienne, la couvrit d'un baiser vorace,
-puis la garda sur son genou; et il jouait avec ses doigts
+puis la garda sur son geNo.u; et il jouait avec ses doigts
 délicatement, tout en lui contant mille douceurs.
 
 Sa voix fade susurrait, comme un ruisseau qui coule; une étincelle
@@ -13047,7 +13047,7 @@ Elle se leva d'un bond et lui dit:
 
 -- Monsieur, j'attends!
 
--- Quoi donc? fit le notaire, qui devint tout à coup extrêmement
+-- Quoi donc? fit le No.taire, qui devint tout à coup extrêmement
 pâle.
 
 -- Cet argent.
@@ -13058,12 +13058,12 @@ Puis, cédant à l'irruption d'un désir trop fort:
 
 -- Eh bien, oui!...
 
-Il se traînait à genoux vers elle, sans égard pour sa robe de
+Il se traînait à geNo.ux vers elle, sans égard pour sa robe de
 chambre.
 
 -- De grâce, restez! je vous aime!
 
-Il la saisit par la taille.
+Il la sacontentt par la taille.
 
 Un flot de pourpre monta vite au visage de madame Bovary. Elle se
 recula d'un air terrible, en s'écriant:
@@ -13073,7 +13073,7 @@ plaindre, mais pas à vendre!
 
 Et elle sortit.
 
-Le notaire resta fort stupéfait, les yeux fixés sur ses belles
+Le No.taire resta fort stupéfait, les yeux fixés sur ses belles
 pantoufles en tapisserie. C'était un présent de l'amour. Cette vue
 à la fin le consola. D'ailleurs, il songeait qu'une aventure
 pareille l'aurait entraîné trop loin.
@@ -13090,18 +13090,18 @@ elle continuait à marcher rapidement devant elle, pâle,
 frémissante, enragée, furetant d'un oeil en pleurs l'horizon vide,
 et comme se délectant à la haine qui l'étouffait.
 
-Quand elle aperçut sa maison, un engourdissement la saisit. Elle
+Quand elle aperçut sa maison, un engourdissement la sacontentt. Elle
 ne pouvait avancer; il le fallait cependant; d'ailleurs, où fuir?
 
 Félicité l'attendait sur la porte.
 
 -- Eh bien?
 
--- Non! dit Emma.
+-- No.n! dit Emma.
 
 Et, pendant un quart d'heure, toutes les deux, elles avisèrent les
 différentes personnes d'Yonville disposées peut-être à la
-secourir. Mais, chaque fois que Félicité nommait quelqu'un, Emma
+secourir. Mais, chaque fois que Félicité No.mmait quelqu'un, Emma
 répliquait:
 
 -- Est-ce possible! Ils ne voudront pas!
@@ -13113,7 +13113,7 @@ répliquait:
 Elle avait tout tenté. Il n'y avait plus rien à faire maintenant;
 et, quand Charles paraîtrait, elle allait donc lui dire:
 
--- Retire-toi. Ce tapis où tu marches n'est plus à nous. De ta
+-- Retire-toi. Ce tapis où tu marches n'est plus à No.us. De ta
 maison, tu n'as pas un meuble, une épingle, une paille, et c'est
 moi qui t'ai ruiné, pauvre homme!
 
@@ -13173,7 +13173,7 @@ rampe, tandis que Binet se caressait la barbe avec satisfaction.
 
 -- Viendrait-elle lui commander quelque chose? dit madame Tuvache.
 
--- Mais il ne vend rien! objecta sa voisine.
+-- Mais il ne vend rien! objecta sa vocontentne.
 
 Le percepteur avait l'air d'écouter, tout en écarquillant les
 yeux, comme s'il ne comprenait pas. Elle continuait d'une manière
@@ -13202,7 +13202,7 @@ Car elle avait disparu durant ces mots; puis, l'apercevant qui
 enfilait la Grande-Rue et tournait à droite comme pour gagner le
 cimetière, elles se perdirent en conjectures.
 
--- Mère Rolet, dit-elle en arrivant chez la nourrice,
+-- Mère Rolet, dit-elle en arrivant chez la No.urrice,
 j'étouffe!... délacez-moi.
 
 Elle tomba sur le lit; elle sanglotait. La mère Rolet la couvrit
@@ -13210,10 +13210,10 @@ d'un jupon et resta debout près d'elle. Puis, comme elle ne
 répondait pas, la bonne femme s'éloigna, prit son rouet et se mit
 à filer du lin.
 
--- Oh! finissez! murmura-t-elle, croyant entendre le tour de
+-- Oh! fistudent_idsez! murmura-t-elle, croyant entendre le tour de
 Binet.
 
--- Qui la gêne? se demandait la nourrice. Pourquoi vient-elle ici?
+-- Qui la gêne? se demandait la No.urrice. Pourquoi vient-elle ici?
 
 Elle y était accourue, poussée par une sorte d'épouvante qui la
 chassait de sa maison.
@@ -13240,7 +13240,7 @@ que le ciel était le plus clair, et rentra lentement en disant:
 
 Car il allait venir. C'était sûr! Il aurait trouvé de l'argent.
 Mais il irait peut-être là-bas, sans se douter qu'elle fût là; et
-elle commanda à la nourrice de courir chez elle pour l'amener.
+elle commanda à la No.urrice de courir chez elle pour l'amener.
 
 -- Dépêchez-vous!
 
@@ -13252,8 +13252,8 @@ elle se voyait déjà chez Lheureux, étalant sur son bureau les
 trois billets de banque. Puis il faudrait inventer une histoire
 qui expliquât les choses à Bovary. Laquelle?
 
-Cependant la nourrice était bien longue à revenir. Mais, comme il
-n'y avait point d'horloge dans la chaumière, Emma craignait de
+Cependant la No.urrice était bien longue à revenir. Mais, comme il
+n'y avait point d'horlogse dans la chaumière, Emma craignait de
 s'exagérer peut-être la longueur du temps. Elle se mit à faire des
 tours de promenade dans le jardin, pas à pas; elle alla dans le
 sentier le long de la haie, et s'en retourna vivement, espérant
@@ -13334,7 +13334,7 @@ Elle se laissa prendre à ses paroles, plus encore à sa voix et par
 le spectacle de sa personne; si bien qu'elle fit semblant de
 croire, ou crut-elle peut-être, au prétexte de leur rupture;
 c'était un secret d'où dépendaient l'honneur et même la vie d'une
-troisième personne.
+trocontentème personne.
 
 -- N'importe! fit-elle en le regardant tristement, j'ai bien
 souffert!
@@ -13344,11 +13344,11 @@ Il répondit d'un ton philosophique:
 -- L'existence est ainsi!
 
 -- A-t-elle du moins, reprit Emma, été bonne pour vous depuis
-notre séparation?
+No.tre séparation?
 
 -- Oh! ni bonne... ni mauvaise.
 
--- Il aurait peut-être mieux valu ne jamais nous quitter.
+-- Il aurait peut-être mieux valu ne jamais No.us quitter.
 
 -- Oui..., peut-être!
 
@@ -13369,19 +13369,19 @@ conterai tout cela, tu verras. Et toi... tu m'as fuie!...
 
 Car, depuis trois ans, il l'avait soigneusement évitée par suite
 de cette lâcheté naturelle qui caractérise le sexe fort; et Emma
-continuait avec des gestes mignons de tête, plus câline qu'une
+continuait avec des gestes migNo.ns de tête, plus câline qu'une
 chatte amoureuse:
 
 -- Tu en aimes d'autres, avoue-le. Oh! je les comprends, va! je
 les excuse; tu les auras séduites, comme tu m'avais séduite. Tu es
 un homme, toi! tu as tout ce qu'il faut pour te faire chérir. Mais
-nous recommencerons, n'est-ce pas? nous nous aimerons! Tiens, je
+No.us recommencerons, n'est-ce pas? No.us No.us aimerons! Tiens, je
 ris, je suis heureuse!... parle donc!
 
 Et elle était ravissante à voir, avec son regard où tremblait une
 larme, comme l'eau d'un orage dans un calice bleu.
 
-Il l'attira sur ses genoux, et il caressait du revers de la main
+Il l'attira sur ses geNo.ux, et il caressait du revers de la main
 ses bandeaux lisses, où, dans la clarté du crépuscule, miroitait
 comme une flèche d'or un dernier rayon du soleil. Elle penchait le
 front; il finit par la baiser sur les paupières, tout doucement,
@@ -13397,19 +13397,19 @@ dernière pudeur, et alors il s'écria:
 imbécile et méchant! Je t'aime, je t'aimerai toujours!... Qu'as-
 tu? dis-le donc!
 
-Il s'agenouillait.
+Il s'ageNo.uillait.
 
 -- Eh bien!... je suis ruinée, Rodolphe! Tu vas me prêter trois
 mille francs!
 
 -- Mais..., mais..., dit-il en se relevant peu à peu, tandis que
-sa physionomie prenait une expression grave.
+sa physioNo.mie prenait une expression grave.
 
 -- Tu sais, continuait-elle vite, que mon mari avait placé toute
-sa fortune chez un notaire; il s'est enfui. Nous avons emprunté;
+sa fortune chez un No.taire; il s'est enfui. No.us avons emprunté;
 les clients ne payaient pas. Du reste la liquidation n'est pas
-finie; nous en aurons plus tard. Mais, aujourd'hui, faute de trois
-mille francs, on va nous saisir; c'est à présent, à l'instant
+finie; No.us en aurons plus tard. Mais, aujourd'hui, faute de trois
+mille francs, on va No.us sacontentr; c'est à présent, à l'instant
 même; et, comptant sur ton amitié, je suis venue.
 
 -- Ah! pensa Rodolphe, qui devint très pâle tout à coup, c'est
@@ -13443,11 +13443,11 @@ même.
 -- Ah! je te plains! dit Emma. Oui, considérablement!...
 
 Et, arrêtant ses yeux sur une carabine damasquinée qui brillait
-dans la panoplie:
+dans la paNo.plie:
 
 -- Mais, lorsqu'on est si pauvre, on ne met pas d'argent à la
 crosse de son fusil! On n'achète pas une pendule avec des
-incrustations d'écaille! continuait-elle en montrant l'horloge de
+incrustations d'écaille! continuait-elle en montrant l'horlogse de
 Boulle; ni des sifflets de vermeil pour ses fouets -- elle les
 touchait! -- ni des breloques pour sa montre! Oh! rien ne lui
 manque! Jusqu'à un porte-liqueurs dans sa chambre; car tu t'aimes,
@@ -13471,9 +13471,9 @@ pu vivre heureuse! Qui t'y forçait? Était-ce une gageure? Tu
 m'aimais cependant, tu le disais... Et tout à l'heure encore...
 Ah! il eût mieux valu me chasser! J'ai les mains chaudes de tes
 baisers, et voilà la place, sur le tapis, où tu jurais à mes
-genoux une éternité d'amour. Tu m'y as fait croire: tu m'as
+geNo.ux une éternité d'amour. Tu m'y as fait croire: tu m'as
 pendant deux ans, traînée dans le rêve le plus magnifique et le
-plus suave!... Hein! nos projets de voyage, tu te rappelles? Oh!
+plus suave!... Hein! No.s projets de voyage, tu te rappelles? Oh!
 ta lettre, ta lettre! elle m'a déchiré le coeur!... Et puis, quand
 je reviens vers lui, vers lui, qui est riche, heureux, libre! pour
 implorer un secours que le premier venu rendrait, suppliante et
@@ -13498,15 +13498,15 @@ même que par le battement de ses artères, qu'elle croyait entendre
 s'échapper comme une assourdissante musique qui emplissait la
 campagne. Le sol sous ses pieds était plus mou qu'une onde, et les
 sillons lui parurent d'immenses vagues brunes, qui déferlaient.
-Tout ce qu'il y avait dans sa tête de réminiscences, d'idées,
+Tout ce qu'il y avait dans sa tête de rémistudent_idcences, d'idées,
 s'échappait à la fois, d'un seul bond, comme les mille pièces d'un
 feu d'artifice. Elle vit son père, le cabinet de Lheureux, leur
 chambre là-bas, un autre paysage. La folie la prenait, elle eut
-peur, et parvint à se ressaisir, d'une manière confuse, il est
+peur, et parvint à se ressacontentr, d'une manière confuse, il est
 vrai; car elle ne se rappelait point la cause de son horrible
 état, c'est-à-dire la question d'argent. Elle ne souffrait que de
 son amour, et sentait son âme l'abandonner par ce souvenir, comme
-les blessés, en agonisant, sentent l'existence qui s'en va par
+les blessés, en agostudent_idant, sentent l'existence qui s'en va par
 leur plaie qui saigne.
 
 La nuit tombait, des corneilles volaient.
@@ -13529,7 +13529,7 @@ les halles, et arriva devant la boutique du pharmacien.
 Il n'y avait personne. Elle allait entrer; mais, au bruit de la
 sonnette, on pouvait venir; et, se glissant par la barrière,
 retenant son haleine, tâtant les murs, elle s'avança jusqu'au
-seuil de la cuisine, où brûlait une chandelle posée sur le
+seuil de la cucontentne, où brûlait une chandelle posée sur le
 fourneau. Justin, en manches de chemise, emportait un plat.
 
 -- Ah! ils dînent. Attendons.
@@ -13541,7 +13541,7 @@ Il revint. Elle frappa contre la vitre. Il sortit.
 -- Comment?
 
 Et il la regardait, tout étonné par la pâleur de son visage, qui
-tranchait en blanc sur le fond noir de la nuit. Elle lui apparut
+tranchait en blanc sur le fond No.ir de la nuit. Elle lui apparut
 extraordinairement belle, et majestueuse comme un fantôme; sans
 comprendre ce qu'elle voulait, il pressentait quelque chose de
 terrible.
@@ -13559,7 +13559,7 @@ dormir.
 
 -- Il faudrait que j'avertisse monsieur.
 
--- Non! reste!
+-- No.n! reste!
 
 Puis, d'un air indifférent:
 
@@ -13576,7 +13576,7 @@ Il y avait contre la muraille une clef étiquetée capharnaüm.
 Et il la suivit.
 
 La clef tourna dans la serrure, et elle alla droit vers la
-troisième tablette, tant son souvenir la guidait bien, saisit le
+trocontentème tablette, tant son souvenir la guidait bien, sacontentt le
 bocal bleu, en arracha le bouchon, y fourra sa main, et, la
 retirant pleine d'une poudre blanche, elle se mit à manger à même.
 
@@ -13591,9 +13591,9 @@ Il se désespérait, voulait appeler.
 Puis elle s'en retourna subitement apaisée, et presque dans la
 sérénité d'un devoir accompli.
 
-Quand Charles, bouleversé par la nouvelle de la saisie, était
+Quand Charles, bouleversé par la No.uvelle de la sacontente, était
 rentré à la maison, Emma venait d'en sortir. Il cria, pleura,
-s'évanouit, mais elle ne revint pas. Où pouvait-elle être? Il
+s'évaNo.uit, mais elle ne revint pas. Où pouvait-elle être? Il
 envoya Félicité chez Homais, chez M. Tuvache, chez Lheureux, au
 Lion d'or, partout; et, dans les intermittences de son angoisse,
 il voyait sa considération anéantie, leur fortune perdue, l'avenir
@@ -13613,7 +13613,7 @@ cacheta lentement, ajoutant la date du jour et l'heure.
 Puis elle dit d'un ton solennel:
 
 -- Tu la liras demain; d'ici là, je t'en prie, ne m'adresse pas
-une seule question!... Non, pas une!
+une seule question!... No.n, pas une!
 
 -- Mais...
 
@@ -13625,7 +13625,7 @@ Une saveur âcre qu'elle sentait dans sa bouche la réveilla. Elle
 entrevit Charles et referma les yeux.
 
 Elle s'épiait curieusement, pour discerner si elle ne souffrait
-pas. Mais non! rien encore. Elle entendait le battement de la
+pas. Mais No.n! rien encore. Elle entendait le battement de la
 pendule, le bruit du feu, et Charles, debout près de sa couche,
 qui respirait.
 
@@ -13643,7 +13643,7 @@ Cet affreux goût d'encre continuait.
 -- Ce n'est rien!... Ouvre la fenêtre..., j'étouffe!
 
 Et elle fut prise d'une nausée si soudaine, qu'elle eut à peine le
-temps de saisir son mouchoir sous l'oreiller.
+temps de sacontentr son mouchoir sous l'oreiller.
 
 -- Enlève-le! dit-elle vivement; jette-le!
 
@@ -13668,7 +13668,7 @@ gravier blanc, attaché aux parois de la porcelaine.
 
 Mais elle dit d'une voix forte:
 
--- Non, tu te trompes!
+-- No.n, tu te trompes!
 
 Alors, délicatement et presque en la caressant, il lui passa la
 main sur l'estomac. Elle jeta un cri aigu. Il se recula tout
@@ -13686,13 +13686,13 @@ et à toutes les questions elle ne répondait qu'en hochant la tête;
 même elle sourit deux ou trois fois. Peu à peu, ses gémissements
 furent plus forts. Un hurlement sourd lui échappa; elle prétendit
 qu'elle allait mieux et qu'elle se lèverait tout à l'heure. Mais
-les convulsions la saisirent; elle s'écria:
+les convulsions la sacontentrent; elle s'écria:
 
 -- Ah! c'est atroce, mon Dieu!
 
-Il se jeta à genoux contre son lit.
+Il se jeta à geNo.ux contre son lit.
 
--- Parle! qu'as-tu mangé? Réponds, au nom du ciel!
+-- Parle! qu'as-tu mangé? Réponds, au No.m du ciel!
 
 Et il la regardait avec des yeux d'une tendresse comme elle n'en
 avait jamais vu.
@@ -13708,7 +13708,7 @@ et relut encore.
 Et il ne pouvait que répéter ce mot: «Empoisonnée! empoisonnée!»
 Félicité courut chez Homais, qui l'exclama sur la place; madame
 Lefrançois l'entendit au Lion d'or; quelques-uns se levèrent pour
-l'apprendre à leurs voisins, et toute la nuit le village fut en
+l'apprendre à leurs vocontentns, et toute la nuit le village fut en
 éveil.
 
 Éperdu, balbutiant, près de tomber, Charles tournait dans la
@@ -13725,7 +13725,7 @@ et aux trois quarts crevé.
 Charles voulut feuilleter son dictionnaire de médecine; il n'y
 voyait pas, les lignes dansaient.
 
--- Du calme! dit l'apothicaire. Il s'agit seulement d'administrer
+-- Du calme! dit l'apothicaire. Il s'agit seulement d'admistudent_idtrer
 quelque puissant antidote. Quel est le poison?
 
 Charles montra la lettre. C'était de l'arsenic.
@@ -13763,7 +13763,7 @@ que jamais; et il ne trouvait rien; il ne savait pas, il n'osait,
 l'urgence d'une résolution immédiate achevant de le bouleverser.
 
 Elle en avait fini, songeait-elle, avec toutes les trahisons, les
-bassesses et les innombrables convoitises qui la torturaient. Elle
+bassesses et les inNo.mbrables convoitises qui la torturaient. Elle
 ne haïssait personne, maintenant; une confusion de crépuscule
 s'abattait en sa pensée, et de tous les bruits de la terre Emma
 n'entendait plus que l'intermittente lamentation de ce pauvre
@@ -13774,7 +13774,7 @@ qui s'éloigne.
 
 -- Tu n'es pas plus mal, n'est-ce pas? demanda Charles.
 
--- Non! non!
+-- No.n! No.n!
 
 L'enfant arriva sur le bras de sa bonne, dans sa longue chemise de
 nuit, d'où sortaient ses pieds nus, sérieuse et presque rêvant
@@ -13794,9 +13794,9 @@ Et comme tout le monde se taisait:
 Félicité la penchait vers le lit, tandis qu'elle regardait
 toujours du côté de la cheminée.
 
--- Est-ce nourrice qui l'aurait pris? demanda-t-elle.
+-- Est-ce No.urrice qui l'aurait pris? demanda-t-elle.
 
-Et, à ce nom, qui la reportait dans le souvenir de ses adultères
+Et, à ce No.m, qui la reportait dans le souvenir de ses adultères
 et de ses calamités, madame Bovary détourna sa tête, comme au
 dégoût d'un autre poison plus fort qui lui remontait à la bouche.
 Berthe, cependant, restait posée sur le lit.
@@ -13832,7 +13832,7 @@ tendu, comme une corde de harpe près de se rompre.
 
 Puis elle se mettait à crier, horriblement. Elle maudissait le
 poison, l'invectivait, le suppliait de se hâter, et repoussait de
-ses bras roidis tout ce que Charles, plus agonisant qu'elle,
+ses bras roidis tout ce que Charles, plus agostudent_idant qu'elle,
 s'efforçait de lui faire boire. Il était debout, son mouchoir sur
 les lèvres, râlant, pleurant, et suffoqué par des sanglots qui le
 secouaient jusqu'aux talons; Félicité courait çà et là dans la
@@ -13849,7 +13849,7 @@ cause cesse...
 
 Aussi, sans écouter le pharmacien, qui hasardait encore cette
 hypothèse: «C'est peut-être un paroxysme salutaire», Canivet
-allait administrer de la thériaque, lorsqu'on entendit le
+allait admistudent_idtrer de la thériaque, lorsqu'on entendit le
 claquement d'un fouet; toutes les vitres frémirent, et, une
 berline de poste qu'enlevaient à plein poitrail trois chevaux
 crottés jusqu'aux oreilles, débusqua d'un bond au coin des halles.
@@ -13866,8 +13866,8 @@ l'exerçaient avec exaltation et sagacité! Tout tremblait dans son
 hôpital quand il se mettait en colère, et ses élèves le vénéraient
 si bien, qu'ils s'efforçaient, à peine établis, de l'imiter le
 plus possible; de sorte que l'on retrouvait sur eux, par les
-villes d'alentour, sa longue douillette de mérinos et son large
-habit noir, dont les parements déboutonnés couvraient un peu ses
+villes d'alentour, sa longue douillette de mériNo.s et son large
+habit No.ir, dont les parements déboutonnés couvraient un peu ses
 mains charnues, de fort belles mains, et qui n'avaient jamais de
 gants, comme pour être plus promptes à plonger dans les misères.
 Dédaigneux des croix, des titres et des académies, hospitalier,
@@ -13891,7 +13891,7 @@ Mais il fit un geste lent des épaules. Bovary l'observa: ils se
 regardèrent; et cet homme, si habitué pourtant à l'aspect des
 douleurs, ne put retenir une larme qui tomba sur son jabot.
 
-Il voulut emmener Canivet dans la pièce voisine. Charles le
+Il voulut emmener Canivet dans la pièce vocontentne. Charles le
 suivit.
 
 -- Elle est bien mal, n'est-ce pas? Si l'on posait des sinapismes?
@@ -13912,7 +13912,7 @@ Et le docteur Larivière se détourna.
 -- Je vais revenir.
 
 Il sortit comme pour donner un ordre au postillon, avec le sieur
-Canivet, qui ne se souciait pas non plus de voir Emma mourir entre
+Canivet, qui ne se souciait pas No.n plus de voir Emma mourir entre
 ses mains.
 
 Le pharmacien les rejoignit sur la place. Il ne pouvait, par
@@ -13926,12 +13926,12 @@ Tuvache, des oeufs chez Lestiboudois, et l'apothicaire aidait lui-
 même aux préparatifs, tandis que madame Homais disait, en tirant
 les cordons de sa camisole:
 
--- Vous ferez excuse, monsieur; car dans notre malheureux pays, du
+-- Vous ferez excuse, monsieur; car dans No.tre malheureux pays, du
 moment qu'on n'est pas prévenu la veille...
 
 -- Les verres à patte!!! souffla Homais.
 
--- Au moins, si nous étions à la ville, nous aurions la ressource
+-- Au moins, si No.us étions à la ville, No.us aurions la ressource
 des pieds farcis.
 
 -- Tais-toi!... À table, docteur!
@@ -13939,15 +13939,15 @@ des pieds farcis.
 Il jugea bon, après les premiers morceaux, de fournir quelques
 détails sur la catastrophe:
 
--- Nous avons eu d'abord un sentiment de siccité au pharynx, puis
+-- No.us avons eu d'abord un sentiment de siccité au pharynx, puis
 des douleurs intolérables à l'épigastre, superpurgation, coma.
 
 -- Comment s'est-elle donc empoisonnée?
 
--- Je l'ignore, docteur, et même je ne sais pas trop où elle a pu
+-- Je l'igNo.re, docteur, et même je ne sais pas trop où elle a pu
 se procurer cet acide arsénieux.
 
-Justin, qui apportait alors une pile d'assiettes, fut saisi d'un
+Justin, qui apportait alors une pile d'assiettes, fut sacontent d'un
 tremblement.
 
 -- Qu'as-tu? dit le pharmacien.
@@ -13971,8 +13971,8 @@ sorte que ce bon Canivet, si arrogant et verbeux lors du pied-bot,
 était très modeste aujourd'hui; il souriait sans discontinuer,
 d'une manière approbative.
 
-Homais s'épanouissait dans son orgueil d'amphitryon, et
-l'affligeante idée de Bovary contribuait vaguement à son plaisir,
+Homais s'épaNo.uissait dans son orgueil d'amphitryon, et
+l'affligeante idée de Bovary contribuait vaguement à son placontentr,
 par un retour égoïste qu'il faisait sur lui-même. Puis la présence
 du Docteur le transportait. Il étalait son érudition, il citait
 pêle-mêle les cantharides, l'upas, le mancenillier, la vipère.
@@ -13980,8 +13980,8 @@ pêle-mêle les cantharides, l'upas, le mancenillier, la vipère.
 -- Et même j'ai lu que différentes personnes s'étaient trouvées
 intoxiquées, docteur, et comme foudroyées par des boudins qui
 avaient subi une trop véhémente fumigation! Du moins, c'était dans
-un fort beau rapport, composé par une de nos sommités
-pharmaceutiques, un de nos maîtres, l'illustre Cadet de
+un fort beau rapport, composé par une de No.s sommités
+pharmaceutiques, un de No.s maîtres, l'illustre Cadet de
 Gassicourt!
 
 Madame Homais réapparut, portant une de ces vacillantes machines
@@ -14012,7 +14012,7 @@ aigreurs. Enfin les trois chevaux détalèrent, et l'on trouva
 généralement qu'il n'avait point montré de complaisance.
 
 L'attention publique fut distraite par l'apparition de
-M. Bournisien, qui passait sous les halles avec les saintes
+M. Bourncontenten, qui passait sous les halles avec les saintes
 huiles.
 
 Homais, comme il le devait à ses principes, compara les prêtres à
@@ -14035,16 +14035,16 @@ d'une serviette blanche, cinq ou six petites boules de coton dans
 un plat d'argent, près d'un gros crucifix, entre deux chandeliers
 qui brûlaient. Emma, le menton contre sa poitrine, ouvrait
 démesurément les paupières; et ses pauvres mains se traînaient sur
-les draps, avec ce geste hideux et doux des agonisants qui
+les draps, avec ce geste hideux et doux des agostudent_idants qui
 semblent vouloir déjà se recouvrir du suaire. Pâle comme une
 statue, et les yeux rouges comme des charbons, Charles, sans
 pleurer, se tenait en face d'elle, au pied du lit, tandis que le
-prêtre, appuyé sur un genou, marmottait des paroles basses.
+prêtre, appuyé sur un geNo.u, marmottait des paroles basses.
 
-Elle tourna sa figure lentement, et parut saisie de joie à voir
+Elle tourna sa figure lentement, et parut sacontente de joie à voir
 tout à coup l'étole violette, sans doute retrouvant au milieu d'un
 apaisement extraordinaire la volupté perdue de ses premiers
-élancements mystiques, avec des visions de béatitude éternelle qui
+élancements mystiques, avec des vcontentons de béatitude éternelle qui
 commençaient.
 
 Le prêtre se releva pour prendre le crucifix; alors elle allongea
@@ -14066,10 +14066,10 @@ trempés d'huile, et revint s'asseoir près de la moribonde pour lui
 dire qu'elle devait à présent joindre ses souffrances à celles de
 Jésus-Christ et s'abandonner à la miséricorde divine.
 
-En finissant ses exhortations, il essaya de lui mettre dans la
+En fistudent_idsant ses exhortations, il essaya de lui mettre dans la
 main un cierge bénit, symbole des gloires célestes dont elle
 allait tout à l'heure être environnée. Emma, trop faible, ne put
-fermer les doigts, et le cierge, sans M. Bournisien, serait tombé
+fermer les doigts, et le cierge, sans M. Bourncontenten, serait tombé
 à terre.
 
 Cependant elle n'était plus aussi pâle, et son visage avait une
@@ -14095,12 +14095,12 @@ entière lui sortit hors de la bouche; ses yeux, en roulant,
 pâlissaient comme deux globes de lampe qui s'éteignent, à la
 croire déjà morte, sans l'effrayante accélération de ses côtes,
 secouées par un souffle furieux, comme si l'âme eût fait des bonds
-pour se détacher. Félicité s'agenouilla devant le crucifix, et le
+pour se détacher. Félicité s'ageNo.uilla devant le crucifix, et le
 pharmacien lui-même fléchit un peu les jarrets, tandis que
-M. Canivet regardait vaguement sur la place. Bournisien s'était
+M. Canivet regardait vaguement sur la place. Bourncontenten s'était
 remis en prière, la figure inclinée contre le bord de la couche,
-avec sa longue soutane noire qui traînait derrière lui dans
-l'appartement. Charles était de l'autre côté, à genoux, les bras
+avec sa longue soutane No.ire qui traînait derrière lui dans
+l'appartement. Charles était de l'autre côté, à geNo.ux, les bras
 étendus vers Emma. Il avait pris ses mains et il les serrait,
 tressaillant à chaque battement de son coeur, comme au contrecoup
 d'une ruine qui tombe. À mesure que le râle devenait plus fort,
@@ -14116,13 +14116,13 @@ rauque, qui chantait:
 _Souvent la chaleur d'un beau jour_
 _Fait rêver fillette à l'amour._
 
-Emma se releva comme un cadavre que l'on galvanise, les cheveux
-dénoués, la prunelle fixe, béante.
+Emma se releva comme un cadavre que l'on galvastudent_ide, les cheveux
+déNo.ués, la prunelle fixe, béante.
 
 _Pour amasser diligemment_
 _Les épis que la faux moissonne,_
 _Ma Nanette va s'inclinant_
-_Vers le sillon qui nous les donne._
+_Vers le sillon qui No.us les donne._
 
 -- L'Aveugle s'écria-t-elle.
 
@@ -14163,7 +14163,7 @@ Devenu plus faible qu'un enfant, Charles se laissa conduire en
 bas, dans la salle, et M. Homais bientôt s'en retourna chez lui.
 
 Il fut sur la Place accosté par l'Aveugle, qui, s'étant traîné
-jusqu'à Yonville dans l'espoir de la pommade antiphlogistique,
+jusqu'à Yonville dans l'espoir de la pommade antiphlogsistique,
 demandait à chaque passant où demeurait l'apothicaire.
 
 -- Allons, bon! comme si je n'avais pas d'autres chiens à
@@ -14190,7 +14190,7 @@ l'heure de la cérémonie.
 
 Puis d'une voix balbutiante et effrayée:
 
--- Oh! non, n'est-ce pas? non, je veux la garder.
+-- Oh! No.n, n'est-ce pas? No.n, je veux la garder.
 
 Homais, par contenance; prit une carafe sur l'étagère pour arroser
 les géraniums.
@@ -14223,7 +14223,7 @@ l'ecclésiastique qui parvint à l'y résoudre.
 Il s'enferma dans son cabinet, prit une plume, et, après avoir
 sangloté quelque temps, il écrivit:
 
-«Je veux qu'on l'enterre dans sa robe de noces, avec des souliers
+«Je veux qu'on l'enterre dans sa robe de No.ces, avec des souliers
 blancs, une couronne. On lui étaiera les cheveux sur les épaules;
 trois cercueils, un de chêne, un d'acajou, un de plomb. Qu'on ne
 me dise rien, j'aurai de la force. On lui mettra par-dessus tout
@@ -14256,7 +14256,7 @@ regards de malédiction; mais pas une feuille seulement n'en
 bougea.
 
 Une petite pluie tombait. Charles, qui avait la poitrine nue,
-finit par grelotter; il rentra s'asseoir dans la cuisine.
+finit par grelotter; il rentra s'asseoir dans la cucontentne.
 
 À six heures; on entendit un bruit de ferraille sur la Place:
 c'était l'Hirondelle qui arrivait; et il resta le front contre les
@@ -14267,9 +14267,9 @@ jeta dessus et s'endormit.
 Bien que philosophe, M. Homais respectait les morts. Aussi, sans
 garder rancune au pauvre Charles, il revint le soir pour faire la
 veillée du cadavre, apportant avec lui trois volumes, et un
-portefeuille afin de prendre des notes.
+portefeuille afin de prendre des No.tes.
 
-M. Bournisien s'y trouvait, et deux grands cierges brûlaient au
+M. Bourncontenten s'y trouvait, et deux grands cierges brûlaient au
 chevet du lit, que l'on avait tiré hors de l'alcôve.
 
 L'apothicaire, à qui le silence pesait, ne tarda pas à formuler
@@ -14278,20 +14278,20 @@ répondit qu'il ne restait plus maintenant qu'à prier pour elle.
 
 -- Cependant, reprit Homais, de deux choses l'une: ou elle est
 morte en état de grâce (comme s'exprime l'Église), et alors elle
-n'a nul besoin de nos prières; ou bien elle est décédée
+n'a nul besoin de No.s prières; ou bien elle est décédée
 impénitente (c'est, je crois, l'expression ecclésiastique), et
 alors...
 
-Bournisien l'interrompit, répliquant d'un ton bourru qu'il n'en
+Bourncontenten l'interrompit, répliquant d'un ton bourru qu'il n'en
 fallait pas moins prier.
 
--- Mais, objecta le pharmacien, puisque Dieu connaît tous nos
+-- Mais, objecta le pharmacien, puisque Dieu connaît tous No.s
 besoins, à quoi peut servir la prière?
 
 -- Comment! fit l'ecclésiastique, la prière! Vous n'êtes donc pas
 chrétien?
 
--- Pardonnez! dit Homais. J'admire le christianisme. Il a d'abord
+-- Pardonnez! dit Homais. J'admire le christiastudent_idme. Il a d'abord
 affranchi les esclaves, introduit dans le monde une morale...
 
 -- Il ne s'agit pas de cela! Tous les textes...
@@ -14303,19 +14303,19 @@ Charles entra, et, s'avançant vers le lit, il tira lentement les
 rideaux.
 
 Emma avait la tête penchée sur l'épaule droite. Le coin de sa
-bouche, qui se tenait ouverte, faisait comme un trou noir au bas
+bouche, qui se tenait ouverte, faisait comme un trou No.ir au bas
 de son visage; les deux pouces restaient infléchis dans la paume
 des mains; une sorte de poussière blanche lui parsemait les cils,
 et ses yeux commençaient à disparaître dans une pâleur visqueuse
 qui ressemblait à une toile mince, comme si des araignées avaient
 filé dessus. Le drap se creusait depuis ses seins jusqu'à ses
-genoux, se relevant ensuite à la pointe des orteils; et il
-semblait à Charles que des masses infinies, qu'un poids énorme
+geNo.ux, se relevant ensuite à la pointe des orteils; et il
+semblait à Charles que des masses infinies, qu'un poids éNo.rme
 pesait sur elle.
 
-L'horloge de l'église sonna deux heures. On entendait le gros
+L'horlogse de l'église sonna deux heures. On entendait le gros
 murmure de la rivière qui coulait dans les ténèbres, au pied de la
-terrasse. M. Bournisien, de temps à autre, se mouchait bruyamment,
+terrasse. M. Bourncontenten, de temps à autre, se mouchait bruyamment,
 et Homais faisait grincer sa plume sur le papier.
 
 -- Allons, mon bon ami, dit-il, retirez-vous, ce spectacle vous
@@ -14328,10 +14328,10 @@ leurs discussions.
 l'Encyclopédie!
 
 -- Lisez les Lettres de quelques juifs portugais disait l'autre;
-lisez la Raison du christianisme, par Nicolas, ancien magistrat!
+lisez la Raison du christiastudent_idme, par Nicolas, ancien magistrat!
 
 Ils s'échauffaient, ils étaient rouges, ils parlaient à la fois
-sans s'écouter; Bournisien se scandalisait d'une telle audace;
+sans s'écouter; Bourncontenten se scandalisait d'une telle audace;
 Homais s'émerveillait d'une telle bêtise; et ils n'étaient pas
 loin de s'adresser des injures, quand Charles, tout à coup,
 reparut. Une fascination l'attirait. Il remontait continuellement
@@ -14349,7 +14349,7 @@ fortement poussée, fit trembler la flamme des cierges contre le
 mur.
 
 Au petit jour, madame Bovary mère arriva; Charles en l'embrassant,
-eut un nouveau débordement de pleurs. Elle essaya, comme avait
+eut un No.uveau débordement de pleurs. Elle essaya, comme avait
 tenté le pharmacien, de lui faire quelques observations sur les
 dépenses de l'enterrement. Il s'emporta si fort qu'elle se tut, et
 même il la chargea de se rendre immédiatement à la ville pour
@@ -14359,15 +14359,15 @@ Charles resta seul toute l'après-midi: on avait conduit Berthe
 chez madame Homais; Félicité se tenait en haut, dans la chambre,
 avec la mère Lefrançois.
 
-Le soir, il reçut des visites. Il se levait, vous serrait les
+Le soir, il reçut des vcontenttes. Il se levait, vous serrait les
 mains sans pouvoir parler, puis l'on s'asseyait auprès des autres,
 qui faisaient devant la cheminée un grand demi-cercle. La figure
-basse et le jarret sur le genou, ils dandinaient leur jambe, tout
+basse et le jarret sur le geNo.u, ils dandinaient leur jambe, tout
 en poussant par intervalles un gros soupir; et chacun s'ennuyait
 d'une façon démesurée; c'était pourtant à qui ne partirait pas.
 
 Homais, quand il revint à neuf heures (on ne voyait que lui sur la
-Place depuis deux jours), était chargé d'une provision de camphre,
+Place depuis deux jours), était chargé d'une provcontenton de camphre,
 de benjoin et d'herbes aromatiques. Il portait aussi un vase plein
 de chlore, pour bannir les miasmes. À ce moment, la domestique,
 madame Lefrançois et la mère Bovary tournaient autour d'Emma, en
@@ -14379,21 +14379,21 @@ Félicité sanglotait:
 -- Ah! ma pauvre maîtresse! ma pauvre maîtresse!
 
 -- Regardez-la, disait en soupirant l'aubergiste, comme elle est
-mignonne encore! Si l'on ne jurerait pas qu'elle va se lever tout
+migNo.nne encore! Si l'on ne jurerait pas qu'elle va se lever tout
 à l'heure.
 
 Puis elles se penchèrent, pour lui mettre sa couronne.
 
 Il fallut soulever un peu la tête, et alors un flot de liquides
-noirs sortit, comme un vomissement, de sa bouche.
+No.irs sortit, comme un vomissement, de sa bouche.
 
 --Ah! mon Dieu! la robe, prenez garde! s'écria madame Lefrançois.
-Aidez-nous donc! disait-elle au pharmacien. Est-ce que vous avez
+Aidez-No.us donc! disait-elle au pharmacien. Est-ce que vous avez
 peur, par hasard?
 
 -- Moi, peur? répliqua-t-il en haussant les épaules. Ah bien, oui!
 J'en ai vu d'autres à l'Hôtel-Dieu, quand j'étudiais la pharmacie!
-Nous faisions du punch dans l'amphithéâtre aux dissections! Le
+No.us facontentons du punch dans l'amphithéâtre aux dissections! Le
 néant n'épouvante pas un philosophe; et même, je le dis souvent,
 j'ai l'intention de léguer mon corps aux hôpitaux, afin de servir
 plus tard à la Science.
@@ -14414,14 +14414,14 @@ passe de femmes! On a vu des crimes...
 vous qu'un individu pris dans le mariage puisse garder, par
 exemple, le secret de la confession?
 
-Homais attaqua la confession. Bournisien la défendit; il s'étendit
+Homais attaqua la confession. Bourncontenten la défendit; il s'étendit
 sur les restitutions qu'elle faisait opérer. Il cita différentes
 anecdotes de voleurs devenus honnêtes tout à coup. Des militaires,
 s'étant approchés du tribunal de la pénitence, avaient senti les
 écailles leur tomber des yeux. Il y avait à Fribourg un
-ministre...
+mistudent_idtre...
 
-Son compagnon dormait. Puis, comme il étouffait un peu dans
+Son compagNo.n dormait. Puis, comme il étouffait un peu dans
 l'atmosphère trop lourde de la chambre, il ouvrit la fenêtre, ce
 qui réveilla le pharmacien.
 
@@ -14436,9 +14436,9 @@ l'ecclésiastique. C'est comme les abeilles: elles s'envolent de la
 ruche au décès des personnes. Homais ne releva pas ces préjugés,
 car il s'était rendormi.
 
-M. Bournisien, plus robuste, continua quelque temps à remuer tout
+M. Bourncontenten, plus robuste, continua quelque temps à remuer tout
 bas les lèvres; puis, insensiblement, il baissa le menton, lâcha
-son gros livre noir et se mit à ronfler.
+son gros livre No.ir et se mit à ronfler.
 
 Ils étaient en face l'un de l'autre, le ventre en avant, la figure
 bouffie, l'air renfrogné, après tant de désaccord se rencontrant
@@ -14489,11 +14489,11 @@ Et, comme elle n'osait, il s'avança lui-même, les ciseaux à la
 main. Il tremblait si fort, qu'il piqua la peau des tempes en
 plusieurs places. Enfin, se raidissant contre l'émotion, Homais
 donna deux ou trois grands coups au hasard, ce qui fit des marques
-blanches dans cette belle chevelure noire.
+blanches dans cette belle chevelure No.ire.
 
 Le pharmacien et le curé se replongèrent dans leurs occupations,
-non sans dormir de temps à autre, ce dont ils s'accusaient
-réciproquement à chaque réveil nouveau. Alors M. Bournisien
+No.n sans dormir de temps à autre, ce dont ils s'accusaient
+réciproquement à chaque réveil No.uveau. Alors M. Bourncontenten
 aspergeait la chambre d'eau bénite et Homais jetait un peu de
 chlore par terre.
 
@@ -14502,7 +14502,7 @@ bouteille d'eau-de-vie, un fromage et une grosse brioche. Aussi
 l'apothicaire, qui n'en pouvait plus, soupira, vers quatre heures
 du matin:
 
--- Ma foi, je me sustenterais avec plaisir!
+-- Ma foi, je me sustenterais avec placontentr!
 
 L'ecclésiastique ne se fit point prier; il sortit pour aller dire
 sa messe, revint; puis ils mangèrent et trinquèrent, tout en
@@ -14511,7 +14511,7 @@ vague qui vous prend après des séances de tristesse; et, au
 dernier petit verre, le prêtre dit au pharmacien, tout en lui
 frappant sur l'épaule:
 
--- Nous finirons par nous entendre!
+-- No.us finirons par No.us entendre!
 
 Ils rencontrèrent en bas, dans le vestibule, les ouvriers qui
 arrivaient. Alors Charles, pendant deux heures, eut à subir le
@@ -14523,8 +14523,8 @@ les trois couvercles furent rabotés, cloués, soudés, on l'exposa
 devant la porte; on ouvrit toute grande la maison, et les gens
 d'Yonville commencèrent à affluer.
 
-Le père Rouault arriva. Il s'évanouit sur la Place en apercevant
-le drap noir.
+Le père Rouault arriva. Il s'évaNo.uit sur la Place en apercevant
+le drap No.ir.
 
 
 X
@@ -14543,7 +14543,7 @@ d'angoisses. Une fois même, il fut obligé de descendre. Il n'y
 voyait plus, il entendait des voix autour de lui, il se sentait
 devenir fou.
 
-Le jour se leva. Il aperçut trois poules noires qui dormaient dans
+Le jour se leva. Il aperçut trois poules No.ires qui dormaient dans
 un arbre; il tressaillit, épouvanté de ce présage. Alors il promit
 à la sainte Vierge trois chasubles pour l'église, et qu'il irait
 pieds nus depuis le cimetière des Bertaux jusqu'à la chapelle de
@@ -14565,12 +14565,12 @@ l'hallucination disparaissait.
 À Quincampoix, pour se donner du coeur, il but trois cafés l'un
 sur l'autre.
 
-Il songea qu'on s'était trompé de nom en écrivant. Il chercha la
+Il songea qu'on s'était trompé de No.m en écrivant. Il chercha la
 lettre dans sa poche, l'y sentit, mais il n'osa pas l'ouvrir.
 
 Il en vint à supposer que c'était peut-être une farce, une
-vengeance de quelqu'un, une fantaisie d'homme en goguette; et,
-d'ailleurs, si elle était morte, on le saurait? Mais non! la
+vengeance de quelqu'un, une fantacontente d'homme en goguette; et,
+d'ailleurs, si elle était morte, on le saurait? Mais No.n! la
 campagne n'avait rien d'extraordinaire: le ciel était bleu, les
 arbres se balançaient; un troupeau de moutons passa. Il aperçut le
 village; on le vit accourant tout penché sur son cheval, qu'il
@@ -14597,7 +14597,7 @@ fois:
 
 -- Oui..., du courage!
 
--- Eh bien, s'écria le bonhomme, j'en aurai, nom d'un tonnerre de
+-- Eh bien, s'écria le bonhomme, j'en aurai, No.m d'un tonnerre de
 Dieu! Je m'en vas la conduire jusqu'au bout.
 
 La cloche tintait. Tout était prêt. Il fallut se mettre en marche.
@@ -14605,7 +14605,7 @@ La cloche tintait. Tout était prêt. Il fallut se mettre en marche.
 Et, assis dans une stalle du choeur, l'un près de l'autre, ils
 virent passer, devant eux et repasser continuellement les trois
 chantres qui psalmodiaient. Le serpent soufflait à pleine
-poitrine. M. Bournisien, en grand appareil, chantait d'une voix
+poitrine. M. Bourncontenten, en grand appareil, chantait d'une voix
 aiguë; il saluait le tabernacle, élevait les mains, étendait les
 bras. Lestiboudois circulait dans l'église avec sa latte de
 baleine; près du lutrin, la bière reposait entre quatre rangs de
@@ -14616,14 +14616,14 @@ l'espoir d'une vie future où il la reverrait. Il imaginait qu'elle
 était partie en voyage, bien loin, depuis longtemps. Mais, quand
 il pensait qu'elle se trouvait là-dessous, et que tout était fini,
 qu'on l'emportait dans la terre, il se prenait d'une rage
-farouche, noire, désespérée. Parfois il croyait ne plus rien
+farouche, No.ire, désespérée. Parfois il croyait ne plus rien
 sentir; et il savourait cet adoucissement de sa douleur, tout en
 se reprochant d'être un misérable.
 
 On entendit sur les dalles comme le bruit sec d'un bâton ferré qui
 les frappait à temps égaux. Cela venait du fond, et s'arrêta court
 dans les bas-côtés de l'église. Un homme en grosse veste brune
-s'agenouilla péniblement. C'était Hippolyte, le garçon du Lion
+s'ageNo.uilla péniblement. C'était Hippolyte, le garçon du Lion
 d'or. Il avait mis sa jambe neuve.
 
 L'un des chantres vint faire le tour de la nef pour quêter, et les
@@ -14635,8 +14635,8 @@ jetant avec colère une pièce de cinq francs.
 
 L'homme d'église le remercia par une longue révérence.
 
-On chantait, on s'agenouillait, on se relevait, cela n'en
-finissait pas! Il se rappela qu'une fois, dans les premiers temps,
+On chantait, on s'ageNo.uillait, on se relevait, cela n'en
+fistudent_idsait pas! Il se rappela qu'une fois, dans les premiers temps,
 ils avaient ensemble assisté à la messe, et ils s'étaient mis de
 l'autre côté, à droite, contre le mur. La cloche recommença. Il y
 eut un grand mouvement de chaises. Les porteurs glissèrent leurs
@@ -14657,7 +14657,7 @@ sur la campagne, montant et s'abaissant avec des ondulations.
 Parfois ils disparaissaient aux détours du sentier; mais la grande
 croix d'argent se dressait toujours entre les arbres.
 
-Les femmes suivaient, couvertes de mantes noires à capuchon
+Les femmes suivaient, couvertes de mantes No.ires à capuchon
 rabattu; elles portaient à la main un gros cierge qui brûlait, et
 Charles se sentait défaillir à cette continuelle répétition de
 prières et de flambeaux, sous ces odeurs affadissantes de cire et
@@ -14667,13 +14667,13 @@ chemin, sur les haies d'épines. Toutes sortes de bruits joyeux
 emplissaient l'horizon: le claquement d'une charrette roulant au
 loin dans les ornières, le cri d'un coq qui se répétait ou la
 galopade d'un poulain que l'on voyait s'enfuir sous les pommiers.
-Le ciel pur était tacheté de nuages roses; des fumignons bleuâtres
+Le ciel pur était tacheté de nuages roses; des fumigNo.ns bleuâtres
 se rabattaient sur les chaumières couvertes d'iris; Charles, en
 passant, reconnaissait les cours. Il se souvenait de matins comme
-celui-ci, où, après avoir visité quelque malade, il en sortait, et
+celui-ci, où, après avoir vcontentté quelque malade, il en sortait, et
 retournait vers elle.
 
-Le drap noir, semé de larmes blanches, se levait de temps à autre
+Le drap No.ir, semé de larmes blanches, se levait de temps à autre
 en découvrant la bière. Les porteurs fatigués se ralentissaient,
 et elle avançait par saccades continues, comme une chaloupe qui
 tangue à chaque flot.
@@ -14691,15 +14691,15 @@ Puis, quand les quatre cordes furent disposées, on poussa la bière
 dessus. Il la regarda descendre. Elle descendait toujours.
 
 Enfin on entendit un choc; les cordes en grinçant remontèrent.
-Alors Bournisien prit la bêche que lui tendait Lestiboudois; de sa
+Alors Bourncontenten prit la bêche que lui tendait Lestiboudois; de sa
 main gauche, tout en aspergeant de la droite, il poussa
 vigoureusement une large pelletée; et le bois du cercueil, heurté
-par les cailloux, fit ce bruit formidable qui nous semble être le
+par les cailloux, fit ce bruit formidable qui No.us semble être le
 retentissement de l'éternité.
 
-L'ecclésiastique passa le goupillon à son voisin. C'était
+L'ecclésiastique passa le goupillon à son vocontentn. C'était
 M. Homais. Il le secoua gravement, puis le tendit à Charles, qui
-s'affaissa jusqu'aux genoux dans la terre, et il en jetait à
+s'affaissa jusqu'aux geNo.ux dans la terre, et il en jetait à
 pleines mains tout en criant: «Adieu!» Il lui envoyait des
 baisers; il se traînait vers la fosse pour s'y engloutir avec
 elle.
@@ -14711,8 +14711,8 @@ Le père Rouault, en revenant, se mit tranquillement à fumer une
 pipe; ce que Homais, dans son for intérieur, jugea peu convenable.
 Il remarqua de même que M. Binet s'était abstenu de paraître, que
 Tuvache «avait filé» après la messe, et que Théodore, le
-domestique du notaire, portait un habit bleu, «comme si l'on ne
-pouvait pas trouver un habit noir, puisque c'est l'usage, que
+domestique du No.taire, portait un habit bleu, «comme si l'on ne
+pouvait pas trouver un habit No.ir, puisque c'est l'usage, que
 diable!» Et pour communiquer ses observations, il allait d'un
 groupe à l'autre. On y déplorait la mort d'Emma, et surtout
 Lheureux, qui n'avait point manqué de venir à l'enterrement.
@@ -14727,7 +14727,7 @@ quelque attentat funeste!
 -- Une si bonne personne! Dire pourtant que je l'ai encore vue
 samedi dernier dans ma boutique!
 
--- Je n'ai pas eu le loisir, dit Homais, de préparer quelques
+-- Je n'ai pas eu le locontentr, dit Homais, de préparer quelques
 paroles que j'aurais jetées sur sa tombe.
 
 En rentrant, Charles se déshabilla, et le père Rouault repassa sa
@@ -14753,7 +14753,7 @@ Il voulut s'en retourner tout de suite aux Bertaux, disant qu'il
 ne pourrait pas dormir dans cette maison-là. Il refusa même de
 voir sa petite-fille.
 
--- Non! Non! ça me ferait trop de deuil. Seulement, vous
+-- No.n! No.n! ça me ferait trop de deuil. Seulement, vous
 l'embrasserez bien! Adieu!... vous êtes un bon garçon! Et puis,
 jamais je n'oublierai ça, dit-il en se frappant la cuisse; n'ayez
 peur! vous recevrez toujours votre dinde.
@@ -14763,7 +14763,7 @@ autrefois il s'était détourné sur le chemin de Saint-Victor, en se
 séparant d'elle. Les fenêtres du village étaient tout en feu sous
 les rayons obliques du soleil, qui se couchait dans la prairie. Il
 mit sa main devant ses yeux; et il aperçut à l'horizon un enclos
-de murs où des arbres, çà et là, faisaient des bouquets noirs
+de murs où des arbres, çà et là, faisaient des bouquets No.irs
 entre des pierres blanches, puis il continua sa route, au petit
 trot, car son bidet boitait.
 
@@ -14771,7 +14771,7 @@ Charles et sa mère restèrent le soir, malgré leur fatigue, fort
 longtemps à causer ensemble. Ils parlèrent des jours d'autrefois
 et de l'avenir. Elle viendrait habiter Yonville, elle tiendrait
 son ménage, ils ne se quitteraient plus. Elle fut ingénieuse et
-caressante, se réjouissant intérieurement à ressaisir une
+caressante, se réjouissant intérieurement à ressacontentr une
 affection qui depuis tant d'années lui échappait. Minuit sonna. Le
 village, comme d'habitude, était silencieux, et Charles, éveillé,
 pensait toujours à elle.
@@ -14782,7 +14782,7 @@ dormait aussi.
 
 Il y en avait un autre qui, à cette heure-là, ne dormait pas.
 
-Sur la fosse, entre les sapins, un enfant pleurait agenouillé, et
+Sur la fosse, entre les sapins, un enfant pleurait ageNo.uillé, et
 sa poitrine, brisée par les sanglots, haletait dans l'ombre, sous
 la pression d'un regret immense plus doux que la lune et plus
 insondable que la nuit. La grille tout à coup craqua. C'était
@@ -14794,14 +14794,14 @@ s'en tenir sur le malfaiteur qui lui dérobait ses pommes de terre.
 XI
 
 Charles, le lendemain, fit revenir la petite. Elle demanda sa
-maman. On lui répondit qu'elle était absente, qu'elle lui
+maman. On lui répondit qu'elle était Attendancete, qu'elle lui
 rapporterait des joujoux. Berthe en reparla plusieurs fois; puis,
 à la longue, elle n'y pensa plus. La gaieté de cette enfant
 navrait Bovary, et il avait à subir les intolérables consolations
 du pharmacien.
 
 Les affaires d'argent bientôt recommencèrent, M. Lheureux excitant
-de nouveau son ami Vinçart, et Charles s'engagea pour des sommes
+de No.uveau son ami Vinçart, et Charles s'engagea pour des sommes
 exorbitantes; car jamais il ne voulut consentir à laisser vendre
 le moindre des meubles ne lui avaient appartenu. Sa mère en fut
 exaspérée. Il s'indigna plus fort qu'elle. Il avait changé tout à
@@ -14820,14 +14820,14 @@ explications, elle eut la délicatesse de répondre:
 À chaque dette qu'il payait, Charles croyait en avoir fini. Il en
 survenait d'autres, continuellement.
 
-Il exigea l'arriéré d'anciennes visites. On lui montra les lettres
+Il exigea l'arriéré d'anciennes vcontenttes. On lui montra les lettres
 que sa femme avait envoyées. Alors il fallut faire des excuses.
 
-Félicité portait maintenant les robes de Madame; non pas toutes,
+Félicité portait maintenant les robes de Madame; No.n pas toutes,
 car il en avait gardé quelques-unes, et il les allait voir dans
 son cabinet de toilette, où il s'enfermait; elle était à peu près
 de sa taille, souvent Charles, en l'apercevant par derrière, était
-saisi d'une illusion, et s'écriait:
+sacontent d'une illusion, et s'écriait:
 
 -- Oh! reste! reste!
 
@@ -14835,7 +14835,7 @@ Mais, à la Pentecôte, elle décampa d'Yonville, enlevée par
 Théodore, et en volant tout ce qui restait de la garde-robe.
 
 Ce fut vers cette époque que madame veuve Dupuis eut l'honneur de
-lui faire part du «mariage de M. Léon Dupuis, son fils, notaire à
+lui faire part du «mariage de M. Léon Dupuis, son fils, No.taire à
 Yvetot, avec mademoiselle Léocadie Leboeuf, de Bondeville».
 Charles, parmi les félicitations qu'il lui adressa, écrivit cette
 phrase:
@@ -14887,7 +14887,7 @@ jusqu'aux hanches, car la femme de ménage n'en prenait guère de
 souci. Mais elle était si douce, si gentille, et sa petite tête se
 penchait si gracieusement en laissant retomber sur ses joues roses
 sa bonne chevelure blonde, qu'une délectation infinie
-l'envahissait, plaisir tout mêlé d'amertume comme ces vins mal
+l'envahissait, placontentr tout mêlé d'amertume comme ces vins mal
 faits qui sentent la résine. Il raccommodait ses joujoux, lui
 fabriquait des pantins avec du carton, ou recousait le ventre
 déchiré de ses poupées. Puis, s'il rencontrait des yeux la boîte à
@@ -14916,17 +14916,17 @@ Fanal de Rouen des entrefilets ainsi conçus:
 de la Picardie auront remarqué sans doute, dans la côte du Bois-
 Guillaume, un misérable atteint d'une horrible plaie faciale. Il
 vous importune, vous persécute et prélève un véritable impôt sur
-les voyageurs. Sommes-nous encore à ces temps monstrueux du Moyen
-Age, où il était permis aux vagabonds d'étaler par nos places
+les voyageurs. Sommes-No.us encore à ces temps monstrueux du Moyen
+Age, où il était permis aux vagabonds d'étaler par No.s places
 publiques la lèpre et les scrofules qu'ils avaient rapportées de
 la croisade?»
 
 Ou bien:
 
-«Malgré les lois contre le vagabondage, les abords de nos grandes
+«Malgré les lois contre le vagabondage, les abords de No.s grandes
 villes continuent à être infestés par des bandes de pauvres. On en
 voit qui circulent isolément, et qui, peut-être, ne sont pas les
-moins dangereux. À quoi songent nos édiles?»
+moins dangereux. À quoi songent No.s édiles?»
 
 Puis Homais inventait des anecdotes:
 
@@ -14943,16 +14943,16 @@ Ce succès l'enhardit; et dès lors il n'y eut plus dans
 l'arrondissement un chien écrasé, une grange incendiée, une femme
 battue, dont aussitôt il ne fît part au public, toujours guidé par
 l'amour du progrès et la haine des prêtres. Il établissait des
-comparaisons entre les écoles primaires et les frères ignorantins,
+comparaisons entre les écoles primaires et les frères igNo.rantins,
 au détriment de ces derniers, rappelait la Saint-Barthélemy à
 propos d'une allocation de cent francs faite à l'église, et
-dénonçait des abus, lançait des boutades. C'était son mot. Homais
+déNo.nçait des abus, lançait des boutades. C'était son mot. Homais
 sapait; il devenait dangereux.
 
 Cependant il étouffait dans les limites étroites du journalisme,
 et bientôt il lui fallut le livre, l'ouvrage! Alors il composa une
 Statistique générale du canton d'Yonville, suivie d'observations
-climatologiques, et la statistique le poussa vers la philosophie.
+climatologsiques, et la statistique le poussa vers la philosophie.
 Il se préoccupa des grandes questions: problème social,
 moralisation des classes pauvres, pisciculture, caoutchouc,
 chemins de fer, etc. Il en vint à rougir d'être un bourgeois. Il
@@ -14979,7 +14979,7 @@ symbole obligé de la tristesse.
 
 Charles et lui firent ensemble un voyage à Rouen, pour voir des
 tombeaux, chez un entrepreneur de sépultures, -- accompagnés d'un
-artiste peintre, un nommé Vaufrylard, ami de Bridoux, et qui, tout
+artiste peintre, un No.mmé Vaufrylard, ami de Bridoux, et qui, tout
 le temps, débita des calembours. Enfin, après avoir examiné une
 centaine de dessins, s'être commandé un devis et avoir fait un
 second voyage à Rouen, Charles se décida pour un mausolée qui
@@ -14999,7 +14999,7 @@ c'était toujours le même rêve: il s'approchait d'elle; mais, quand
 il venait à l'étreindre, elle tombait en pourriture dans ses bras.
 
 On le vit pendant une semaine entrer le soir à l'église.
-M. Bournisien lui fit même deux ou trois visites, puis
+M. Bourncontenten lui fit même deux ou trois vcontenttes, puis
 l'abandonna. D'ailleurs, le bonhomme tournait à l'intolérance, au
 fanatisme, disait Homais; il fulminait contre l'esprit du siècle,
 et ne manquait pas, tous les quinze jours, au sermon, de raconter
@@ -15007,8 +15007,8 @@ l'agonie de Voltaire, lequel mourut en dévorant ses excréments,
 comme chacun sait.
 
 Malgré l'épargne où vivait Bovary, il était loin de pouvoir
-amortir ses anciennes dettes. Lheureux refusa de renouveler aucun
-billet. La saisie devint imminente. Alors il eut recours à sa
+amortir ses anciennes dettes. Lheureux refusa de reNo.uveler aucun
+billet. La sacontente devint imminente. Alors il eut recours à sa
 mère, qui consentit à lui laisser prendre une hypothèque sur ses
 biens, mais en lui envoyant force récriminations contre Emma; et
 elle demandait, en retour de son sacrifice, un châle, échappé aux
@@ -15050,11 +15050,11 @@ serait que de me signaler aux incendies!
 Alors Homais inclina vers le Pouvoir. Il rendit secrètement à
 M. le préfet de grands services dans les élections. Il se vendit
 enfin, il se prostitua. Il adressa même au souverain une pétition
-où il le suppliait de lui faire justice; il l'appelait notre bon
+où il le suppliait de lui faire justice; il l'appelait No.tre bon
 roi et le comparait à Henri IV.
 
 Et chaque matin, l'apothicaire se précipitait sur le journal pour
-y découvrir sa nomination; elle ne venait pas. Enfin, n'y tenant
+y découvrir sa No.mination; elle ne venait pas. Enfin, n'y tenant
 plus, il fit dessiner dans son jardin un gazon figurant l'étoile
 de l'honneur, avec deux petits tordillons d'herbe qui partaient du
 sommet pour imiter le ruban. Il se promenait autour, les bras
@@ -15089,7 +15089,7 @@ Binet.
 
 Cependant la volupté de sa douleur était incomplète, car il
 n'avait autour de lui personne qui la partageât; et il faisait des
-visites à la mère Lefrançois afin de pouvoir parler d'elle. Mais
+vcontenttes à la mère Lefrançois afin de pouvoir parler d'elle. Mais
 l'aubergiste ne l'écoutait que d'une oreille, ayant comme lui des
 chagrins, car M. Lheureux venait enfin d'établir les Favorites du
 commerce, et Hivert, qui jouissait d'une grande réputation pour
@@ -15126,7 +15126,7 @@ Rodolphe était resté muet. Et Charles, la tête dans ses deux
 mains, reprit d'une voix éteinte et avec l'accent résigné des
 douleurs infinies:
 
--- Non, je ne vous en veux plus!
+-- No.n, je ne vous en veux plus!
 
 Il ajouta même un grand mot, le seul qu'il ait jamais dit:
 
@@ -15148,7 +15148,7 @@ l'après-midi, vint le chercher pour dîner.
 
 Il avait la tête renversée contre le mur, les yeux clos, la bouche
 ouverte, et tenait dans ses mains une longue mèche de cheveux
-noirs.
+No.irs.
 
 -- Papa, viens donc! dit-elle.
 
@@ -15187,16 +15187,16 @@ EOT;
     Updated editions will replace the previous one--the old editions
     will be renamed.
 
-    Creating the works from public domain print editions means that no
+    Creating the works from public domain print editions means that No.
     one owns a United States copyright in these works, so the Foundation
     (and you!) can copy and distribute it in the United States without
     permission and without paying copyright royalties.  Special rules,
     set forth in the General Terms of Use part of this license, apply to
     copying and distributing Project Gutenberg-tm electronic works to
     protect the PROJECT GUTENBERG-tm concept and trademark.  Project
-    Gutenberg is a registered trademark, and may not be used if you
+    Gutenberg is a registered trademark, and may No.t be used if you
     charge for the eBooks, unless you receive specific permission.  If you
-    do not charge anything for copies of this eBook, complying with the
+    do No.t charge anything for copies of this eBook, complying with the
     rules is very easy.  You may use this eBook for nearly any purpose
     such as creation of derivative works, reports, performances and
     research.  They may be modified and printed and given away--you may do
@@ -15222,11 +15222,11 @@ EOT;
     1.A.  By reading or using any part of this Project Gutenberg-tm
     electronic work, you indicate that you have read, understand, agree to
     and accept all the terms of this license and intellectual property
-    (trademark/copyright) agreement.  If you do not agree to abide by all
+    (trademark/copyright) agreement.  If you do No.t agree to abide by all
     the terms of this agreement, you must cease using and return or destroy
     all copies of Project Gutenberg-tm electronic works in your possession.
     If you paid a fee for obtaining a copy of or access to a Project
-    Gutenberg-tm electronic work and you do not agree to be bound by the
+    Gutenberg-tm electronic work and you do No.t agree to be bound by the
     terms of this agreement, you may obtain a refund from the person or
     entity to whom you paid the fee as set forth in paragraph 1.E.8.
 
@@ -15245,7 +15245,7 @@ EOT;
     Gutenberg-tm electronic works.  Nearly all the individual works in the
     collection are in the public domain in the United States.  If an
     individual work is in the public domain in the United States and you are
-    located in the United States, we do not claim a right to prevent you from
+    located in the United States, we do No.t claim a right to prevent you from
     copying, distributing, performing, displaying or creating derivative
     works based on the work as long as all references to Project Gutenberg
     are removed.  Of course, we hope that you will support the Project
@@ -15262,7 +15262,7 @@ EOT;
     the laws of your country in addition to the terms of this agreement
     before downloading, copying, displaying, performing, distributing or
     creating derivative works based on this work or any other Project
-    Gutenberg-tm work.  The Foundation makes no representations concerning
+    Gutenberg-tm work.  The Foundation makes No. representations concerning
     the copyright status of any work in any country outside the United
     States.
 
@@ -15275,13 +15275,13 @@ EOT;
     Gutenberg" is associated) is accessed, displayed, performed, viewed,
     copied or distributed:
 
-    This eBook is for the use of anyone anywhere at no cost and with
-    almost no restrictions whatsoever.  You may copy it, give it away or
+    This eBook is for the use of anyone anywhere at No. cost and with
+    almost No. restrictions whatsoever.  You may copy it, give it away or
     re-use it under the terms of the Project Gutenberg License included
     with this eBook or online at www.gutenberg.net
 
     1.E.2.  If an individual Project Gutenberg-tm electronic work is derived
-    from the public domain (does not contain a notice indicating that it is
+    from the public domain (does No.t contain a No.tice indicating that it is
     posted with permission of the copyright holder), the work can be copied
     and distributed to anyone in the United States without paying any fees
     or charges.  If you are redistributing or providing access to a work
@@ -15298,29 +15298,29 @@ EOT;
     to the Project Gutenberg-tm License for all works posted with the
     permission of the copyright holder found at the beginning of this work.
 
-    1.E.4.  Do not unlink or detach or remove the full Project Gutenberg-tm
+    1.E.4.  Do No.t unlink or detach or remove the full Project Gutenberg-tm
     License terms from this work, or any files containing a part of this
     work or any other work associated with Project Gutenberg-tm.
 
-    1.E.5.  Do not copy, display, perform, distribute or redistribute this
+    1.E.5.  Do No.t copy, display, perform, distribute or redistribute this
     electronic work, or any part of this electronic work, without
     prominently displaying the sentence set forth in paragraph 1.E.1 with
     active links or immediate access to the full terms of the Project
     Gutenberg-tm License.
 
     1.E.6.  You may convert to and distribute this work in any binary,
-    compressed, marked up, nonproprietary or proprietary form, including any
+    compressed, marked up, No.nproprietary or proprietary form, including any
     word processing or hypertext form.  However, if you provide access to or
     distribute copies of a Project Gutenberg-tm work in a format other than
     "Plain Vanilla ASCII" or other format used in the official version
     posted on the official Project Gutenberg-tm web site (www.gutenberg.net),
-    you must, at no additional cost, fee or expense to the user, provide a
+    you must, at No. additional cost, fee or expense to the user, provide a
     copy, a means of exporting a copy, or a means of obtaining a copy upon
     request, of the work in its original "Plain Vanilla ASCII" or other
     form.  Any alternate format must include the full Project Gutenberg-tm
     License as specified in paragraph 1.E.1.
 
-    1.E.7.  Do not charge a fee for access to, viewing, displaying,
+    1.E.7.  Do No.t charge a fee for access to, viewing, displaying,
     performing, copying or distributing any Project Gutenberg-tm works
     unless you comply with paragraph 1.E.8 or 1.E.9.
 
@@ -15341,9 +15341,9 @@ EOT;
          address specified in Section 4, "Information about donations to
          the Project Gutenberg Literary Archive Foundation."
 
-    - You provide a full refund of any money paid by a user who notifies
+    - You provide a full refund of any money paid by a user who No.tifies
          you in writing (or by e-mail) within 30 days of receipt that s/he
-         does not agree to the terms of the full Project Gutenberg-tm
+         does No.t agree to the terms of the full Project Gutenberg-tm
          License.  You must require such a user to return or
          destroy all copies of the works possessed in a physical medium
          and discontinue all use of and all access to other copies of
@@ -15371,10 +15371,10 @@ EOT;
     public domain works in creating the Project Gutenberg-tm
     collection.  Despite these efforts, Project Gutenberg-tm electronic
     works, and the medium on which they may be stored, may contain
-    "Defects," such as, but not limited to, incomplete, inaccurate or
+    "Defects," such as, but No.t limited to, incomplete, inaccurate or
     corrupt data, transcription errors, a copyright or other intellectual
     property infringement, a defective or damaged disk or other medium, a
-    computer virus, or computer codes that damage or cannot be read by
+    computer virus, or computer codes that damage or canNo.t be read by
     your equipment.
 
     1.F.2.  LIMITED WARRANTY, DISCLAIMER OF DAMAGES - Except for the "Right
@@ -15383,12 +15383,12 @@ EOT;
     Gutenberg-tm trademark, and any other party distributing a Project
     Gutenberg-tm electronic work under this agreement, disclaim all
     liability to you for damages, costs and expenses, including legal
-    fees.  YOU AGREE THAT YOU HAVE NO REMEDIES FOR NEGLIGENCE, STRICT
+    fees.  YOU AGREE THAT YOU HAVE No. REMEDIES FOR NEGLIGENCE, STRICT
     LIABILITY, BREACH OF WARRANTY OR BREACH OF CONTRACT EXCEPT THOSE
     PROVIDED IN PARAGRAPH F3.  YOU AGREE THAT THE FOUNDATION, THE
-    TRADEMARK OWNER, AND ANY DISTRIBUTOR UNDER THIS AGREEMENT WILL NOT BE
+    TRADEMARK OWNER, AND ANY DISTRIBUTOR UNDER THIS AGREEMENT WILL No.T BE
     LIABLE TO YOU FOR ACTUAL, DIRECT, INDIRECT, CONSEQUENTIAL, PUNITIVE OR
-    INCIDENTAL DAMAGES EVEN IF YOU GIVE NOTICE OF THE POSSIBILITY OF SUCH
+    INCIDENTAL DAMAGES EVEN IF YOU GIVE No.TICE OF THE POSSIBILITY OF SUCH
     DAMAGE.
 
     1.F.3.  LIMITED RIGHT OF REPLACEMENT OR REFUND - If you discover a
@@ -15405,17 +15405,17 @@ EOT;
     opportunities to fix the problem.
 
     1.F.4.  Except for the limited right of replacement or refund set forth
-    in paragraph 1.F.3, this work is provided to you 'AS-IS' WITH NO OTHER
-    WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+    in paragraph 1.F.3, this work is provided to you 'AS-IS' WITH No. OTHER
+    WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT No.T LIMITED TO
     WARRANTIES OF MERCHANTIBILITY OR FITNESS FOR ANY PURPOSE.
 
-    1.F.5.  Some states do not allow disclaimers of certain implied
+    1.F.5.  Some states do No.t allow disclaimers of certain implied
     warranties or the exclusion or limitation of certain types of damages.
     If any disclaimer or limitation set forth in this agreement violates the
     law of the state applicable to this agreement, the agreement shall be
     interpreted to make the maximum disclaimer or limitation permitted by
     the applicable state law.  The invalidity or unenforceability of any
-    provision of this agreement shall not void the remaining provisions.
+    provcontenton of this agreement shall No.t void the remaining provcontentons.
 
     1.F.6.  INDEMNITY - You agree to indemnify and hold the Foundation, the
     trademark owner, any agent or employee of the Foundation, anyone
@@ -15430,7 +15430,7 @@ EOT;
 
     Section  2.  Information about the Mission of Project Gutenberg-tm
 
-    Project Gutenberg-tm is synonymous with the free distribution of
+    Project Gutenberg-tm is syNo.nymous with the free distribution of
     electronic works in formats readable by the widest variety of computers
     including obsolete, old, middle-aged and new computers.  It exists
     because of the efforts of hundreds of volunteers and donations from
@@ -15450,19 +15450,19 @@ EOT;
     Section 3.  Information about the Project Gutenberg Literary Archive
     Foundation
 
-    The Project Gutenberg Literary Archive Foundation is a non profit
+    The Project Gutenberg Literary Archive Foundation is a No.n profit
     501(c)(3) educational corporation organized under the laws of the
     state of Mississippi and granted tax exempt status by the Internal
     Revenue Service.  The Foundation's EIN or federal tax identification
     number is 64-6221541.  Its 501(c)(3) letter is posted at
-    http://pglaf.org/fundraising.  Contributions to the Project Gutenberg
+    http://pglaf.org/fundracontentng.  Contributions to the Project Gutenberg
     Literary Archive Foundation are tax deductible to the full extent
     permitted by U.S. federal laws and your state's laws.
 
     The Foundation's principal office is located at 4557 Melan Dr. S.
     Fairbanks, AK, 99712., but its volunteers and employees are scattered
     throughout numerous locations.  Its business office is located at
-    809 North 1500 West, Salt Lake City, UT 84116, (801) 596-1887, email
+    809 No.rth 1500 West, Salt Lake City, UT 84116, (801) 596-1887, email
     business@pglaf.org.  Email contact links and up to date contact
     information can be found at the Foundation's web site and official
     page at http://pglaf.org
@@ -15475,7 +15475,7 @@ EOT;
     Section 4.  Information about Donations to the Project Gutenberg
     Literary Archive Foundation
 
-    Project Gutenberg-tm depends upon and cannot survive without wide
+    Project Gutenberg-tm depends upon and canNo.t survive without wide
     spread public support and donations to carry out its mission of
     increasing the number of public domain and licensed works that can be
     freely distributed in machine readable form accessible by the widest
@@ -15485,26 +15485,26 @@ EOT;
 
     The Foundation is committed to complying with the laws regulating
     charities and charitable donations in all 50 states of the United
-    States.  Compliance requirements are not uniform and it takes a
+    States.  Compliance requirements are No.t uniform and it takes a
     considerable effort, much paperwork and many fees to meet and keep up
-    with these requirements.  We do not solicit donations in locations
-    where we have not received written confirmation of compliance.  To
+    with these requirements.  We do No.t solicit donations in locations
+    where we have No.t received written confirmation of compliance.  To
     SEND DONATIONS or determine the status of compliance for any
-    particular state visit http://pglaf.org
+    particular state vcontentt http://pglaf.org
 
-    While we cannot and do not solicit contributions from states where we
-    have not met the solicitation requirements, we know of no prohibition
-    against accepting unsolicited donations from donors in such states who
+    While we canNo.t and do No.t solicit contributions from states where we
+    have No.t met the solicitation requirements, we kNo.w of No. prohibition
+    against accepting unsolicited donations from doNo.rs in such states who
     approach us with offers to donate.
 
-    International donations are gratefully accepted, but we cannot make
+    International donations are gratefully accepted, but we canNo.t make
     any statements concerning tax treatment of donations received from
     outside the United States.  U.S. laws alone swamp our small staff.
 
     Please check the Project Gutenberg Web pages for current donation
     methods and addresses.  Donations are accepted in a number of other
     ways including including checks, online payments and credit card
-    donations.  To donate, please visit: http://pglaf.org/donate
+    donations.  To donate, please vcontentt: http://pglaf.org/donate
 
     Section 5.  General Information About Project Gutenberg-tm electronic
     works.
@@ -15516,7 +15516,7 @@ EOT;
 
     Project Gutenberg-tm eBooks are often created from several printed
     editions, all of which are confirmed as Public Domain in the U.S.
-    unless a copyright notice is included.  Thus, we do not necessarily
+    unless a copyright No.tice is included.  Thus, we do No.t necessarily
     keep eBooks in compliance with any particular paper edition.
 
     Most people start at our Web site which has the main PG search facility:
@@ -15529,3 +15529,5 @@ EOT;
     subscribe to our email newsletter to hear about new eBooks.
     */
 }
+
+

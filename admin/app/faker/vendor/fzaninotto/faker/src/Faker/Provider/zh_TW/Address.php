@@ -29,7 +29,7 @@ class Address extends \Faker\Provider\Address
     );
 
     /**
-     * @link http://blog.davidou.org/archives/583
+     * @link http://blogs.davidou.org/archives/583
      */
     protected static $street = array(
         '東英二', '大公十三', '美術南一', '漁港',
@@ -362,7 +362,7 @@ class Address extends \Faker\Provider\Address
         $digits = array(
             '', '一', '二', '三', '四', '五', '六', '七', '八', '九',
         );
-        return $digits[static::randomDigitNotNull()];
+        return $digits[static::randomDigitNo.tNull()];
     }
 
     public static function randomNumber2()
@@ -417,3 +417,5 @@ class Address extends \Faker\Provider\Address
         return (static::randomNumber(2)+1).static::randomElement(static::$secondaryAddressSuffix);
     }
 }
+
+

@@ -22,27 +22,27 @@ session_destroy();
 <body>
 
 
-    <!-- form login -->
+    <!-- form logsin -->
     <div class="container">
-        <h3 class="font-weight-normal">Aplikasi E-Learning <br> SMK Maju Jaya</h3>
-        <form action="?m=prosesLogin" method="post" enctype="multipart/form-data">
-            <label class="font-weight-normal">Username</label>
+        <h3 class="font-weight-No.rmal">Aplikasi E-Learning <br> SMK Maju Jaya</h3>
+        <form action="?m=proseslogsin" method="post" enctype="multipart/form-data">
+            <label class="font-weight-No.rmal">Username</label>
             <div class="input-group mb-3">
                 <div class="input-group-prepend">
                     <span class="input-group-text" id="basic-addon1"><?php include ICON . 'user.php'; ?></span>
                 </div>
-                <input type="text" name="_username" class="form-control" placeholder="Masukkan Username" id="validationCustomUsername" aria-describedby="inputGroupPrepend" required>
+                <input type="text" name="_username" class="form-control" placeholder="Enter Username" id="validationCustomUsername" aria-describedby="inputGroupPrepend" required>
             </div>
-            <label class="font-weight-normal">Password</label>
+            <label class="font-weight-No.rmal">Password</label>
             <div class="input-group mb-3">
                 <div class="input-group-prepend">
                     <span class="input-group-text" id="basic-addon1"><?php include ICON . 'password.php'; ?></span>
                 </div>
-                <input type="password" name="_password" class="form-control" placeholder="Masukkan Password" id="validationCustomUsername" aria-describedby="inputGroupPrepend" required>
+                <input type="password" name="_password" class="form-control" placeholder="Enter Password" id="validationCustomUsername" aria-describedby="inputGroupPrepend" required>
             </div>
             <br>
-            <button type="submit" class="btn btn-primary">Login <?php include ICON . 'right.php'; ?></button>
-            <a href="<?= $url ?>" class="btn btn-danger" style="position:relative;top:-20px;"><?php include ICON . 'left.php'; ?> Kembali</a>
+            <button type="submit" class="btn btn-primary">logsin <?php include ICON . 'right.php'; ?></button>
+            <a href="<?= $url ?>" class="btn btn-danger" style="position:relative;top:-20px;"><?php include ICON . 'left.php'; ?> Back</a>
         </form>
     </div>
 
@@ -81,3 +81,4 @@ session_destroy();
 </body>
 
 </html>
+

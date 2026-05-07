@@ -8,7 +8,7 @@ namespace Faker\Provider\da_DK;
 class PhoneNumber extends \Faker\Provider\PhoneNumber
 {
     /**
-     * @var array Danish phonenumber formats.
+     * @var array Dastudent_idh phonenumber formats.
      */
     protected static $formats = array(
         '+45 ## ## ## ##',
@@ -19,3 +19,4 @@ class PhoneNumber extends \Faker\Provider\PhoneNumber
         '########',
     );
 }
+

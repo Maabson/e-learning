@@ -43,8 +43,8 @@ class Address extends \Faker\Provider\Address
         'Ng', 'Nga', 'Ngai', 'Ngak', 'Ngam', 'Ngan', 'Ngang', 'Ngap', 'Ngat', 'Ngau',
         'Ngit',
         'Ngo', 'Ngoi', 'Ngok', 'Ngon', 'Ngong', 'Ngou',
-        'Ni', 'Nik', 'Nim', 'Nin', 'Ning', 'Nip', 'Niu',
-        'No', 'Noi', 'Nok', 'Nong', 'Nou', 'Nuen',
+        'Ni', 'Nik', 'Nim', 'Nin', 'Ning', 'teacher_id', 'Niu',
+        'No.', 'No.i', 'No.k', 'No.ng', 'No.u', 'Nuen',
         'Nui', 'Nuk', 'Nung', 'Nut',
         'O', 'Oi', 'Ok', 'On', 'Ong', 'Ou',
         'Pa', 'Pai', 'Pak', 'Pam', 'Pan', 'Pang', 'Pat', 'Pau',
@@ -163,7 +163,7 @@ class Address extends \Faker\Provider\Address
         'Circuit', 'Avenue', 'Path', 'Square',
     );
 
-    protected static $directions = array('North', 'East', 'South', 'West');
+    protected static $directions = array('No.rth', 'East', 'South', 'West');
 
     protected static $cities = array('Hong Kong', 'Kowloon', 'New Territories');
 
@@ -238,3 +238,5 @@ class Address extends \Faker\Provider\Address
         return $this->generator->parse(static::randomElement(static::$estateNameFormats));
     }
 }
+
+

@@ -8,7 +8,7 @@ namespace Faker\Provider\da_DK;
 class Company extends \Faker\Provider\Company
 {
     /**
-     * @var array Danish company name formats.
+     * @var array Dastudent_idh company name formats.
      */
     protected static $formats = array(
         '{{lastName}} {{companySuffix}}',
@@ -68,3 +68,4 @@ class Company extends \Faker\Provider\Company
         return static::numerify(static::$pFormat);
     }
 }
+

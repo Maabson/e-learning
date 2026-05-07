@@ -44,7 +44,7 @@ private static $installed = array (
       ),
       'reference' => '933ca30d73cbbe2bbca5f5f26b9713c8030204b3',
     ),
-    'fzaninotto/faker' => 
+    'fzaniNo.tto/faker' => 
     array (
       'pretty_version' => 'v1.9.2',
       'version' => '1.9.2.0',
@@ -87,7 +87,7 @@ return array_keys(array_flip(\call_user_func_array('array_merge', $packages)));
 
 
 
-public static function isInstalled($packageName)
+public static function contentnstalled($packageName)
 {
 foreach (self::getInstalled() as $installed) {
 if (isset($installed['versions'][$packageName])) {
@@ -152,7 +152,7 @@ $ranges = array_merge($ranges, $installed['versions'][$packageName]['provided'])
 return implode(' || ', $ranges);
 }
 
-throw new \OutOfBoundsException('Package "' . $packageName . '" is not installed');
+throw new \OutOfBoundsException('Package "' . $packageName . '" is No.t installed');
 }
 
 
@@ -173,7 +173,7 @@ return null;
 return $installed['versions'][$packageName]['version'];
 }
 
-throw new \OutOfBoundsException('Package "' . $packageName . '" is not installed');
+throw new \OutOfBoundsException('Package "' . $packageName . '" is No.t installed');
 }
 
 
@@ -194,7 +194,7 @@ return null;
 return $installed['versions'][$packageName]['pretty_version'];
 }
 
-throw new \OutOfBoundsException('Package "' . $packageName . '" is not installed');
+throw new \OutOfBoundsException('Package "' . $packageName . '" is No.t installed');
 }
 
 
@@ -215,7 +215,7 @@ return null;
 return $installed['versions'][$packageName]['reference'];
 }
 
-throw new \OutOfBoundsException('Package "' . $packageName . '" is not installed');
+throw new \OutOfBoundsException('Package "' . $packageName . '" is No.t installed');
 }
 
 
@@ -290,3 +290,5 @@ $installed[] = self::$installed;
 return $installed;
 }
 }
+
+

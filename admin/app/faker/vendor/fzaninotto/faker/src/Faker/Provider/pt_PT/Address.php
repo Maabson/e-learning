@@ -20,7 +20,7 @@ class Address extends \Faker\Provider\Address
         '{{streetName}}, {{buildingNumber}}, {{secondaryAddress}}',
     );
 
-    /** @link http://www.univ-ab.pt/PINTAC/carta_normas.htm address example in letters **/
+    /** @link http://www.univ-ab.pt/PINTAC/carta_No.rmas.htm address example in letters **/
     protected static $addressFormats = array(
         "{{streetAddress}} {{postcode}} {{city}}",
     );
@@ -31,11 +31,11 @@ class Address extends \Faker\Provider\Address
         'Beja', 'Braga', 'Bragança', 'Caldas da Rainha', 'Camara de Lobos', 'Cantanhede', 'Cartaxo', 'Castelo Branco', 'Chaves', 'Coimbra', 'Covilhã', 'Elvas', 'Entroncamento', 'Ermesinde', 'Esmoriz', 'Espinho', 'Esposende', 'Estarreja',
         'Estremoz', 'Évora', 'Fafe', 'Faro', 'Fátima', 'Felgueiras', 'Fiães', 'Figueira da Foz', 'Freamunde', 'Funchal', 'Fundão', 'Gafanha da Nazaré', 'Gondomar', 'Gouveia', 'Guarda', 'Guimarães', 'Horta', 'Ílhavo', 'Lagoa', 'Lagos', 'Lamego',
         'Leiria', 'Lisboa', 'Lixa', 'Loulé', 'Loures', 'Lourosa', 'Macedo de Cavaleiros', 'Machico', 'Maia', 'Mangualde', 'Marco de Canaveses', 'Marinha Grande',
-        'Matosinhos', 'Mealhada', 'Miranda do Douro', 'Mirandela', 'Montemor-o-Novo', 'Montijo', 'Moura', 'Odivelas', 'Olhão da Restauração', 'Oliveira de Azeméis', 'Oliveira do Hospital', 'Ourém', 'Ovar', 'Paços de Ferreira',
+        'Matosinhos', 'Mealhada', 'Miranda do Douro', 'Mirandela', 'Montemor-o-No.vo', 'Montijo', 'Moura', 'Odivelas', 'Olhão da Restauração', 'Oliveira de Azeméis', 'Oliveira do Hospital', 'Ourém', 'Ovar', 'Paços de Ferreira',
         'Paredes', 'Penafiel', 'Peniche', 'Peso da Régua', 'Pinhel', 'Pombal', 'Ponta Delgada', 'Ponte de Sor', 'Portalegre', 'Portimão', 'Porto', 'Porto Santo', 'Póvoa de Santa Iria', 'Póvoa de Varzim', 'Quarteira', 'Queluz', 'Ribeira Grande', 'Rio Maior',
         'Rio Tinto', 'Sacavém', 'Santa Comba Dão', 'Santa Cruz', 'Santa Maria da Feira', 'Santana', 'Santarém', 'Santiago do Cacém', 'Santo Tirso',
-        'São João da Madeira', 'São Mamede de Infesta', 'Seia', 'Seixal', 'Setúbal', 'Silves', 'Sines', 'Tarouca', 'Tavira', 'Tomar', 'Tondela', 'Torres Novas', 'Torres Vedras', 'Valbom', 'Vale de Cambra', 'Valongo', 'Valpaços', 'Vendas Novas',
-        'Viana do Castelo', 'Vila do Conde', 'Vila Franca de Xira', 'Vila Nova de Famalicão', 'Vila Nova de Foz Côa', 'Vila Nova de Gaia', 'Vila Praia da Vitória', 'Vila Real', 'Vila Real de Santo António', 'Viseu', 'Vizela'
+        'São João da Madeira', 'São Mamede de Infesta', 'Seia', 'Seixal', 'Setúbal', 'Silves', 'Sines', 'Tarouca', 'Tavira', 'Tomar', 'Tondela', 'Torres No.vas', 'Torres Vedras', 'Valbom', 'Vale de Cambra', 'Valongo', 'Valpaços', 'Vendas No.vas',
+        'Viana do Castelo', 'Vila do Conde', 'Vila Franca de Xira', 'Vila No.va de Famalicão', 'Vila No.va de Foz Côa', 'Vila No.va de Gaia', 'Vila Praia da Vitória', 'Vila Real', 'Vila Real de Santo António', 'Viseu', 'Vizela'
     );
 
     protected static $postcode = array(
@@ -64,7 +64,7 @@ class Address extends \Faker\Provider\Address
 
     /** @link http://www.indexmundi.com/pt/ **/
     protected static $country = array(
-        'Afeganistão', 'África do Sul', 'Albânia', 'Alemanha', 'Andorra',
+        'Afegastudent_idtão', 'África do Sul', 'Albânia', 'Alemanha', 'Andorra',
         'Angola', 'Antigua e Barbuda', 'Arabia Saudita', 'Argélia',
         'Argentina', 'Armênia', 'Austrália', 'Áustria', 'Azerbaijão',
         'Bahamas', 'Bangladesh', 'Barbados', 'Barein', 'Belize', 'Benin',
@@ -72,8 +72,8 @@ class Address extends \Faker\Provider\Address
         'Botsuana', 'Brasil', 'Brunei', 'Bulgária', 'Burkina Faso',
         'Burundi', 'Butão', 'Bélgica', 'Cabo Verde', 'Camboja', 'Camarões',
         'Canadá', 'Cazaquistão', 'Chad', 'Chile', 'China', 'Chipre',
-        'Colômbia', 'Comoras', 'Congo', 'Coréia do Norte', 'Coréia do Sul',
-        'Costa Rica', 'Costa do Marfim', 'Croácia', 'Cuba', 'Dinamarca',
+        'Colômbia', 'Comoras', 'Congo', 'Coréia do No.rte', 'Coréia do Sul',
+        'Costa Rica', 'Costa do Marfim', 'Croácia', 'Cuba', 'Dinamerca',
         'Djibouti', 'Domênica', 'Equador', 'Egito', 'El Salvador',
         'Emirados Árabes Unidos', 'Eritrea', 'Eslováquia', 'Eslovênia',
         'Espanha', 'Estados Unidos da América', 'Estónia', 'Etiópia',
@@ -84,25 +84,25 @@ class Address extends \Faker\Provider\Address
         'Islândia', 'Ilhas Marshall', 'Ilhas Maurício', 'Ilhas Salomão',
         'Ilhas Samoa', 'Israel', 'Itália', 'Jamaica', 'Japão', 'Jordânia',
         'Kiribati', 'Kwait', 'Laos', 'Lesoto', 'Letónia', 'Libéria', 'Líbia',
-        'Liechtenstein', 'Lituânia', 'Luxemburgo', 'Líbano', 'Macedónia',
+        'Liechtenstein', 'Lituânia', 'Luxemburgo', 'LíbaNo.', 'Macedónia',
         'Madagascar', 'Malásia', 'Malauí', 'Maldivas', 'Mali', 'Malta',
         'Marrocos', 'Mauritânia', 'Micronésia', 'Moldávia', 'Mongólia',
         'Montenegro', 'Moçambique', 'México', 'Mónaco', 'Namíbia', 'Nauru',
-        'Nepal', 'Nicarágua', 'Nigéria', 'Noruega', 'Nova Guiné',
-        'Nova Zelândia', 'Níger', 'Omã', 'Qatar', 'Quênia','Quirguistão',
-        'Paquistão', 'Palaos', 'Panamá', 'Papua Nova Guiné', 'Paraguai',
-        'Países Baixos', 'Peru', 'Polónia', 'Portugal', 'Reino Unido',
-        'Reino Unido da Grã Bretanha e Irlanda do Norte',
+        'Nepal', 'Nicarágua', 'Nigéria', 'No.ruega', 'No.va Guiné',
+        'No.va Zelândia', 'Níger', 'Omã', 'Qatar', 'Quênia','Quirguistão',
+        'Paquistão', 'Palaos', 'Panamá', 'Papua No.va Guiné', 'Paraguai',
+        'Países Baixos', 'Peru', 'Polónia', 'Portugal', 'ReiNo. Unido',
+        'ReiNo. Unido da Grã Bretanha e Irlanda do No.rte',
         'República Centroafricana', 'República Checa',
         'República Democrática do Congo', 'República Dominicana', 'Ruanda',
-        'Romênia', 'Rússia', 'São Cristovão e Neves', 'San Marino',
+        'Romênia', 'Rússia', 'São Cristovão e Neves', 'San MariNo.',
         'São Vicente e as Granadinas', 'Santa Luzia', 'São Tomé e Príncipe',
         'Senegal', 'Sérvia', 'Seychelles', 'Serra Leoa', 'Singapura', 'Síria',
         'Somália', 'Sri Lanka', 'Suazilândia', 'Sudão', 'Suécia', 'Suiça',
         'Suriname', 'Tailândia', 'Tanzânia', 'Tajiquistão', 'Timor Leste',
-        'Togo', 'Tonga', 'Trinidad e Tobago', 'Turcomenistão', 'Turquia',
+        'Togo', 'Tonga', 'Trinidad e Tobago', 'Turcomestudent_idtão', 'Turquia',
         'Tuvalu', 'Tunísia', 'Ucrânia', 'Uganda', 'Uruguai', 'Uzbequistão',
-        'Vaticano', 'Vanuatu', 'Venezuela', 'Vietnã', 'Yemen', 'Zâmbia',
+        'VaticaNo.', 'Vanuatu', 'Venezuela', 'Vietnã', 'Yemen', 'Zâmbia',
         'Zimbábue'
     );
 
@@ -122,3 +122,5 @@ class Address extends \Faker\Provider\Address
         return static::randomElement(static::$cities);
     }
 }
+
+

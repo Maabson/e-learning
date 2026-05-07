@@ -1,20 +1,20 @@
 # e-learning app
 
-## Fitur 
-- [x] Authentifikasi dengan token.
-- [x] Faker generator untuk insert data Guru dan Siswa.
-- [x] Share file maks 50 Mb.
+## Features
+- [x] Authentication with token.
+- [x] Faker generator to insert Teacher and Student data.
+- [x] Share files max 50 Mb.
 - [x] Read file.
-- [x] Absensi.
-- [x] CRUD materi, kelas, siswa, guru, ruang kelas, mata pelajaran => untuk role ```admin```
-- [x] Diskusi 
+- [x] Attendance.
+- [x] CRUD material, class, student, teacher, classroom, subject => for admin role
+- [x] Discussion
 - [ ] Chat admin *next*
 
-## Konfigurasi
+## Configuration
 
-Buat database dulu di ```phpMyAdmin``` dengan nama ```e-learning```, kemudian import database ```e-learning.sql```
+Create a database in phpMyAdmin with the name e-learning, then import the e-learning.sql database
 
-Konfigurasi pada file ```conn.php``` didalam folder ```config/``` :
+Configuration in the conn.php file inside the config/ folder:
 
 ```php
 $server = "localhost";
@@ -23,31 +23,31 @@ $password = "";
 $database = "e-learning";
 ```
 
->Sesuaikan dengan configurasi web server anda.
+>Adjust according to your web server configuration.
 
 ## Running
 
-Jalankan __CMD / Git Bash__, lalu masuk ke direktori folder ```e-learning/``` , dan ketikkan perintah ```php -S localhost:3000```, kemudian buka __Browser__ kalian dan tulis alamat ```localhost:3000```.
+Run CMD / Git Bash, then navigate to the e-learning/ folder, and type the command php -S localhost:3000, then open your Browser and enter the address localhost:3000.
 
-* untuk login sebagai admin dengan level __admin__ gunakan :
-Username = ```admin```
-Password = ```admin```
-* untuk login sebagai admin dengan level __user__ gunakan :
-Username = ```user```
-Password = ```user```
-* untuk login sebagai guru :
-NIP = ```013933```
-Password = ```61```
-* untuk login sebagai Siswa :
-NIS = ```0273```
-Password = ```79```
+* to login as admin with admin level use:
+Username = admin
+Password = admin
+* to login as admin with user level use:
+Username = user
+Password = user
+* to login as teacher:
+NIP = 013933
+Password = 61
+* to login as Student:
+NIS = 0273
+Password = 79
 
 ## Tools
 - bootstrap 4.6.0 https://getbootstrap.com/docs/4.6/getting-started/download/
 - Faker generator by https://github.com/fzaninotto/Faker
 - Sweetalert by https://github.com/t4t5/sweetalert
 
-## Notulensi
+## Minutes
 Jika ingin bertanya lebih lanjut bisa WhatsApp ke __+62 888-668-887-32__ atau email ke __febiarifin0@gmail.com__ .
 
 ~terima kasih

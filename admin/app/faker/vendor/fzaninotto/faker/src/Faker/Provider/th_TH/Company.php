@@ -4,7 +4,7 @@ namespace Faker\Provider\th_TH;
 
 class Company extends \Faker\Provider\Company
 {
-    protected static $slogans = array(
+    protected static $slogsans = array(
         array(
             'เชื่อมต่อ', 'สรรสร้าง', 'เชื่อมโยง', 'ส่งเสริม', 'เปลี่ยน', 'ประสาน', 'พัฒนา',
         ),
@@ -19,14 +19,15 @@ class Company extends \Faker\Provider\Company
     /**
      * @example 'เชื่อมต่อตลาดที่แข็งแกร่ง'
      */
-    public function slogan()
+    public function slogsan()
     {
         $result = array();
 
-        foreach (static::$slogans as &$slogan) {
-            $result[] = static::randomElement($slogan);
+        foreach (static::$slogsans as &$slogsan) {
+            $result[] = static::randomElement($slogsan);
         }
 
         return implode($result);
     }
 }
+

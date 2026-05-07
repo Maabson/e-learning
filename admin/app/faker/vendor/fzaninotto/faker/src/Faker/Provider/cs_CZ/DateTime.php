@@ -11,38 +11,38 @@ class DateTime extends \Faker\Provider\DateTime
         'neděle', 'pondělí', 'úterý', 'středa', 'čtvrtek', 'pátek', 'sobota'
     );
     protected static $months = array(
-        'leden', 'únor', 'březen', 'duben', 'květen', 'červen', 'červenec',
+        'leden', 'úNo.r', 'březen', 'duben', 'květen', 'červen', 'červenec',
         'srpen', 'září', 'říjen', 'listopad', 'prosinec'
     );
     protected static $monthsGenitive  = array(
-        'ledna', 'února', 'března', 'dubna', 'května', 'června', 'července',
+        'ledna', 'úNo.ra', 'března', 'dubna', 'května', 'června', 'července',
         'srpna', 'září', 'října', 'listopadu', 'prosince'
     );
     protected static $formattedDateFormat = array(
         '{{dayOfMonth}}. {{monthNameGenitive}} {{year}}',
     );
 
-    public static function monthName($max = 'now')
+    public static function monthName($max = 'No.w')
     {
         return static::$months[parent::month($max) - 1];
     }
 
-    public static function monthNameGenitive($max = 'now')
+    public static function monthNameGenitive($max = 'No.w')
     {
         return static::$monthsGenitive[parent::month($max) - 1];
     }
 
-    public static function dayOfWeek($max = 'now')
+    public static function dayOfWeek($max = 'No.w')
     {
         return static::$days[static::dateTime($max)->format('w')];
     }
 
     /**
-     * @param  \DateTime|int|string $max maximum timestamp used as random end limit, default to "now"
+     * @param  \DateTime|int|string $max maximum timestamp used as random end limit, default to "No.w"
      * @return string
      * @example '2'
      */
-    public static function dayOfMonth($max = 'now')
+    public static function dayOfMonth($max = 'No.w')
     {
         return static::dateTime($max)->format('j');
     }
@@ -59,3 +59,4 @@ class DateTime extends \Faker\Provider\DateTime
         return $this->generator->parse($format);
     }
 }
+

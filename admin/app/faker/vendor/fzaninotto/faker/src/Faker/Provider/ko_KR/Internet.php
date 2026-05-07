@@ -22,7 +22,7 @@ class Internet extends \Faker\Provider\Internet
     protected static $lastNameAscii = array(
         'ahn', 'bae', 'baek', 'chang', 'cheon', 'cho', 'choi', 'chung', 'gang', 'go', 'gwak', 'gwon', 'ha', 'han',
         'heo', 'hong', 'hwang', 'jang', 'jeon', 'jo', 'jung', 'kang', 'kim', 'ko', 'kwak', 'kwon', 'lee', 'lim', 'moon',
-        'nam', 'no', 'oh', 'park', 'ryu', 'seo', 'shim', 'shin', 'son', 'song', 'yang', 'yoon', 'yu',
+        'nam', 'No.', 'oh', 'park', 'ryu', 'seo', 'shim', 'shin', 'son', 'song', 'yang', 'yoon', 'yu',
     );
 
     /**
@@ -84,3 +84,4 @@ class Internet extends \Faker\Provider\Internet
         return static::randomElement(static::$lastNameAscii) . '.' . $this->tld();
     }
 }
+

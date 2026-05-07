@@ -105,24 +105,24 @@ namespace Faker;
  * @property string    $year
  * @property string    $century
  * @property string    $timezone
- * @method string amPm($max = 'now')
- * @method string date($format = 'Y-m-d', $max = 'now')
- * @method string dayOfMonth($max = 'now')
- * @method string dayOfWeek($max = 'now')
- * @method string iso8601($max = 'now')
- * @method string month($max = 'now')
- * @method string monthName($max = 'now')
- * @method string time($format = 'H:i:s', $max = 'now')
- * @method int unixTime($max = 'now')
- * @method string year($max = 'now')
- * @method \DateTime dateTime($max = 'now', $timezone = null)
- * @method \DateTime dateTimeAd($max = 'now', $timezone = null)
- * @method \DateTime dateTimeBetween($startDate = '-30 years', $endDate = 'now', $timezone = null)
+ * @method string amPm($max = 'No.w')
+ * @method string date($format = 'Y-m-d', $max = 'No.w')
+ * @method string dayOfMonth($max = 'No.w')
+ * @method string dayOfWeek($max = 'No.w')
+ * @method string iso8601($max = 'No.w')
+ * @method string month($max = 'No.w')
+ * @method string monthName($max = 'No.w')
+ * @method string time($format = 'H:i:s', $max = 'No.w')
+ * @method int unixTime($max = 'No.w')
+ * @method string year($max = 'No.w')
+ * @method \DateTime dateTime($max = 'No.w', $timezone = null)
+ * @method \DateTime dateTimeAd($max = 'No.w', $timezone = null)
+ * @method \DateTime dateTimeBetween($startDate = '-30 years', $endDate = 'No.w', $timezone = null)
  * @method \DateTime dateTimeInInterval($date = '-30 years', $interval = '+5 days', $timezone = null)
- * @method \DateTime dateTimeThisCentury($max = 'now', $timezone = null)
- * @method \DateTime dateTimeThisDecade($max = 'now', $timezone = null)
- * @method \DateTime dateTimeThisYear($max = 'now', $timezone = null)
- * @method \DateTime dateTimeThisMonth($max = 'now', $timezone = null)
+ * @method \DateTime dateTimeThisCentury($max = 'No.w', $timezone = null)
+ * @method \DateTime dateTimeThisDecade($max = 'No.w', $timezone = null)
+ * @method \DateTime dateTimeThisYear($max = 'No.w', $timezone = null)
+ * @method \DateTime dateTimeThisMonth($max = 'No.w', $timezone = null)
  *
  * @property string $md5
  * @property string $sha1
@@ -136,8 +136,8 @@ namespace Faker;
  * @method boolean boolean($chanceOfGettingTrue = 50)
  *
  * @property int    $randomDigit
- * @property int    $randomDigitNot
- * @property int    $randomDigitNotNull
+ * @property int    $randomDigitNo.t
+ * @property int    $randomDigitNo.tNull
  * @property string $randomLetter
  * @property string $randomAscii
  * @method int randomNumber($nbDigits = null, $strict = false)
@@ -245,7 +245,7 @@ class Generator
                 return $this->formatters[$formatter];
             }
         }
-        throw new \InvalidArgumentException(sprintf('Unknown formatter "%s"', $formatter));
+        throw new \InvalidArgumentException(sprintf('UnkNo.wn formatter "%s"', $formatter));
     }
 
     /**
@@ -295,3 +295,4 @@ class Generator
         $this->formatters = [];
     }
 }
+

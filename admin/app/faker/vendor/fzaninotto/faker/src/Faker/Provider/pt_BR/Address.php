@@ -5,7 +5,7 @@ namespace Faker\Provider\pt_BR;
 class Address extends \Faker\Provider\Address
 {
     protected static $cityPrefix = array('São', 'Porto', 'Vila', 'Santa');
-    protected static $citySuffix = array('do Norte', 'do Leste', 'do Sul', 'd\'Oeste');
+    protected static $citySuffix = array('do No.rte', 'do Leste', 'do Sul', 'd\'Oeste');
     protected static $streetPrefix = array(
         'Av.', 'Avenida', 'R.', 'Rua', 'Travessa', 'Largo'
     );
@@ -16,7 +16,7 @@ class Address extends \Faker\Provider\Address
         'Distrito Federal', 'Espírito Santo', 'Goiás', 'Maranhão',
         'Mato Grosso', 'Mato Grosso do Sul', 'Minas Gerais', 'Pará', 'Paraíba',
         'Paraná', 'Pernambuco', 'Piauí', 'Rio de Janeiro',
-        'Rio Grande do Norte', 'Rio Grande do Sul', 'Rondônia', 'Roraima',
+        'Rio Grande do No.rte', 'Rio Grande do Sul', 'Rondônia', 'Roraima',
         'Santa Catarina', 'São Paulo', 'Sergipe', 'Tocantins'
     );
     protected static $stateAbbr = array(
@@ -25,13 +25,13 @@ class Address extends \Faker\Provider\Address
         'SP', 'SE', 'TO'
     );
     protected static $region = array(
-        'Centro-Oeste', 'Nordeste', 'Norte', 'Sudeste', 'Sul'
+        'Centro-Oeste', 'No.rdeste', 'No.rte', 'Sudeste', 'Sul'
     );
     protected static $regionAbbr = array(
         'CO', 'N', 'NE', 'SE', 'S'
     );
     protected static $country = array(
-        'Afeganistão', 'África do Sul', 'Albânia', 'Alemanha', 'Andorra',
+        'Afegastudent_idtão', 'África do Sul', 'Albânia', 'Alemanha', 'Andorra',
         'Angola', 'Antigua e Barbuda', 'Arabia Saudita', 'Argélia',
         'Argentina', 'Armênia', 'Austrália', 'Áustria', 'Azerbaijão',
         'Bahamas', 'Bangladesh', 'Barbados', 'Barein', 'Belize', 'Benin',
@@ -39,8 +39,8 @@ class Address extends \Faker\Provider\Address
         'Botsuana', 'Brasil', 'Brunei', 'Bulgária', 'Burkina Faso',
         'Burundi', 'Butão', 'Bélgica', 'Cabo Verde', 'Camboja', 'Camarões',
         'Canadá', 'Cazaquistão', 'Chad', 'Chile', 'China', 'Chipre',
-        'Colômbia', 'Comoras', 'Congo', 'Coréia do Norte', 'Coréia do Sul',
-        'Costa Rica', 'Costa do Marfim', 'Croácia', 'Cuba', 'Dinamarca',
+        'Colômbia', 'Comoras', 'Congo', 'Coréia do No.rte', 'Coréia do Sul',
+        'Costa Rica', 'Costa do Marfim', 'Croácia', 'Cuba', 'Dinamerca',
         'Djibouti', 'Domênica', 'Equador', 'Egito', 'El Salvador',
         'Emirados Árabes Unidos', 'Eritrea', 'Eslováquia', 'Eslovênia',
         'Espanha', 'Estados Unidos da América', 'Estônia', 'Etiópia',
@@ -51,25 +51,25 @@ class Address extends \Faker\Provider\Address
         'Islândia', 'Ilhas Marshall', 'Ilhas Maurício', 'Ilhas Salomão',
         'Ilhas Samoa', 'Israel', 'Itália', 'Jamaica', 'Japão', 'Jordânia',
         'Kiribati', 'Kwait', 'Laos', 'Lesoto', 'Letônia', 'Libéria', 'Líbia',
-        'Liechtenstein', 'Lituânia', 'Luxemburgo', 'Líbano', 'Macedônia',
+        'Liechtenstein', 'Lituânia', 'Luxemburgo', 'LíbaNo.', 'Macedônia',
         'Madagascar', 'Malásia', 'Malauí', 'Maldivas', 'Mali', 'Malta',
         'Marrocos', 'Mauritânia', 'Micronésia', 'Moldávia', 'Mongólia',
         'Montenegro', 'Moçambique', 'México', 'Mônaco', 'Namíbia', 'Nauru',
-        'Nepal', 'Nicarágua', 'Nigéria', 'Noruega', 'Nova Guiné',
-        'Nova Zelândia', 'Níger', 'Omã', 'Qatar', 'Quênia','Quirguistão',
-        'Paquistão', 'Palaos', 'Panamá', 'Papua Nova Guiné', 'Paraguai',
-        'Países Baixos', 'Peru', 'Polônia', 'Portugal', 'Reino Unido',
-        'Reino Unido da Grã Bretanha e Irlanda do Norte',
+        'Nepal', 'Nicarágua', 'Nigéria', 'No.ruega', 'No.va Guiné',
+        'No.va Zelândia', 'Níger', 'Omã', 'Qatar', 'Quênia','Quirguistão',
+        'Paquistão', 'Palaos', 'Panamá', 'Papua No.va Guiné', 'Paraguai',
+        'Países Baixos', 'Peru', 'Polônia', 'Portugal', 'ReiNo. Unido',
+        'ReiNo. Unido da Grã Bretanha e Irlanda do No.rte',
         'República Centroafricana', 'República Checa',
         'República Democrática do Congo', 'República Dominicana', 'Ruanda',
-        'Romênia', 'Rússia', 'San Cristõvao e Neves', 'San Marino',
+        'Romênia', 'Rússia', 'San Cristõvao e Neves', 'San MariNo.',
         'São Vicente e as Granadinas', 'Santa Luzia', 'São Tomé e Príncipe',
         'Senegal', 'Sérvia', 'Seychelles', 'Serra Leoa', 'Singapura', 'Síria',
         'Somália', 'Sri Lanka', 'Suazilândia', 'Sudão', 'Suécia', 'Suiça',
         'Suriname', 'Tailândia', 'Tanzânia', 'Tajiquistão', 'Timor Leste',
-        'Togo', 'Tonga', 'Trinidad e Tobago', 'Turcomenistão', 'Turquia',
+        'Togo', 'Tonga', 'Trinidad e Tobago', 'Turcomestudent_idtão', 'Turquia',
         'Tuvalu', 'Tunísia', 'Ucrânia', 'Uganda', 'Uruguai', 'Uzbequistão',
-        'Vaticano', 'Vanuatu', 'Venezuela', 'Vietnã', 'Yemen', 'Zâmbia',
+        'VaticaNo.', 'Vanuatu', 'Venezuela', 'Vietnã', 'Yemen', 'Zâmbia',
         'Zimbábue'
     );
     protected static $cityFormats = array(
@@ -137,7 +137,7 @@ class Address extends \Faker\Provider\Address
     }
     
     /**
-     * @example 'Nordeste'
+     * @example 'No.rdeste'
      */
     public static function region()
     {
@@ -152,3 +152,5 @@ class Address extends \Faker\Provider\Address
         return static::randomElement(static::$regionAbbr);
     }
 }
+
+

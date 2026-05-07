@@ -1,5 +1,6 @@
 <?php
-$title = "Log activity";
+$title = "logs activity";
 $main = VIEW . 'home.php';
-$submain = VIEW . 'log.php';
+$submain = VIEW . 'logs.php';
 include VIEW . 'index.php';
+

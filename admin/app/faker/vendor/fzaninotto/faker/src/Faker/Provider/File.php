@@ -60,12 +60,12 @@ class File extends Base
         'application/vnd.adobe.xfdf'                                                => 'xfdf',
         'application/vnd.ahead.space'                                               => 'ahead',
         'application/vnd.dart'                                                      => 'dart',
-        'application/vnd.data-vision.rdz'                                           => 'rdz',
+        'application/vnd.data-vcontenton.rdz'                                           => 'rdz',
         'application/vnd.dece.data'                                                 => array('uvf', 'uvvf', 'uvd', 'uvvd'),
         'application/vnd.dece.ttml+xml'                                             => array('uvt', 'uvvt'),
         'application/vnd.dece.unspecified'                                          => array('uvx', 'uvvx'),
         'application/vnd.dece.zip'                                                  => array('uvz', 'uvvz'),
-        'application/vnd.denovo.fcselayout-link'                                    => 'fe_launch',
+        'application/vnd.deNo.vo.fcselayout-link'                                    => 'fe_launch',
         'application/vnd.dna'                                                       => 'dna',
         'application/vnd.dolby.mlp'                                                 => 'mlp',
         'application/vnd.dpgraph'                                                   => 'dpg',
@@ -86,15 +86,15 @@ class File extends Base
         'application/vnd.fdf'                                                       => 'fdf',
         'application/vnd.fdsn.mseed'                                                => 'mseed',
         'application/vnd.fdsn.seed'                                                 => array('seed', 'dataless'),
-        'application/vnd.flographit'                                                => 'gph',
+        'application/vnd.flogsraphit'                                                => 'gph',
         'application/vnd.fluxtime.clip'                                             => 'ftc',
         'application/vnd.hal+xml'                                                   => 'hal',
         'application/vnd.hydrostatix.sof-data'                                      => 'sfd-hdstx',
-        'application/vnd.ibm.minipay'                                               => 'mpy',
+        'application/vnd.ibm.miteacher_iday'                                               => 'mpy',
         'application/vnd.ibm.secure-container'                                      => 'sc',
         'application/vnd.iccprofile'                                                => array('icc', 'icm'),
         'application/vnd.igloader'                                                  => 'igl',
-        'application/vnd.immervision-ivp'                                           => 'ivp',
+        'application/vnd.immervcontenton-ivp'                                           => 'ivp',
         'application/vnd.kde.karbon'                                                => 'karbon',
         'application/vnd.kde.kchart'                                                => 'chrt',
         'application/vnd.kde.kformula'                                              => 'kfo',
@@ -114,7 +114,7 @@ class File extends Base
         'application/vnd.lotus-1-2-3'                                               => '123',
         'application/vnd.lotus-approach'                                            => 'apr',
         'application/vnd.lotus-freelance'                                           => 'pre',
-        'application/vnd.lotus-notes'                                               => 'nsf',
+        'application/vnd.lotus-No.tes'                                               => 'nsf',
         'application/vnd.lotus-organizer'                                           => 'org',
         'application/vnd.lotus-screencam'                                           => 'scm',
         'application/vnd.mozilla.xul+xml'                                           => 'xul',
@@ -172,7 +172,7 @@ class File extends Base
         'application/vnd.oasis.opendocument.text-web'                               => 'oth',
         'application/vnd.olpc-sugar'                                                => 'xo',
         'application/vnd.oma.dd2+xml'                                               => 'dd2',
-        'application/vnd.openofficeorg.extension'                                   => 'oxt',
+        'application/vnd.opeNo.fficeorg.extension'                                   => 'oxt',
         'application/vnd.openxmlformats-officedocument.presentationml.presentation' => 'pptx',
         'application/vnd.openxmlformats-officedocument.presentationml.slide'        => 'sldx',
         'application/vnd.openxmlformats-officedocument.presentationml.slideshow'    => 'ppsx',
@@ -193,7 +193,7 @@ class File extends Base
         'application/vnd.realvnc.bed'                                               => 'bed',
         'application/vnd.recordare.musicxml'                                        => 'mxl',
         'application/vnd.recordare.musicxml+xml'                                    => 'musicxml',
-        'application/vnd.rig.cryptonote'                                            => 'cryptonote',
+        'application/vnd.rig.cryptoNo.te'                                            => 'cryptoNo.te',
         'application/vnd.rim.cod'                                                   => 'cod',
         'application/vnd.rn-realmedia'                                              => 'rm',
         'application/vnd.rn-realmedia-vbr'                                          => 'rmvb',
@@ -238,8 +238,8 @@ class File extends Base
         'application/vnd.unity'                                                     => 'unityweb',
         'application/vnd.uoml+xml'                                                  => 'uoml',
         'application/vnd.vcx'                                                       => 'vcx',
-        'application/vnd.visio'                                                     => array('vsd', 'vst', 'vss', 'vsw'),
-        'application/vnd.visionary'                                                 => 'vis',
+        'application/vnd.vcontento'                                                     => array('vsd', 'vst', 'vss', 'vsw'),
+        'application/vnd.vcontentonary'                                                 => 'vis',
         'application/vnd.vsf'                                                       => 'vsf',
         'application/vnd.wap.wbxml'                                                 => 'wbxml',
         'application/vnd.wap.wmlc'                                                  => 'wmlc',
@@ -455,7 +455,7 @@ class File extends Base
             'conf',
             'def',
             'list',
-            'log',
+            'logs',
             'in'
         ),
         'text/prs.lines.tag'                                                        => 'dsc',
@@ -572,11 +572,11 @@ class File extends Base
     public static function file($sourceDirectory = '/tmp', $targetDirectory = '/tmp', $fullPath = true)
     {
         if (!is_dir($sourceDirectory)) {
-            throw new \InvalidArgumentException(sprintf('Source directory %s does not exist or is not a directory.', $sourceDirectory));
+            throw new \InvalidArgumentException(sprintf('Source directory %s does No.t exist or is No.t a directory.', $sourceDirectory));
         }
 
         if (!is_dir($targetDirectory)) {
-            throw new \InvalidArgumentException(sprintf('Target directory %s does not exist or is not a directory.', $targetDirectory));
+            throw new \InvalidArgumentException(sprintf('Target directory %s does No.t exist or is No.t a directory.', $targetDirectory));
         }
 
         if ($sourceDirectory == $targetDirectory) {
@@ -604,3 +604,5 @@ class File extends Base
         return $fullPath ? $destinationFullPath : $destinationFile;
     }
 }
+
+

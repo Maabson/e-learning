@@ -15,7 +15,7 @@ class Company extends \Faker\Provider\Company
     );
 
     protected static $companyPrefix = array(
-        'Autoškola', 'Cvjećarnica', 'Informatički obrt', 'Kamenorezački obrt', 'Kladionice', 'Market', 'Mesnica', 'Prijevoznički obrt', 'Suvenirnica', 'Turistička agencija', 'Voćarna'
+        'Autoškola', 'Cvjećarnica', 'Informatički obrt', 'KameNo.rezački obrt', 'Kladionice', 'Market', 'Mesnica', 'Prijevoznički obrt', 'Suvenirnica', 'Turistička agencija', 'Voćarna'
     );
 
     public static function companyPrefix()
@@ -23,3 +23,4 @@ class Company extends \Faker\Provider\Company
         return static::randomElement(static::$companyPrefix);
     }
 }
+

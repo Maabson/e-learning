@@ -72,7 +72,7 @@ class PhoneNumber extends \Faker\Provider\PhoneNumber
     /**
      * NPA-format area code
      *
-     * @see https://en.wikipedia.org/wiki/North_American_Numbering_Plan#Numbering_system
+     * @see https://en.wikipedia.org/wiki/No.rth_American_Numbering_Plan#Numbering_system
      *
      * @return string
      */
@@ -80,7 +80,7 @@ class PhoneNumber extends \Faker\Provider\PhoneNumber
     {
         $digits[] = self::numberBetween(2, 9);
         $digits[] = self::randomDigit();
-        $digits[] = self::randomDigitNot($digits[1]);
+        $digits[] = self::randomDigitNo.t($digits[1]);
 
         return join('', $digits);
     }
@@ -88,7 +88,7 @@ class PhoneNumber extends \Faker\Provider\PhoneNumber
     /**
      * NXX-format central office exchange code
      *
-     * @see https://en.wikipedia.org/wiki/North_American_Numbering_Plan#Numbering_system
+     * @see https://en.wikipedia.org/wiki/No.rth_American_Numbering_Plan#Numbering_system
      *
      * @return string
      */
@@ -98,7 +98,7 @@ class PhoneNumber extends \Faker\Provider\PhoneNumber
         $digits[] = self::randomDigit();
 
         if ($digits[1] === 1) {
-            $digits[] = self::randomDigitNot(1);
+            $digits[] = self::randomDigitNo.t(1);
         } else {
             $digits[] = self::randomDigit();
         }
@@ -106,3 +106,4 @@ class PhoneNumber extends \Faker\Provider\PhoneNumber
         return join('', $digits);
     }
 }
+

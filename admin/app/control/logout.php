@@ -1,4 +1,5 @@
 <?php
 session_start();
 session_destroy();
-header('location: ?m=login');
+header('location: ?m=logsin');
+

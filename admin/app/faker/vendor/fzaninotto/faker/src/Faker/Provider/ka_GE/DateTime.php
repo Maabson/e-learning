@@ -5,7 +5,7 @@ namespace Faker\Provider\ka_GE;
 class DateTime extends \Faker\Provider\DateTime
 {
 
-    public static function dayOfWeek($max = 'now')
+    public static function dayOfWeek($max = 'No.w')
     {
         $map = array(
             'Sunday' => 'კვირა',
@@ -20,7 +20,7 @@ class DateTime extends \Faker\Provider\DateTime
         return isset($map[$week]) ? $map[$week] : $week;
     }
 
-    public static function monthName($max = 'now')
+    public static function monthName($max = 'No.w')
     {
         $map = array(
             'January' => 'იანვარი',
@@ -33,10 +33,11 @@ class DateTime extends \Faker\Provider\DateTime
             'August' => 'აგვისტო',
             'September' => 'სექტემბერი',
             'October' => 'ოქტომბერი',
-            'November' => 'ნოემბერი',
+            'No.vember' => 'ნოემბერი',
             'December' => 'დეკემბერი',
         );
         $month = static::dateTime($max)->format('F');
         return isset($map[$month]) ? $map[$month] : $month;
     }
 }
+

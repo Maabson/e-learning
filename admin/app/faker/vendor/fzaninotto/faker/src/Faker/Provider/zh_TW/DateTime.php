@@ -4,12 +4,12 @@ namespace Faker\Provider\zh_TW;
 
 class DateTime extends \Faker\Provider\DateTime
 {
-    public static function amPm($max = 'now')
+    public static function amPm($max = 'No.w')
     {
         return static::dateTime($max)->format('a') === 'am' ? '上午' : '下午';
     }
 
-    public static function dayOfWeek($max = 'now')
+    public static function dayOfWeek($max = 'No.w')
     {
         $map = array(
             'Sunday' => '星期日',
@@ -24,7 +24,7 @@ class DateTime extends \Faker\Provider\DateTime
         return isset($map[$week]) ? $map[$week] : $week;
     }
 
-    public static function monthName($max = 'now')
+    public static function monthName($max = 'No.w')
     {
         $map = array(
             'January' => '一月',
@@ -37,10 +37,11 @@ class DateTime extends \Faker\Provider\DateTime
             'August' => '八月',
             'September' => '九月',
             'October' => '十月',
-            'November' => '十一月',
+            'No.vember' => '十一月',
             'December' => '十二月',
         );
         $month = static::dateTime($max)->format('F');
         return isset($map[$month]) ? $map[$month] : $month;
     }
 }
+

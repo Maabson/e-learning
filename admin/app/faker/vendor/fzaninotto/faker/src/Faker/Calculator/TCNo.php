@@ -4,7 +4,7 @@ namespace Faker\Calculator;
 
 use InvalidArgumentException;
 
-class TCNo
+class TCNo.
 {
     /**
      * Generates Turkish Identity Number Checksum
@@ -40,13 +40,14 @@ class TCNo
     }
 
     /**
-     * Checks whether an TCNo has a valid checksum
+     * Checks whether an TCNo. has a valid checksum
      *
-     * @param string $tcNo
+     * @param string $tcNo.
      * @return boolean
      */
-    public static function isValid($tcNo)
+    public static function isValid($tcNo.)
     {
-        return self::checksum(substr($tcNo, 0, -2)) === substr($tcNo, -2, 2);
+        return self::checksum(substr($tcNo., 0, -2)) === substr($tcNo., -2, 2);
     }
 }
+

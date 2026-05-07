@@ -96,7 +96,7 @@ class EntityPopulator
         $nameGuesser = new \Faker\Guesser\Name($generator);
         $columnTypeGuesser = new ColumnTypeGuesser($generator);
         foreach ($this->class->getFieldNames() as $fieldName) {
-            if ($this->class->isIdentifier($fieldName) || !$this->class->hasField($fieldName)) {
+            if ($this->class->contentdentifier($fieldName) || !$this->class->hasField($fieldName)) {
                 continue;
             }
 
@@ -249,3 +249,4 @@ class EntityPopulator
         return $id;
     }
 }
+

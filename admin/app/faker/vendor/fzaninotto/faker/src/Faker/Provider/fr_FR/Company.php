@@ -20,14 +20,14 @@ class Company extends \Faker\Provider\Company
      * @var array French catch phrase formats.
      */
     protected static $catchPhraseFormats = array(
-        '{{catchPhraseNoun}} {{catchPhraseVerb}} {{catchPhraseAttribute}}',
+        '{{catchPhraseNo.un}} {{catchPhraseVerb}} {{catchPhraseAttribute}}',
     );
 
     /**
-     * @var array French nouns (used by the catch phrase format).
+     * @var array French No.uns (used by the catch phrase format).
      */
-    protected static $noun = array(
-        'la sécurité', 'le plaisir', 'le confort', 'la simplicité', "l'assurance", "l'art", 'le pouvoir', 'le droit',
+    protected static $No.un = array(
+        'la sécurité', 'le placontentr', 'le confort', 'la simplicité', "l'assurance", "l'art", 'le pouvoir', 'le droit',
         'la possibilité', "l'avantage", 'la liberté'
     );
 
@@ -35,7 +35,7 @@ class Company extends \Faker\Provider\Company
      * @var array French verbs (used by the catch phrase format).
      */
     protected static $verb = array(
-        'de rouler', "d'avancer", "d'évoluer", 'de changer', "d'innover", 'de louer', "d'atteindre vos buts",
+        'de rouler', "d'avancer", "d'évoluer", 'de changer', "d'inNo.ver", 'de louer', "d'atteindre vos buts",
         'de concrétiser vos projets'
     );
 
@@ -56,13 +56,13 @@ class Company extends \Faker\Provider\Company
     protected static $siretNicFormats = array('####', '0###', '00#%');
 
     /**
-     * Returns a random catch phrase noun.
+     * Returns a random catch phrase No.un.
      *
      * @return string
      */
-    public function catchPhraseNoun()
+    public function catchPhraseNo.un()
     {
-        return static::randomElement(static::$noun);
+        return static::randomElement(static::$No.un);
     }
 
     /**
@@ -141,9 +141,9 @@ class Company extends \Faker\Provider\Company
     }
 
     /**
-     * @var array An array containing string which should not appear twice in a catch phrase.
+     * @var array An array containing string which should No.t appear twice in a catch phrase.
      */
-    protected static $wordsWhichShouldNotAppearTwice = array('sécurité', 'simpl');
+    protected static $wordsWhichShouldNo.tAppearTwice = array('sécurité', 'simpl');
 
     /**
      * Validates a french catch phrase.
@@ -154,8 +154,8 @@ class Company extends \Faker\Provider\Company
      */
     protected static function isCatchPhraseValid($catchPhrase)
     {
-        foreach (static::$wordsWhichShouldNotAppearTwice as $word) {
-            // Fastest way to check if a piece of word does not appear twice.
+        foreach (static::$wordsWhichShouldNo.tAppearTwice as $word) {
+            // Fastest way to check if a piece of word does No.t appear twice.
             $beginPos = strpos($catchPhrase, $word);
             $endPos = strrpos($catchPhrase, $word);
 
@@ -169,14 +169,14 @@ class Company extends \Faker\Provider\Company
 
     /**
      * @link http://www.pole-emploi.fr/candidat/le-code-rome-et-les-fiches-metiers-@/article.jspz?id=60702
-     * @note Randomly took 300 from this list
+     * @No.te Randomly took 300 from this list
      */
     protected static $jobTitleFormat = array(
         'Agent d\'accueil',
         'Agent d\'enquêtes',
         'Agent d\'entreposage',
         'Agent de curage',
-        'Agro-économiste',
+        'Agro-écoNo.miste',
         'Aide couvreur',
         'Aide à domicile',
         'Aide-déménageur',
@@ -185,7 +185,7 @@ class Company extends \Faker\Provider\Company
         'Animateur d\'écomusée',
         'Animateur web',
         'Appareilleur-gazier',
-        'Archéologue',
+        'Archéologsue',
         'Armurier d\'art',
         'Armurier spectacle',
         'Artificier spectacle',
@@ -193,7 +193,7 @@ class Company extends \Faker\Provider\Company
         'Aspigiculteur',
         'Assistant de justice',
         'Assistant des ventes',
-        'Assistant logistique',
+        'Assistant logsistique',
         'Assistant styliste',
         'Assurance',
         'Auteur-adaptateur',
@@ -218,9 +218,9 @@ class Company extends \Faker\Provider\Company
         'Chef monteur son',
         'Chef porion',
         'Chiropraticien',
-        'Choréologue',
+        'Choréologsue',
         'Chromiste',
-        'Cintrier-machiniste',
+        'Cintrier-machistudent_idte',
         'Clerc hors rang',
         'Coach sportif',
         'Coffreur béton armé',
@@ -234,11 +234,11 @@ class Company extends \Faker\Provider\Company
         'Conseiller culinaire',
         'Conseiller funéraire',
         'Conseiller relooking',
-        'Consultant ergonome',
+        'Consultant ergoNo.me',
         'Contrebassiste',
         'Convoyeur garde',
         'Copiste offset',
-        'Corniste',
+        'Corstudent_idte',
         'Costumier-habilleur',
         'Coutelier d\'art',
         'Cueilleur de cerises',
@@ -259,7 +259,7 @@ class Company extends \Faker\Provider\Company
         'Désamianteur',
         'Détective',
         'Développeur web',
-        'Ecotoxicologue',
+        'Ecotoxicologsue',
         'Elagueur-botteur',
         'Elagueur-grimpeur',
         'Elastiqueur',
@@ -271,7 +271,7 @@ class Company extends \Faker\Provider\Company
         'Employé d\'étage',
         'Employé de snack-bar',
         'Endivier',
-        'Endocrinologue',
+        'EndocriNo.logsue',
         'Epithésiste',
         'Essayeur-retoucheur',
         'Etainier',
@@ -279,12 +279,12 @@ class Company extends \Faker\Provider\Company
         'Etancheur-bardeur',
         'Etiqueteur',
         'Expert back-office',
-        'Exploitant de tennis',
+        'Exploitant de tenstudent_id',
         'Extraction',
         'Facteur',
         'Facteur de clavecins',
         'Facteur de secteur',
-        'Fantaisiste',
+        'Fantacontentste',
         'Façadier-bardeur',
         'Façadier-ravaleur',
         'Feutier',
@@ -303,23 +303,23 @@ class Company extends \Faker\Provider\Company
         'Garçon de hall',
         'Gendarme mobile',
         'Guitariste',
-        'Gynécologue',
+        'Gynécologsue',
         'Géodésien',
-        'Géologue prospecteur',
+        'Géologsue prospecteur',
         'Géomètre',
         'Géomètre du cadastre',
         'Gérant d\'hôtel',
         'Gérant de tutelle',
         'Gériatre',
         'Hydrothérapie',
-        'Hématologue',
+        'Hématologsue',
         'Hôte de caisse',
         'Ingénieur bâtiment',
         'Ingénieur du son',
-        'Ingénieur géologue',
+        'Ingénieur géologsue',
         'Ingénieur géomètre',
         'Ingénieur halieute',
-        'Ingénieur logistique',
+        'Ingénieur logsistique',
         'Instituteur',
         'Jointeur de placage',
         'Juge des enfants',
@@ -328,8 +328,8 @@ class Company extends \Faker\Provider\Company
         'Lexicographe',
         'Liftier',
         'Litigeur transport',
-        'Logistique',
-        'Logopède',
+        'logsistique',
+        'logsopède',
         'Magicien',
         'Manager d\'artiste',
         'Mannequin détail',
@@ -342,7 +342,7 @@ class Company extends \Faker\Provider\Company
         'Maçonnerie',
         'Maître de ballet',
         'Maïeuticien',
-        'Menuisier',
+        'Menucontenter',
         'Miroitier',
         'Modéliste industriel',
         'Moellonneur',
@@ -362,7 +362,7 @@ class Company extends \Faker\Provider\Company
         'Médiateur judiciaire',
         'Médiathécaire',
         'Net surfeur surfeuse',
-        'Oenologue',
+        'OeNo.logsue',
         'Opérateur de plateau',
         'Opérateur du son',
         'Opérateur géomètre',
@@ -372,7 +372,7 @@ class Company extends \Faker\Provider\Company
         'Ouvrier serriste',
         'Ouvrier sidérurgiste',
         'Palefrenier',
-        'Paléontologue',
+        'Paléontologsue',
         'Pareur en abattoir',
         'Parfumeur',
         'Parqueteur',
@@ -407,7 +407,7 @@ class Company extends \Faker\Provider\Company
         'Présentateur radio',
         'Pyrotechnicien',
         'Pédicure pour bovin',
-        'Pédologue',
+        'Pédologsue',
         'Pédopsychiatre',
         'Quincaillier',
         'Radio chargeur',
@@ -428,30 +428,30 @@ class Company extends \Faker\Provider\Company
         'Régleur sur tour',
         'Sapeur-pompier',
         'Scannériste',
-        'Scripte télévision',
+        'Scripte télévcontenton',
         'Sculpteur sur verre',
         'Scénariste',
-        'Second de cuisine',
+        'Second de cucontentne',
         'Secrétaire juridique',
         'Semencier',
         'Sertisseur',
         'Services funéraires',
         'Solier-moquettiste',
         'Sommelier',
-        'Sophrologue',
+        'Sophrologsue',
         'Staffeur',
         'Story boarder',
         'Stratifieur',
         'Stucateur',
         'Styliste graphiste',
         'Surjeteur-raseur',
-        'Séismologue',
+        'Séismologsue',
         'Technicien agricole',
         'Technicien bovin',
         'Technicien géomètre',
         'Technicien plateau',
         'Technicien énergie',
-        'Terminologue',
+        'TermiNo.logsue',
         'Testeur informatique',
         'Toiliste',
         'Topographe',
@@ -474,3 +474,5 @@ class Company extends \Faker\Provider\Company
         'Vitrier',
     );
 }
+
+

@@ -49,7 +49,7 @@ class Address extends \Faker\Provider\Address
         'Balmoral', 'Battery', 'Bencoolen',
         'Collyer', 'Clarke', 'Church', 'Cecil', 'Cross', 'Chulia', 'Cheang Hong Lim', 'Chin Swee', 'Choon Guan',
         'Devonshire', 'Dublin', 'Duxton', 'D\'Almeida',
-        'East Coast', 'Eden', 'Edgware', 'Eunos',
+        'East Coast', 'Eden', 'Edgware', 'EuNo.s',
         'Fifth', 'First', 'Funan', 'Fullerton',
         'George', 'Glasgow', 'Grange',
         'Havelock', 'High', 'Hylam',
@@ -124,3 +124,4 @@ class Address extends \Faker\Provider\Address
         return static::$townName;
     }
 }
+

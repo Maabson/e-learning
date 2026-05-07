@@ -1,10 +1,10 @@
 <!-- header -->
 <div class="header">
-    <p class="font-weight-normal">Panel-Admin ->
+    <p class="font-weight-No.rmal">Panel-admin ->
         <small><?= $username; ?></small>
-        <img src="<?= $url ?>upload/profil/<?= $foto ?>" alt="porfil" width="40" height="40">
-        <a href="?m=logout" class="btn btn-outline-primary button-logout"
-            onclick="return confirm('Yakin ingin logout ?');">Logout <?php include ICON . 'logout.php'; ?></a>
+        <img src="<?= $url ?>upload/profil/<?= $photo ?>" alt="porfil" width="40" height="40">
+        <a href="?m=logsout" class="btn btn-outline-primary button-logsout"
+            onclick="return confirm('Are you sure you want to logsout?');">logsout <?php include ICON . 'logsout.php'; ?></a>
     </p>
 </div>
 <!-- main -->
@@ -21,44 +21,44 @@
                             <a href="?m=home"><?php include ICON . 'home.php'; ?> Home</a>
                         </li>
                         <?php
-                        if ($levelAdmin == "admin") { ?>
+                        if ($leveladmin == "admin") { ?>
                         <li class="list-group-item">
-                            <a href="?m=manageAdmin"><?php include ICON . 'user_plus.php'; ?> Manage Admin</a>
+                            <a href="?m=manageadmin"><?php include ICON . 'user_plus.php'; ?> Manage admin</a>
                         </li>
                         <?php }
                         ?>
                         <li class="list-group-item">
-                            <a href="?m=manageGuru"><?php include ICON . 'user_cek.php'; ?> Manage Guru</a>
+                            <a href="?m=manageTeacher"><?php include ICON . 'user_check.php'; ?> Manage teachers</a>
                         </li>
                         <li class="list-group-item">
-                            <a href="?m=manageSiswa"><?php include ICON . 'user_many.php'; ?> Manage Siswa</a>
-                        </li>
-
-                        <li class="list-group-item">
-                            <a href="?m=manageKelas"> <?php include ICON . 'add.php'; ?> Tambah Kelas</a>
-                        </li>
-                        <li class="list-group-item">
-                            <a href="?m=buatKelas"> <?php include ICON . 'add.php'; ?> Buat Kelas Siswa</a>
-                        </li>
-                        <li class="list-group-item">
-                            <a href="?m=daftarKelas"> <?php include ICON . 'pelajaran.php'; ?> Daftar Kelas Siswa</a>
+                            <a href="?m=manageStudent"><?php include ICON . 'user_many.php'; ?> Manage students</a>
                         </li>
 
                         <li class="list-group-item">
-                            <a href="?m=managePelajaran"><?php include ICON . 'add.php'; ?> Tambah Pelajaran</a>
+                            <a href="?m=manageClass"> <?php include ICON . 'add.php'; ?> Tambah Class</a>
                         </li>
                         <li class="list-group-item">
-                            <a href="?m=buatMapel"><?php include ICON . 'add.php'; ?> Buat Mapel Kelas</a>
+                            <a href="?m=createClass"> <?php include ICON . 'add.php'; ?> Buat Class students</a>
                         </li>
                         <li class="list-group-item">
-                            <a href="?m=daftarMapel"><?php include ICON . 'pelajaran.php'; ?> Daftar Mapel Kelas</a>
+                            <a href="?m=listClasses"> <?php include ICON . 'lesson.php'; ?> Daftar Class students</a>
                         </li>
 
                         <li class="list-group-item">
-                            <a href="?m=manageProfil"><?php include ICON . 'profil.php'; ?> Manage Profil</a>
+                            <a href="?m=manageSubject"><?php include ICON . 'add.php'; ?> Tambah lessons</a>
                         </li>
                         <li class="list-group-item">
-                            <a href="?m=log"><?php include ICON . 'history.php'; ?> Log Activity</a>
+                            <a href="?m=createSubject"><?php include ICON . 'add.php'; ?> Buat subjects Class</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="?m=listSubjects"><?php include ICON . 'lesson.php'; ?> Daftar subjects Class</a>
+                        </li>
+
+                        <li class="list-group-item">
+                            <a href="?m=manageProfile"><?php include ICON . 'profile.php'; ?> Manage Profile</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="?m=logs"><?php include ICON . 'history.php'; ?> logs Activity</a>
                         </li>
                     </ul>
                 </div>
@@ -84,3 +84,5 @@
         <p>COPYRIGHT &copy 2021 Febi Arifin</p>
     </center>
 </div>
+
+

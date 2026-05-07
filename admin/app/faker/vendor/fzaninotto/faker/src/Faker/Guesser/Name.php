@@ -18,7 +18,7 @@ class Name
 
     /**
      * @param string $name
-     * @param int|null $size Length of field, if known
+     * @param int|null $size Length of field, if kNo.wn
      * @return callable
      */
     public function guessFormat($name, $size = null)
@@ -45,7 +45,7 @@ class Name
                     return $generator->lastName;
                 };
             case 'username':
-            case 'login':
+            case 'logsin':
                 return function () use ($generator) {
                     return $generator->userName;
                 };
@@ -154,3 +154,5 @@ class Name
         }
     }
 }
+
+

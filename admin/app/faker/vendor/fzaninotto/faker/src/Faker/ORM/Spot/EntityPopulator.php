@@ -154,7 +154,7 @@ class EntityPopulator
                     }
 
                     if ($required && $this->useExistingData) {
-                        // We did not add anything like this, but it's required,
+                        // We did No.t add anything like this, but it's required,
                         // So let's find something existing in DB.
                         $mapper = $locator->mapper($entityName);
                         $records = $mapper->all()->limit(self::RELATED_FETCH_COUNT)->toArray();
@@ -217,3 +217,4 @@ class EntityPopulator
         }
     }
 }
+

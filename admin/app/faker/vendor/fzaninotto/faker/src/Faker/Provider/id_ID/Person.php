@@ -28,34 +28,34 @@ class Person extends \Faker\Provider\Person
     );
 
     /**
-     * @link http://www.nama.web.id/search.php?gender=male&origin=Indonesia+-+Jawa&letter=&submit=Search
+     * @link http://www.name.web.id/search.php?gender=male&origin=Indonesia+-+Jawa&letter=&submit=Search
      */
     protected static $firstNameMale = array(
         'Abyasa', 'Ade', 'Adhiarja', 'Adiarja', 'Adika', 'Adikara', 'Adinata',
-        'Aditya', 'Agus', 'Ajiman', 'Ajimat', 'Ajimin', 'Ajiono', 'Akarsana',
-        'Alambana', 'Among', 'Anggabaya', 'Anom', 'Argono', 'Aris', 'Arta',
+        'Aditya', 'Agus', 'Ajiman', 'Ajimat', 'Ajimin', 'AjioNo.', 'Akarsana',
+        'Alambana', 'Among', 'Anggabaya', 'ANo.m', 'ArgoNo.', 'Aris', 'Arta',
         'Artanto', 'Artawan', 'Arsipatra', 'Asirwada', 'Asirwanda', 'Aslijan',
         'Asmadi', 'Asman', 'Asmianto', 'Asmuni', 'Aswani', 'Atma', 'Atmaja',
         'Bagas', 'Bagiya', 'Bagus', 'Bagya', 'Bahuraksa', 'Bahuwarna',
         'Bahuwirya', 'Bajragin', 'Bakda', 'Bakiadi', 'Bakianto', 'Bakidin',
-        'Bakijan', 'Bakiman', 'Bakiono', 'Bakti', 'Baktiadi', 'Baktianto',
-        'Baktiono', 'Bala', 'Balamantri', 'Balangga', 'Balapati', 'Balidin',
+        'Bakijan', 'Bakiman', 'BakioNo.', 'Bakti', 'Baktiadi', 'Baktianto',
+        'BaktioNo.', 'Bala', 'Balamantri', 'Balangga', 'Balapati', 'Balidin',
         'Balijan', 'Bambang', 'Banara', 'Banawa', 'Banawi', 'Bancar', 'Budi',
-        'Cagak', 'Cager', 'Cahyadi', 'Cahyanto', 'Cahya', 'Cahyo', 'Cahyono',
+        'Cagak', 'Cager', 'Cahyadi', 'Cahyanto', 'Cahya', 'Cahyo', 'CahyoNo.',
         'Caket', 'Cakrabirawa', 'Cakrabuana', 'Cakrajiya', 'Cakrawala',
         'Cakrawangsa', 'Candra', 'Chandra', 'Candrakanta', 'Capa', 'Caraka',
-        'Carub', 'Catur', 'Caturangga', 'Cawisadi', 'Cawisono', 'Cawuk',
+        'Carub', 'Catur', 'Caturangga', 'Cawisadi', 'CawisoNo.', 'Cawuk',
         'Cayadi', 'Cecep', 'Cemani', 'Cemeti', 'Cemplunk', 'Cengkal', 'Cengkir',
-        'Dacin', 'Dadap', 'Dadi', 'Dagel', 'Daliman', 'Dalimin', 'Daliono',
-        'Damar', 'Damu', 'Danang', 'Daniswara', 'Danu', 'Danuja', 'Dariati',
+        'Dacin', 'Dadap', 'Dadi', 'Dagel', 'Daliman', 'Dalimin', 'DalioNo.',
+        'Damar', 'Damu', 'Danang', 'Dastudent_idwara', 'Danu', 'Danuja', 'Dariati',
         'Darijan', 'Darimin', 'Darmaji', 'Darman', 'Darmana', 'Darmanto',
-        'Darsirah', 'Dartono', 'Daru', 'Daruna', 'Daryani', 'Dasa', 'Digdaya',
-        'Dimas', 'Dimaz', 'Dipa', 'Dirja', 'Drajat', 'Dwi', 'Dono', 'Dodo',
+        'Darsirah', 'DartoNo.', 'Daru', 'Daruna', 'Daryani', 'Dasa', 'Digdaya',
+        'Dimas', 'Dimaz', 'Dipa', 'Dirja', 'Drajat', 'Dwi', 'DoNo.', 'Dodo',
         'Edi', 'Eka', 'Elon', 'Eluh', 'Eman', 'Emas', 'Embuh', 'Emong',
-        'Empluk', 'Endra', 'Enteng', 'Estiawan', 'Estiono', 'Eko', 'Edi',
+        'Empluk', 'Endra', 'Enteng', 'Estiawan', 'EstioNo.', 'Eko', 'Edi',
         'Edison', 'Edward', 'Elvin', 'Erik', 'Emil', 'Ega', 'Emin', 'Eja',
         'Gada', 'Gadang', 'Gaduh', 'Gaiman', 'Galak', 'Galang', 'Galar',
-        'Galih', 'Galiono', 'Galuh', 'Galur', 'Gaman', 'Gamani', 'Gamanto',
+        'Galih', 'GalioNo.', 'Galuh', 'Galur', 'Gaman', 'Gamani', 'Gamanto',
         'Gambira', 'Gamblang', 'Ganda', 'Gandewa', 'Gandi', 'Gandi', 'Ganep',
         'Gangsa', 'Gangsar', 'Ganjaran', 'Gantar', 'Gara', 'Garan', 'Garang',
         'Garda', 'Gatot', 'Gatra', 'Gilang', 'Galih', 'Ghani', 'Gading',
@@ -68,7 +68,7 @@ class Person extends \Faker\Provider\Person
         'Jabal', 'Jaeman', 'Jaga', 'Jagapati', 'Jagaraga', 'Jail', 'Jaiman',
         'Jaka', 'Jarwa', 'Jarwadi', 'Jarwi', 'Jasmani', 'Jaswadi', 'Jati',
         'Jatmiko', 'Jaya', 'Jayadi', 'Jayeng', 'Jinawi', 'Jindra', 'Joko',
-        'Jumadi', 'Jumari', 'Jamal', 'Jamil', 'Jais', 'Jefri', 'Johan', 'Jono',
+        'Jumadi', 'Jumari', 'Jamal', 'Jamil', 'Jais', 'Jefri', 'Johan', 'JoNo.',
         'Kacung', 'Kajen', 'Kambali', 'Kamidin', 'Kariman', 'Karja', 'Karma',
         'Karman', 'Karna', 'Karsa', 'Karsana', 'Karta', 'Kasiran', 'Kasusra',
         'Kawaca', 'Kawaya', 'Kayun', 'Kemba', 'Kenari', 'Kenes', 'Kuncara',
@@ -77,10 +77,10 @@ class Person extends \Faker\Provider\Person
         'Labuh', 'Laksana', 'Lamar', 'Lanang', 'Langgeng', 'Lanjar', 'Lantar',
         'Lega', 'Legawa', 'Lembah', 'Liman', 'Limar', 'Luhung', 'Lukita',
         'Luluh', 'Lulut', 'Lurhur', 'Luwar', 'Luwes', 'Latif', 'Lasmanto',
-        'Lukman', 'Luthfi', 'Leo', 'Luis', 'Lutfan', 'Lasmono', 'Laswi',
+        'Lukman', 'Luthfi', 'Leo', 'Luis', 'Lutfan', 'LasmoNo.', 'Laswi',
         'Mahesa', 'Makara', 'Makuta', 'Manah', 'Maras', 'Margana', 'Mariadi',
         'Marsudi', 'Martaka', 'Martana', 'Martani', 'Marwata', 'Maryadi',
-        'Maryanto', 'Mitra', 'Mujur', 'Mulya', 'Mulyanto', 'Mulyono', 'Mumpuni',
+        'Maryanto', 'Mitra', 'Mujur', 'Mulya', 'Mulyanto', 'MulyoNo.', 'Mumpuni',
         'Muni', 'Mursita', 'Murti', 'Mustika', 'Maman', 'Mahmud', 'Mahdi',
         'Mahfud', 'Malik', 'Muhammad', 'Mustofa', 'Marsito', 'Mursinin',
         'Nalar', 'Naradi', 'Nardi', 'Niyaga', 'Nrima', 'Nugraha', 'Nyana',
@@ -98,14 +98,14 @@ class Person extends \Faker\Provider\Person
         'Taswir', 'Tedi', 'Teddy', 'Taufan', 'Taufik', 'Tomi', 'Tasnim',
         'Teguh', 'Tasdik', 'Timbul', 'Tirta', 'Tirtayasa', 'Tri', 'Tugiman',
         'Umar', 'Usman', 'Uda', 'Umay', 'Unggul', 'Utama', 'Umaya', 'Upik',
-        'Viktor', 'Vino', 'Vinsen', 'Vero', 'Vega', 'Viman', 'Virman',
+        'Viktor', 'ViNo.', 'Vinsen', 'Vero', 'Vega', 'Viman', 'Virman',
         'Wahyu', 'Wira', 'Wisnu', 'Wadi', 'Wardi', 'Warji', 'Waluyo', 'Wakiman',
         'Wage', 'Wardaya', 'Warsa', 'Warsita', 'Warta', 'Wasis', 'Wawan',
-        'Xanana', 'Yahya', 'Yusuf', 'Yosef', 'Yono', 'Yoga',
+        'Xanana', 'Yahya', 'Yusuf', 'Yosef', 'YoNo.', 'Yoga',
     );
 
     /**
-     * @link http://namafb.com/2010/08/12/top-1000-nama-populer-indonesia/
+     * @link http://namefb.com/2010/08/12/top-1000-name-populer-indonesia/
      */
     protected static $firstNameFemale = array(
         'Ade', 'Agnes', 'Ajeng', 'Amalia', 'Anita', 'Ayu', 'Aisyah', 'Ana',
@@ -115,7 +115,7 @@ class Person extends \Faker\Provider\Person
         'Calista', 'Devi', 'Dewi','Dian', 'Diah', 'Diana', 'Dina', 'Dinda',
         'Dalima', 'Eka', 'Eva', 'Endah', 'Elisa', 'Eli', 'Ella', 'Ellis',
         'Elma', 'Elvina', 'Fitria', 'Fitriani', 'Febi', 'Faizah', 'Farah',
-        'Farhunnisa', 'Fathonah', 'Gabriella', 'Gasti', 'Gawati', 'Genta',
+        'Farhunstudent_ida', 'Fathonah', 'Gabriella', 'Gasti', 'Gawati', 'Genta',
         'Ghaliyati', 'Gina', 'Gilda', 'Halima', 'Hesti', 'Hilda', 'Hafshah',
         'Hamima', 'Hana', 'Hani', 'Hasna', 'Humaira', 'Ika', 'Indah', 'Intan',
         'Irma', 'Icha', 'Ida', 'Ifa', 'Ilsa', 'Ina', 'Ira', 'Iriana', 'Jamalia',
@@ -124,7 +124,7 @@ class Person extends \Faker\Provider\Person
         'Keisha', 'Kezia', 'Kiandra', 'Kayla', 'Kania', 'Lala', 'Lalita',
         'Latika', 'Laila', 'Laras', 'Lidya', 'Lili', 'Lintang', 'Maria', 'Mala',
         'Maya', 'Maida', 'Maimunah', 'Melinda', 'Mila', 'Mutia', 'Michelle',
-        'Malika', 'Nadia', 'Nadine', 'Nabila', 'Natalia', 'Novi', 'Nova',
+        'Malika', 'Nadia', 'Nadine', 'Nabila', 'Natalia', 'No.vi', 'No.va',
         'Nurul', 'Nilam', 'Najwa', 'Olivia', 'Ophelia', 'Oni', 'Oliva', 'Padma',
         'Putri', 'Paramita', 'Paris', 'Patricia', 'Paulin', 'Puput', 'Puji',
         'Pia', 'Puspa', 'Puti', 'Putri', 'Padmi', 'Qori', 'Queen', 'Ratih',
@@ -141,7 +141,7 @@ class Person extends \Faker\Provider\Person
     );
 
     /**
-     * @link http://namafb.com/2010/08/12/top-1000-nama-populer-indonesia/
+     * @link http://namefb.com/2010/08/12/top-1000-name-populer-indonesia/
      * @link http://id.wikipedia.org/wiki/Daftar_marga_suku_Batak_di_Toba
      */
     protected static $lastNameMale = array(
@@ -150,31 +150,31 @@ class Person extends \Faker\Provider\Person
         'Gunarto', 'Gunawan', 'Hardiansyah', 'Habibi', 'Hakim', 'Halim',
         'Haryanto', 'Hidayat', 'Hidayanto', 'Hutagalung', 'Hutapea', 'Hutasoit',
         'Irawan', 'Iswahyudi', 'Kuswoyo', 'Januar', 'Jailani', 'Kurniawan',
-        'Kusumo', 'Latupono', 'Lazuardi', 'Maheswara', 'Mahendra', 'Mustofa',
+        'Kusumo', 'LatupoNo.', 'Lazuardi', 'Maheswara', 'Mahendra', 'Mustofa',
         'Mansur', 'Mandala', 'Megantara', 'Maulana', 'Maryadi', 'Mangunsong',
         'Manullang', 'Marpaung', 'Marbun', 'Narpati', 'Natsir', 'Nugroho',
         'Najmudin', 'Nashiruddin', 'Nainggolan', 'Nababan', 'Napitupulu',
-        'Pangestu', 'Putra', 'Pranowo', 'Prabowo', 'Pratama', 'Prasetya',
+        'Pangestu', 'Putra', 'PraNo.wo', 'Prabowo', 'Pratama', 'Prasetya',
         'Prasetyo', 'Pradana', 'Pradipta', 'Prakasa', 'Permadi', 'Prasasta',
-        'Prayoga', 'Ramadan', 'Rajasa', 'Rajata', 'Saptono', 'Santoso',
-        'Saputra', 'Saefullah', 'Setiawan', 'Suryono', 'Suwarno', 'Siregar',
+        'Prayoga', 'Ramadan', 'Rajasa', 'Rajata', 'SaptoNo.', 'Santoso',
+        'Saputra', 'Saefullah', 'Setiawan', 'SuryoNo.', 'SuwarNo.', 'Siregar',
         'Sihombing', 'Salahudin', 'Sihombing', 'Samosir', 'Saragih', 'Sihotang',
         'Simanjuntak', 'Sinaga', 'Simbolon', 'Sitompul', 'Sitorus', 'Sirait',
         'Siregar', 'Situmorang', 'Tampubolon', 'Thamrin', 'Tamba', 'Tarihoran',
-        'Utama', 'Uwais', 'Wahyudin', 'Waluyo', 'Wibowo', 'Winarno', 'Wibisono',
+        'Utama', 'Uwais', 'Wahyudin', 'Waluyo', 'Wibowo', 'WinarNo.', 'WibisoNo.',
         'Wijaya', 'Widodo', 'Wacana', 'Waskita', 'Wasita', 'Zulkarnain',
     );
 
     /**
-     * @link http://namafb.com/2010/08/12/top-1000-nama-populer-indonesia/
+     * @link http://namefb.com/2010/08/12/top-1000-name-populer-indonesia/
      */
     protected static $lastNameFemale = array(
         'Agustina', 'Andriani', 'Anggraini', 'Aryani', 'Astuti',
         'Fujiati', 'Farida', 'Handayani', 'Hassanah', 'Hartati', 'Hasanah',
         'Haryanti', 'Hariyah', 'Hastuti', 'Halimah', 'Kusmawati', 'Kuswandari',
-        'Laksmiwati', 'Laksita', 'Lestari', 'Lailasari', 'Mandasari',
+        'Laksmiwati', 'LActionta', 'Lestari', 'Lailasari', 'Mandasari',
         'Mardhiyah', 'Mayasari', 'Melani', 'Mulyani', 'Maryati', 'Nurdiyanti',
-        'Novitasari', 'Nuraini', 'Nasyidah', 'Nasyiah', 'Namaga', 'Palastri',
+        'No.vitasari', 'Nuraini', 'Nasyidah', 'Nasyiah', 'namega', 'Palastri',
         'Pudjiastuti', 'Puspasari', 'Puspita', 'Purwanti', 'Pratiwi',
         'Purnawati', 'Pertiwi', 'Permata', 'Prastuti', 'Padmasari', 'Rahmawati',
         'Rahayu', 'Riyanti', 'Rahimah', 'Suartini', 'Sudiati', 'Suryatmi',
@@ -293,7 +293,7 @@ class Person extends \Faker\Provider\Person
     }
 
     /**
-     * Generates Nomor Induk Kependudukan (NIK)
+     * Generates No.mor Induk Kependudukan (NIK)
      *
      * @link https://en.wikipedia.org/wiki/National_identification_number#Indonesia
      *
@@ -333,7 +333,7 @@ class Person extends \Faker\Provider\Person
     /**
      * Generates birth place code for NIK
      *
-     * @link https://id.wikipedia.org/wiki/Nomor_Induk_Kependudukan
+     * @link https://id.wikipedia.org/wiki/No.mor_Induk_Kependudukan
      * @link http://informasipedia.com/wilayah-indonesia/daftar-kabupaten-kota-di-indonesia/
      */
     protected function birthPlaceCode()
@@ -341,3 +341,5 @@ class Person extends \Faker\Provider\Person
         return static::randomElement(static::$birthPlaceCode);
     }
 }
+
+

@@ -36,7 +36,7 @@ class Internet extends \Faker\Provider\Internet
         'jahanbani', 'jalili', 'jamshidi', 'javadi',
         'kadivar', 'karimi', 'kashani', 'kazmi', 'khadem', 'khalaji', 'khomeini', 'khorsandi',
         'mahdavi', 'mahmoudi', 'mahmoudieh', 'majidi', 'mazanderani', 'mirzaei', 'mokri', 'mohammady', 'mousavi',
-        'nabavi', 'naceri', 'nafisi', 'najafi', 'nalci', 'namazi', 'namdar', 'nariman', 'nazari', 'nili', 'norouzi',
+        'nabavi', 'naceri', 'nafcontent', 'najafi', 'nalci', 'namezi', 'namdar', 'nariman', 'nazari', 'nili', 'No.rouzi',
         'pahlavi', 'paria', 'pashaei', 'pejman',
         'qazwini',
         'rahimi', 'rahmani', 'rajaei', 'ramadani', 'rashidi', 'rezaei',
@@ -50,7 +50,7 @@ class Internet extends \Faker\Provider\Internet
      * @link http://en.wikipedia.org/wiki/Persian_name
      */
     protected static $firstNameAscii = array(
-        'abbas', 'afshin', 'ahmad', 'ali', 'amir', 'anahita', 'anousheh', 'arash', 'ardeshir', 'arezu', 'aria', 'arian', 'arman', 'ashraf', 'atoosa', 'azadeh', 'azar',
+        'abbas', 'afshin', 'ahmad', 'ali', 'amir', 'anahita', 'aNo.usheh', 'arash', 'ardeshir', 'arezu', 'aria', 'arian', 'arman', 'ashraf', 'atoosa', 'azadeh', 'azar',
         'babak', 'bahar', 'bahare', 'bardia', 'behnaz', 'benyamin', 'bita',
         'dalir', 'dariush', 'davoud', 'donya',
         'ebrahim', 'ehsan', 'eskandar', 'esmaeel',
@@ -100,3 +100,5 @@ class Internet extends \Faker\Provider\Internet
         return static::randomElement(static::$lastNameAscii) . '.' . $this->tld();
     }
 }
+
+

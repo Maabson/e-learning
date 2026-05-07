@@ -27,11 +27,11 @@ class Internet extends \Faker\Provider\Internet
      * {@link} http://dic.nicovideo.jp/a/%E6%97%A5%E6%9C%AC%E3%81%AE%E8%8B%97%E5%AD%97%28%E5%90%8D%E5%AD%97%29%E3%81%AE%E4%B8%80%E8%A6%A7
      */
     protected static $lastNameAscii = array(
-        'aota', 'aoyama', 'ishida', 'idaka', 'ito', 'uno', 'ekoda', 'ogaki',
-        'kato', 'kanou', 'kijima', 'kimura', 'kiriyama', 'kudo', 'koizumi', 'kobayashi', 'kondo',
+        'aota', 'aoyama', 'ishida', 'idaka', 'ito', 'uNo.', 'ekoda', 'ogaki',
+        'kato', 'kaNo.u', 'kijima', 'kimura', 'kiriyama', 'kudo', 'koizumi', 'kobayashi', 'kondo',
         'saito', 'sakamoto', 'sasaki', 'sato', 'sasada', 'suzuki', 'sugiyama',
         'takahashi', 'tanaka', 'tanabe', 'tsuda',
-        'nakajima', 'nakamura', 'nagisa', 'nakatsugawa', 'nishinosono', 'nomura',
+        'nakajima', 'nakamura', 'nagisa', 'nakatsugawa', 'student_idhiNo.soNo.', 'No.mura',
         'harada', 'hamada', 'hirokawa', 'fujimoto',
         'matsumoto', 'miyake', 'miyazawa', 'murayama',
         'yamagishi', 'yamaguchi', 'yamada', 'yamamoto', 'yoshida', 'yoshimoto',
@@ -55,7 +55,7 @@ class Internet extends \Faker\Provider\Internet
         'naoko', 'nanami',
         'hideki', 'hiroshi',
         'hanako', 'haruka',
-        'manabu', 'mitsuru', 'minoru',
+        'manabu', 'mitsuru', 'miNo.ru',
         'maaya', 'mai', 'mikako', 'miki', 'momoko',
         'yuki', 'yuta', 'yasuhiro', 'youichi', 'yosuke',
         'yui', 'yumiko', 'yoko',
@@ -91,3 +91,5 @@ class Internet extends \Faker\Provider\Internet
         return static::randomElement(static::$lastNameAscii) . '.' . $this->tld();
     }
 }
+
+

@@ -4,139 +4,143 @@ switch ($modul) {
     case 'home':
         include CONTROL . 'index.php';
         break;
-    case 'login':
-        include CONTROL . 'login.php';
+    case 'logsin':
+        include CONTROL . 'logsin.php';
         break;
         // manage admin
-    case 'manageAdmin':
-        include CONTROL . 'manageAdmin.php';
+    case 'manageadmin':
+        include CONTROL . 'manageadmin.php';
         break;
-    case 'tambahAdmin':
-        include CONTROL . 'tambahAdmin.php';
+    case 'tambahadmin':
+        include CONTROL . 'addadmin.php';
         break;
-    case 'prosesTambahAdmin':
-        include MODEL . 'prosesTambahAdmin.php';
+    case 'prosesTambahadmin':
+        include MODEL . 'processAddadmin.php';
         break;
-    case 'prosesLogin':
-        include MODEL . 'prosesLogin.php';
+    case 'proseslogsin':
+        include MODEL . 'proseslogsin.php';
         break;
-    case 'hapusAdmin':
-        include MODEL . 'hapusAdmin.php';
+    case 'hapusadmin':
+        include MODEL . 'deleteadmin.php';
         break;
-        // manage guru
-    case 'manageGuru':
-        include CONTROL . 'manageGuru.php';
+        // manage teacher
+    case 'manageteachers':
+        include CONTROL . 'manageTeacher.php';
         break;
-    case 'tambahGuru':
-        include CONTROL . 'tambahGuru.php';
+    case 'tambahteachers':
+        include CONTROL . 'addTeacher.php';
         break;
-    case 'prosesTambahGuru':
-        include MODEL . 'prosesTambahGuru.php';
+    case 'prosesTambahteachers':
+        include MODEL . 'processAddTeacher.php';
         break;
-    case 'editGuru':
-        include CONTROL . 'editGuru.php';
+    case 'editteachers':
+        include CONTROL . 'editTeacher.php';
         break;
-    case 'prosesEditGuru':
-        include MODEL . 'prosesEditGuru.php';
+    case 'prosesEditteachers':
+        include MODEL . 'processEditTeacher.php';
         break;
-    case 'hapusGuru':
-        include MODEL . 'hapusGuru.php';
+    case 'hapusteachers':
+        include MODEL . 'deleteTeacher.php';
         break;
-        // manage siswa
-    case 'manageSiswa':
-        include CONTROL . 'manageSiswa.php';
+        // manage student
+    case 'managestudents':
+        include CONTROL . 'manageStudent.php';
         break;
-    case 'tambahSiswa':
-        include CONTROL . 'tambahSiswa.php';
+    case 'tambahstudents':
+        include CONTROL . 'addStudent.php';
         break;
-    case 'prosesTambahSiswa':
-        include MODEL . 'prosesTambahSiswa.php';
+    case 'prosesTambahstudents':
+        include MODEL . 'prosesaddStudent.php';
         break;
-    case 'editSiswa':
-        include CONTROL . 'editSiswa.php';
+    case 'editstudents':
+        include CONTROL . 'editStudent.php';
         break;
-    case 'prosesEditSiswa':
-        include MODEL . 'prosesEditSiswa.php';
+    case 'prosesEditstudents':
+        include MODEL . 'processEditStudent.php';
         break;
-    case 'hapusSiswa':
-        include MODEL . 'hapusSiswa.php';
+    case 'hapusstudents':
+        include MODEL . 'deleteStudent.php';
         break;
-        // manage kelas
-    case 'manageKelas':
-        include CONTROL . 'manageKelas.php';
+        // manage Class
+    case 'manageClass':
+        include CONTROL . 'manageClass.php';
         break;
-    case 'prosesTambahKelas':
-        include MODEL . 'prosesTambahKelas.php';
+    case 'prosesTambahClass':
+        include MODEL . 'processAddClass.php';
         break;
-    case 'hapusKelas':
-        include MODEL . 'hapusKelas.php';
+    case 'hapusClass':
+        include MODEL . 'deleteClass.php';
         break;
-        // manage pelajaran
-    case 'managePelajaran':
-        include CONTROL . 'managePelajaran.php';
+        // manage subject/lesson
+    case 'managelessons':
+        include CONTROL . 'managelesson.php';
         break;
-    case 'prosesTambahPelajaran':
-        include MODEL . 'prosesTambahPelajaran.php';
+    case 'prosesTambahlessons':
+        include MODEL . 'prosesTambahlesson.php';
         break;
-    case 'hapusPelajaran':
-        include MODEL . 'hapusPelajaran.php';
+    case 'hapuslessons':
+        include MODEL . 'hapuslesson.php';
         break;
     case 'manageProfil':
-        include CONTROL . 'manageProfil.php';
+        include CONTROL . 'manageProfile.php';
         break;
     case 'editProfil':
-        include CONTROL . 'editProfil.php';
+        include CONTROL . 'editProfile.php';
         break;
     case 'prosesEditProfil':
-        include MODEL . 'prosesEditProfil.php';
+        include MODEL . 'proseseditProfile.php';
         break;
-        // buat kelas
-    case 'buatKelas':
-        include CONTROL . 'buatKelas.php';
+        // buat Class
+    case 'buatClass':
+        include CONTROL . 'createClass.php';
         break;
-    case 'prosesBuatKelas':
-        include MODEL . 'prosesBuatKelas.php';
+    case 'prosesBuatClass':
+        include MODEL . 'processCreateClass.php';
         break;
-    case 'daftarKelas':
-        include CONTROL . 'daftarKelas.php';
+    case 'daftarClass':
+        include CONTROL . 'listClasses.php';
         break;
-    case 'hapusKelasSiswa':
-        include MODEL . 'hapusKelasSiswa.php';
+    case 'hapusClassstudents':
+        include MODEL . 'deleteClassStudent.php';
         break;
-        // buat mapel
-    case 'buatMapel':
-        include CONTROL . 'buatMapel.php';
+        // buat subjects
+    case 'buatsubjects':
+        include CONTROL . 'createSubject.php';
         break;
-    case 'prosesBuatMapel':
-        include MODEL . 'prosesBuatMapel.php';
+    case 'prosesBuatsubjects':
+        include MODEL . 'processCreateSubject.php';
         break;
-    case 'daftarMapel':
-        include CONTROL . 'daftarMapel.php';
+    case 'daftarsubjects':
+        include CONTROL . 'listSubjects.php';
         break;
-    case 'hapusMapel':
-        include MODEL . 'hapusMapel.php';
+    case 'hapussubjects':
+        include MODEL . 'deleteSubject.php';
         break;
-        // log
-    case 'log':
-        include CONTROL . 'log.php';
+        // logs
+    case 'logs':
+        include CONTROL . 'logs.php';
         break;
-    case 'hapusLog':
-        include MODEL . 'hapusLog.php';
+    case 'hapuslogs':
+        include MODEL . 'deletelogs.php';
         break;
 
         // faker
-    case 'fakerSiswa':
-        include FAKER . 'siswa.php';
+    case 'fakerstudents':
+        include FAKER . 'students.php';
         break;
-    case 'fakerGuru':
-        include FAKER . 'guru.php';
+    case 'fakerteachers':
+        include FAKER . 'teachers.php';
         break;
 
 
-    case 'logout':
-        include CONTROL . 'logout.php';
+    case 'logsout':
+        include CONTROL . 'logsout.php';
         break;
     default:
-        include CONTROL . 'login.php';
+        include CONTROL . 'logsin.php';
         break;
 }
+
+
+
+

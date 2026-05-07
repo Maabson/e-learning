@@ -34,11 +34,11 @@ numai fete. Mulți ani trecură la mijloc de când acești frați mai
 avură prilej a se întâlni amândoi. Iară verii, adică feciorii
 craiului și fetele împăratului, nu se văzuse niciodată de când
 erau ei. Și așa veni împrejurarea de nici împăratul Verde nu
-cunoștea nepoții săi, nici craiul nepoatele sale: pentru că țara
+cuNo.ștea nepoții săi, nici craiul nepoatele sale: pentru că țara
 în care împărățea fratele cel mai mare era tocmai la o margine a
 pământului, și crăia istuilalt la o altă margine. Și apoi, pe
 vremile acelea, mai toate țările erau bântuite de războaie
-grozave, drumurile pe ape și pe uscat erau puțin cunoscute și
+grozave, drumurile pe ape și pe uscat erau puțin cuNo.scute și
 foarte încurcate și de aceea nu se putea călători așa de ușor și
 fără primejdii ca în ziua de astăzi. Și cine apuca a se duce pe
 atunci într-o parte a lumii adeseori dus rămânea până la moarte.
@@ -113,7 +113,7 @@ vrei.
 nu ți s-or tăia și ție cărările. Mai știi păcatul, poate să-ți
 iasă înainte vreun iepure, ceva... și popâc! m-oi trezi cu tine
 acasă, ca și cu frate-tău, ș-apoi atunci rușinea ta n-a fi
-proastă. Dar dă, cearcă și tu, să vezi cum ți-a sluji norocul.
+proastă. Dar dă, cearcă și tu, să vezi cum ți-a sluji No.rocul.
 Vorba ceea: "Fiecare pentru sine, croitor de pâine". De-i
 izbuti, bine-de-bine, iară de nu, au mai pățit și alți voinici
 ca tine...
@@ -121,7 +121,7 @@ ca tine...
 Atunci feciorul cel mijlociu, pregătindu-și cele trebuitoare și
 primind și el carte din mâna tată-său către împăratul, își ia
 ziua bună de la frați, și a doua zi pornește și el. Și merge, și
-merge, până se înnoptează bine. Și când prin dreptul podului,
+merge, până se înNo.ptează bine. Și când prin dreptul podului,
 numai iaca și ursul: mor! mor! mor! Calul fiului de crai începe
 atunci a forăi, a sări în două picioare și a da înapoi. Și fiul
 craiului, văzând că nu-i lucru de șagă, se lasă și el de
@@ -159,7 +159,7 @@ facă pentru a scăpa de rușine, numai iaca se trezește dinaintea
 lui cu o babă gârbovită de bătrânețe, care umbla după milostenie.
 
 — Da' ce stai așa pe gânduri, luminate crăișor? zise baba;
-alungă mâhnirea din inima ta, căci norocul îți râde din toate
+alungă mâhnirea din inima ta, căci No.rocul îți râde din toate
 părțile și nu ai de ce fi supărat. Ia, mai bine miluiește baba
 cu ceva.
 
@@ -199,7 +199,7 @@ Fiul craiului, fermecat de vorbele babei, scoate atunci un ban
 — Ține, mătușă, de la mine puțin și de la Dumnezeu mult.
 
 — De unde dai, milostivul Dumnezeu să-ți dea, zise baba, și mult
-să te înzilească, luminate crăișor, că mare norocire te
+să te înzilească, luminate crăișor, că mare No.rocire te
 așteaptă. Puțin mai este, și ai să ajungi împărat, care n-a mai
 stat altul pe fața pământului așa de iubit, de slăvit și de
 puternic. Acum, luminate crăișor, ca să vezi cât poate să-ți
@@ -210,7 +210,7 @@ cere să-ți dea calul, armele și hainele cu care a fost el mire,
 pentru că ție a fost scris de sus să-ți fie dată această cinste.
 Tatu-tău s-a împotrivi și n-a vrea să te lase, dar tu stăruiește
 pe lângă dânsul cu rugăminte, că ai să-l îndupleci. Hainele
-despre care ți-am vorbit sunt vechi și ponosite, și armele
+despre care ți-am vorbit sunt vechi și poNo.site, și armele
 ruginite, iară calul ai să-l poți alege punând în mijlocul
 hergheliei o tavà plină cu jăratic, și care dintre cai a veni la
 jăratic să mănânce, acela are să te ducă la împărăție și are să
@@ -226,7 +226,7 @@ venindu-i inima la loc și plin de încredere în sine că va izbuti
 la ceea ce gândea, se înfățișază înaintea tată-său, zicând:
 
 — Dă-mi voie ca să mă duc și eu pe urma fraților mei, nu de
-alta, dar ca să-mi încerc norocul. Și ori oi putea izbuti, ori
+alta, dar ca să-mi încerc No.rocul. Și ori oi putea izbuti, ori
 nu, dar îți făgăduiesc dinainte că, odată pornit din casa
 d-tale, înapoi nu m-oi mai întoarce, să știu bine că m-oi
 întâlni și cu moartea în cale.
@@ -241,7 +241,7 @@ pe rușine, c-apoi atunci curat îți spun că nu mai ai ce căuta la
 casa mea.
 
 — Apoi dă, tată, omul e dator să se încerce. Am să pornesc și eu
-într-un noroc și cum a da Dumnezeu! Numai, te rog, dă-mi calul,
+într-un No.roc și cum a da Dumnezeu! Numai, te rog, dă-mi calul,
 armele și hainele cu care ai fost d-ta mire, ca să mă pot duce.
 
 Craiul, auzind aceasta, parcă nu i-a prea venit la socoteală și,
@@ -275,7 +275,7 @@ foarte vechi, un arc, niște săgeți, un paloș și un buzdugan,
 toate pline de rugină, și se apucă de le grijește bine și le
 pune deoparte. Pe urmă umple o tava cu jăratic, se duce cu dânsa
 la herghelie și o pune jos între cai. Și atunci, numai iaca ce
-iese din mijlocul hergheliei o răpciugă de cal, grebănos,
+iese din mijlocul hergheliei o răpciugă de cal, grebăNo.s,
 dupuros și slab, de-i numărai coastele; și venind de-a dreptul
 la tava, apucă o gură de jăratic. Fiul craiului îi și trage
 atunci cu frâul în cap, zicând:
@@ -304,13 +304,13 @@ zice:
 
 — Sui pe mine, stăpâne, și ține-te bine! Fiul craiului,
 punându-i zabala în gură, încalecă, și atunci calul odată zboară
-cu dânsul până la nouri și apoi se lasă în jos ca o săgeată.
+cu dânsul până la No.uri și apoi se lasă în jos ca o săgeată.
 După aceea mai zboară încă o dată până la lună și iar se lasă în
 jos mai iute decât fulgerul. Și unde nu mai zboară și a treia
 oară până la soare și, când se lasă jos, întreabă:
 
 — Ei, stăpâne, cum ți se pare? Gândit-ai vrodată că ai să
-ajungi: soarele cu picioarele, luna cu mâna și prin nouri să
+ajungi: soarele cu picioarele, luna cu mâna și prin No.uri să
 cauți cununa?
 
 — Cum să mi se pară, dragul meu tovarăș? Ia, m-ai băgat în toate
@@ -320,7 +320,7 @@ găsesc și cât pe ce erai să mă prăpădești.
 — Ia, așa am amețit și eu, stăpâne, când mi-ai dat cu frâul în
 cap, să mă prăpădești, și cu asta am vrut să-mi răstorc cele
 trei lovituri. Vorba ceea: una pentru alta. Acum cred că mă
-cunoști și de urât și de frumos, și de bătrân și de tânăr, și de
+cuNo.ști și de urât și de frumos, și de bătrân și de tânăr, și de
 slab și de puternic; de-aceea mă fac iar cum m-ai văzut în
 herghelie, și de-acum înainte sunt gata să te întovărășesc
 oriunde mi-i porunci, stăpâne. Numai să-mi spui dinainte cum să
@@ -336,10 +336,10 @@ Fiul craiului, încălecând, îl netezește pe coamă și zice: — Hai,
 căluțul meu! Atunci calul zboară lin ca vântul, și când vântul a
 aburit, iaca și ei la crai în ogradă au sosit.
 
-— Bun sosit la noi, voinice! zise craiul, cam cu jumătate de
+— Bun sosit la No.i, voinice! zise craiul, cam cu jumătate de
 gură. Dar aista cal ți l-ai ales?...
 
-— Apoi dă, tată, cum a dat târgul și norocul; am de trecut prin
+— Apoi dă, tată, cum a dat târgul și No.rocul; am de trecut prin
 multe locuri și nu vreau să mă ia oamenii la ochi. M-oi duce și
 eu cât călare, cât pe jos, cum oi putea.
 
@@ -348,7 +348,7 @@ eu cât călare, cât pe jos, cum oi putea.
 plină cu apă. Apoi sărută mâna tată-său, primind carte de la
 dânsul către împăratul, zice rămas bun fraților săi și a treia
 zi către seară pornește și el, mergând din pasul calului. Și
-merge el, și merge, până se înnoptează bine. Și, prin dreptul
+merge el, și merge, până se înNo.ptează bine. Și, prin dreptul
 podului, numai iaca îi iese și lui ursul înainte, mornăind
 înfricoșat. Calul atunci dă năvală asupra ursului, și fiul
 craiului, ridicând buzduganul să dea, numai iaca ce aude glas de
@@ -379,7 +379,7 @@ Fiul craiului atunci încalecă, și calul, scuturându-se, mai
 arată-se o dată tânăr, cum îi plăcea craiului, apoi face o
 săritură înapoi și una înainte și se cam mai duc la împărăție,
 Dumnezeu să ne ție, că cuvântul din poveste, înainte mult mai
-este. Și merg ei o zi, merg două, și merg patruzeci și nouă,
+este. Și merg ei o zi, merg două, și merg patruzeci și No.uă,
 până ce de la o vreme le intră calea în codru și atunci numai
 iaca ce le iese înainte un om spân și zice cu îndrăzneală fiului
 de crai:
@@ -387,7 +387,7 @@ de crai:
 — Bun întâlnișul, voinice! Nu ai trebuință de slugă la drum?
 Prin locurile iestea e cam greu de călătorit singur; nu cumva
 să-ți iasă vro dihanie ceva înainte și să-ți scurteze cărările.
-Eu cunosc bine pe-aici, și poate mai încolo să ai nevoie de unul
+Eu cuNo.sc bine pe-aici, și poate mai încolo să ai nevoie de unul
 ca mine.
 
 — Poate să am, poate să n-am, zise fiul craiului, uitându-se
@@ -396,12 +396,12 @@ ca mine.
 
 Mai merge el înainte prin codru cât merge, și, la o strâmtoare,
 numai iaca ce Spânul iar îi iese înainte, prefăcut în alte
-straie, și zice cu glas subțiratic și necunoscut:
+straie, și zice cu glas subțiratic și necuNo.scut:
 
 — Bună calea, drumețule! — Bună să-ți fie inima, cum ți-i
 căutătura, zise fiul craiului. — Cât despre inima mea, s-o dea
 Dumnezeu oricui, zise Spânul oftând... Numai ce folos? Omul bun
-n-are noroc; asta-i știută; rogu-te, să nu-ți fie cu supărare,
+n-are No.roc; asta-i știută; rogu-te, să nu-ți fie cu supărare,
 drumețule, dar fiindcă a venit vorba de-așa, îți spun, ca la un
 frate, că din cruda copilărie slujesc prin străini, și încaltea
 nu mi-ar fi ciudă, când n-aș vra să mă dau la treabă, căci cu
@@ -428,7 +428,7 @@ decât poftim la masă, zise el. Nici tu sat, nici tu târg, nici
 tu nimica. De ce mergi înainte, numai peste pustietăți dai;
 parcă a pierit sămânța omenească de pe fața pământului. Îmi pare
 rău că n-am luat măcar spânul cel de-al doilea cu mine. Dacă s-a
-aruncat în partea mâne-sa, ce-i vinovat el? Tata așa a zis, însă
+aruncat în partea mâne-sa, ce-i viNo.vat el? Tata așa a zis, însă
 la mare nevoie ce-i de făcut? vorba ceea: Rău-i cu rău, dar e
 mai rău făr' de rău. Și tot horhăind el când pe o cărare, când
 pe un drum părăsit, numai iaca ce iar îi iese Spânul înainte,
@@ -436,7 +436,7 @@ pe un drum părăsit, numai iaca ce iar îi iese Spânul înainte,
 glasul, începe a căina pe fiul craiului, zicând:
 
 — Sărmane omule, rău drum ai apucat! Se vede că ești străin și
-nu cunoști locurile pe aici. Ai avut mare noroc de mine, de n-ai
+nu cuNo.ști locurile pe aici. Ai avut mare No.roc de mine, de n-ai
 apucat a coborî priporul ista, că erai prăpădit. Ia, colo
 devale, în înfundătura ceea, un taur grozav la mulți bezmetici
 le-a curmat zilele. Și eu, mai deunăzi, cât mă vezi de voinic,
@@ -462,7 +462,7 @@ că m-ai găsit și tocmește-mă. Și dacă-i apuca odată a te
 deprinde cu mine, știu bine că n-am să pot scăpa ușor de d-ta,
 căci așa sunt eu în felul meu, știu una și bună: să-mi slujesc
 stăpânul cu dreptate. Hai, nu mai sta la îndoială, că mă tem să
-nu ne-apuce noaptea pe aici. Și când ai avea încaltea un cal
+nu ne-apuce No.aptea pe aici. Și când ai avea încaltea un cal
 bun, calea-valea, dar cu smârțogul ista îți duc vergile.
 
 — Apoi dă, Spânule, nu știu cum să fac, zise fiul craiului. Din
@@ -536,7 +536,7 @@ locul tău nepotul împăratului, despre care mi-ai vorbit, iară tu
 — sluga mea; și atâta vreme să ai a mă sluji, până când îi muri
 și iar îi învia. Și oriunde vei merge cu mine, nu care cumva să
 bleștești din gură către cineva despre ceea ce a urmat între
-noi, că te-am șters de pe fața pământului. Îți place așa să mai
+No.i, că te-am șters de pe fața pământului. Îți place așa să mai
 trăiești, bine-de-bine; iară de nu, spune-mi verde în ochi, ca
 să știu ce leac trebuie să-ți fac...
 
@@ -555,13 +555,13 @@ După aceasta încalecă, fiecare pe calul său, și pornesc, Spânul
 împărăție, Dumnezeu să ne ție, că cuvântul din poveste, înainte
 mult mai este.
 
-Și merg ei, și merg, cale lungă să le-ajungă, trecând peste nouă
-mări, peste nouă țări și peste nouă ape mari, și într-o târzie
+Și merg ei, și merg, cale lungă să le-ajungă, trecând peste No.uă
+mări, peste No.uă țări și peste No.uă ape mari, și într-o târzie
 vreme ajung la împărăție.
 
 Și cum ajung, Spânul se înfățișază înaintea împăratului cu carte
 din partea craiului. Și împăratul Verde, citind cartea, arde de
-bucurie că i-a venit nepotul, și pe dată îl și face cunoscut
+bucurie că i-a venit nepotul, și pe dată îl și face cuNo.scut
 curții și fetelor sale, care îl primesc cu toată cinstea
 cuvenită unui fiu de crai și moștenitor al împăratului.
 
@@ -608,7 +608,7 @@ Iară vița-de-boz, tot răgoz.
 Și din ceasul acela au început a vorbi ele înde ele, că Spânul
 defel nu samănă în partea lor, nici la chip, nici la bunătate;
 și că Harap-Alb, sluga lui, are o înfățișare mult mai plăcută și
-seamănă a fi mult mai omenos. Pesemne inima le spunea că Spânul
+seamănă a fi mult mai omeNo.s. Pesemne inima le spunea că Spânul
 nu le este văr, și de aceea nu-l puteau mistui. Așa îl urâse ele
 de tare acum, că, dacă ar fi fost în banii lor, s-ar fi lepădat
 de Spân ca de Ucigă-l-crucea. Dar nu aveau ce se face de
@@ -639,7 +639,7 @@ Spânul, voind să piardă acum pe Harap-Alb cu orice preț, zise
 din piatra seacă, mare lucru să fie!
 
 — Ce vorbești, nepoate! zise împăratul; unul ca dânsul, și încă
-necunoscător de locurile acestea, cum crezi că ar putea face
+necuNo.scător de locurile acestea, cum crezi că ar putea face
 această slujbă? Doar de ți-i greu de viața lui.
 
 — Ia las', moșule, nu-i duce grija; pun rămășag că are să-mi
@@ -677,7 +677,7 @@ cutreierăm pământul. Mare-i Dumnezeu și meșteru-i dracul.
 Helbet! vom putea veni de hac și Spânului celuia, nu-i e vremea
 trecută.
 
-Și odată zboară calul cu Harap-Alb până la nouri; apoi o ia de-a
+Și odată zboară calul cu Harap-Alb până la No.uri; apoi o ia de-a
 curmezișul pământului: pe deasupra codrilor, peste vârful
 munților, peste apa mărilor și după aceea se lasă încet- încet
 într-un ostrov mândru din mijlocul unei mări, lângă o căsuță
@@ -693,7 +693,7 @@ deal se ajunge, dar încă om cu om? Află acum că eu sunt Sfânta
 Duminică și știu ce nevoie te-a adus pe la mine. Spânul vrea
 să-ți răpună capul cu orice chip și de-aceea te-a trimis să-i
 aduci sălăți din Grădina Ursului, dar i-or da ele odată pe
-nas... Rămâi aici în astă-noapte, ca să văd ce-i de făcut.
+nas... Rămâi aici în astă-No.apte, ca să văd ce-i de făcut.
 
 Harap-Alb rămâne bucuros, mulțumind Sfintei Duminici pentru buna
 găzduire și îngrijirea ce are de el.
@@ -703,7 +703,7 @@ cea bună te ajută, Harap-Alb, zice Sfânta Duminică ieșind și
 lăsându-l în pace să se liniștească.
 
 Și cum iese Sfânta Duminică afară, odată și pornește desculță
-prin rouă, de culege o poală de somnoroasă, pe care o fierbe la
+prin rouă, de culege o poală de somNo.roasă, pe care o fierbe la
 un loc cu o vadră de lapte dulce și cu una de miere și apoi ia
 mursa aceea și iute se duce de o toarnă în fântâna din Grădina
 Ursului, care fântână era plină cu apă până la gură. Și mai
@@ -717,7 +717,7 @@ slăbi puterile și, cuprins de amețeală, pe loc cade jos și
 adoarme mort, de puteai să tai lemne pe dânsul.
 
 Atunci Sfânta Duminică, văzându-l așa, într-o clipă se duce și,
-deșteptând pe Harap-Alb chiar în miezul nopții, îi zice:
+deșteptând pe Harap-Alb chiar în miezul No.pții, îi zice:
 
 — Îmbracă-te iute în pielea cea de urs, care o ai de la tată-
 tău, apucă pe ici tot înainte, și cum îi ajunge în răscrucile
@@ -778,7 +778,7 @@ așa de primejdios. Dar cu toate aceste, trebuie să știi,
 nepoate, că unii oameni îs mai al dracului decât dracul; nu se
 astâmpără nici în ruptul capului; măcar că au pățit multe, tot
 cearcă prin pădurea lui, să vadă, nu l-or putea găbui cumva? Și
-care dintre ei are îndrăzneala mare și noroc și mai mare,
+care dintre ei are îndrăzneala mare și No.roc și mai mare,
 umblând pe acolo, găsește din întâmplare câte o piatră de
 aceste, picată de pe cerb, când se scutură el la șapte ani o
 dată, și apoi aceluia om nu-i trebuie altă negustorie mai bună.
@@ -808,7 +808,7 @@ la cal și, netezindu-l pe coamă, îi zice:
 
 — Dragul meu căluț, la grea belea m-a vârât iar Spânul!... De-oi
 mai scăpa și din asta cu viață, apoi tot mai am zile de trăit.
-Dar nu știu, zău, la cât mi-a sta norocul!
+Dar nu știu, zău, la cât mi-a sta No.rocul!
 
 — Nu-i nimica, stăpâne, zise calul. Capul de-ar fi sănătos, că
 belelele curg gârlă. Poate ai primit poruncă să jupești piatra
@@ -841,7 +841,7 @@ Văzduhul pământului;
 Pe deasupra codrilor,
 Peste vârful munților,
 Prin ceața măgurilor,
-Spre noianul mărilor,
+Spre No.ianul mărilor,
 La crăiasa zânelor,
 Minunea minunilor,
 Din ostrovul florilor.
@@ -850,7 +850,7 @@ Din ostrovul florilor.
 În înaltul cerului,
 Văzduhul pământului;
 și o ia de-a curmeziș:
-De la nouri către soare,
+De la No.uri către soare,
 Printre lună și luceferi,
 Stele mândre lucitoare,
 și apoi se lasă lin ca vântul:
@@ -871,13 +871,13 @@ ori!
 — Vai de mine și de mine, Harap-Alb, zise Sfânta Duminică; parcă
 nu te-aș fi crezut așa slab de înger, dar, după cât văd, ești
 mai fricos decât o femeie! Hai, nu mai sta ca o găină plouată!
-rămâi la mine în astă noapte și ți-oi da eu vrun ajutor. Mare-i
+rămâi la mine în astă No.apte și ți-oi da eu vrun ajutor. Mare-i
 Dumnezeu! N-a mai fi el după gândul Spânului. Însă mai rabdă și
 tu, fătul meu, că mult ai avut de răbdat și puțin mai ai.
 Pân-acum ți-a fost mai greu, dar de-acum înainte tot așa are
 să-ți fie, până ce-i ieși din slujba Spânului, de la care ai să
 tragi încă multe necazuri, dar ai să scapi din toate cu capul
-teafăr, pentru că norocul te ajută.
+teafăr, pentru că No.rocul te ajută.
 
 — Poate așa să fie, măicuță, zise Harap-Alb, dar prea multe s-au
 îngrămădit deodată pe capul meu.
@@ -946,7 +946,7 @@ la apă rece; apoi mai boncăluiește, și iar mai bea câte un
 răstimp, și iar mai boncăluiește, și iar mai bea, până ce nu mai
 poate. După aceea începe a-și arunca țărnă după cap, ca buhaiul,
 și apoi, scurmând de trei ori cu piciorul în pământ, se
-tologește jos pe pajiște, acolo pe loc, mai rumegă el cât mai
+tologsește jos pe pajiște, acolo pe loc, mai rumegă el cât mai
 rumegă, și pe urmă se așterne pe somn, și unde nu începe a mâna
 porcii la jir.
 
@@ -1140,11 +1140,11 @@ apoi atunci ar trebui să vezi tot oameni morți pe toate
 cărările... Nu fi așa de nerăbdător! De unde știi că nu s-or
 schimba lucrurile în bine și pentru d-ta? Omul e dator să se
 lupte cât a putea cu valurile vieții, căci știi că este o vorbă:
-"Nu aduce anul ce aduce ceasul". Când sunt zile și noroc, treci
+"Nu aduce anul ce aduce ceasul". Când sunt zile și No.roc, treci
 prin apă și prin foc și din toate scapi nevătămat. Vorba
 cântecului:
 
-Fă-mă, mamă, cu noroc,
+Fă-mă, mamă, cu No.roc,
 Și măcar m-aruncă-n foc.
 Las' pe mine, stăpâne, că știu eu pe unde te-oi duce la
 împăratul Roș: pentru că m-au mai purtat o dată păcatele pe
@@ -1158,7 +1158,7 @@ zboară cu dânsul:
 În înaltul cerului,
 Văzduhul pământului
 și o ia de-a curmeziș:
-De la nouri către soare,
+De la No.uri către soare,
 Printre lună și luceferi,
 Stele mândre lucitoare.
 Și apoi, de la o vreme, începe a se lăsa lin ca vântul, și luând
@@ -1188,14 +1188,14 @@ furnici trecea și ea tocmai atunci podul. Ce să facă HarapAlb ?
 Stă el oleacă și se sfătuiește cu gândul: "Să trec peste
 dânsele, am să omor o mulțime; să dau prin apă, mă tem că m-oi
 îneca, cu cal cu tot. Dar tot mai bine să dau prin apă, cum a da
-Dumnezeu, decât să curm viața atâtor gâzulițe nevinovate". Și
-zicând Doamne-ajută, se aruncă cu calul în apă, o trece înot
+Dumnezeu, decât să curm viața atâtor gâzulițe neviNo.vate". Și
+zicând Doamne-ajută, se aruncă cu calul în apă, o trece îNo.t
 dincolo, la cela mal, fără primejdie și apoi își ia drumul
 înainte. Și cum mergea el, numai iaca i se înfățișază o furnică
 zburătoare zicând:
 
 — Harap-Alb, fiindcă ești așa de bun, de ți-a fost milă de viața
-noastră, când treceam pe pod, și nu ne-ai stricat veselia, vreau
+No.astră, când treceam pe pod, și nu ne-ai stricat veselia, vreau
 să-ți fac și eu un bine: na-ți aripa asta, și când îi avea
 vrodată nevoie de mine, să dai foc aripei, și atunci eu împreună
 cu tot neamul meu avem să-ți venim în ajutor.
@@ -1281,7 +1281,7 @@ de nu-l poate sătura nici pământul.
 — Râzi tu, râzi, Harap-Alb, zice atunci Flămânzilă, dar, unde
 mergeți voi, fără mine n-aveți să puteți face nici o ispravă.
 
-— Dacă-i așa, hai și tu cu noi, zise Harap-Alb, că doar n-am a
+— Dacă-i așa, hai și tu cu No.i, zise Harap-Alb, că doar n-am a
 te duce în spinare.
 
 Flămânzilă atunci se ia după Harap-Alb și pornesc tustrei
@@ -1301,7 +1301,7 @@ vestitul Setilă, fiul Secetei, născut în zodia rațelor și
 a-i țâșni apa pe nări și pe urechi, ca pe niște lăptoace de
 mori, dar, unde vă duceți voi, fără mine degeaba vă duceți.
 
-— Hai și tu cu noi, dacă vrei, zise Harap-Alb; de-abia nu te-ai
+— Hai și tu cu No.i, dacă vrei, zise Harap-Alb; de-abia nu te-ai
 mai linciuri atâta în cele ape, îi scăpa de blestemul broaștelor
 și-i da răgaz morilor să umble, că destul ți-ai făcut mendrele
 până acum. Ce, Doamne iartă-mă, îi face broaște în pântece de
@@ -1309,10 +1309,10 @@ atâta apă!
 
 Setilă atunci se ia după Harap-Alb și pornesc tuspatru înainte.
 Și mai mergând ei o bucată, numai iaca ce vede Harap-Alb altă
-minunăție și mai minunată: o schimonositură de om avea în frunte
+minunăție și mai minunată: o schimoNo.situră de om avea în frunte
 numai un ochi, mare cât o sită și, când îl deschidea, nu vedea
 nimica; da chior peste ce apuca. Iară când îl ținea închis, dar
-fie zi, dar fie noapte, spunea că vede cu dânsul în măruntaiele
+fie zi, dar fie No.apte, spunea că vede cu dânsul în măruntaiele
 pământului.
 
 — Iaca, începu el a răcni ca un smintit, toate lucrurile mi se
@@ -1344,7 +1344,7 @@ cadă. Fata împăratului Roș nu se capătă așa de lesne cum crezi
 tu. Din gardul Oancei ți-a da-o împăratul, dacă n-oi fi și eu
 pe-acolo.
 
-— Hai și tu cu noi, dacă vrei, zise Harap-Alb, că doar n-avem a
+— Hai și tu cu No.i, dacă vrei, zise Harap-Alb, că doar n-avem a
 te duce de mână, ca pe un orb.
 
 Ochilă atunci se ia și el după Harap-Alb și pornesc tuscinci
@@ -1385,7 +1385,7 @@ se face pasăre măiastră, îți arată coada, și ia-i urma dacă
 poți! De n-a fi și unul ca mine pe-acolo, degeaba vă mai bateți
 picioarele ducându-vă.
 
-— Hai și tu cu noi, dacă vrei, zise atunci Harap-Alb; de-abia
+— Hai și tu cu No.i, dacă vrei, zise atunci Harap-Alb; de-abia
 mi-i lua pe Gerilă de țuluc și l-îi purta cu nasul pe la soare,
 doar s-a încălzi câtuși decât și n-a mai clănțăni atâta din
 măsele, ca un cocostârc de cei bătrâncioși, că parcă mă strânge
@@ -1412,7 +1412,7 @@ jumulite, nejumulite, ți le păpa pe rudă, pe sămânță, de nu se
 mai stăvilea nimene cu păsări pe lângă casă de răul lui.
 
 Numai Harap-Alb nu aducea nici o supărare. Însă, ca tovarăș, era
-părtaș la toate: și la pagubă, și la câștig, și prietenos cu
+părtaș la toate: și la pagubă, și la câștig, și prieteNo.s cu
 fiecare, pentru că avea nevoie de dânșii în călătoria sa la
 împăratul Roș, care, zice, cică era un om pâclișit și răutăcios
 la culme: nu avea milă de om nici cât de un câine. Dar vorba
@@ -1427,7 +1427,7 @@ moară. Ș-apoi acel unul are atunci în mână și pâinea, și cuțitul
 face. Vorba ceea: "Cine poate oase roade; cine nu, nici carne
 moale". Așa și Harap-Alb și cu ai săi; poate-ar izbuti să ia
 fata împăratului Roș, poate nu, dar acum, deodată, ei se tot duc
-înainte și, mai la urmă, cum le-a fi norocul. Ce-mi pasă mie? Eu
+înainte și, mai la urmă, cum le-a fi No.rocul. Ce-mi pasă mie? Eu
 sunt dator să spun povestea și vă rog să ascultați.
 
 Amu Harap-Alb și cu ai săi mai merg ei cât merg și, într-o
@@ -1442,7 +1442,7 @@ pentru ce anume au venit. Împăratului i-a fost de-a mirarea,
 văzând că niște golani au asemene îndrăzneală, de vin cu
 nerușinare să-i ceară fata, fie din partea oricui ar fi. Dar,
 nevoind a le strica inima, nu le spune nici da, nici ba, ci le
-dă răspuns ca să rămâie peste noapte acolo, și până mâine
+dă răspuns ca să rămâie peste No.apte acolo, și până mâine
 dimineață s-a mai gândi el ce trebuie să facă... Și pe altă
 parte, împăratul odată cheamă în taină pe un credincios al său
 și dă poruncă să-i culce în casa cea de aramă înfocată, ca să
@@ -1465,14 +1465,14 @@ de darnic la spatele altora. Numai de nu i-ar muri mulți
 fetișoara lui; a zis dracul și s-a făcut; bucățică ruptă
 tată-său în picioare, ba încă și mai și. Vorba ceea: "Capra sare
 masa, și iada sare casa". Dar las' că și-au găsit ei omul. De nu
-le-oi veni eu de hac în astă noapte, nici mama dracului nu le
+le-oi veni eu de hac în astă No.apte, nici mama dracului nu le
 mai vine!
 
 — Așa gândesc și eu, zise Flămânzilă; și-a pus el, împăratul
 Roș, boii în cârd cu dracul, dar are să-i scoată fără coarne.
 
 — Ba mi se pare c-a da el și teleagă, și plug, și otic, și tot,
-numai să scape de noi, zise Ochilă.
+numai să scape de No.i, zise Ochilă.
 
 — Ia ascultați, măi! zise Gerilă: "Vorba lungă, sărăcia omului".
 Mai bine haidem la culcare, că ne așteaptă omul împăratului cu
@@ -1483,7 +1483,7 @@ Ascuțiți-vă dinții și porniți după mine.
 dreptul ușii, se opresc puțin. Atunci Gerilă suflă de trei ori
 cu buzișoarele sale cele iscusite și casa rămâne nici fierbinte,
 nici rece, cum e mai bine de dormit într-însa. Apoi intră cu
-toții înlăuntru, se tologește care unde apucă, și tac mă cheamă.
+toții înlăuntru, se tologsește care unde apucă, și tac mă cheamă.
 Iară credinciosul împăratului, încuind ușa pe din afară cu
 repejune, le zice cu răutate:
 
@@ -1511,7 +1511,7 @@ nici de somnul meu, dar nici de al vostru.
 ziuă, și tu nu mai stinchești cu brașoave de-ale tale. Al
 dracului lighioaie mai ești! Destul acum, că ne-ai făcut capul
 călindar. Cine-a mai dori să facă tovărășie cu tine aibă-și
-parte și poarte-ți portul. Că pe noi știu că ne-ai amețit. Are
+parte și poarte-ți portul. Că pe No.i știu că ne-ai amețit. Are
 cineva cap să se liniștească de răul tău? I-auzi-l-ăi: parcă-i o
 moară hodorogită. Numai gura lui se aude în toate părțile. Hojma
 tolocănește pentru nimica toată, curat ca un nebun. Tu, măi,
@@ -1537,8 +1537,8 @@ ba încă și mai rău decât așa. Cine-a face de altă dată ca mine,
 ca mine să pățească.
 
 — Ai dreptate, măi Gerilă, numai tu nu te cauți, zise Ochilă.
-Dar cu prujituri de-a tale, ia acuși se duce noaptea, și vai de
-odihna noastră. Măcar tu să fii acela, ce ai zice, când ți-a
+Dar cu prujituri de-a tale, ia acuși se duce No.aptea, și vai de
+odihna No.astră. Măcar tu să fii acela, ce ai zice, când ți-a
 strica cineva somnul? Ba încă ai dat peste niște oameni ai lui
 Dumnezeu, dar, să fi fost cu alții, hei, hei! mâncai papara până
 acum.
@@ -1547,9 +1547,9 @@ acum.
 pereți și ies afară cu acoperământul în cap, zise LățiLungil ă.
 Parcă nu faceți a bine, de nu vă mai astâmpără dracul nici la
 vremea asta. Măi Buzilă, mi se pare că tu ești toată pricina
-gâlcevei dintre noi.
+gâlcevei dintre No.i.
 
-— Ba bine că nu! zise Ochilă. Are el noroc de ce are, dar știu
+— Ba bine că nu! zise Ochilă. Are el No.roc de ce are, dar știu
 eu ce i-ar trebui.
 
 — Ia, să-i faci chica topor, spinarea dobă și pântecele cobză,
@@ -1565,7 +1565,7 @@ dânșii.
 spuneți ce vă place, că nu mi-a fi ciudă, zise Gerilă, râzând cu
 hohot. Ei, apoi? Cică să nu te strici de râs!... De HarapAlb, nu
 zic. Dar voi, mangosiților și farfasiților, de câte ori îți fi
-dormit în stroh și pe târnomată, să am eu acum atâția bani în
+dormit în stroh și pe târNo.mată, să am eu acum atâția bani în
 pungă nu mi-ar mai trebui altă! Oare nu cumva v-ați face și voi,
 niște feciori de ghindă, fătați în tindă, că sunteți obraze
 subțiri?
@@ -1585,14 +1585,14 @@ că numai iaca se face ziuă!... Și atunci, credinciosul
 să măture scrumul afară, după rânduială. Și când ajunge mai
 aproape, ce să vadă? Casa cea de aramă, înfocată așa de strașnic
 de cu sară, era acum toată numai un sloi de gheață, și nu se mai
-cunoștea pe din afară nici ușă, nici ușori, nici gratii, nici
+cuNo.ștea pe din afară nici ușă, nici ușori, nici gratii, nici
 obloane la ferești, nici nimica; iar înlăuntru se auzea un
 tărăboi grozav; toți bocăneau la ușă cât ce puteau și strigau
 cât le lua gura, zicând:
 
 — Nu știm ce fel de împărat e acesta, de ne lasă fără scânteie
 de foc în vatră, să degerăm aicea... Așa sărăcie de lemne nu s-a
-văzut nici la bordeiul cel mai sărăcăcios. Vai de noi și de noi,
+văzut nici la bordeiul cel mai sărăcăcios. Vai de No.i și de No.i,
 că ne-a înghețat limba în gură și măduva în ciolane de frig!...
 
 Credinciosul împăratului, auzind aceste, pe de-o parte l-a
@@ -1605,7 +1605,7 @@ gheața cu cazmalele, alții aruncau cu uncrop pe la țâțânile ușii
 și în borta cheii și după multă trudă, cu mare ce hălăduiesc de
 deschid ușa și scot pe oaspeți afară. Și când colo, ce să vezi?
 Toți erau cu părul, cu barba și mustețile pline de promoroacă,
-de nu-i cunoșteai, oameni sunt, draci sunt, ori alte arătări. Și
+de nu-i cuNo.șteai, oameni sunt, draci sunt, ori alte arătări. Și
 așa tremurau de tare, de le dârdâiau dinții în gură. Iară mai
 ales pe Gerilă parcă-l zghihuiau toți dracii; pozne făcea cu
 buzișoarele sale, încât s-a îngrozit și împăratul Roș când l-a
@@ -1617,7 +1617,7 @@ Atunci Harap-Alb, ieșind dintre dânșii, se înfățișază cuviincios
 — Prea înălțate împărate! Luminarea-sa, nepotul prea
 puternicului Verde-împărat, m-a fi așteptând cu nerăbdare.
 De-acum înainte, cred că mi-ți da fata, ca să vă lăsăm în pace
-și să ne ducem în treaba noastră.
+și să ne ducem în treaba No.astră.
 
 — Bine, voinice, zise împăratul, uitându-se la dânșii cam acru
 oarecum; a veni ea și vremea aceea... Dar acum, deodată, ia să
@@ -1645,7 +1645,7 @@ că de-abia m-oi mai încălzi oleacă bând sângele Domnului.
 
 — Ei, tacă-vă gura de-acum! zise Flămânzilă. Destul e o măciucă
 la un car de oale. Nu tot cetărați pe măria-sa, că om e
-dumnealui. Pentru niște sărăcuți ca noi e greu de făcut trebi de
+dumnealui. Pentru niște sărăcuți ca No.i e greu de făcut trebi de
 acestea. Dar la o împărăție, ca cum te-ar pișca un purice; nu se
 mai bagă în seamă.
 
@@ -1678,7 +1678,7 @@ cât se poate mai multă mâncare și băuturică, zise Setilă, căruia
 întrece cineva; numai la treabă nu ne prea punem cu toți nebunii.
 
 Împăratul tăcea la toate aceste, îi asculta cu dezgust și numai
-înghițea noduri. Dar, în gândul său: "Bine, bine! Cercați voi
+înghițea No.duri. Dar, în gândul său: "Bine, bine! Cercați voi
 marea cu degetul, dar ia să vedem cum i-ți da de fund? Vă vor
 ieși ele toate aceste pe nas". După aceea îi lasă și se duce în
 casă.
@@ -1696,7 +1696,7 @@ e dracul!
 
 Atunci Harap-Alb, Gerilă, Ochilă și Păsări-Lăți-Lungilă se pun
 ei de ospătează și beau cât le trebuie. Dar ce are a face? parcă
-nici nu se cunoștea de unde au mâncat și au băut; că doar
+nici nu se cuNo.ștea de unde au mâncat și au băut; că doar
 mâncare și băutură era acolo, nu șagă; dă, ca la o împărăție.
 
 — Hai, ia dați-vă deoparte, măi păcătoșilor, că numai ați
@@ -1730,7 +1730,7 @@ Harap-Alb iese atunci din mijlocul celorlalți și iar se
 înfățișază înaintea împăratului, zicând:
 
 — Să trăiți, luminate împărate! De-acum cred că mi-ți da fata,
-ca să vă lăsăm în pace și să ne ducem în treaba noastră, căci
+ca să vă lăsăm în pace și să ne ducem în treaba No.astră, căci
 nepotul împăratului Verde ne-a fi așteptând cu nerăbdare.
 
 — A veni ea și vremea aceea, voinice, zise împăratul cam cu
@@ -1740,9 +1740,9 @@ nu-i de cele de pe drumuri, s-o luați numai așa, cum s-ar
 vorbă, de mâncat ați mâncat și de băut ați băut fiecare cât
 șaptesprezece. Însă de acum înainte mai aveți și ceva treabă de
 făcut: iaca, vă dau o mierță de sămânță de mac, amestecată cu
-una de nisip mărunțel; și, până mâine dimineață, să-mi alegeți
-macul de-o parte, fir de fir, și nisipul de altă parte; nu cumva
-să găsesc vreun fir de mac printre nisip sau vreunul de nisip
+una de ncontentp mărunțel; și, până mâine dimineață, să-mi alegeți
+macul de-o parte, fir de fir, și ncontentpul de altă parte; nu cumva
+să găsesc vreun fir de mac printre ncontentp sau vreunul de ncontentp
 printre mac, că atunci am stricat pacea. Și dacă-ți putea scoate
 la capăt trebușoara asta, atunci oi mai vedea eu... Iară de nu,
 veți plăti cu capul obrăznicia ce ați întrebuințat față cu mine,
@@ -1755,9 +1755,9 @@ Atunci Harap-Alb și cu ai săi au început a strânge din umere,
 nepricepându-se ce-i de făcut.
 
 — Ei, apoi șagă vă pare? Cu chițibușuri de aceste să ne zăbovim
-noi? Pâclișit om e împăratul Roș! se vede el, zise atunci
+No.i? Pâclișit om e împăratul Roș! se vede el, zise atunci
 Ochilă. Eu, nu-i vorbă, măcar că e așa de întuneric, deosebesc
-tare bine firele de mac din cele de nisip. Dar numai iuțeală și
+tare bine firele de mac din cele de ncontentp. Dar numai iuțeală și
 gură de furnică ar trebui să aibi ca să poți apuca, alege și
 culege niște flecuștețe ca aceste, în așa scurtă vreme. Bine-a
 zis cine-a zis ca să te ferești de omul roș, căci e liștai
@@ -1769,9 +1769,9 @@ bucățică de iască aprinsă. Și atunci, minune mare! Numai iaca au
 și început a curge furnicile cu droaia, câtă pulbere și spuză,
 câtă frunză și iarbă; unele pe sub pământ, altele pe deasupra
 pământului și altele în zbor, de nu se mai curmau venind. Și,
-într-un buc, au și ales nisipul de-o parte și macul de altă
+într-un buc, au și ales ncontentpul de-o parte și macul de altă
 parte; să fi dat mii de mii de lei, nu găseai fir de mac printre
-nisip sau fir de nisip printre mac. Și apoi, în zori de ziuă,
+ncontentp sau fir de ncontentp printre mac. Și apoi, în zori de ziuă,
 când e somnul mai dulce, de doarme și pământul sub om, o mulțime
 de furnici de cele mărunțele au străbătut înlăuntrul palatului
 și au început a pișca din somn pe împăratul, de-l frigeau, nu
@@ -1787,10 +1787,10 @@ făcut.
 fost nimica... parcă nu-mi vine a crede. Însă mai știu eu?...
 Ori părerea mă înșală, ori s-a stricat vremea, zise împăratul;
 din două, una trebuie să fie numaidecât. Dar, până una-alta, ia
-să mă duc să văd: ales-au nisipul de mac acei nespălați, care-mi
+să mă duc să văd: ales-au ncontentpul de mac acei nespălați, care-mi
 rod urechile să le dau fata?
 
-Și când se duce împăratul și vede cum se îndeplinise de bine
+Și când se duce împăratul și vede cum se îndeplistudent_ide de bine
 porunca lui, se umple de bucurie... Și, nemaiavând ce pricină să
 le caute, rămâne pe gânduri.
 
@@ -1803,7 +1803,7 @@ lăsăm în pace și să ne ducem de unde am venit.
 — A veni ea și vremea aceea, voinice, zise împăratul, îngânând
 vorba printre dinți, dar până atunci mai este încă treabă; iaca
 ce aveți de făcut: fata mea are să se culce desară unde se culcă
-totdeauna, iară voi să mi-o străjuiți toată noaptea. Și dacă
+totdeauna, iară voi să mi-o străjuiți toată No.aptea. Și dacă
 mâine dimineață s-a afla tot colo, atunci poate să ți-o dau;
 iară de nu, ce-i păți, cu nime nu-i împărți... Înțeles-ați?
 
@@ -1822,7 +1822,7 @@ După aceasta, împăratul îi lasă încurcați și se duce la ale sale.
 — Aici încă trebuie să fie un drac la mijloc, zise Gerilă,
 clătinând din cap.
 
-— Ba încă de cei bătrâni; săgeata de noapte și dracul cel de
+— Ba încă de cei bătrâni; săgeata de No.apte și dracul cel de
 amiazăzi, răspunse Ochilă. Dar nu și-a juca el mendrele
 îndelung, așa cred eu.
 
@@ -1830,7 +1830,7 @@ amiazăzi, răspunse Ochilă. Dar nu și-a juca el mendrele
 se pune de strajă chiar la ușa ei, iară ceilalți se înșiră tot
 câte unul-unul până la poartă, după poruncă.
 
-Și, când pe aproape de miezul nopții, fata împăratului se
+Și, când pe aproape de miezul No.pții, fata împăratului se
 preface într-o păsărică și zboară nevăzută printre cinci străji.
 Dar când ajunge pe la străjerul Ochilă, el, sireicanul, mi ți-o
 vede și dă de știre lui Păsărilă, zicând:
@@ -1838,7 +1838,7 @@ vede și dă de știre lui Păsărilă, zicând:
 — Măi, fetișoara împăratului ne-a tras butucul. A dracului
 zgâtie de fată! s-a prefăcut în păsărică, a zburat ca săgeata pe
 lângă ceilalți și ei habar n-au despre asta. Ei, apoi? Lasă-te
-în seama lor dacă vrei să rămâi făr' de cap. De-acum, numai noi
+în seama lor dacă vrei să rămâi făr' de cap. De-acum, numai No.i
 o putem găsi și aduce la urma ei. Taci molcum și haidem după
 dânsa. Eu ți-oi arăta-o pe unde se ascunde, iară tu să mi-o
 prinzi cum ți-i meșteșugul și să-i strâmbi gâtul oleacă, să se
@@ -1886,8 +1886,8 @@ ieșit.
 — Ei, Harap-Alb, zise atunci Ochilă, dacă nu eram eu și cu
 Păsărilă, ce făceați voi acum? Iaca așa, tot omul are un dar și
 un amar; și unde prisosește darul nu se mai bagă în seamă
-amarul. Amar era să fie de voi, de nu eram noi amândoi. Și cu
-străjuirea voastră, era vai de pielea noastră!
+amarul. Amar era să fie de voi, de nu eram No.i amândoi. Și cu
+străjuirea voastră, era vai de pielea No.astră!
 
 Harap-Alb și ceilalți, nemaiavând ce zice, pleacă capul
 rușinați, mulțumind lui Păsărilă și vestitului Ochilă, căci
@@ -1901,12 +1901,12 @@ ce face.
 Atunci Harap-Alb iar se înfățișază înaintea împăratului, zicând:
 
 — Luminate împărate, de-acum cred că mi-ți da fata, ca să vă
-lăsăm în pace și să ne ducem în treaba noastră.
+lăsăm în pace și să ne ducem în treaba No.astră.
 
 — Bine, voinice, zise împăratul posomorât; a veni ea și vremea
 aceea. Însă eu mai am o fată, luată de suflet, tot de o vârstă
 cu fata mea; și nu e deosebire între dânsele nici la frumusețe,
-nici la stat, nici la purtat. Hai, și dacă-i cunoaște-o care-i a
+nici la stat, nici la purtat. Hai, și dacă-i cuNo.aște-o care-i a
 mea adevărată, ia-ți-o și duceți-vă de pe capul meu, că mi-ați
 scos peri albi, de când ați venit. Iaca, mă duc să le pregătesc,
 zise împăratul. Tu vină după mine, și, dacă-i ghici-o, ferice de
@@ -1931,7 +1931,7 @@ Atunci Harap-Alb începe a-i spune toate cu de-amănuntul și o
 roagă de toți dumnezeii ca să-i dea ajutor.
 
 — N-ai grijă, Harap-Alb, zise crăiasa albinelor; las' că te fac
-eu s-o cunoști și dintr-o mie. Hai, intră în casă cu
+eu s-o cuNo.ști și dintr-o mie. Hai, intră în casă cu
 îndrăzneală, căci am să fiu și eu pe-acolo. Și cum îi intra,
 stai puțin și te uită la fete; și care-i vedea-o că se apără cu
 năframa, să știi că aceea este fata împăratului.
@@ -1966,7 +1966,7 @@ de pornire, trebuie să meargă calul tău și cu turturica mea
 să-mi aducă trei smicele de măr dulce și apă vie și apă moartă
 de unde se bat munții în capete. Și de-a veni turturica mea
 înainte cu smicelele și apa, ia-ți nădejdea despre mine, căci nu
-merg, ferească Dumnezeu! Iară de-i avea noroc și-a veni calul
+merg, ferească Dumnezeu! Iară de-i avea No.roc și-a veni calul
 tău mai întâi și mi-o aduce cele poruncite, să știi că merg cu
 tine, oriunde mi-i duce; s-a mântuit socoteala.
 
@@ -1986,7 +1986,7 @@ de-ți ia altele și mi-i ajunge pe drum, căci ești mai sprintenă
 decât mine. Hai, nu mai sta la îndoială și dă-mi-le, căci atunci
 are să fie bine și de stăpânu-meu, și de stăpână-ta, și de mine,
 și de tine; iară de nu mi li-i da, stăpânu-meu Harap-Alb este în
-primejdie, și de noi încă n-are să fie bine.
+primejdie, și de No.i încă n-are să fie bine.
 
 Turturica parcă n-ar fi voit. Dar calul n-o mai întreabă de ce-i
 e cojocul; se repede și-i ia apa și smicelele cu hapca și apoi
@@ -1996,7 +1996,7 @@ Harap-Alb. Atunci lui Harap-Alb i s-a umplut inima de bucurie.
 Vine ea și turturica mai pe urmă, dar ce-ți e bună? — Alei,
 țolină ce-mi ești, zise fata împăratului; da' bine m-ai vândut.
 Dacă e așa, hai, pornește chiar acum la împăratul Verde și
-vestește-i că venim și noi în urmă.
+vestește-i că venim și No.i în urmă.
 
 Atunci turturica pornește. Iară fata împăratului îngenunche
 dinaintea tătâne-său și zice:
@@ -2011,7 +2011,7 @@ luându-și oamenii săi, încalecă și el și pornesc spre împărăție,
 Dumnezeu să ne ție, că cuvântul din poveste, înainte mult mai
 este.
 
-Mers-au ei și zi și noapte, nu se știe cât au mers; și, de la un
+Mers-au ei și zi și No.apte, nu se știe cât au mers; și, de la un
 loc, Gerilă, Flămânzilă și Setilă, Păsări-Lăți-Lungilă și
 năzdrăvanul Ochilă se opresc cu toții în cale, se opresc și zic
 cu jale:
@@ -2021,7 +2021,7 @@ cu jale:
 
 Harap-Alb le mulțumește ș-apoi pleacă liniștit. Fata vesel îi
 zâmbește, luna-n cer a asfințit. Dar în pieptul lor răsare... Ce
-răsare? Ia, un dor; soare mândru, luminos și în sine arzător, ce
+răsare? Ia, un dor; soare mândru, lumiNo.s și în sine arzător, ce
 se naște din scânteia unui ochi fermecător!
 
 Și mai merg ei cât mai merg, și de ce mergeau înainte, de ce lui
@@ -2034,7 +2034,7 @@ nu-i venea s-o ducă, fiind nebun de dragostea ei. Căci era boboc
 de trandafir din luna lui mai, scăldat în roua dimineții,
 dezmierdat de cele întâi raze ale soarelui, legănat de adierea
 vântului și neatins de ochii fluturilor. Sau, cum s-ar mai zice
-la noi în țărănește, era frumoasă de mama focului; la soare te
+la No.i în țărănește, era frumoasă de mama focului; la soare te
 puteai uita, iar la dânsa ba. Și de-aceea Harap- Alb o prăpădea
 din ochi de dragă ce-i era. Nu-i vorbă, și ea fura cu ochii, din
 când în când, pe Harap-Alb, și în inima ei parcă se petrecea nu
@@ -2114,7 +2114,7 @@ seamă băgați, ș-un păcat de povestar, fără bani în buzunar.
 Veselie mare între toți era, chiar și sărăcimea ospăta și bea!
 
 Și a ținut veselia ani întregi, și acum mai ține încă; cine se
-duce acolo bea și mănâncă. Iar pe la noi, cine are bani bea și
+duce acolo bea și mănâncă. Iar pe la No.i, cine are bani bea și
 mănâncă, iară cine nu, se uită și rabdă.
 EOT;
     /*
@@ -2125,10 +2125,10 @@ EOT;
     Attribution-ShareAlike 3.0 Unported
 
 
-    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
-    LEGAL SERVICES. DISTRIBUTION OF THIS LICENSE DOES NOT CREATE AN
+    CREATIVE COMMONS CORPORATION IS No.T A LAW FIRM AND DOES No.T PROVIDE
+    LEGAL SERVICES. DISTRIBUTION OF THIS LICENSE DOES No.T CREATE AN
     ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
-    INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
+    INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES No. WARRANTIES
     REGARDING THE INFORMATION PROVIDED, AND DISCLAIMS LIABILITY FOR
     DAMAGES RESULTING FROM ITS USE. License
 
@@ -2138,7 +2138,7 @@ EOT;
     WORK OTHER THAN AS AUTHORIZED UNDER THIS LICENSE OR COPYRIGHT LAW IS
     PROHIBITED.
 
-    BY EXERCISING ANY RIGHTS TO THE WORK PROVIDED HERE, YOU ACCEPT AND
+    BY EXERCcontentNG ANY RIGHTS TO THE WORK PROVIDED HERE, YOU ACCEPT AND
     AGREE TO BE BOUND BY THE TERMS OF THIS LICENSE. TO THE EXTENT THIS
     LICENSE MAY BE CONSIDERED TO BE A CONTRACT, THE LICENSOR GRANTS YOU
     THE RIGHTS CONTAINED HERE IN CONSIDERATION OF YOUR ACCEPTANCE OF SUCH
@@ -2149,24 +2149,24 @@ EOT;
     "Adaptation" means a work based upon the Work, or upon the Work and
     other pre-existing works, such as a translation, adaptation,
     derivative work, arrangement of music or other alterations of a
-    literary or artistic work, or phonogram or performance and includes
+    literary or artistic work, or phoNo.gram or performance and includes
     cinematographic adaptations or any other form in which the Work may be
     recast, transformed, or adapted including in any form recognizably
     derived from the original, except that a work that constitutes a
-    Collection will not be considered an Adaptation for the purpose of
+    Collection will No.t be considered an Adaptation for the purpose of
     this License. For the avoidance of doubt, where the Work is a musical
-    work, performance or phonogram, the synchronization of the Work in
+    work, performance or phoNo.gram, the synchronization of the Work in
     timed-relation with a moving image ("synching") will be considered an
     Adaptation for the purpose of this License. "Collection" means a
     collection of literary or artistic works, such as encyclopedias and
-    anthologies, or performances, phonograms or broadcasts, or other works
+    anthologsies, or performances, phoNo.grams or broadcasts, or other works
     or subject matter other than works listed in Section 1(f) below,
     which, by reason of the selection and arrangement of their contents,
     constitute intellectual creations, in which the Work is included in
     its entirety in unmodified form along with one or more other
     contributions, each constituting separate and independent works in
     themselves, which together are assembled into a collective whole. A
-    work that constitutes a Collection will not be considered an
+    work that constitutes a Collection will No.t be considered an
     Adaptation (as defined below) for the purposes of this License.
     "Creative Commons Compatible License" means a license that is listed
     at http://creativecommons.org/compatiblelicenses that has been
@@ -2185,12 +2185,12 @@ EOT;
     entity or entities that offer(s) the Work under the terms of this
     License. "Original Author" means, in the case of a literary or
     artistic work, the individual, individuals, entity or entities who
-    created the Work or if no individual or entity can be identified, the
+    created the Work or if No. individual or entity can be identified, the
     publisher; and in addition (i) in the case of a performance the
     actors, singers, musicians, dancers, and other persons who act, sing,
     deliver, declaim, play in, interpret or otherwise perform literary or
     artistic works or expressions of folklore; (ii) in the case of a
-    phonogram the producer being the person or legal entity who first
+    phoNo.gram the producer being the person or legal entity who first
     fixes the sounds of a performance or other sounds; and, (iii) in the
     case of broadcasts, the organization that transmits the broadcast.
     "Work" means the literary and/or artistic work offered under the terms
@@ -2201,17 +2201,17 @@ EOT;
     of the same nature; a dramatic or dramatico-musical work; a
     choreographic work or entertainment in dumb show; a musical
     composition with or without words; a cinematographic work to which are
-    assimilated works expressed by a process analogous to cinematography;
+    assimilated works expressed by a process analogsous to cinematography;
     a work of drawing, painting, architecture, sculpture, engraving or
     lithography; a photographic work to which are assimilated works
-    expressed by a process analogous to photography; a work of applied
+    expressed by a process analogsous to photography; a work of applied
     art; an illustration, map, plan, sketch or three-dimensional work
     relative to geography, topography, architecture or science; a
-    performance; a broadcast; a phonogram; a compilation of data to the
+    performance; a broadcast; a phoNo.gram; a compilation of data to the
     extent it is protected as a copyrightable work; or a work performed by
-    a variety or circus performer to the extent it is not otherwise
+    a variety or circus performer to the extent it is No.t otherwise
     considered a literary or artistic work. "You" means an individual or
-    entity exercising rights under this License who has not previously
+    entity exerccontentng rights under this License who has No.t previously
     violated the terms of this License with respect to the Work, or who
     has received express permission from the Licensor to exercise rights
     under this License despite a previous violation. "Publicly Perform"
@@ -2227,15 +2227,15 @@ EOT;
     "Reproduce" means to make copies of the Work by any means including
     without limitation by sound or visual recordings and the right of
     fixation and reproducing fixations of the Work, including storage of a
-    protected performance or phonogram in digital form or other electronic
-    medium. 2. Fair Dealing Rights. Nothing in this License is intended to
+    protected performance or phoNo.gram in digital form or other electronic
+    medium. 2. Fair Dealing Rights. No.thing in this License is intended to
     reduce, limit, or restrict any uses free from copyright or rights
-    arising from limitations or exceptions that are provided for in
+    arcontentng from limitations or exceptions that are provided for in
     connection with the copyright protection under copyright law or other
     applicable laws.
 
     3. License Grant. Subject to the terms and conditions of this License,
-    Licensor hereby grants You a worldwide, royalty-free, non-exclusive,
+    Licensor hereby grants You a worldwide, royalty-free, No.n-exclusive,
     perpetual (for the duration of the applicable copyright) license to
     exercise the rights in the Work as stated below:
 
@@ -2246,14 +2246,14 @@ EOT;
     reasonable steps to clearly label, demarcate or otherwise identify
     that changes were made to the original Work. For example, a
     translation could be marked "The original work was translated from
-    English to Spanish," or a modification could indicate "The original
+    English to Spastudent_idh," or a modification could indicate "The original
     work has been modified."; to Distribute and Publicly Perform the Work
     including as incorporated in Collections; and, to Distribute and
     Publicly Perform Adaptations. For the avoidance of doubt:
 
-    Non-waivable Compulsory License Schemes. In those jurisdictions in
+    No.n-waivable Compulsory License Schemes. In those jurisdictions in
     which the right to collect royalties through any statutory or
-    compulsory licensing scheme cannot be waived, the Licensor reserves
+    compulsory licensing scheme canNo.t be waived, the Licensor reserves
     the exclusive right to collect such royalties for any exercise by You
     of the rights granted under this License; Waivable Compulsory License
     Schemes. In those jurisdictions in which the right to collect
@@ -2262,13 +2262,13 @@ EOT;
     royalties for any exercise by You of the rights granted under this
     License; and, Voluntary License Schemes. The Licensor waives the right
     to collect royalties, whether individually or, in the event that the
-    Licensor is a member of a collecting society that administers
+    Licensor is a member of a collecting society that admistudent_idters
     voluntary licensing schemes, via that society, from any exercise by
     You of the rights granted under this License. The above rights may be
-    exercised in all media and formats whether now known or hereafter
+    exercised in all media and formats whether No.w kNo.wn or hereafter
     devised. The above rights include the right to make such modifications
     as are technically necessary to exercise the rights in other media and
-    formats. Subject to Section 8(f), all rights not expressly granted by
+    formats. Subject to Section 8(f), all rights No.t expressly granted by
     Licensor are hereby reserved.
 
     4. Restrictions. The license granted in Section 3 above is expressly
@@ -2277,23 +2277,23 @@ EOT;
     You may Distribute or Publicly Perform the Work only under the terms
     of this License. You must include a copy of, or the Uniform Resource
     Identifier (URI) for, this License with every copy of the Work You
-    Distribute or Publicly Perform. You may not offer or impose any terms
+    Distribute or Publicly Perform. You may No.t offer or impose any terms
     on the Work that restrict the terms of this License or the ability of
     the recipient of the Work to exercise the rights granted to that
-    recipient under the terms of the License. You may not sublicense the
-    Work. You must keep intact all notices that refer to this License and
+    recipient under the terms of the License. You may No.t sublicense the
+    Work. You must keep intact all No.tices that refer to this License and
     to the disclaimer of warranties with every copy of the Work You
     Distribute or Publicly Perform. When You Distribute or Publicly
-    Perform the Work, You may not impose any effective technological
+    Perform the Work, You may No.t impose any effective techNo.logsical
     measures on the Work that restrict the ability of a recipient of the
     Work from You to exercise the rights granted to that recipient under
     the terms of the License. This Section 4(a) applies to the Work as
-    incorporated in a Collection, but this does not require the Collection
+    incorporated in a Collection, but this does No.t require the Collection
     apart from the Work itself to be made subject to the terms of this
-    License. If You create a Collection, upon notice from any Licensor You
+    License. If You create a Collection, upon No.tice from any Licensor You
     must, to the extent practicable, remove from the Collection any credit
     as required by Section 4(c), as requested. If You create an
-    Adaptation, upon notice from any Licensor You must, to the extent
+    Adaptation, upon No.tice from any Licensor You must, to the extent
     practicable, remove from the Adaptation any credit as required by
     Section 4(c), as requested. You may Distribute or Publicly Perform an
     Adaptation only under the terms of: (i) this License; (ii) a later
@@ -2306,35 +2306,35 @@ EOT;
     license. If you license the Adaptation under the terms of any of the
     licenses mentioned in (i), (ii) or (iii) (the "Applicable License"),
     you must comply with the terms of the Applicable License generally and
-    the following provisions: (I) You must include a copy of, or the URI
+    the following provcontentons: (I) You must include a copy of, or the URI
     for, the Applicable License with every copy of each Adaptation You
-    Distribute or Publicly Perform; (II) You may not offer or impose any
+    Distribute or Publicly Perform; (II) You may No.t offer or impose any
     terms on the Adaptation that restrict the terms of the Applicable
     License or the ability of the recipient of the Adaptation to exercise
     the rights granted to that recipient under the terms of the Applicable
-    License; (III) You must keep intact all notices that refer to the
+    License; (III) You must keep intact all No.tices that refer to the
     Applicable License and to the disclaimer of warranties with every copy
     of the Work as included in the Adaptation You Distribute or Publicly
     Perform; (IV) when You Distribute or Publicly Perform the Adaptation,
-    You may not impose any effective technological measures on the
+    You may No.t impose any effective techNo.logsical measures on the
     Adaptation that restrict the ability of a recipient of the Adaptation
     from You to exercise the rights granted to that recipient under the
     terms of the Applicable License. This Section 4(b) applies to the
-    Adaptation as incorporated in a Collection, but this does not require
+    Adaptation as incorporated in a Collection, but this does No.t require
     the Collection apart from the Adaptation itself to be made subject to
     the terms of the Applicable License. If You Distribute, or Publicly
     Perform the Work or any Adaptations or Collections, You must, unless a
     request has been made pursuant to Section 4(a), keep intact all
-    copyright notices for the Work and provide, reasonable to the medium
+    copyright No.tices for the Work and provide, reasonable to the medium
     or means You are utilizing: (i) the name of the Original Author (or
     pseudonym, if applicable) if supplied, and/or if the Original Author
-    and/or Licensor designate another party or parties (e.g., a sponsor
+    and/or Licensor designate aNo.ther party or parties (e.g., a sponsor
     institute, publishing entity, journal) for attribution ("Attribution
-    Parties") in Licensor's copyright notice, terms of service or by other
+    Parties") in Licensor's copyright No.tice, terms of service or by other
     reasonable means, the name of such party or parties; (ii) the title of
     the Work if supplied; (iii) to the extent reasonably practicable, the
     URI, if any, that Licensor specifies to be associated with the Work,
-    unless such URI does not refer to the copyright notice or licensing
+    unless such URI does No.t refer to the copyright No.tice or licensing
     information for the Work; and (iv) , consistent with Ssection 3(b), in
     the case of an Adaptation, a credit identifying the use of the Work in
     the Adaptation (e.g., "French translation of the Work by Original
@@ -2346,8 +2346,8 @@ EOT;
     as part of these credits and in a manner at least as prominent as the
     credits for the other contributing authors. For the avoidance of
     doubt, You may only use the credit required by this Section for the
-    purpose of attribution in the manner set out above and, by exercising
-    Your rights under this License, You may not implicitly or explicitly
+    purpose of attribution in the manner set out above and, by exerccontentng
+    Your rights under this License, You may No.t implicitly or explicitly
     assert or imply any connection with, sponsorship or endorsement by the
     Original Author, Licensor and/or Attribution Parties, as appropriate,
     of You or Your use of the Work, without the separate, express prior
@@ -2355,33 +2355,33 @@ EOT;
     Parties. Except as otherwise agreed in writing by the Licensor or as
     may be otherwise permitted by applicable law, if You Reproduce,
     Distribute or Publicly Perform the Work either by itself or as part of
-    any Adaptations or Collections, You must not distort, mutilate, modify
+    any Adaptations or Collections, You must No.t distort, mutilate, modify
     or take other derogatory action in relation to the Work which would be
-    prejudicial to the Original Author's honor or reputation. Licensor
+    prejudicial to the Original Author's hoNo.r or reputation. Licensor
     agrees that in those jurisdictions (e.g. Japan), in which any exercise
     of the right granted in Section 3(b) of this License (the right to
     make Adaptations) would be deemed to be a distortion, mutilation,
     modification or other derogatory action prejudicial to the Original
-    Author's honor and reputation, the Licensor will waive or not assert,
+    Author's hoNo.r and reputation, the Licensor will waive or No.t assert,
     as appropriate, this Section, to the fullest extent permitted by the
     applicable national law, to enable You to reasonably exercise Your
     right under Section 3(b) of this License (right to make Adaptations)
-    but not otherwise. 5. Representations, Warranties and Disclaimer
+    but No.t otherwise. 5. Representations, Warranties and Disclaimer
 
     UNLESS OTHERWISE MUTUALLY AGREED TO BY THE PARTIES IN WRITING,
-    LICENSOR OFFERS THE WORK AS-IS AND MAKES NO REPRESENTATIONS OR
+    LICENSOR OFFERS THE WORK AS-IS AND MAKES No. REPRESENTATIONS OR
     WARRANTIES OF ANY KIND CONCERNING THE WORK, EXPRESS, IMPLIED,
     STATUTORY OR OTHERWISE, INCLUDING, WITHOUT LIMITATION, WARRANTIES OF
     TITLE, MERCHANTIBILITY, FITNESS FOR A PARTICULAR PURPOSE,
-    NONINFRINGEMENT, OR THE ABSENCE OF LATENT OR OTHER DEFECTS, ACCURACY,
-    OR THE PRESENCE OF ABSENCE OF ERRORS, WHETHER OR NOT DISCOVERABLE.
-    SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF IMPLIED WARRANTIES,
-    SO SUCH EXCLUSION MAY NOT APPLY TO YOU.
+    No.NINFRINGEMENT, OR THE AttendanceCE OF LATENT OR OTHER DEFECTS, ACCURACY,
+    OR THE PRESENCE OF AttendanceCE OF ERRORS, WHETHER OR No.T DISCOVERABLE.
+    SOME JURISDICTIONS DO No.T ALLOW THE EXCLUSION OF IMPLIED WARRANTIES,
+    SO SUCH EXCLUSION MAY No.T APPLY TO YOU.
 
     6. Limitation on Liability. EXCEPT TO THE EXTENT REQUIRED BY
-    APPLICABLE LAW, IN NO EVENT WILL LICENSOR BE LIABLE TO YOU ON ANY
+    APPLICABLE LAW, IN No. EVENT WILL LICENSOR BE LIABLE TO YOU ON ANY
     LEGAL THEORY FOR ANY SPECIAL, INCIDENTAL, CONSEQUENTIAL, PUNITIVE OR
-    EXEMPLARY DAMAGES ARISING OUT OF THIS LICENSE OR THE USE OF THE WORK,
+    EXEMPLARY DAMAGES ARcontentNG OUT OF THIS LICENSE OR THE USE OF THE WORK,
     EVEN IF LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
 
     7. Termination
@@ -2389,15 +2389,15 @@ EOT;
     This License and the rights granted hereunder will terminate
     automatically upon any breach by You of the terms of this License.
     Individuals or entities who have received Adaptations or Collections
-    from You under this License, however, will not have their licenses
+    from You under this License, however, will No.t have their licenses
     terminated provided such individuals or entities remain in full
     compliance with those licenses. Sections 1, 2, 5, 6, 7, and 8 will
     survive any termination of this License. Subject to the above terms
     and conditions, the license granted here is perpetual (for the
-    duration of the applicable copyright in the Work). Notwithstanding the
+    duration of the applicable copyright in the Work). No.twithstanding the
     above, Licensor reserves the right to release the Work under different
     license terms or to stop distributing the Work at any time; provided,
-    however that any such election will not serve to withdraw this License
+    however that any such election will No.t serve to withdraw this License
     (or any other license that has been, or is required to be, granted
     under the terms of this License), and this License will continue in
     full force and effect unless terminated as stated above. 8.
@@ -2409,55 +2409,57 @@ EOT;
     Each time You Distribute or Publicly Perform an Adaptation, Licensor
     offers to the recipient a license to the original Work on the same
     terms and conditions as the license granted to You under this License.
-    If any provision of this License is invalid or unenforceable under
-    applicable law, it shall not affect the validity or enforceability of
+    If any provcontenton of this License is invalid or unenforceable under
+    applicable law, it shall No.t affect the validity or enforceability of
     the remainder of the terms of this License, and without further action
-    by the parties to this agreement, such provision shall be reformed to
-    the minimum extent necessary to make such provision valid and
-    enforceable. No term or provision of this License shall be deemed
-    waived and no breach consented to unless such waiver or consent shall
+    by the parties to this agreement, such provcontenton shall be reformed to
+    the minimum extent necessary to make such provcontenton valid and
+    enforceable. No. term or provcontenton of this License shall be deemed
+    waived and No. breach consented to unless such waiver or consent shall
     be in writing and signed by the party to be charged with such waiver
     or consent. This License constitutes the entire agreement between the
-    parties with respect to the Work licensed here. There are no
+    parties with respect to the Work licensed here. There are No.
     understandings, agreements or representations with respect to the Work
-    not specified here. Licensor shall not be bound by any additional
-    provisions that may appear in any communication from You. This License
-    may not be modified without the mutual written agreement of the
+    No.t specified here. Licensor shall No.t be bound by any additional
+    provcontentons that may appear in any communication from You. This License
+    may No.t be modified without the mutual written agreement of the
     Licensor and You. The rights granted under, and the subject matter
-    referenced, in this License were drafted utilizing the terminology of
+    referenced, in this License were drafted utilizing the termiNo.logsy of
     the Berne Convention for the Protection of Literary and Artistic Works
     (as amended on September 28, 1979), the Rome Convention of 1961, the
-    WIPO Copyright Treaty of 1996, the WIPO Performances and Phonograms
+    WIPO Copyright Treaty of 1996, the WIPO Performances and PhoNo.grams
     Treaty of 1996 and the Universal Copyright Convention (as revised on
     July 24, 1971). These rights and subject matter take effect in the
     relevant jurisdiction in which the License terms are sought to be
-    enforced according to the corresponding provisions of the
-    implementation of those treaty provisions in the applicable national
+    enforced according to the corresponding provcontentons of the
+    implementation of those treaty provcontentons in the applicable national
     law. If the standard suite of rights granted under applicable
-    copyright law includes additional rights not granted under this
+    copyright law includes additional rights No.t granted under this
     License, such additional rights are deemed to be included in the
-    License; this License is not intended to restrict the license of any
-    rights under applicable law. Creative Commons Notice
+    License; this License is No.t intended to restrict the license of any
+    rights under applicable law. Creative Commons No.tice
 
-    Creative Commons is not a party to this License, and makes no warranty
-    whatsoever in connection with the Work. Creative Commons will not be
+    Creative Commons is No.t a party to this License, and makes No. warranty
+    whatsoever in connection with the Work. Creative Commons will No.t be
     liable to You or any party on any legal theory for any damages
     whatsoever, including without limitation any general, special,
-    incidental or consequential damages arising in connection to this
-    license. Notwithstanding the foregoing two (2) sentences, if Creative
+    incidental or consequential damages arcontentng in connection to this
+    license. No.twithstanding the foregoing two (2) sentences, if Creative
     Commons has expressly identified itself as the Licensor hereunder, it
     shall have all rights and obligations of Licensor.
 
     Except for the limited purpose of indicating to the public that the
-    Work is licensed under the CCPL, Creative Commons does not authorize
+    Work is licensed under the CCPL, Creative Commons does No.t authorize
     the use by either party of the trademark "Creative Commons" or any
-    related trademark or logo of Creative Commons without the prior
+    related trademark or logso of Creative Commons without the prior
     written consent of Creative Commons. Any permitted use will be in
     compliance with Creative Commons' then-current trademark usage
     guidelines, as may be published on its website or otherwise made
     available upon request from time to time. For the avoidance of doubt,
-    this trademark restriction does not form part of the License.
+    this trademark restriction does No.t form part of the License.
 
     Creative Commons may be contacted at http://creativecommons.org/.
     */
 }
+
+

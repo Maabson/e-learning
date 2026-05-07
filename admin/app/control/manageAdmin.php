@@ -1,5 +1,6 @@
 <?php
-$title = "Manage Admin";
+$title = "Manage admin";
 $main = VIEW . 'home.php';
-$submain = VIEW . 'manageAdmin.php';
+$submain = VIEW . 'manageadmin.php';
 include VIEW . 'index.php';
+

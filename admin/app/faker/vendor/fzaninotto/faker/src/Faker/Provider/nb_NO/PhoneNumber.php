@@ -1,11 +1,11 @@
 <?php
 
-namespace Faker\Provider\nb_NO;
+namespace Faker\Provider\nb_No.;
 
 class PhoneNumber extends \Faker\Provider\PhoneNumber
 {
     /**
-    * @var array Norwegian phone number formats
+    * @var array No.rwegian phone number formats
     */
     protected static $formats = array(
         '+47#########',
@@ -21,7 +21,7 @@ class PhoneNumber extends \Faker\Provider\PhoneNumber
     );
 
     /**
-     * @var array Norweign mobile number formats
+     * @var array No.rweign mobile number formats
      */
     protected static $mobileFormats = array(
         '+474#######',
@@ -39,3 +39,4 @@ class PhoneNumber extends \Faker\Provider\PhoneNumber
         return self::numerify($this->generator->parse($format));
     }
 }
+

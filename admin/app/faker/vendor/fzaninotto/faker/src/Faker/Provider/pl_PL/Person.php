@@ -3,8 +3,8 @@
 namespace Faker\Provider\pl_PL;
 
 /**
- * Most popular first and last names published by Ministry of the Interior:
- * @link https://msw.gov.pl/pl/sprawy-obywatelskie/ewidencja-ludnosci-dowo/statystyki-imion-i-nazw
+ * Most popular first and last names published by Mistudent_idtry of the Interior:
+ * @link https://msw.gov.pl/pl/sprawy-obywatelskie/ewidencja-ludNo.sci-dowo/statystyki-imion-i-nazw
  */
 class Person extends \Faker\Provider\Person
 {
@@ -33,13 +33,13 @@ class Person extends \Faker\Provider\Person
 
     protected static $firstNameMale = array(
         'Adam', 'Adrian', 'Alan', 'Albert', 'Aleks', 'Aleksander', 'Alex', 'Andrzej', 'Antoni', 'Arkadiusz', 'Artur',
-        'Bartek', 'Błażej', 'Borys', 'Bruno', 'Cezary', 'Cyprian', 'Damian', 'Daniel', 'Dariusz', 'Dawid', 'Dominik',
+        'Bartek', 'Błażej', 'Borys', 'BruNo.', 'Cezary', 'Cyprian', 'Damian', 'Daniel', 'Dariusz', 'Dawid', 'Dominik',
         'Emil', 'Ernest', 'Eryk', 'Fabian', 'Filip', 'Franciszek', 'Fryderyk', 'Gabriel', 'Grzegorz', 'Gustaw', 'Hubert',
         'Ignacy', 'Igor', 'Iwo', 'Jacek', 'Jakub', 'Jan', 'Jeremi', 'Jerzy', 'Jędrzej', 'Józef', 'Julian', 'Juliusz',
         'Kacper', 'Kajetan', 'Kamil', 'Karol', 'Kazimierz', 'Konrad', 'Konstanty', 'Kornel', 'Krystian', 'Krzysztof', 'Ksawery',
         'Leon', 'Leonard', 'Łukasz', 'Maciej', 'Maks', 'Maksymilian', 'Marcel', 'Marcin', 'Marek', 'Mariusz', 'Mateusz', 'Maurycy',
-        'Michał', 'Mieszko', 'Mikołaj', 'Miłosz', 'Natan', 'Nataniel', 'Nikodem', 'Norbert', 'Olaf', 'Olgierd', 'Oliwier', 'Oskar',
-        'Patryk', 'Paweł', 'Piotr', 'Przemysław', 'Radosław', 'Rafał', 'Robert', 'Ryszard', 'Sebastian', 'Stanisław', 'Stefan', 'Szymon',
+        'Michał', 'Mieszko', 'Mikołaj', 'Miłosz', 'Natan', 'Nataniel', 'NiCodem', 'No.rbert', 'Olaf', 'Olgierd', 'Oliwier', 'Oskar',
+        'Patryk', 'Paweł', 'Piotr', 'Przemysław', 'Radosław', 'Rafał', 'Robert', 'Ryszard', 'Sebastian', 'Stastudent_idław', 'Stefan', 'Szymon',
         'Tadeusz', 'Tomasz', 'Tymon', 'Tymoteusz', 'Wiktor', 'Witold', 'Wojciech',
     );
 
@@ -56,24 +56,24 @@ class Person extends \Faker\Provider\Person
     );
 
     protected static $lastNameMale = array(
-        'Adamczyk', 'Adamski', 'Andrzejewski', 'Baran', 'Baranowski', 'Bąk', 'Błaszczyk', 'Borkowski', 'Borowski', 'Brzeziński',
+        'Adamczyk', 'Adamski', 'Andrzejewski', 'Baran', 'BaraNo.wski', 'Bąk', 'Błaszczyk', 'Borkowski', 'Borowski', 'Brzeziński',
         'Chmielewski', 'Cieślak', 'Czarnecki', 'Czerwiński', 'Dąbrowski', 'Duda', 'Dudek', 'Gajewski', 'Głowacki', 'Górski', 'Grabowski',
-        'Jabłoński', 'Jakubowski', 'Jankowski', 'Jasiński', 'Jaworski', 'Kaczmarczyk', 'Kaczmarek', 'Kalinowski', 'Kamiński', 'Kaźmierczak',
+        'Jabłoński', 'Jakubowski', 'Jankowski', 'Jasiński', 'Jaworski', 'Kaczmarczyk', 'Kaczmarek', 'KaliNo.wski', 'Kamiński', 'Kaźmierczak',
         'Kołodziej', 'Konieczny', 'Kowalczyk', 'Kowalski', 'Kozłowski', 'Krajewski', 'Krawczyk', 'Król', 'Krupa', 'Kubiak', 'Kucharski', 'Kwiatkowski',
-        'Laskowski', 'Lewandowski', 'Lis', 'Maciejewski', 'Majewski', 'Makowski', 'Malinowski', 'Marciniak', 'Mazur', 'Mazurek', 'Michalak',
-        'Michalski', 'Mróz', 'Nowak', 'Nowakowski', 'Nowicki', 'Olszewski', 'Ostrowski', 'Pawlak', 'Pawłowski', 'Pietrzak', 'Piotrowski', 'Przybylski',
+        'Laskowski', 'Lewandowski', 'Lis', 'Maciejewski', 'Majewski', 'Makowski', 'MaliNo.wski', 'Marciniak', 'Mazur', 'Mazurek', 'Michalak',
+        'Michalski', 'Mróz', 'No.wak', 'No.wakowski', 'No.wicki', 'Olszewski', 'Ostrowski', 'Pawlak', 'Pawłowski', 'Pietrzak', 'Piotrowski', 'Przybylski',
         'Rutkowski', 'Sadowski', 'Sawicki', 'Sikora', 'Sikorski', 'Sobczak', 'Sokołowski', 'Stępień', 'Szczepański', 'Szewczyk', 'Szulc', 'Szymański', 'Szymczak',
         'Tomaszewski', 'Urbański', 'Walczak', 'Wasilewski', 'Wieczorek', 'Wilk', 'Wiśniewski', 'Witkowski', 'Włodarczyk', 'Wojciechowski',
         'Woźniak', 'Wójcik', 'Wróbel', 'Wróblewski', 'Wysocki', 'Zając', 'Zakrzewski', 'Zalewski', 'Zawadzki', 'Zieliński', 'Ziółkowski',
     );
 
     protected static $lastNameFemale = array(
-        'Adamczyk', 'Adamska', 'Andrzejewska', 'Baran', 'Baranowska', 'Bąk', 'Błaszczyk', 'Borkowska', 'Borowska', 'Brzezińska',
+        'Adamczyk', 'Adamska', 'Andrzejewska', 'Baran', 'BaraNo.wska', 'Bąk', 'Błaszczyk', 'Borkowska', 'Borowska', 'Brzezińska',
         'Chmielewska', 'Cieślak', 'Czarnecka', 'Czerwińska', 'Dąbrowska', 'Duda', 'Dudek', 'Gajewska', 'Głowacka', 'Górecka', 'Górska', 'Grabowska',
-        'Jabłońska', 'Jakubowska', 'Jankowska', 'Jasińska', 'Jaworska', 'Kaczmarczyk', 'Kaczmarek', 'Kalinowska', 'Kamińska', 'Kaźmierczak',
+        'Jabłońska', 'Jakubowska', 'Jankowska', 'Jasińska', 'Jaworska', 'Kaczmarczyk', 'Kaczmarek', 'KaliNo.wska', 'Kamińska', 'Kaźmierczak',
         'Kołodziej', 'Kowalczyk', 'Kowalska', 'Kozłowska', 'Krajewska', 'Krawczyk', 'Król', 'Krupa', 'Kubiak', 'Kucharska', 'Kwiatkowska',
-        'Laskowska', 'Lewandowska', 'Lis', 'Maciejewska', 'Majewska', 'Makowska', 'Malinowska', 'Marciniak', 'Mazur', 'Mazurek', 'Michalak',
-        'Michalska', 'Mróz', 'Nowak', 'Nowakowska', 'Nowicka', 'Olszewska', 'Ostrowska', 'Pawlak', 'Pawłowska', 'Pietrzak', 'Piotrowska', 'Przybylska',
+        'Laskowska', 'Lewandowska', 'Lis', 'Maciejewska', 'Majewska', 'Makowska', 'MaliNo.wska', 'Marciniak', 'Mazur', 'Mazurek', 'Michalak',
+        'Michalska', 'Mróz', 'No.wak', 'No.wakowska', 'No.wicka', 'Olszewska', 'Ostrowska', 'Pawlak', 'Pawłowska', 'Pietrzak', 'Piotrowska', 'Przybylska',
         'Rutkowska', 'Sadowska', 'Sawicka', 'Sikora', 'Sikorska', 'Sobczak', 'Sokołowska', 'Stępień', 'Szczepańska', 'Szewczyk', 'Szulc', 'Szymańska', 'Szymczak',
         'Tomaszewska', 'Urbańska', 'Walczak', 'Wasilewska', 'Wieczorek', 'Wilk', 'Wiśniewska', 'Witkowska', 'Włodarczyk', 'Wojciechowska',
         'Woźniak', 'Wójcik', 'Wróbel', 'Wróblewska', 'Wysocka', 'Zając', 'Zakrzewska', 'Zalewska', 'Zawadzka', 'Zielińska', 'Ziółkowska',
@@ -81,7 +81,7 @@ class Person extends \Faker\Provider\Person
 
     /**
      *
-     * Unisex academic degree
+     * Ustudent_idex academic degree
      *
      * @var string
      */
@@ -118,7 +118,7 @@ class Person extends \Faker\Provider\Person
     }
 
     /**
-     * replaced by specific unisex Polish title
+     * replaced by specific ustudent_idex Polish title
      */
     public static function titleMale()
     {
@@ -126,7 +126,7 @@ class Person extends \Faker\Provider\Person
     }
 
     /**
-     * replaced by specific unisex Polish title
+     * replaced by specific ustudent_idex Polish title
      */
     public static function titleFemale()
     {
@@ -199,9 +199,9 @@ class Person extends \Faker\Provider\Person
     }
 
     /**
-     * Taxpayer Identification Number (NIP in Polish)
+     * Taxpayer Identification Number (teacher_id in Polish)
      * @link http://en.wikipedia.org/wiki/PESEL#Other_identifiers
-     * @link http://pl.wikipedia.org/wiki/NIP
+     * @link http://pl.wikipedia.org/wiki/teacher_id
      * @return string 10 digit number
      */
     public static function taxpayerIdentificationNumber()
@@ -210,7 +210,7 @@ class Person extends \Faker\Provider\Person
         $result = array();
         do {
             $result = array(
-                static::randomDigitNotNull(), static::randomDigitNotNull(), static::randomDigitNotNull(),
+                static::randomDigitNo.tNull(), static::randomDigitNo.tNull(), static::randomDigitNo.tNull(),
                 static::randomDigit(), static::randomDigit(), static::randomDigit(),
                 static::randomDigit(), static::randomDigit(), static::randomDigit(),
             );
@@ -225,3 +225,5 @@ class Person extends \Faker\Provider\Person
         return implode('', $result);
     }
 }
+
+

@@ -56,7 +56,7 @@ class Populator
         if (null === $con) {
             $con = $this->getConnection();
         }
-        $isInstancePoolingEnabled = \Propel::isInstancePoolingEnabled();
+        $contentnstancePoolingEnabled = \Propel::contentnstancePoolingEnabled();
         \Propel::disableInstancePooling();
         $insertedEntities = array();
         $con->beginTransaction();
@@ -66,7 +66,7 @@ class Populator
             }
         }
         $con->commit();
-        if ($isInstancePoolingEnabled) {
+        if ($contentnstancePoolingEnabled) {
             \Propel::enableInstancePooling();
         }
 
@@ -79,7 +79,7 @@ class Populator
         $class = key($this->entities);
 
         if (!$class) {
-            throw new \RuntimeException('No class found from entities. Did you add entities to the Populator ?');
+            throw new \RuntimeException('No. class found from entities. Did you add entities to the Populator ?');
         }
 
         $peer = $class::PEER;
@@ -87,3 +87,5 @@ class Populator
         return \Propel::getConnection($peer::DATABASE_NAME, \Propel::CONNECTION_WRITE);
     }
 }
+
+
